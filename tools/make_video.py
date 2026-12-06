@@ -25,7 +25,7 @@ PB,PM=fp("Poppins-Bold.ttf"),fp("Poppins-Medium.ttf")
 def F(p,s): return ImageFont.truetype(p,int(s*S))
 PAL={"Libera di Amare":dict(top=(70,20,34),bot=(142,50,64),body=(228,110,124),light=(255,205,212),slug="amare",sub="Come smettere di essere gelosi"),
      "Libera da Lui":dict(top=(14,26,66),bot=(44,84,156),body=(104,148,232),light=(196,218,255),slug="da-lui",sub="Come dimenticare l'ex"),
-     "Libera di Andare":dict(top=(66,26,10),bot=(172,86,30),body=(240,150,72),light=(255,218,176),slug="andare",sub="Come smettere di dipendere")}
+     "Libera di Andare":dict(top=(84,38,16),bot=(152,78,36),body=(236,158,92),light=(250,222,184),slug="andare",sub="Come smettere di dipendere")}
 SKIN=(246,202,172); HAIR=(62,30,28); WHITE=(255,255,255); CREAM=(255,246,240); INK=(52,22,30)
 def ease(t): t=max(0.0,min(1.0,t)); return t*t*(3-2*t)
 def mix(a,b,k): return tuple(int(a[i]+(b[i]-a[i])*k) for i in range(3))
@@ -127,6 +127,7 @@ def cover(d,im,pal,cx,cy,w,h,guida,t):
     p=os.path.join(HERE,"..","assets",f"cover-{pal['slug']}.png")
     y=cy+math.sin(t*2)*6
     if os.path.exists(p):
+        RR(d,(cx-w/2+16,y-h/2+22,cx+w/2+16,y+h/2+22),8,fill=mix(pal["top"],(0,0,0),.45))
         c=Image.open(p).convert("RGB"); c=c.resize((int(w*S),int(h*S)),Image.LANCZOS); im.paste(c,(int((cx-w/2)*S),int((y-h/2)*S))); return
     RR(d,(cx-w/2+14,y-h/2+18,cx+w/2+14,y+h/2+18),22,fill=mix(pal["top"],(0,0,0),.4))
     RR(d,(cx-w/2,y-h/2,cx+w/2,y+h/2),22,fill=mix(pal["top"],pal["bot"],.15))
