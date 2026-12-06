@@ -3,10 +3,12 @@
 Uso: python3 tools/make_video.py spec.json out.mp4
 spec.json: {"guida":"Libera di Amare|Libera da Lui|Libera di Andare",
  "scene":[{"icon":"phone|fridge|clock|heart|lock|door|wave","dark":"riga scura","red":"riga rossa","items":["etichetta1","etichetta2"]}],
- "chiusa":"testo finale"}  Ogni scena dura 2.6 s; la chiusa 2.6 s. Max 8 scene."""
+ "chiusa":"testo finale"}  Ogni scena dura 2.5 s e la chiusa 2.5 s: con 5 scene il video dura 15 s, con 6 scene 17.5 s.
+ "bio": testo del riquadro "link in bio" mostrato a meta video (scena centrale). "chiusa": la call to action finale (commenta / mi piace / segui)."""
 import json, math, os, subprocess, sys, tempfile
 from PIL import Image, ImageDraw, ImageFont
 W,H,FPS,S=1080,1920,30,2
+SC=2.5
 FB="/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
 FS="/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 PAL={"Libera di Amare":(196,40,52),"Libera da Lui":(40,88,178),"Libera di Andare":(226,120,30)}
@@ -48,8 +50,8 @@ def icon(d,name,t,u,col,items):
         d.polygon(pts,fill=col)
     elif name=="lock":
         RR(d,(cx-230,cy-60,cx+230,cy+330),50,fill=col)
-        op=ease(u/0.8); lift=int(60*op)
-        d.arc([(cx-150)*S,(cy-330-lift)*S,(cx+150)*S,(cy-30-lift)*S],180,360,fill=DARK,width=40*S)
+        op=ease(u/0.8); lift=int(40*op)
+        d.arc([(cx-150)*S,(cy-210-lift)*S,(cx+150)*S,(cy+90-lift)*S],180,360,fill=DARK,width=40*S)
         d.ellipse([(cx-30)*S,(cy+80)*S,(cx+30)*S,(cy+140)*S],fill=(255,255,255))
     elif name=="door":
         RR(d,(cx-230,cy-400,cx+230,cy+400),30,fill=DARK)
@@ -62,7 +64,7 @@ def icon(d,name,t,u,col,items):
             pts=[((80+x)*S,(cy+k*90+math.sin(x/70+t*3+k)*40)*S) for x in range(0,921,10)]
             d.line(pts,fill=tint(col,.9-.25*k),width=26*S)
 def frame(i,total,spec,col):
-    t=i/FPS; sc=2.6; n=len(spec["scene"]); idx=min(int(t//sc),n); u=t-idx*sc
+    t=i/FPS; sc=SC; n=len(spec["scene"]); idx=min(int(t//sc),n); u=t-idx*sc
     im=Image.new("RGB",(W*S,H*S),BG); d=ImageDraw.Draw(im)
     for k,(x,y,r) in enumerate([(150,300,260),(950,1500,340),(900,420,160)]):
         o=math.sin(t*1.2+k)*14; d.ellipse([(x-r)*S,(y+o-r)*S,(x+r)*S,(y+o+r)*S],fill=tint(col,.12))
@@ -72,6 +74,9 @@ def frame(i,total,spec,col):
         s=spec["scene"][idx]; icon(d,s.get("icon","wave"),t,u,col,s.get("items"))
         ctext(d,s["dark"],1470+int((1-a)*40),f,DARK)
         if u>1.2 and s.get("red"): ctext(d,s["red"],1590,f,col)
+        if idx==n//2 and spec.get("bio"):
+            pa=ease((u-0.2)/0.4); y=220+int((1-pa)*-30)
+            RR(d,(70,y,1010,y+110),55,fill=col); ctext(d,spec["bio"],y+26,F(FS,46),(255,255,255))
     else:
         RR(d,(140,700,940,1180),50,fill=col)
         ctext(d,spec["guida"],800,F(FB,84),(255,255,255)); ctext(d,spec.get("chiusa","Link in bio"),980,F(FS,64),(255,255,255))
@@ -83,7 +88,7 @@ def music(dur,path):
     subprocess.run(["ffmpeg","-y","-loglevel","error","-f","lavfi","-i",f"aevalsrc={ex}:s=44100:d={dur}","-af",f"afade=t=in:d=0.5,afade=t=out:st={dur-.8}:d=0.8",path],check=True)
 def main(sp,out):
     spec=json.load(open(sp)); col=PAL.get(spec["guida"],(196,40,52)); n=len(spec["scene"])
-    dur=2.6*(n+1); total=int(dur*FPS); tmp=tempfile.mkdtemp()
+    dur=SC*(n+1); total=int(dur*FPS); tmp=tempfile.mkdtemp()
     for i in range(total): frame(i,total,spec,col).save(f"{tmp}/{i:05d}.png")
     music(dur,f"{tmp}/m.wav")
     subprocess.run(["ffmpeg","-y","-loglevel","error","-framerate",str(FPS),"-i",f"{tmp}/%05d.png","-i",f"{tmp}/m.wav","-c:v","libx264","-pix_fmt","yuv420p","-crf","20","-c:a","aac","-shortest","-movflags","+faststart",out],check=True)
