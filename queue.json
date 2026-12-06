@@ -1,5 +1,11 @@
 {
   "channel": "Liberadiamare (Instagram, via Buffer)",
   "base_url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/main/videos/",
-  "videos": []
+  "videos": [
+    {
+      "file": "frigo-prova-5s.mp4",
+      "didascalia": "Apri il frigo. Niente di nuovo.",
+      "stato": "programmato"
+    }
+  ]
 }
