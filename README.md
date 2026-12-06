@@ -11,3 +11,8 @@ Video automatici
 
 Il link diretto di un video e: base_url + file.
 Limite GitHub: max 100 MB per file.
+
+## Generatore video (senza voce)
+`python3 tools/make_video.py spec.json out.mp4` crea un reel 1080x1920 con musica sintetizzata.
+Vedi la docstring in tools/make_video.py per il formato di spec.json. Servono Pillow e ffmpeg.
+Ogni voce di queue.json ha anche "angolo": serve a non ripetere mai un'idea gia usata.
