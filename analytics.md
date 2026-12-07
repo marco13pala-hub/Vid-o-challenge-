@@ -26,3 +26,7 @@ Ogni reel ha metadata.thumbnailOffset (millisecondi, fotogramma del video: Buffe
 
 ## Voce (dal 2026-12-07, richiesta di Marco)
 Da oggi i reel di Libera di Amare hanno la voce italiana sintetica (--voice). Sostituiti i video ancora programmati di oggi (15:00 Amare, 20:00 Andare); quello delle 09:00 era gia uscito senza voce. Confrontare views, tempo di visione e like dei reel con voce contro quelli senza: dati insufficienti per conclusioni, ipotesi.
+
+## Nuove regole fisse (richiesta di Marco, 2026-12-07)
+- Video piu lunghi (28-36 s) per dare tempo alla voce; stesse linee guida di stile; cartoon piu dinamico (movimento continuo, non solo cambi scena).
+- L'agente deve ottimizzare ogni giorno non solo con le analytics del canale ma anche con gli schemi dei reel virali nel mondo (virali.md), cambiando una variabile alla volta. I video di oggi (15:00 e 20:00) restano quelli gia sostituiti: il nuovo stile parte da domani.

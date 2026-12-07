@@ -10,7 +10,9 @@ spec.json:
   "bio":"motivo breve del link (es. Smetti di grattare)",   # pulsante bianco "<motivo> / LINK IN BIO" a meta video
   "sottotitolo":"Esercizi e un piano di 30 giorni",          # sotto il titolo nella chiusa
   "chiusa":"Commenta SI se ti ritrovi"}                      # CTA finale (commenta / mi piace / segui)
-Ogni scena 2.5 s, chiusa 2.5 s: 5 scene = 15 s, 6 scene = 17.5 s.
+Ogni scena dura 3.2 s (campo opzionale "dur" per scena o nello spec), chiusa 3.8 s: 8 scene = 29.4 s, 10 scene = 35.8 s.
+Movimento: testo parola per parola con rimbalzo, personaggio che respira/ondeggia/trema se preoccupata, entrata con scatto elastico, stacchi a scorrimento alternati, camera con zoom lento e colpo di zoom a ogni scena, bokeh in parallasse.
+Campi extra scena: "mood2" (cambia espressione a meta scena), "shake":true (vibra), art "bubbles" (label = messaggi separati da | che appaiono uno alla volta).
 Copertina vera: se esiste assets/cover-<slug>.png (slug: amare, da-lui, andare) viene usata, altrimenti ne disegna una."""
 import json, math, os, subprocess, sys, tempfile
 import numpy as np
@@ -148,39 +150,73 @@ def pill(d,small,big,y,pa):
     yy=y+int((1-pa)*160)
     RR(d,(70,yy,1010,yy+180),90,fill=CREAM)
     ctext(d,small,yy+24,fit(d,small,PM,46,820),INK); ctext(d,big,yy+80,F(PB,60),INK)
-def render(i,total,spec,pal,bg,n):
-    t=i/FPS; idx=min(int(t//SC),n); u=t-idx*SC
-    im=bg.copy(); d=ImageDraw.Draw(im)
+DUR=3.2; DUR_CHIUSA=3.8; TR=0.32
+def timeline(spec):
+    durs=[x.get("dur",spec.get("dur",DUR)) for x in spec["scene"]]+[spec.get("dur_chiusa",DUR_CHIUSA)]
+    starts=[0.0]
+    for x in durs[:-1]: starts.append(starts[-1]+x)
+    return starts,durs,sum(durs)
+def spring(x):
+    x=max(0.0,min(1.0,x)); return 1-math.exp(-6*x)*math.cos(9*x)
+def ktext(d,txt,y,font,fill,u,t0,span,bgc):
+    words=txt.split(" "); sp=d.textlength(" ",font=font); ws=[d.textlength(w,font=font) for w in words]
+    x=540*S-(sum(ws)+sp*(len(words)-1))/2
+    for k,(w,wd) in enumerate(zip(words,ws)):
+        ts=t0+span*k/max(1,len(words)); a=spring((u-ts)/0.28); al=min(1,max(0,(u-ts)/0.12))
+        if al>0.03: d.text((x,(y+(1-a)*44)*S),w,font=font,fill=mix(mix(bgc[0],bgc[1],min(1,y/H)),fill,al))
+        x+=wd+sp
+def bubbles(d,lines,u,pal,cy):
+    for k,l in enumerate(lines):
+        a=spring((u-(0.35+k*0.75))/0.4)
+        if a<=0.01: continue
+        left=(k%2==0); f=F(PM,52); w=d.textlength(l,font=f)/S+80; h=110*min(1.1,a)
+        x0=110 if left else 970-w; y0=cy-300+k*190+(1-a)*40
+        RR(d,(x0,y0,x0+w*min(1,a),y0+h),55,fill=CREAM if left else pal["light"])
+        if a>.85: d.text(((x0+40)*S,(y0+26)*S),l,font=f,fill=INK)
+def scene_img(idx,u,t,spec,pal,bg,n,durs):
+    im=bg.copy(); d=ImageDraw.Draw(im); dur=durs[idx]
     for k,(x,y,r) in enumerate(BOK):
         yy=(y-t*14*(1+k%3*.3))%(H+300)-100; xx=x+math.sin(t*.5+k)*20
         col=mix(mix(pal["top"],pal["bot"],min(1,max(0,yy/H))),(255,255,255),.1)
         EL(d,(xx-r,yy-r,xx+r,yy+r),fill=col)
-    a=ease(u/.35); off=int((1-a)*30)
     if idx<n:
-        s=spec["scene"][idx]
-        f1=fit(d,s["l1"],PB,76); ctext(d,s["l1"],225+off,f1,WHITE)
-        if s.get("l2"):
-            b=ease((u-.35)/.35); f2=fit(d,s["l2"],PB,76); ctext(d,s["l2"],325+int((1-b)*30),f2,mix(pal["top"],pal["light"],b))
-        art=s.get("art","girl"); sl=int((1-ease(u/.5))*70); mood=s.get("mood","worried")
-        if art=="girl": girl(d,540,930+sl,240,mood,t,pal,s.get("label"),mood in("happy","calm"))
-        elif art=="girl_phone": girl(d,300,1180+sl,150,mood,t,pal,None,False); phone(d,690,1010+sl,400,780,t,pal,s.get("label"),s.get("kind","chat"))
-        elif art=="phone": phone(d,540,1010+sl,470,900,t,pal,s.get("label"),s.get("kind","profile"))
-        else: prop(d,art,540,1020+sl,t,u,pal)
+        s=spec["scene"][idx]; bgc=(pal["top"],pal["bot"])
+        span=min(0.9,dur*0.28)
+        ktext(d,s["l1"],225,fit(d,s["l1"],PB,76),WHITE,u,0.05,span,bgc)
+        if s.get("l2"): ktext(d,s["l2"],325,fit(d,s["l2"],PB,76),pal["light"],u,0.05+span*0.9,span,bgc)
+        art=s.get("art","girl"); pop=spring(u/0.65); sc=0.55+0.45*pop
+        mood=s.get("mood2") if (s.get("mood2") and u>dur*0.55) else s.get("mood","worried")
+        bob=math.sin(t*3.1)*10; nerv=(mood in("worried","surprised") or s.get("shake"))
+        jit=math.sin(t*55)*(5 if nerv else 0)*(1 if u<dur*0.8 else 0.3); lean=math.sin(t*1.6)*18
+        if art=="girl": girl(d,540+lean+jit,930+bob+(1-sc)*160,240*sc*(1+.012*math.sin(t*3.1+1)),mood,t,pal,s.get("label"),mood in("happy","calm"))
+        elif art=="girl_phone": girl(d,300+lean*.6,1180+bob+(1-sc)*120,150*sc,mood,t,pal,None,False); phone(d,690+jit*1.5,1010+(1-sc)*160,400*sc,780*sc,t,pal,s.get("label"),s.get("kind","chat"))
+        elif art=="phone": phone(d,540+jit*2.2,1010+(1-sc)*160,470*sc,900*sc,t,pal,s.get("label"),s.get("kind","profile"))
+        elif art=="bubbles": bubbles(d,(s.get("label") or "ciao").split("|"),u,pal,1010)
+        else: prop(d,art,540,1020+(1-sc)*120,t,u,pal)
         if spec.get("bio") and idx in (n//2,n//2+1 if n>=5 else n//2):
-            pa=ease((u-.2)/.45) if idx==n//2 else 1-ease((u-1.9)/.5); pill(d,spec["bio"],"LINK IN BIO",1650,max(0,pa))
+            pa=ease((u-.2)/.45) if idx==n//2 else 1-ease((u-(dur-.6))/.5); pill(d,spec["bio"],"LINK IN BIO",1650,max(0,pa))
     else:
-        ctext(d,spec["guida"],205+off,F(PB,80),WHITE); ctext(d,spec.get("sottotitolo",pal["sub"]),325,fit(d,spec.get("sottotitolo",pal["sub"]),PM,44),pal["light"])
-        cover(d,im,pal,540,880+int((1-a)*60),520,740,spec["guida"],t)
+        a=spring(u/0.7); ctext(d,spec["guida"],205+(1-ease(u/.35))*30,F(PB,80),WHITE); ctext(d,spec.get("sottotitolo",pal["sub"]),325,fit(d,spec.get("sottotitolo",pal["sub"]),PM,44),pal["light"])
+        cover(d,im,pal,540,880+(1-a)*160,520*(0.7+0.3*a),740*(0.7+0.3*a),spec["guida"],t)
         pill(d,spec.get("chiusa","Commenta e segui"),"LINK IN BIO",1650,ease(u/.4))
-    return im.resize((W,H),Image.LANCZOS)
+    return im
+def render(i,spec,pal,bg,n,starts,durs):
+    t=i/FPS; idx=max(k for k in range(n+1) if t>=starts[k]-1e-9); u=t-starts[idx]
+    im=scene_img(idx,u,t,spec,pal,bg,n,durs)
+    if idx>0 and u<TR:
+        prev=scene_img(idx-1,durs[idx-1]+u,t,spec,pal,bg,n,durs); e=ease(u/TR); dr=1 if idx%2 else -1
+        cv=bg.copy(); cv.paste(prev,(int(-dr*W*S*e),0)); cv.paste(im,(int(dr*W*S*(1-e)),0)); im=cv
+    f=u/durs[idx]; z=(1.0+0.045*f if idx%2==0 else 1.045-0.045*f)+0.055*math.exp(-u*7)
+    cw,ch=W*S/z,H*S/z; x0=(W*S-cw)/2+(1 if idx%2 else -1)*14*S*(f-.5); y0=(H*S-ch)/2
+    return im.crop((int(x0),int(y0),int(x0+cw),int(y0+ch))).resize((W,H),Image.LANCZOS)
 def music(dur,path):
     ex="+".join(f"0.05*sin(2*PI*{f}*t)*(0.5+0.5*sin(2*PI*{r}*t))" for f,r in [(220,.5),(277.2,.4),(329.6,.33),(440,.25)])
     subprocess.run(["ffmpeg","-y","-loglevel","error","-f","lavfi","-i",f"aevalsrc={ex}:s=44100:d={dur}","-af",f"afade=t=in:d=0.5,afade=t=out:st={dur-0.8}:d=0.8",path],check=True)
 def voice(spec,dur,path):
     import scipy.io.wavfile as wav, tts
-    sr=44100; n=len(spec["scene"]); v=np.zeros(int(sr*dur)); prev=0.0
-    items=[(s.get("say") or (s["l1"]+" "+s["l2"]),SC*i,SC*i+SC+0.6) for i,s in enumerate(spec["scene"])]
-    items.append((spec.get("say_chiusa") or spec.get("chiusa","Commenta e segui"),SC*n,dur-0.3))
+    sr=44100; n=len(spec["scene"]); v=np.zeros(int(sr*dur)); prev=0.0; starts,durs,_=timeline(spec)
+    items=[(s.get("say") or (s["l1"]+" "+s.get("l2","")),starts[i],starts[i]+durs[i]+0.6) for i,s in enumerate(spec["scene"])]
+    items.append((spec.get("say_chiusa") or spec.get("chiusa","Commenta e segui"),starts[n],dur-0.3))
     for txt,t0,tend in items:
         st=max(t0+0.1,prev+0.1); x,r,L=tts.speak(txt,max(0.5,tend-st))
         if L>tend-st+0.01: print("ATTENZIONE voce piu lunga del tempo disponibile:",round(L,2),">",round(tend-st,2),txt)
@@ -189,8 +225,8 @@ def voice(spec,dur,path):
     v=v/max(1e-9,np.max(np.abs(v)))*0.95; wav.write(path,sr,(v*32767).astype(np.int16))
 def main(sp,out,withvoice=False):
     spec=json.load(open(sp)); pal=PAL.get(spec["guida"],PAL["Libera di Amare"]); n=len(spec["scene"])
-    dur=SC*(n+1); total=int(dur*FPS); tmp=tempfile.mkdtemp(); bg=gradient(pal)
-    for i in range(total): render(i,total,spec,pal,bg,n).save(f"{tmp}/{i:05d}.png")
+    starts,durs,dur=timeline(spec); total=int(dur*FPS); tmp=tempfile.mkdtemp(); bg=gradient(pal)
+    for i in range(total): render(i,spec,pal,bg,n,starts,durs).save(f"{tmp}/{i:05d}.png")
     music(dur,f"{tmp}/m.wav"); ain=["-i",f"{tmp}/m.wav"]; af=[]
     if withvoice:
         sys.path.insert(0,HERE); voice(spec,dur,f"{tmp}/v.wav"); ain=["-i",f"{tmp}/m.wav","-i",f"{tmp}/v.wav"]

@@ -1,0 +1,10 @@
+{"guida":"Libera di Amare","sottotitolo":"Come smettere di essere gelosi","bio":"Il metodo è nella guida","chiusa":"Metti mi piace se ti ritrovi",
+ "scene":[
+ {"l1":"Cena a due. Il suo telefono","l2":"vibra. E il cuore parte.","art":"phone","mood":"worried","label":"nuovo messaggio","kind":"chat","shake":true},
+ {"l1":"In un attimo la testa corre:","l2":"mille idee, nessun fatto.","art":"girl","mood":"worried","mood2":"surprised"},
+ {"l1":"Il tuo cervello scrive","l2":"un film che non esiste.","art":"bubbles","label":"Chi e|Perche ora|Non mi dice|Tutto"},
+ {"l1":"Prima di sospettare,","l2":"fermati e respira.","art":"heart","mood":"calm"},
+ {"l1":"Tre respiri lenti","l2":"e la tempesta cala.","art":"girl","mood":"worried","mood2":"calm"},
+ {"l1":"Poi chiedi con calma:","l2":"Tutto bene?","art":"girl_phone","mood":"calm","label":"Tutto bene?","kind":"chat"},
+ {"l1":"Chiedere con calma","l2":"pesa meno che immaginare.","art":"girl","mood":"happy"},
+ {"l1":"Nella guida trovi esercizi","l2":"e un piano di 30 giorni.","art":"girl","mood":"happy"}]}
