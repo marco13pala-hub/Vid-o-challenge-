@@ -6,6 +6,7 @@ NON pubblicare mai su liberadiamareguida (e' un altro progetto: usa la cartella 
 Fuso: Europe/Rome. Slot: 08:00, 13:00, 19:00. Piano gratuito Buffer: max 10 post programmati, quindi programma SOLO i 3 del giorno.
 
 ## 1. Analisi (prima di creare qualsiasi video)
+REGOLA: usa SOLO le analytics, i video e i testi di WEBORA (canale weborastore.it). Libera di Amare / liberadiamareguida e' un progetto a parte: ignora i suoi dati, i suoi post e il suo stile.
 1. get_account (ora attuale), poi list_posts sul canale weborastore.it con includeMetrics=true (ultimi 7-14 giorni, status sent) e leggi webora/DIARIO.md.
 2. Per ogni video guarda: views, reach, engagement rate, commenti (obiettivo n.1), salvataggi, condivisioni, tempo medio di visione (secondi). Confronta con la durata del video e con "angolo" e "gancio" in webora/queue.json.
 3. Scegli il video migliore (priorita': commenti, poi engagement rate, poi tempo medio di visione/durata) e il peggiore. Capisci PERCHE' (gancio, durata, prop visiva, orario, testo della CTA, tema) e scrivilo in DIARIO.md in 3-5 righe.
