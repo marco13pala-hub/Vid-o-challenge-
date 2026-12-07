@@ -1,0 +1,36 @@
+# Protocollo di apprendimento (valido per entrambi gli agenti: Libera di Amare e WEBORA)
+Obiettivo: ogni giorno i video devono andare meglio del giorno prima per gancio (hook), thumbnail, contenuto, stile, durata, CTA, orario. Si impara da DUE fonti: i dati del proprio canale e i reel virali nel mondo (virali.md). Mai inventare numeri; con pochi dati le conclusioni sono ipotesi e si dichiarano tali.
+
+## File (ognuno nel proprio progetto)
+- Libera di Amare: metrics.csv, PLAYBOOK.md, analytics.md, virali.md (radice del repo). WEBORA: webora/metrics.csv, webora/PLAYBOOK.md, webora/DIARIO.md, webora/virali.md.
+- tools/learn.py legge il metrics.csv e classifica le scelte (tipo di gancio, lunghezza gancio, thumbnail, CTA, voce, fx, durata, orario, tema) per ER mediano, commenti, salvataggi+condivisioni e tempo di visione.
+
+## Ciclo quotidiano (prima di creare)
+1. DATI: per ogni video inviato da 24 h o piu' (list_posts status sent con includeMetrics) aggiungi/aggiorna UNA riga in metrics.csv (stesso post_id = aggiorna, le metriche maturano nei giorni). Compila anche le colonne di scelta (hook, hook_type = scelta|domanda|shock|numero|storia|errore, hook_words, thumb_offset_ms, thumb_type = gancio|bio|copertina|offerta, cta_type = mi piace|segui|commento|anteprima, voice si/no, fx, topic, durata, slot). Poi esegui python3 tools/learn.py <metrics.csv> e leggi il risultato.
+2. VIRALI: ricerca dei reel virali (vedi il tuo prompt/AGENTE.md): schemi con fonte, in virali.md.
+3. PLAYBOOK: aggiorna PLAYBOOK.md. Ogni regola ha: enunciato, evidenza (dati propri n=.. / schema virale con fonte), stato (IPOTESI / INDICATIVA / SOLIDA) e data. Promuovi una regola solo quando i dati la confermano; ritira quelle smentite (spostale in "Ritirate" con il motivo). Il playbook e' la memoria che si accumula: leggilo per primo ogni giorno.
+4. DECISIONE (sfrutta/esplora): circa 70% dei video segue le regole migliori del playbook, circa 30% testa UNA sola variabile nuova (gancio, thumbnail, durata, CTA, fx, tema) rispetto al video migliore. Scrivi nel diario quale variabile stai testando oggi e quale risultato ti aspetti.
+5. SERIE VINCENTE: se un video supera di almeno 1,5 volte l'ER mediano con visualizzazioni sufficienti, fai entro 3 giorni 2 varianti: (a) stessa struttura e gancio simile, tema nuovo; (b) stesso tema, gancio diverso. Se un formato e' sotto la mediana per 3 video di fila, abbandonalo.
+
+## Gancio (hook): scegli tra 5, non scrivere il primo che ti viene
+Scrivi 5 ganci diversi, dai un voto da 0 a 2 a ognuno su: (1) momento concreto e riconoscibile, (2) contiene una scelta o una tensione che chiede la risposta, (3) massimo 8 parole, (4) un dubbio che si chiude solo guardando fino in fondo, (5) un beneficio o un dolore preciso per il pubblico, (6) simile a uno schema che nel virali.md/playbook funziona. Usa il piu' alto e annota in diario i ganci scartati.
+Regole dei primi 2 secondi: la frase gancio e' gia' sullo schermo e nella voce dal frame 1, niente logo, niente preambolo, niente "ciao".
+
+## Thumbnail
+Scegli il fotogramma con il gancio intero e leggibile, alto contrasto, nessun elemento a meta' animazione; varia una cosa per volta (offset, scena gancio vs scena offerta/bio); registra thumb_offset_ms e thumb_type in metrics.csv e confrontali con learn.py.
+
+## Retention e rewatch
+- Ritmo: nuovo stimolo visivo o parola chiave ogni 2-3 secondi; nessuna scena morta.
+- Finale ad anello: l'ultima frase richiama il gancio, cosi' chi guarda tende a rivederlo (le visualizzazioni ripetute pesano).
+- Il video deve essere comprensibile anche senza audio (testo a schermo sempre completo).
+
+## Commenti e conversazione
+- Primo commento programmato: in create_post usa metadata.instagram.firstComment con una domanda breve e specifica al pubblico (o la parola chiave della CTA), diversa ogni giorno. Aumenta i commenti nei primi minuti.
+- La didascalia: prima riga = gancio, una sola CTA, 3-5 hashtag pertinenti e ruotati (confrontare l'effetto nel tempo).
+- Se i commenti sono sempre zero con CTA a commento, passa a CTA piu' semplici (mi piace / salva / segui) e tieni UN solo test di commento al giorno.
+
+## Qualita' prima di programmare
+Guarda almeno 5 fotogrammi, ascolta nulla di inventato: i testi parlati devono avere punteggiatura corretta, nessuna frase tagliata ("ATTENZIONE voce" assente), nessun testo sovrapposto o fuori schermo.
+
+## Revisione settimanale (ogni lunedi', nel riepilogo a Marco)
+Riscrivi in 5 righe le regole che hanno retto, quelle smentite, il prossimo test e UNA cosa che Marco puo' fare da solo (es. rispondere ai commenti nella prima ora, aggiungere un canale).
