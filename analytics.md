@@ -23,3 +23,6 @@ Oggi: blu "Parte la vostra canzone" (CTA commenta CANZONE), rossa "Cena a due, i
 
 ## Thumbnail (regola fissa dal 2026-12-07, richiesta da Marco)
 Ogni reel ha metadata.thumbnailOffset (millisecondi, fotogramma del video: Buffer non accetta immagini per i video). Partenza: 1200 ms (gancio leggibile, scena 1). Ogni giorno: annota l'offset usato per video e confrontalo con views/reach/engagement; varia UNA cosa alla volta (1200 ms gancio / 6000 ms scena con LINK IN BIO / 13000 ms copertina guida). Oggi: 15:00 e 20:00 a 1200 ms (il reel delle 09:00 e uscito senza). Dati insufficienti per conclusioni: ipotesi.
+
+## Voce (dal 2026-12-07, richiesta di Marco)
+Da oggi i reel di Libera di Amare hanno la voce italiana sintetica (--voice). Sostituiti i video ancora programmati di oggi (15:00 Amare, 20:00 Andare); quello delle 09:00 era gia uscito senza voce. Confrontare views, tempo di visione e like dei reel con voce contro quelli senza: dati insufficienti per conclusioni, ipotesi.

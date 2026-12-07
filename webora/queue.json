@@ -21,14 +21,13 @@
    "stato": "sostituito da 003b"
   },
   {
-   "file": "001-anteprima-gratis-voce.mp4",
+   "file": "001-anteprima-gratis.mp4",
    "durata_s": 53.5,
    "angolo": "offerta completa: nessun sito, social non sono casa tua, anteprima gratis, 3 passi, prezzo",
    "gancio": "Hai un'attivita e non hai un sito web?",
    "cta": "ANTEPRIMA",
    "slot": "2026-12-07 19:00",
-   "stato": "programmato",
-   "nota": "come 001 ma con voce italiana sintetica (--voice), sostituisce il video delle 19:00 del 07/12"
+   "stato": "programmato"
   },
   {
    "file": "003b-solo-social-cta-meta.mp4",

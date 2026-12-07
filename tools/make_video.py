@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Reel verticale 1080x1920 senza voce, nello stile grafico delle guide (sfondo sfumato con cerchi sfocati,
+"""Reel verticale 1080x1920 con musica e, con --voice, voce italiana sintetica (tools/tts.py), nello stile grafico delle guide (sfondo sfumato con cerchi sfocati,
 titolo in alto Poppins, personaggio piatto, pulsante bianco "LINK IN BIO", copertina della guida in chiusura).
-Uso: python3 tools/make_video.py spec.json out.mp4
+Uso: python3 tools/make_video.py spec.json out.mp4 [--voice]
+Voce: per ogni scena legge "say" (se manca: l1 + l2); per la chiusa legge "say_chiusa" (se manca: chiusa).
 spec.json:
  {"guida":"Libera di Amare|Libera da Lui|Libera di Andare",
   "scene":[{"l1":"riga bianca","l2":"riga colorata","art":"girl|girl_phone|phone|clock|lock|door|heart|wave",
@@ -175,10 +176,26 @@ def render(i,total,spec,pal,bg,n):
 def music(dur,path):
     ex="+".join(f"0.05*sin(2*PI*{f}*t)*(0.5+0.5*sin(2*PI*{r}*t))" for f,r in [(220,.5),(277.2,.4),(329.6,.33),(440,.25)])
     subprocess.run(["ffmpeg","-y","-loglevel","error","-f","lavfi","-i",f"aevalsrc={ex}:s=44100:d={dur}","-af",f"afade=t=in:d=0.5,afade=t=out:st={dur-0.8}:d=0.8",path],check=True)
-def main(sp,out):
+def voice(spec,dur,path):
+    import scipy.io.wavfile as wav, tts
+    sr=44100; n=len(spec["scene"]); v=np.zeros(int(sr*dur)); prev=0.0
+    items=[(s.get("say") or (s["l1"]+" "+s["l2"]),SC*i,SC*i+SC+0.6) for i,s in enumerate(spec["scene"])]
+    items.append((spec.get("say_chiusa") or spec.get("chiusa","Commenta e segui"),SC*n,dur-0.3))
+    for txt,t0,tend in items:
+        st=max(t0+0.1,prev+0.1); x,r,L=tts.speak(txt,max(0.5,tend-st))
+        if L>tend-st+0.01: print("ATTENZIONE voce piu lunga del tempo disponibile:",round(L,2),">",round(tend-st,2),txt)
+        m=int(len(x)*sr/r); x=np.interp(np.linspace(0,len(x)-1,m),np.arange(len(x)),x)
+        i=int(st*sr); j=min(len(v),i+m); v[i:j]+=x[:j-i]; prev=st+L
+    v=v/max(1e-9,np.max(np.abs(v)))*0.95; wav.write(path,sr,(v*32767).astype(np.int16))
+def main(sp,out,withvoice=False):
     spec=json.load(open(sp)); pal=PAL.get(spec["guida"],PAL["Libera di Amare"]); n=len(spec["scene"])
     dur=SC*(n+1); total=int(dur*FPS); tmp=tempfile.mkdtemp(); bg=gradient(pal)
     for i in range(total): render(i,total,spec,pal,bg,n).save(f"{tmp}/{i:05d}.png")
-    music(dur,f"{tmp}/m.wav")
-    subprocess.run(["ffmpeg","-y","-loglevel","error","-framerate",str(FPS),"-i",f"{tmp}/%05d.png","-i",f"{tmp}/m.wav","-c:v","libx264","-pix_fmt","yuv420p","-crf","20","-c:a","aac","-shortest","-movflags","+faststart",out],check=True)
-if __name__=="__main__": main(sys.argv[1],sys.argv[2])
+    music(dur,f"{tmp}/m.wav"); ain=["-i",f"{tmp}/m.wav"]; af=[]
+    if withvoice:
+        sys.path.insert(0,HERE); voice(spec,dur,f"{tmp}/v.wav"); ain=["-i",f"{tmp}/m.wav","-i",f"{tmp}/v.wav"]
+        af=["-filter_complex","[1:a]volume=0.35[m];[2:a]volume=1.0[v];[m][v]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]"]
+    maps=["-map","0:v","-map","[a]"] if withvoice else []
+    subprocess.run(["ffmpeg","-y","-loglevel","error","-framerate",str(FPS),"-i",f"{tmp}/%05d.png"]+ain+af+maps+["-c:v","libx264","-pix_fmt","yuv420p","-crf","20","-c:a","aac","-shortest","-movflags","+faststart",out],check=True)
+if __name__=="__main__":
+    a=[x for x in sys.argv[1:] if not x.startswith("--")]; main(a[0],a[1],"--voice" in sys.argv)
