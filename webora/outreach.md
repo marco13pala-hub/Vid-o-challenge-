@@ -14,7 +14,7 @@ Perche' email e non WhatsApp: il profilo WhatsApp di Marco e' stato bloccato a o
 3. Dice chi sei e perche' scrivi: nome, WEBORA, dove ha trovato l'attivita'. Nel piede: riga di rinuncia ("Se non vuoi ricevere altri messaggi, rispondi STOP") e i dati del mittente (ragione sociale, P.IVA, indirizzo: DA FORNIRE da Marco, vedi sotto).
 4. Se rispondono STOP/disiscrivimi/non scrivere piu': aggiungi l'indirizzo a outreach-optout.csv subito e non scrivere mai piu'. Se rispondono con interesse: non rispondere in automatico, avvisa Marco con un riepilogo (attivita', risposta, link).
 5. Un solo follow-up, dopo 4 giorni lavorativi, solo se nessuna risposta e nessun STOP; poi basta.
-6. Prima settimana: crea BOZZE in Gmail e avvisa Marco; invia direttamente solo dopo il suo ok esplicito.
+6. Invio automatico diretto: dal 07/12/2026 Marco ha dato l'ok esplicito; l'agente invia direttamente le bozze di primo contatto nel rispetto di quota e antispam. Le anteprime ai clienti partono solo dopo l'etichetta "WEBORA Anteprima OK".
 7. Il primo messaggio e' solo testo: nessun allegato, nessun link, nessun numero di telefono, nessun prezzo. L'unica azione richiesta e' rispondere "anteprima" a quella email. WhatsApp compare solo dopo la risposta, deciso da Marco.
 
 ## Struttura dell'email (60-90 parole, un solo invito, si ferma alla domanda)
