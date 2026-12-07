@@ -20,3 +20,6 @@ Nessuna CTA produce commenti (0 su 12): il pubblico reagisce con i like, non scr
 3. CTA a un solo gesto semplice (mi piace / segui), con una sola prova di commento per misurare se la parola chiave funziona.
 
 Oggi: blu "Parte la vostra canzone" (CTA commenta CANZONE), rossa "Cena a due, il suo telefono vibra" (mi piace), arancio "Batteria al 5%" (mi piace e segui).
+
+## Thumbnail (regola fissa dal 2026-12-07, richiesta da Marco)
+Ogni reel ha metadata.thumbnailOffset (millisecondi, fotogramma del video: Buffer non accetta immagini per i video). Partenza: 1200 ms (gancio leggibile, scena 1). Ogni giorno: annota l'offset usato per video e confrontalo con views/reach/engagement; varia UNA cosa alla volta (1200 ms gancio / 6000 ms scena con LINK IN BIO / 13000 ms copertina guida). Oggi: 15:00 e 20:00 a 1200 ms (il reel delle 09:00 e uscito senza). Dati insufficienti per conclusioni: ipotesi.

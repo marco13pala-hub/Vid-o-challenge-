@@ -23,9 +23,14 @@ Regola dati: non inventare mai statistiche, clienti, recensioni, premi. Prezzi v
 
 ## 3. Pubblicazione
 1. git add webora/videos webora/specs webora/queue.json webora/DIARIO.md; commit; push su main (il link e' https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/main/webora/videos/NNN-nome.mp4 ; attendi che risponda 200 prima di usarlo).
-2. Buffer create_post per ognuno: channelId sopra, schedulingType automatic, mode customScheduled, dueAt di oggi alle 08:00/13:00/19:00 +01:00 (+02:00 in ora legale), assets [{video:{url}}], metadata.instagram {type:"reel", shouldShareToFeed:true}, text = didascalia breve + hashtag. Non programmare orari gia' passati: salta lo slot o usa shareNext solo se l'utente lo ha chiesto.
+2. Buffer create_post per ognuno: channelId sopra, schedulingType automatic, mode customScheduled, dueAt di oggi alle 08:00/13:00/19:00 +01:00 (+02:00 in ora legale), assets [{video:{url, metadata:{thumbnailOffset:MS}}}] (THUMBNAIL OBBLIGATORIO: vedi regola sotto), metadata.instagram {type:"reel", shouldShareToFeed:true}, text = didascalia breve + hashtag. Non programmare orari gia' passati: salta lo slot o usa shareNext solo se l'utente lo ha chiesto.
 3. Prima controlla list_posts status scheduled sul canale: se i 3 slot di oggi sono gia' occupati non duplicare.
 4. Aggiorna webora/queue.json (file, didascalia, angolo, durata, slot, id del post Buffer) e committa.
 
 ## 4. Chiusura
 Riporta a Marco in 5 righe: cosa ha funzionato ieri, cosa hai cambiato, i 3 video di oggi con orari. Non annunciare nulla che non sia vero.
+
+## 5. Thumbnail (regola fissa, richiesta da Marco)
+- OGNI reel deve avere il thumbnail scelto: assets [{video:{url, metadata:{thumbnailOffset:<millisecondi>}}}] (Buffer non accetta immagini caricate per i video: si sceglie un fotogramma).
+- Scegli il fotogramma in cui il gancio e' tutto leggibile e non tagliato (verifica con ffmpeg -ss). Valore di partenza: 2000 ms (prima scena).
+- Migliora ogni giorno in base alle analytics: annota in DIARIO.md l'offset usato per ogni video e confrontalo con views/reach/engagement (il thumbnail pesa sui click dal profilo e dal feed). Cambia UNA variabile alla volta (es. gancio a 2 s vs scena offerta vs chiusa) e tieni la scelta che rende di piu'. Con pochi dati e' solo un'ipotesi: dillo.
