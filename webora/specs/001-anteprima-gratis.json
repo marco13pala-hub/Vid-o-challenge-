@@ -9,7 +9,7 @@
     "type": "phone_search",
     "query": "parrucchiere vicino a me"
    },
-   "say": "Hai un'attività e non hai un sito web?"
+   "say": "Hai un'attività, e non hai un sito web?"
   },
   {
    "dur": 3.6,
@@ -18,7 +18,7 @@
    "prop": {
     "type": "shops"
    },
-   "say": "Ogni giorno regali clienti ai tuoi concorrenti."
+   "say": "Ogni giorno, regali clienti ai tuoi concorrenti."
   },
   {
    "dur": 4.4,
@@ -38,7 +38,7 @@
    "prop": {
     "type": "online"
    },
-   "say": "Il sito invece è tuo. Sempre online, giorno e notte."
+   "say": "Il sito, invece, è tuo. Sempre online, giorno e notte."
   },
   {
    "dur": 4.4,
@@ -47,7 +47,7 @@
    "prop": {
     "type": "preview"
    },
-   "say": "Ora la parte bella: ti mostro il tuo sito, prima di decidere.",
+   "say": "Ora, la parte bella: ti mostro il tuo sito, prima di decidere!",
    "fx": "flash"
   },
   {
@@ -58,7 +58,7 @@
     "type": "chat",
     "n": "1"
    },
-   "say": "Uno. Ci scrivi su Uotsàp."
+   "say": "Uno. Ci scrivi su Uozzap."
   },
   {
    "dur": 4.2,
@@ -117,7 +117,7 @@
     "word": "ANTEPRIMA",
     "note": "ti rispondiamo su WhatsApp"
    },
-   "say": "Vuoi la tua anteprima? Scrivi anteprima nei commenti!",
+   "say": "Vuoi la tua anteprima? Scrivi anteprima, nei commenti!",
    "fx": "burst flash"
   },
   {

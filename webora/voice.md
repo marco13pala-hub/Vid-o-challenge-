@@ -54,3 +54,11 @@ Stesso modo di parlare, argomenti di WEBORA. Esempi di costruzione, da riscriver
 3. Parole o frasi che non vuoi mai usare.
 4. Se questa voce deve valere anche per i Reel sui siti web di WEBORA (qui è applicata di default).
 5. Il tono ironico di certe frasi ("toglie al tuo sito la faccia da...") è solo ipotizzato.
+
+## Voce parlata di WEBORA (dal 07/12): come si scrive il "say"
+La voce e' sintetica (Nicola, maschile, giovane e veloce) e legge il campo "say" di ogni scena. Il testo a schermo puo' restare telegrafico; il parlato no.
+- Grammatica completa e punteggiatura che da' senso alla voce: virgola = micro pausa, punto = pausa e voce che scende, "?" = tono che sale, "!" = energia (uno per scena).
+- Esempi: "Hai un'attività, e non hai un sito web?" / "Ogni giorno, regali clienti ai tuoi concorrenti." / "Ora, la parte bella: ti mostro il tuo sito, prima di decidere!"
+- Dai del tu, frasi corte (6-12 parole), un'idea per scena, tono da ragazzo sveglio che parla a un amico che ha un'attivita'. Niente gergo, niente frasi lunghe con tante subordinate.
+- Scrivi per esteso numeri e prezzi ("duecentonovanta euro"), e a foni: WhatsApp = "Uozzap".
+- Le promesse restano quelle vere: niente risultati garantiti, niente clienti o numeri inventati.
