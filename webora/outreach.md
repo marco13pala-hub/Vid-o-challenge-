@@ -1,5 +1,5 @@
 # Outreach WEBORA via email (bozza, da attivare quando Gmail e' collegato)
-Obiettivo: 20 email personalizzate al giorno a piccole attivita' italiane senza sito o con sito obsoleto, per proporre l'anteprima gratuita su WhatsApp (consegna 24-48 ore; poi Starter da 290 euro una tantum, senza canone). Mittente: weborastore.team@gmail.com (Marco, WEBORA).
+Obiettivo: 20 email personalizzate al giorno a piccole attivita' italiane senza sito o con sito obsoleto, con UN solo scopo: far rispondere "anteprima". Il primo messaggio parla SOLO dell'anteprima e del motivo per cui conviene dire di si': niente prezzi (ne' 290 euro, ne' pacchetti, ne' canone), ne' nel primo messaggio ne' nel follow-up. Il prezzo si dice solo dopo, in conversazione, se l'anteprima piace. Mittente: weborastore.team@gmail.com (Marco, WEBORA).
 Perche' email e non WhatsApp: il profilo WhatsApp di Marco e' stato bloccato a ottobre 2026; i messaggi automatici a freddo su WhatsApp rischiano un nuovo blocco. WhatsApp resta il canale della conversazione DOPO la risposta.
 
 ## Chi contattare
@@ -9,23 +9,45 @@ Perche' email e non WhatsApp: il profilo WhatsApp di Marco e' stato bloccato a o
 - Escludi catene e franchising, e chi e' in webora/outreach-log.csv (gia' contattato) o in webora/outreach-optout.csv (ha chiesto di non essere contattato). Meglio ditte e societa' che persone fisiche/ditte individuali con email personale.
 
 ## Regole di invio (non derogabili)
-1. Massimo 20 email al giorno, una per azienda, tra le 9:00 e le 18:00 (Europe/Rome), mai nel weekend. Prima settimana: massimo 10 al giorno (reputazione del mittente).
+1. Massimo 20 email al giorno, una per azienda, tra le 9:00 e le 18:00 (Europe/Rome), mai nel weekend. Riscaldamento graduale del mittente: vedi la sezione ANTISPAM (parte da 5 al giorno).
 2. Ogni email e' diversa e usa almeno UN fatto vero e verificato sull'attivita' (citta', cosa manca o cosa non va nel sito). Mai inventare clienti, recensioni, statistiche, premi, risultati garantiti.
 3. Dice chi sei e perche' scrivi: nome, WEBORA, dove ha trovato l'attivita'. Nel piede: riga di rinuncia ("Se non vuoi ricevere altri messaggi, rispondi STOP") e i dati del mittente (ragione sociale, P.IVA, indirizzo: DA FORNIRE da Marco, vedi sotto).
 4. Se rispondono STOP/disiscrivimi/non scrivere piu': aggiungi l'indirizzo a outreach-optout.csv subito e non scrivere mai piu'. Se rispondono con interesse: non rispondere in automatico, avvisa Marco con un riepilogo (attivita', risposta, link).
 5. Un solo follow-up, dopo 4 giorni lavorativi, solo se nessuna risposta e nessun STOP; poi basta.
 6. Prima settimana: crea BOZZE in Gmail e avvisa Marco; invia direttamente solo dopo il suo ok esplicito.
-7. Il primo messaggio non allega nulla e contiene al massimo un link (il numero WhatsApp +39 375 100 7718 come testo).
+7. Il primo messaggio e' solo testo: nessun allegato, nessun link, nessun numero di telefono, nessun prezzo. L'unica azione richiesta e' rispondere "anteprima" a quella email. WhatsApp compare solo dopo la risposta, deciso da Marco.
 
-## Struttura dell'email (max 90 parole, un solo invito)
-Oggetto (varia e testa): "Un sito per {attivita'}? Te lo mostro gratis" / "{attivita'} su Google: ti preparo l'anteprima" / "Anteprima gratuita del sito di {attivita'}".
-Corpo: 1) saluto + dove ho trovato l'attivita' + osservazione vera; 2) cosa faccio (siti per attivita' locali) e l'offerta: anteprima gratuita con nome e dati dell'attivita', su WhatsApp, in 24-48 ore, zero impegno; 3) se piace parte da 290 euro una volta sola, senza canone; 4) invito unico: rispondi "ANTEPRIMA" a questa email o scrivi su WhatsApp +39 375 100 7718; 5) firma "Marco, WEBORA" + piede con rinuncia e dati del mittente.
-Tono: caldo, diretto, da persona; frasi corte, grammatica e punteggiatura complete; niente maiuscole urlate, niente emoji (al massimo una), niente "gentile cliente".
-Esempio:
-> Buongiorno, ho trovato {Nome attivita'} a {citta'} su {fonte} e ho visto che {osservazione verificata}.
-> Io creo siti per attivita' come la vostra. Vi preparo gratis un'anteprima del sito, con il vostro nome e i vostri dati, e la vedete su WhatsApp entro 24-48 ore. Zero impegno. Se vi piace, si parte da 290 euro una volta sola, senza canone.
-> Volete vederla? Rispondete "ANTEPRIMA" a questa email, oppure scrivetemi su WhatsApp: +39 375 100 7718.
-> Marco, WEBORA
+## Struttura dell'email (60-90 parole, un solo invito, si ferma alla domanda)
+Oggetto (corto, naturale, minuscolo ok, senza punti esclamativi, senza "gratis", senza maiuscole urlate, senza finti "Re:"/"Fwd:"; varia e testa): "{attivita'}, una domanda sul sito" / "{attivita'}: anteprima del sito" / "il sito di {attivita'}".
+Corpo, in quest'ordine: 1) saluto + chi sono in una riga + dove ho trovato l'attivita' + osservazione vera e verificata; 2) cosa propongo: un'anteprima del loro sito, fatta con il loro nome e i loro dati; 3) IL MOTIVO PER DIRE DI SI' (2-3 motivi veri, in poche parole): la vedono prima di decidere qualsiasi cosa, senza impegno e senza costi; arriva in 24-48 ore su WhatsApp; e' fatta su misura per la loro attivita', non e' un modello generico; si guarda dal telefono, che e' da dove i clienti cercano; 4) chiusura: l'email si ferma con la domanda e l'unico invito: Ti va di vederla? Rispondi "anteprima" a questa email. 5) firma "Marco" + "WEBORA" e, sotto, una riga di rinuncia ("Se non vuoi piu' ricevere mie email, rispondi stop.") e i dati del mittente.
+Tono: da persona, dai del tu, caldo e diretto, frasi corte, grammatica e punteggiatura complete; niente "gentile cliente", niente gergo da agenzia, niente emoji, nessuna promessa di risultati.
+Esempio (da riscrivere ogni volta con fatti veri):
+> Ciao, sono Marco e creo siti per attivita' locali. Ho trovato {Nome attivita'} a {citta'} su {fonte} e ho visto che {osservazione verificata}.
+> Mi piacerebbe prepararti un'anteprima del tuo sito, con il tuo nome e i tuoi dati. La vedi prima di decidere qualsiasi cosa, senza impegno e senza costi, e ti arriva in 24-48 ore su WhatsApp. Non e' un modello generico: e' fatta per la tua attivita', e si guarda bene dal telefono, che e' da dove molti clienti cercano.
+> Ti va di vederla? Rispondi "anteprima" a questa email.
+> Marco
+> WEBORA
+> Se non vuoi piu' ricevere mie email, rispondi stop.
+Follow-up (un solo, dopo 4 giorni lavorativi, 2 righe, niente prezzi): "Ciao, ti riscrivo solo per sapere se ti va di vedere l'anteprima del sito di {Nome attivita'}. Se si', rispondi "anteprima". Altrimenti nessun problema, non ti disturbo piu'."
+
+## ANTISPAM: cosa deve rispettare ogni email e ogni invio
+Contenuto
+- Solo testo semplice (niente HTML, immagini, firme grafiche, pixel di tracciamento, accorciatori di link, allegati). Nel primo messaggio nessun link e nessun numero.
+- Niente parole e abitudini da spam: "gratis"/"gratuito" in oggetto, "offerta", "occasione", "garantito", "urgente", "ultima possibilita'", "clicca qui", simboli di valuta, punti esclamativi ripetuti, maiuscole urlate, emoji, troppi segni di punteggiatura. Una sola volta "senza costi" nel corpo va bene.
+- Ogni email e' scritta apposta per quell'attivita' (fatto verificato diverso); mai lo stesso testo identico a piu' destinatari, mai segnaposto non riempiti.
+- Oggetto coerente con il contenuto, mai ingannevole.
+Invio
+- Mittente reale e coerente (weborastore.team@gmail.com, nome "Marco - WEBORA"), mai cambiare mittente o aggirare i limiti.
+- Riscaldamento dell'indirizzo: giorni 1-3 massimo 5 email al giorno, poi +5 ogni 2-3 giorni fino a 20, solo se i rimbalzi restano sotto il 2% e nessuno segnala spam. Se il mittente e' nuovo o inattivo, prima qualche giorno di uso normale della casella.
+- Spazia gli invii: tra 9:00 e 18:00, almeno 8-15 minuti (a caso) tra una email e l'altra, mai a raffica, mai nel weekend.
+- Un'email per attivita', mai due contatti dalla stessa azienda lo stesso giorno, nessun reinvio a chi ha gia' ricevuto il follow-up.
+- Ci si ferma subito (e si avvisa Marco) se i rimbalzi superano il 2% in un giorno, se arriva una segnalazione di spam o se Gmail avvisa di limiti.
+Destinatari
+- Solo email pubbliche professionali lette sulla pagina dell'attivita' o su una directory; mai indirizzi indovinati o comprati. Controlla che l'indirizzo sia scritto bene (sintassi) e che il dominio esista; scarta "noreply", "postmaster" e simili.
+Tecnica (da fare una volta, la fa Marco)
+- Il mittente @gmail.com ha gia' SPF e firma DKIM di Google. Per un risultato ancora migliore conviene un indirizzo col dominio di WEBORA (per esempio marco@weborastore.it con Google Workspace) con SPF, DKIM e DMARC attivi: se vuoi, ti preparo i record DNS da inserire.
+- Prima di partire invia 3-5 email di prova (a una casella Gmail, una Outlook, una Yahoo) e controlla che arrivino in posta in arrivo e non in spam; un test come mail-tester.com dovrebbe dare almeno 9 su 10.
+- Chiedi ai primi destinatari che rispondono di non spostare la mail in spam: le risposte e le conversazioni migliorano la reputazione del mittente.
 
 ## Tracciamento e apprendimento
 - webora/outreach-log.csv: data, azienda, settore, citta', email, oggetto, osservazione usata, stato (bozza/inviata), follow-up, esito (risposta, interessato, STOP, nessuna risposta), note. Solo dati reali.
