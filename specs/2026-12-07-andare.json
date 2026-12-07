@@ -1,0 +1,42 @@
+{
+ "guida": "Libera di Andare",
+ "sottotitolo": "Come smettere di dipendere",
+ "bio": "Il metodo è nella guida",
+ "chiusa": "Mi piace e segui per il prossimo",
+ "scene": [
+  {
+   "l1": "La tua batteria è al 5%.",
+   "l2": "Gli altri sono al 100.",
+   "art": "girl",
+   "mood": "worried",
+   "label": "5%"
+  },
+  {
+   "l1": "Rispondi sempre. Subito.",
+   "l2": "A tutti. A lui.",
+   "art": "girl_phone",
+   "mood": "worried",
+   "label": "sempre|disponibile",
+   "kind": "chat"
+  },
+  {
+   "l1": "E per te?",
+   "l2": "Resta quasi zero.",
+   "art": "girl",
+   "mood": "sad",
+   "label": "1%"
+  },
+  {
+   "l1": "Mettiti in carica.",
+   "l2": "Un piccolo spazio al giorno.",
+   "art": "clock",
+   "mood": "calm"
+  },
+  {
+   "l1": "Prima tu.",
+   "l2": "Poi tutto il resto.",
+   "art": "girl",
+   "mood": "happy"
+  }
+ ]
+}

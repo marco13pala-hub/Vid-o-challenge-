@@ -1,0 +1,40 @@
+{
+ "guida": "Libera di Amare",
+ "sottotitolo": "Come smettere di essere gelosi",
+ "bio": "Il metodo è nella guida",
+ "chiusa": "Metti mi piace se ti ritrovi",
+ "scene": [
+  {
+   "l1": "Cena a due.",
+   "l2": "Il suo telefono vibra.",
+   "art": "phone",
+   "mood": "worried",
+   "label": "nuovo messaggio",
+   "kind": "chat"
+  },
+  {
+   "l1": "Mille idee in un attimo.",
+   "l2": "Nessuna è un fatto.",
+   "art": "girl",
+   "mood": "worried"
+  },
+  {
+   "l1": "Prima di sospettare,",
+   "l2": "respira.",
+   "art": "heart",
+   "mood": "calm"
+  },
+  {
+   "l1": "Poi chiedi con calma:",
+   "l2": "Tutto bene?",
+   "art": "girl",
+   "mood": "calm"
+  },
+  {
+   "l1": "Chiedere con calma",
+   "l2": "pesa meno che immaginare.",
+   "art": "girl",
+   "mood": "happy"
+  }
+ ]
+}

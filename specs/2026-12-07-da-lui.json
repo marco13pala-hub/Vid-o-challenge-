@@ -1,0 +1,38 @@
+{
+ "guida": "Libera da Lui",
+ "sottotitolo": "Come dimenticare l'ex",
+ "bio": "Il metodo è nella guida",
+ "chiusa": "Commenta CANZONE se ti ritrovi",
+ "scene": [
+  {
+   "l1": "Alla radio parte",
+   "l2": "la vostra canzone.",
+   "art": "wave",
+   "mood": "worried"
+  },
+  {
+   "l1": "Il cuore salta.",
+   "l2": "Per tre secondi.",
+   "art": "girl",
+   "mood": "surprised"
+  },
+  {
+   "l1": "Non è un segno.",
+   "l2": "È solo un ricordo.",
+   "art": "heart",
+   "mood": "sad"
+  },
+  {
+   "l1": "Respira e resta.",
+   "l2": "La canzone finisce.",
+   "art": "girl",
+   "mood": "calm"
+  },
+  {
+   "l1": "Tu sei ancora qui.",
+   "l2": "Un po' più leggera.",
+   "art": "girl",
+   "mood": "happy"
+  }
+ ]
+}
