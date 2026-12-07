@@ -28,7 +28,8 @@
     "type": "ban",
     "sticker": "ACCOUNT SOSPESO"
    },
-   "say": "I social non sono casa tua. Un blocco, e sparisce tutto."
+   "say": "I social non sono casa tua. Un blocco, e sparisce tutto.",
+   "fx": "shake"
   },
   {
    "dur": 4.0,
@@ -46,7 +47,8 @@
    "prop": {
     "type": "preview"
    },
-   "say": "Ora la parte bella: ti mostro il tuo sito, prima di decidere."
+   "say": "Ora la parte bella: ti mostro il tuo sito, prima di decidere.",
+   "fx": "flash"
   },
   {
    "dur": 4.2,
@@ -103,7 +105,8 @@
      "Perfetto da smartphone"
     ]
    },
-   "say": "Se ti piace, parti da duecentonovanta euro. Una volta sola, senza canone."
+   "say": "Se ti piace, parti da duecentonovanta euro. Una volta sola, senza canone.",
+   "fx": "burst"
   },
   {
    "dur": 6.5,
@@ -114,7 +117,8 @@
     "word": "ANTEPRIMA",
     "note": "ti rispondiamo su WhatsApp"
    },
-   "say": "Vuoi la tua anteprima? Scrivi anteprima nei commenti!"
+   "say": "Vuoi la tua anteprima? Scrivi anteprima nei commenti!",
+   "fx": "burst flash"
   },
   {
    "dur": 5.0,

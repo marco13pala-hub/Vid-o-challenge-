@@ -21,13 +21,14 @@
    "stato": "sostituito da 003b"
   },
   {
-   "file": "001-anteprima-gratis.mp4",
+   "file": "001-anteprima-gratis-dinamico.mp4",
    "durata_s": 53.5,
    "angolo": "offerta completa: nessun sito, social non sono casa tua, anteprima gratis, 3 passi, prezzo",
    "gancio": "Hai un'attivita e non hai un sito web?",
    "cta": "ANTEPRIMA",
    "slot": "2026-12-07 19:00",
-   "stato": "programmato"
+   "stato": "programmato",
+   "nota": "come 001 con fx shake/flash/burst (versione dinamica), senza voce"
   },
   {
    "file": "003b-solo-social-cta-meta.mp4",
