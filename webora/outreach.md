@@ -56,5 +56,5 @@ Tecnica (da fare una volta, la fa Marco)
 
 ## Da fornire a Marco prima di partire
 1. Collegare Gmail (account weborastore.team@gmail.com) dai connettori di claude.ai.
-2. Dati del mittente per il piede dell'email: ragione sociale o nome, P.IVA, indirizzo. Senza questi non si parte.
+2. Dati del mittente per il piede dell'email (forniti da Marco il 07/12/2026): Palazzo Consulting (ditta individuale) - P.IVA 15001770963 - Via Claudio Varalli 27 int. 2, 20021 Bollate (MI). Il piede di ogni email, sotto la firma, e': "Se non vuoi piu' ricevere mie email, rispondi stop." + "Palazzo Consulting - P.IVA 15001770963 - Via Claudio Varalli 27 int. 2, 20021 Bollate (MI)". Non inserire il codice fiscale.
 3. Ok esplicito per passare da bozze a invio diretto.
