@@ -64,6 +64,9 @@ def synth(spec,T,path,voice=None):
     for i,s in enumerate(spec['scenes']):
         add(whoosh(),max(0,t0-0.05),.22); add(blip(660+40*(i%5),.1),t0+.18,.18)
         p=s['prop']; ty=p['type']; o=t0+.1
+        fx=s.get('fx','')
+        if 'burst' in fx: add(ding(),o+.5,.32)
+        if 'flash' in fx: add(whoosh(.2),t0+.08,.3)
         if ty=='ban': add(thud(),o+1.7+.1,.9)
         elif ty in('preview','free'): add(ding(),o+.7+.15,.35)
         elif ty=='chat': add(blip(500,.12),o+1.0,.3); add(blip(420,.12),o+2.0,.3)

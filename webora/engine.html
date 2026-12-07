@@ -140,7 +140,7 @@ const STEP=i=>i===0?0.11:0.17;
 let SC=[],scEl=[];
 function build(spec){
  const sceneRoot=$('scenes');sceneRoot.innerHTML='';scEl=[];let t0=0;SC=[];
- spec.scenes.forEach((s,i)=>{SC.push({s:t0,e:t0+s.dur,bg:s.bg||(i%2?'v':'w'),noLogo:!!s.noLogo,txt:s.text,prop:s.prop,midcta:s.midcta});t0+=s.dur});
+ spec.scenes.forEach((s,i)=>{SC.push({fx:s.fx||'',s:t0,e:t0+s.dur,bg:s.bg||(i%2?'v':'w'),noLogo:!!s.noLogo,txt:s.text,prop:s.prop,midcta:s.midcta});t0+=s.dur});
  window.TOTAL=t0;
  SC.forEach((sc,i)=>{
   const d=document.createElement('div');d.className='scene bg-'+sc.bg;d.style.zIndex=i+1;
@@ -148,10 +148,14 @@ function build(spec){
   for(let k=0;k<12;k++){const sz=10+Math.floor(r()*26);const col=sc.bg==='w'?'rgba(75,58,255,.10)':'rgba(255,255,255,.16)';
    dec+=`<i class="dec" data-flt="${6+Math.floor(r()*10)},${1+r()*2}" style="left:${Math.floor(r()*680)}px;top:${Math.floor(r()*1180)}px;width:${sz}px;height:${sz}px;${r()>.5?'border:3px solid '+col:'background:'+col};${r()>.6?'border-radius:4px;':''}"></i>`;}
   let k=0;const parts=sc.txt.split(/(\[[^\]]+\])/).filter(Boolean);let th='';
-  parts.forEach(p=>{if(p[0]==='['){const ws=p.slice(1,-1).split(' ');ws.forEach((w,wi)=>{th+=`<span class="chip" style="${wi<ws.length-1?'margin-right:.1em':''}" data-d="${(0.06+k*STEP(i)).toFixed(2)}" data-a="pop" data-u=".35">${esc(w)}</span>`;k++})}
+  parts.forEach(p=>{if(p[0]==='['){const ws=p.slice(1,-1).split(' ');ws.forEach((w,wi)=>{th+=`<span class="chip" style="${wi<ws.length-1?'margin-right:.1em':''}" data-d="${(0.06+k*STEP(i)).toFixed(2)}" data-a="pop" data-u=".35" data-flt="3,3.2">${esc(w)}</span>`;k++})}
    else p.split(' ').filter(Boolean).forEach(w=>{th+=`<span class="w" data-d="${(0.06+k*STEP(i)).toFixed(2)}" data-a="pop" data-u=".3">${esc(w)}</span>`;k++})});
   const pr=PROPS[sc.prop.type](sc.prop,i);sc.upd=pr.upd;
   d.innerHTML=dec+`<div class="txt">${th}</div><div class="pw" style="position:absolute;left:0;top:0;width:720px;height:1280px">`+pr.html+`</div>`+(sc.midcta?`<div class="abs pill" data-d="1.6" data-a="pop" data-flt="4,3" style="right:28px;bottom:36px;z-index:41;background:#FFD23F;color:#111318;border:4px solid #111318;box-shadow:4px 4px 0 #111318;padding:8px 20px;font-size:23px">Scrivi ${esc(sc.midcta)} nei commenti</div>`:'');
+  const cols=['#FFD23F','#4B3AFF','#1FAE6B','#E5484D','#fff'];let bu='';
+  if(sc.fx.includes('burst')){for(let k=0;k<18;k++){const a=k/18*Math.PI*2+(k%2)*.2,sz=10+(k*7)%14;bu+=`<i class="bu" data-a="${a.toFixed(3)}" data-r="${180+(k*53)%170}" style="position:absolute;left:360px;top:690px;width:${sz}px;height:${sz}px;border-radius:${k%3?'50%':'3px'};background:${cols[k%5]};border:2px solid #111318;opacity:0"></i>`}}
+  if(sc.fx.includes('flash'))bu+=`<div class="fl" style="position:absolute;inset:0;background:#fff;opacity:0"></div>`;
+  d.insertAdjacentHTML('beforeend',`<div class="fxl" style="position:absolute;inset:0;z-index:60;pointer-events:none">${bu}</div>`);
   sceneRoot.appendChild(d);d.style.display='block';d.style.transform='none';
   (function(){const pw=d.querySelector('.pw'),tx=d.querySelector('.txt');
    let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;
@@ -164,14 +168,22 @@ function build(spec){
   })();
   d.style.display='none';
   const els=[...d.querySelectorAll('[data-d],[data-flt],[data-wob]')].map(el=>({el,d:el.dataset.d!==undefined?parseFloat(el.dataset.d):null,a:el.dataset.a||'fade',u:parseFloat(el.dataset.u||'.45'),t:el.dataset.t||'',wob:el.dataset.wob?el.dataset.wob.split(',').map(Number):null,flt:el.dataset.flt?el.dataset.flt.split(',').map(Number):null,ph:(i*7+scEl.length)%6}));
-  scEl.push({d,els,sc});
+  const pw0=d.querySelector('.pw');scEl.push({d,els,sc,pw:pw0,base:pw0.style.transform,bu:[...d.querySelectorAll('.bu')],fl:d.querySelector('.fl')});
  });
 }
 function render(t){
  let cur=0;
  scEl.forEach((o,i)=>{const sc=o.sc;const vis=t>=sc.s&&t<sc.e+0.28;o.d.style.display=vis?'block':'none';if(t>=sc.s)cur=i;
   if(!vis)return;const lt=t-sc.s;
-  const x=i===0?0:(1-E.out(cl(lt/0.26)))*720;o.d.style.transform=`translateX(${x}px)`;
+  const dur=sc.e-sc.s,f=cl(lt/dur);
+  let x=(i===0||lt>=dur)?0:(1-E.out(cl(lt/0.26)))*720*(i%3===2?-1:1);   /* ingresso da destra, ogni terza da sinistra */
+  if(lt>=dur)x=-E.io(cl((lt-dur)/0.28))*190;           /* uscita: la scena vecchia scivola via in parallasse */
+  const z=(i%2?1.055-0.04*f:1.01+0.04*f)+(lt<dur?0.045*Math.exp(-lt*7):0);   /* camera: zoom lento + colpo a ogni scena */
+  const sh=(sc.fx.includes('shake')&&lt<dur)?Math.exp(-lt*4.5):0, sx=Math.sin(lt*70)*9*sh, sy=Math.cos(lt*83)*7*sh;
+  o.d.style.transform=`translate(${x+sx}px,${sy}px) scale(${z})`;
+  if(o.pw)o.pw.style.transform=o.base+` translateY(${5*Math.sin(lt*2.2)}px) rotate(${0.7*Math.sin(lt*1.7)}deg)`;
+  if(o.fl)o.fl.style.opacity=(0.75*Math.exp(-Math.max(0,lt-0.12)*9)*(lt>0.1?1:0)).toFixed(3);
+  o.bu.forEach(b=>{const p=cl((lt-0.5)/0.95),a=parseFloat(b.dataset.a),r=parseFloat(b.dataset.r)*E.out(p);b.style.opacity=(p<=0||p>=1)?0:(1-p*p);b.style.transform=`translate(${Math.cos(a)*r}px,${Math.sin(a)*r+60*p*p}px) rotate(${p*300}deg) scale(${1-p*.5})`});
   const off=0.1;
   o.els.forEach(it=>{let tr=it.t?it.t+' ':'';let op=1;
    if(it.d!==null){const p=cl((lt-off-it.d)/it.u);
