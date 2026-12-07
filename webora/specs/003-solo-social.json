@@ -1,0 +1,90 @@
+{
+ "id": "003-solo-social",
+ "angolo": "solo social vs sito: rischio e differenza",
+ "scenes": [
+  {
+   "dur": 3.6,
+   "bg": "w",
+   "text": "Chi ti cerca online [ti trova]?",
+   "prop": {
+    "type": "phone_search",
+    "query": "pizzeria aperta ora",
+    "results": [
+     "Pizzeria Roma",
+     "Trattoria Mare"
+    ],
+    "missing": "La tua attività"
+   }
+  },
+  {
+   "dur": 4.2,
+   "bg": "v",
+   "text": "Senza sito i clienti vanno da [chi ce l'ha]",
+   "prop": {
+    "type": "shops"
+   }
+  },
+  {
+   "dur": 5.4,
+   "bg": "w",
+   "text": "3 cose che un sito fa per te [ogni giorno]",
+   "prop": {
+    "type": "list",
+    "items": [
+     "Mostra cosa fai",
+     "Ti rende trovabile",
+     "Riceve richieste su WhatsApp"
+    ]
+   }
+  },
+  {
+   "dur": 5.0,
+   "bg": "v",
+   "text": "Social o sito? Ecco la [differenza]",
+   "prop": {
+    "type": "versus",
+    "left": {
+     "title": "Solo social",
+     "items": [
+      "Account bloccabile",
+      "Regole che cambiano"
+     ]
+    },
+    "right": {
+     "title": "Con un sito",
+     "items": [
+      "È tuo",
+      "Sempre online"
+     ]
+    }
+   }
+  },
+  {
+   "dur": 4.2,
+   "bg": "w",
+   "text": "Vedi il tuo sito [prima di pagare]",
+   "prop": {
+    "type": "preview"
+   }
+  },
+  {
+   "dur": 6.0,
+   "bg": "w",
+   "text": "Vuoi la tua anteprima? Scrivi [ANTEPRIMA] nei commenti!",
+   "prop": {
+    "type": "comment",
+    "word": "ANTEPRIMA",
+    "note": "ti rispondiamo noi su WhatsApp"
+   }
+  },
+  {
+   "dur": 4.0,
+   "bg": "v",
+   "text": "Il sito che la tua azienda merita",
+   "prop": {
+    "type": "end"
+   },
+   "noLogo": true
+  }
+ ]
+}

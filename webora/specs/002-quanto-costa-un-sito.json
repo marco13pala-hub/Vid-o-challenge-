@@ -1,0 +1,77 @@
+{
+ "id": "002-quanto-costa-un-sito",
+ "angolo": "prezzo trasparente: da 290 euro una tantum, anteprima gratis",
+ "scenes": [
+  {
+   "dur": 3.2,
+   "bg": "w",
+   "text": "Quanto costa un [sito web] per la tua attività?",
+   "prop": {
+    "type": "big",
+    "big": "€?",
+    "fs": 170
+   }
+  },
+  {
+   "dur": 4.8,
+   "bg": "v",
+   "text": "Meno di quanto pensi: parti da [290 euro]",
+   "prop": {
+    "type": "price",
+    "items": [
+     "Sito fino a 5 sezioni",
+     "Design personalizzato",
+     "Perfetto da smartphone"
+    ]
+   }
+  },
+  {
+   "dur": 4.6,
+   "bg": "w",
+   "text": "Lo paghi [una volta sola]. Niente [abbonamenti]",
+   "prop": {
+    "type": "list",
+    "items": [
+     "Pagamento una tantum",
+     "Zero canone",
+     "Nessuna sorpresa"
+    ]
+   }
+  },
+  {
+   "dur": 4.2,
+   "bg": "v",
+   "text": "E prima di pagare lo vedi [gratis]",
+   "prop": {
+    "type": "preview"
+   }
+  },
+  {
+   "dur": 4.2,
+   "bg": "w",
+   "text": "Anteprima pronta in [24-48 ore]",
+   "prop": {
+    "type": "timer"
+   }
+  },
+  {
+   "dur": 6.0,
+   "bg": "w",
+   "text": "Vuoi la tua anteprima? Scrivi [ANTEPRIMA] nei commenti!",
+   "prop": {
+    "type": "comment",
+    "word": "ANTEPRIMA",
+    "note": "ti rispondiamo noi su WhatsApp"
+   }
+  },
+  {
+   "dur": 4.0,
+   "bg": "v",
+   "text": "Il sito che la tua azienda merita",
+   "prop": {
+    "type": "end"
+   },
+   "noLogo": true
+  }
+ ]
+}

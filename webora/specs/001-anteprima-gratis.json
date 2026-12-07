@@ -1,0 +1,118 @@
+{
+ "id": "001-anteprima-gratis",
+ "scenes": [
+  {
+   "dur": 3.4,
+   "bg": "w",
+   "text": "Hai un'attività e [non hai un sito web]?",
+   "prop": {
+    "type": "phone_search",
+    "query": "parrucchiere vicino a me"
+   }
+  },
+  {
+   "dur": 3.6,
+   "bg": "v",
+   "text": "Ogni giorno regali [clienti] ai tuoi [concorrenti]",
+   "prop": {
+    "type": "shops"
+   }
+  },
+  {
+   "dur": 4.4,
+   "bg": "w",
+   "text": "I social non sono casa tua. Un blocco e [sparisce tutto]",
+   "prop": {
+    "type": "ban",
+    "sticker": "ACCOUNT SOSPESO"
+   }
+  },
+  {
+   "dur": 4.0,
+   "bg": "v",
+   "text": "Il sito invece è [tuo]. Sempre online, [giorno e notte]",
+   "prop": {
+    "type": "online"
+   }
+  },
+  {
+   "dur": 4.4,
+   "bg": "w",
+   "text": "Ora la parte bella: ti mostro il tuo sito [prima di decidere]",
+   "prop": {
+    "type": "preview"
+   }
+  },
+  {
+   "dur": 4.2,
+   "bg": "v",
+   "text": "[1] Ci scrivi su [WhatsApp]",
+   "prop": {
+    "type": "chat",
+    "n": "1"
+   }
+  },
+  {
+   "dur": 4.2,
+   "bg": "w",
+   "text": "[2] Ci racconti la tua [attività]",
+   "prop": {
+    "type": "checklist",
+    "items": [
+     "Che attività hai",
+     "Che stile ti piace",
+     "Cosa vuoi ottenere"
+    ],
+    "n": "2"
+   }
+  },
+  {
+   "dur": 4.4,
+   "bg": "v",
+   "text": "[3] In 24-48 ore vedi [il tuo sito]",
+   "prop": {
+    "type": "timer"
+   }
+  },
+  {
+   "dur": 4.2,
+   "bg": "w",
+   "text": "Zero impegno. Lo vedi e [decidi tu]",
+   "prop": {
+    "type": "free"
+   }
+  },
+  {
+   "dur": 5.2,
+   "bg": "v",
+   "text": "Se ti piace, parti da [290 euro]. Una volta sola, [senza canone]",
+   "prop": {
+    "type": "price",
+    "items": [
+     "Sito fino a 5 sezioni",
+     "Design personalizzato",
+     "Perfetto da smartphone"
+    ]
+   }
+  },
+  {
+   "dur": 6.5,
+   "bg": "w",
+   "text": "Vuoi la tua anteprima? Scrivi [ANTEPRIMA] nei commenti!",
+   "prop": {
+    "type": "comment",
+    "word": "ANTEPRIMA",
+    "note": "ti rispondiamo su WhatsApp"
+   }
+  },
+  {
+   "dur": 5.0,
+   "bg": "v",
+   "text": "Il sito che la tua azienda merita",
+   "prop": {
+    "type": "end"
+   },
+   "noLogo": true
+  }
+ ]
+}

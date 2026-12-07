@@ -1,0 +1,33 @@
+{
+  "channel": "weborastore.it (Instagram, via Buffer)",
+  "base_url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/main/webora/videos/",
+  "videos": [
+    {
+      "file": "002-quanto-costa-un-sito.mp4",
+      "durata_s": 31.0,
+      "angolo": "prezzo trasparente: da 290 euro una tantum, anteprima gratis",
+      "gancio": "Quanto costa un sito web per la tua attivita?",
+      "cta": "ANTEPRIMA",
+      "slot": "2026-12-07 08:00",
+      "stato": "programmato"
+    },
+    {
+      "file": "003-solo-social.mp4",
+      "durata_s": 32.4,
+      "angolo": "solo social vs sito: rischio e differenza",
+      "gancio": "Chi ti cerca online ti trova?",
+      "cta": "ANTEPRIMA",
+      "slot": "2026-12-07 13:00",
+      "stato": "programmato"
+    },
+    {
+      "file": "001-anteprima-gratis.mp4",
+      "durata_s": 53.5,
+      "angolo": "offerta completa: nessun sito, social non sono casa tua, anteprima gratis, 3 passi, prezzo",
+      "gancio": "Hai un'attivita e non hai un sito web?",
+      "cta": "ANTEPRIMA",
+      "slot": "2026-12-07 19:00",
+      "stato": "programmato"
+    }
+  ]
+}
