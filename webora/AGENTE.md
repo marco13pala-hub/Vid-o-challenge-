@@ -21,6 +21,8 @@ Regola dati: non inventare mai statistiche, clienti, recensioni, premi. Prezzi v
 - Invito a meta' video: in una scena puoi aggiungere "midcta":"ANTEPRIMA" (adesivo giallo "Scrivi ANTEPRIMA nei commenti" in basso a destra). Test A/B in corso da 07/12: alterna video CON midcta e SENZA a parita' di tipo (es. stesso angolo/durata) e confronta i commenti nel diario. Dopo qualche giorno tieni la versione che porta piu' commenti.
 - Render: python3 webora/make.py webora/specs/NNN-nome.json webora/videos/NNN-nome.mp4 (circa 1 minuto a video; servono playwright+chromium o google-chrome, ffmpeg, numpy, scipy). Prima fai --stills /tmp/x e guarda i fotogrammi: niente testo tagliato o sovrapposto.
 
+- Voce (OPZIONALE, solo se Marco la conferma): aggiungi "say" a ogni scena (testo parlato, numeri e parole difficili scritti per esteso, ~2.3 parole al secondo) e rendi con --voice. Stile di parlato: webora/voice.md. Prova attiva dal 07/12 sul video 001; se Marco non l'ha approvata, continua senza voce.
+
 ## 3. Pubblicazione
 1. git add webora/videos webora/specs webora/queue.json webora/DIARIO.md; commit; push su main (il link e' https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/main/webora/videos/NNN-nome.mp4 ; attendi che risponda 200 prima di usarlo).
 2. Buffer create_post per ognuno: channelId sopra, schedulingType automatic, mode customScheduled, dueAt di oggi alle 08:00/13:00/19:00 +01:00 (+02:00 in ora legale), assets [{video:{url, metadata:{thumbnailOffset:MS}}}] (THUMBNAIL OBBLIGATORIO: vedi regola sotto), metadata.instagram {type:"reel", shouldShareToFeed:true}, text = didascalia breve + hashtag. Non programmare orari gia' passati: salta lo slot o usa shareNext solo se l'utente lo ha chiesto.

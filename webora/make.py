@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""WEBORA: spec.json -> reel verticale 720x1280 con musica ed effetti sintetizzati (nessuna voce).
-Uso: python3 webora/make.py webora/specs/NNN-nome.json webora/out/NNN-nome.mp4 [--stills DIR]
+"""WEBORA: spec.json -> reel verticale 720x1280 con musica ed effetti sintetizzati; voce italiana sintetica opzionale (--voice).
+Uso: python3 webora/make.py webora/specs/NNN-nome.json webora/out/NNN-nome.mp4 [--stills DIR] [--voice]
+Voce: per ogni scena legge il campo "say" (se manca, il "text" senza [] e senza numeri iniziali). Serve: pip install sherpa-onnx==1.12.26; il modello si scarica da GitHub la prima volta.
 Servono: playwright (chromium o google-chrome), ffmpeg, numpy, scipy."""
 import json, os, subprocess, sys, shutil, math, tempfile
 from multiprocessing import Pool
@@ -30,7 +31,7 @@ def job(args):
     return i
 # ---------------- audio ----------------
 sr=44100
-def synth(spec,T,path):
+def synth(spec,T,path,voice=None):
     rng=np.random.RandomState(7); n=int(sr*T); out=np.zeros(n)
     def add(x,t,g=1.0):
         i=int(t*sr); j=min(n,i+len(x))
@@ -80,7 +81,34 @@ def synth(spec,T,path):
         t0+=s['dur']
     f=np.ones(n); k=int((T-1.0)*sr); f[k:]=np.linspace(1,0,n-k); out*=f
     out=np.tanh(out*1.1); out/=np.max(np.abs(out))/0.8
+    if voice is not None: out=np.tanh(out*0.38+voice*1.0); out*=f
     wav.write(path,sr,(out*32767).astype(np.int16))
+# ---------------- voce (opzionale) ----------------
+import re, glob, tarfile, urllib.request
+VOICE_NAME='vits-piper-it_IT-paola-medium'
+VOICE_URL=f'https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/{VOICE_NAME}.tar.bz2'
+def say_text(s):
+    if s.get('say'): return s['say']
+    t=re.sub(r'^\[\d\]\s*','',s['text']); return t.replace('[','').replace(']','')
+def voice_track(spec,T):
+    import sherpa_onnx
+    d=os.path.expanduser('~/.cache/webora-tts'); m=f'{d}/{VOICE_NAME}'
+    if not os.path.isdir(m):
+        os.makedirs(d,exist_ok=True); tb=f'{d}/m.tar.bz2'; urllib.request.urlretrieve(VOICE_URL,tb)
+        with tarfile.open(tb) as t: t.extractall(d)
+        os.remove(tb)
+    cfg=sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(vits=sherpa_onnx.OfflineTtsVitsModelConfig(model=glob.glob(m+'/*.onnx')[0],tokens=m+'/tokens.txt',data_dir=m+'/espeak-ng-data'),num_threads=2))
+    tts=sherpa_onnx.OfflineTts(cfg); v=np.zeros(int(sr*T)); t0=0
+    for s in spec['scenes']:
+        txt=say_text(s); room=s['dur']-0.45; sp=1.0
+        for _ in range(4):
+            a=tts.generate(txt,sid=0,speed=sp); x=np.array(a.samples,dtype=np.float64); L=len(x)/a.sample_rate
+            if L<=room or sp>=1.3: break
+            sp=min(1.3,sp*L/room*1.02)
+        if L>room: print('ATTENZIONE voce piu lunga della scena',round(L,2),'>',round(room,2),txt)
+        n=int(len(x)*sr/a.sample_rate); x=np.interp(np.linspace(0,len(x)-1,n),np.arange(len(x)),x)
+        i=int((t0+0.25)*sr); j=min(len(v),i+n); v[i:j]+=x[:j-i]; t0+=s['dur']
+    return v/max(1e-9,np.max(np.abs(v)))*0.95
 def main():
     args=[a for a in sys.argv[1:] if not a.startswith('--')]; stills=None
     if '--stills' in sys.argv: stills=sys.argv[sys.argv.index('--stills')+1]; args=[a for a in args if a!=stills]
@@ -104,7 +132,8 @@ def main():
     with Pool(2) as pool: pool.map(job,[(spec,bounds[i],bounds[i+1],tmpdir,i) for i in range(K)],chunksize=1)
     lst=f'{tmpdir}/list.txt'; open(lst,'w').write(''.join(f"file '{tmpdir}/c{i:02d}.mp4'\n" for i in range(K)))
     subprocess.check_call(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',lst,'-c','copy',f'{tmpdir}/v.mp4'])
-    synth(spec,T,f'{tmpdir}/a.wav')
+    vo=voice_track(spec,T) if '--voice' in sys.argv else None
+    synth(spec,T,f'{tmpdir}/a.wav',vo)
     os.makedirs(os.path.dirname(os.path.abspath(outp)),exist_ok=True)
     subprocess.check_call(['ffmpeg','-v','error','-y','-i',f'{tmpdir}/v.mp4','-i',f'{tmpdir}/a.wav','-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','160k','-shortest','-movflags','+faststart',outp])
     shutil.rmtree(tmpdir); print('ok',outp,round(T,1),'s')

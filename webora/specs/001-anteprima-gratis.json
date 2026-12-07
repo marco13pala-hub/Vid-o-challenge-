@@ -8,7 +8,8 @@
    "prop": {
     "type": "phone_search",
     "query": "parrucchiere vicino a me"
-   }
+   },
+   "say": "Hai un'attività e non hai un sito web?"
   },
   {
    "dur": 3.6,
@@ -16,7 +17,8 @@
    "text": "Ogni giorno regali [clienti] ai tuoi [concorrenti]",
    "prop": {
     "type": "shops"
-   }
+   },
+   "say": "Ogni giorno regali clienti ai tuoi concorrenti."
   },
   {
    "dur": 4.4,
@@ -25,7 +27,8 @@
    "prop": {
     "type": "ban",
     "sticker": "ACCOUNT SOSPESO"
-   }
+   },
+   "say": "I social non sono casa tua. Un blocco, e sparisce tutto."
   },
   {
    "dur": 4.0,
@@ -33,7 +36,8 @@
    "text": "Il sito invece è [tuo]. Sempre online, [giorno e notte]",
    "prop": {
     "type": "online"
-   }
+   },
+   "say": "Il sito invece è tuo. Sempre online, giorno e notte."
   },
   {
    "dur": 4.4,
@@ -41,7 +45,8 @@
    "text": "Ora la parte bella: ti mostro il tuo sito [prima di decidere]",
    "prop": {
     "type": "preview"
-   }
+   },
+   "say": "Ora la parte bella: ti mostro il tuo sito, prima di decidere."
   },
   {
    "dur": 4.2,
@@ -50,7 +55,8 @@
    "prop": {
     "type": "chat",
     "n": "1"
-   }
+   },
+   "say": "Uno. Ci scrivi su Uotsàp."
   },
   {
    "dur": 4.2,
@@ -64,7 +70,8 @@
      "Cosa vuoi ottenere"
     ],
     "n": "2"
-   }
+   },
+   "say": "Due. Ci racconti la tua attività."
   },
   {
    "dur": 4.4,
@@ -72,7 +79,8 @@
    "text": "[3] In 24-48 ore vedi [il tuo sito]",
    "prop": {
     "type": "timer"
-   }
+   },
+   "say": "Tre. In ventiquattro, quarantotto ore, vedi il tuo sito."
   },
   {
    "dur": 4.2,
@@ -80,7 +88,8 @@
    "text": "Zero impegno. Lo vedi e [decidi tu]",
    "prop": {
     "type": "free"
-   }
+   },
+   "say": "Zero impegno. Lo vedi, e decidi tu."
   },
   {
    "dur": 5.2,
@@ -93,7 +102,8 @@
      "Design personalizzato",
      "Perfetto da smartphone"
     ]
-   }
+   },
+   "say": "Se ti piace, parti da duecentonovanta euro. Una volta sola, senza canone."
   },
   {
    "dur": 6.5,
@@ -103,7 +113,8 @@
     "type": "comment",
     "word": "ANTEPRIMA",
     "note": "ti rispondiamo su WhatsApp"
-   }
+   },
+   "say": "Vuoi la tua anteprima? Scrivi anteprima nei commenti!"
   },
   {
    "dur": 5.0,
@@ -112,7 +123,8 @@
    "prop": {
     "type": "end"
    },
-   "noLogo": true
+   "noLogo": true,
+   "say": "Il sito che la tua azienda merita."
   }
  ]
 }
