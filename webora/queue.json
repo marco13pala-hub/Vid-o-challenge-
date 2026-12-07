@@ -18,7 +18,7 @@
       "gancio": "Chi ti cerca online ti trova?",
       "cta": "ANTEPRIMA",
       "slot": "2026-12-07 13:00",
-      "stato": "programmato"
+      "stato": "sostituito da 003b"
     },
     {
       "file": "001-anteprima-gratis.mp4",
@@ -27,6 +27,15 @@
       "gancio": "Hai un'attivita e non hai un sito web?",
       "cta": "ANTEPRIMA",
       "slot": "2026-12-07 19:00",
+      "stato": "programmato"
+    },
+    {
+      "file": "003b-solo-social-cta-meta.mp4",
+      "durata_s": 32.4,
+      "angolo": "solo social vs sito (stesso video di 003 + invito ANTEPRIMA anche a meta', sulla scena dell'anteprima)",
+      "gancio": "Chi ti cerca online ti trova?",
+      "cta": "ANTEPRIMA a meta + finale",
+      "slot": "2026-12-07 13:00",
       "stato": "programmato"
     }
   ]
