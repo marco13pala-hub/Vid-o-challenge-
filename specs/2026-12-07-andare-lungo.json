@@ -1,0 +1,11 @@
+{"guida":"Libera di Andare","sottotitolo":"Come smettere di dipendere","bio":"Il metodo è nella guida","chiusa":"Mi piace e segui per il prossimo",
+ "scene":[
+ {"l1":"La tua batteria è al 5%.","l2":"Gli altri sono al 100.","art":"girl","mood":"worried","mood2":"sad","label":"5%"},
+ {"l1":"Un messaggio arriva.","l2":"Rispondi subito.","art":"bubbles","label":"Ci sei?|Mi serve un favore|Rispondi subito|Sempre tu"},
+ {"l1":"Sempre disponibile","l2":"per tutti. Anche per lui.","art":"girl_phone","mood":"worried","label":"sempre online","kind":"chat","shake":true},
+ {"l1":"E per te?","l2":"Resta quasi zero.","art":"girl","mood":"sad","mood2":"worried","label":"1%"},
+ {"l1":"Dire sì a tutti","l2":"costa un pezzo di te.","art":"lock"},
+ {"l1":"Prova un piccolo no,","l2":"detto con gentilezza.","art":"girl","mood":"worried","mood2":"calm"},
+ {"l1":"Mettiti in carica.","l2":"Un gesto al giorno.","art":"clock","mood":"calm"},
+ {"l1":"Prima tu.","l2":"Poi tutto il resto.","art":"girl","mood":"happy"},
+ {"l1":"Nella guida trovi esercizi","l2":"e un piano di 30 giorni.","art":"heart","mood":"happy"}]}
