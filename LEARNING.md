@@ -30,7 +30,7 @@ Scegli il fotogramma con il gancio intero e leggibile, alto contrasto, nessun el
 - Se i commenti sono sempre zero con CTA a commento, passa a CTA piu' semplici (mi piace / salva / segui) e tieni UN solo test di commento al giorno.
 
 ## Qualita' prima di programmare
-Guarda almeno 5 fotogrammi, ascolta nulla di inventato: i testi parlati devono avere punteggiatura corretta, nessuna frase tagliata ("ATTENZIONE voce" assente), nessun testo sovrapposto o fuori schermo.
+Guarda almeno 5 fotogrammi. I testi parlati devono avere punteggiatura corretta, nessuna frase tagliata ("ATTENZIONE voce" assente), nessun testo sovrapposto o fuori schermo.
 
 ## Revisione settimanale (ogni lunedi', nel riepilogo a Marco)
 Riscrivi in 5 righe le regole che hanno retto, quelle smentite, il prossimo test e UNA cosa che Marco puo' fare da solo (es. rispondere ai commenti nella prima ora, aggiungere un canale).
