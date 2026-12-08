@@ -1,0 +1,169 @@
+{
+ "id": "004-recensioni-link",
+ "angolo": "recensioni Google: link e QR ufficiali, niente sconti in cambio",
+ "scenes": [
+  {
+   "dur": 3.4,
+   "bg": "w",
+   "text": "Chiedi recensioni su Google? [Ti serve questo link]",
+   "prop": {
+    "type": "phone_search",
+    "query": "parrucchiere vicino a me",
+    "results": [
+     "Salone Luna",
+     "Studio Bella"
+    ],
+    "missing": "La tua attività"
+   },
+   "say": "Chiedi recensioni su Google? Ti serve questo link.",
+   "fx": "shake"
+  },
+  {
+   "dur": 2.4,
+   "bg": "v",
+   "text": "Lo trovi in [tre passi]",
+   "prop": {
+    "type": "big",
+    "big": "3",
+    "fs": 200
+   },
+   "say": "Lo trovi in tre passi.",
+   "fx": "flash"
+  },
+  {
+   "dur": 2.8,
+   "bg": "w",
+   "text": "[1] Vai su [Google Business]",
+   "prop": {
+    "type": "online"
+   },
+   "say": "Uno. Vai su business punto google punto com."
+  },
+  {
+   "dur": 2.8,
+   "bg": "v",
+   "text": "[2] Apri le [recensioni]",
+   "prop": {
+    "type": "list",
+    "items": [
+     "Il tuo profilo",
+     "Recensioni"
+    ]
+   },
+   "say": "Due. Apri la sezione recensioni.",
+   "fx": "shake"
+  },
+  {
+   "dur": 2.8,
+   "bg": "w",
+   "text": "[3] Tocca [ottieni più recensioni]",
+   "prop": {
+    "type": "checklist",
+    "items": [
+     "Recensioni",
+     "Ottieni più recensioni"
+    ],
+    "n": "3"
+   },
+   "say": "Tre. Tocca: ottieni più recensioni.",
+   "fx": "flash"
+  },
+  {
+   "dur": 2.6,
+   "bg": "v",
+   "text": "Ricevi [link] e [QR code]",
+   "prop": {
+    "type": "big",
+    "big": "QR",
+    "fs": 150,
+    "color": "#1FAE6B"
+   },
+   "say": "Ti dà un link, e un codice QR.",
+   "fx": "burst"
+  },
+  {
+   "dur": 3.0,
+   "bg": "w",
+   "text": "Il QR si crea [dal computer]",
+   "prop": {
+    "type": "versus",
+    "left": {
+     "title": "Telefono",
+     "items": [
+      "QR non si crea"
+     ]
+    },
+    "right": {
+     "title": "Computer",
+     "items": [
+      "QR si crea"
+     ]
+    }
+   },
+   "say": "Attenzione: il QR si crea dal computer.",
+   "fx": "shake"
+  },
+  {
+   "dur": 2.8,
+   "bg": "v",
+   "text": "Mettilo su [scontrino, banco, email]",
+   "prop": {
+    "type": "list",
+    "items": [
+     "Scontrino",
+     "Banco",
+     "Email di ringraziamento"
+    ]
+   },
+   "say": "Mettilo su scontrino, banco, ed email.",
+   "fx": "flash"
+  },
+  {
+   "dur": 2.8,
+   "bg": "w",
+   "text": "Niente [sconti] in cambio",
+   "prop": {
+    "type": "ban",
+    "sticker": "VIETATO"
+   },
+   "say": "Ma niente sconti in cambio di recensioni.",
+   "fx": "shake"
+  },
+  {
+   "dur": 2.6,
+   "bg": "v",
+   "text": "Vuoi la [checklist] pronta?",
+   "prop": {
+    "type": "big",
+    "big": "?",
+    "fs": 220,
+    "color": "#FF7AA8"
+   },
+   "say": "Vuoi la checklist completa, già pronta?",
+   "fx": "flash",
+   "midcta": "RECENSIONI"
+  },
+  {
+   "dur": 3.8,
+   "bg": "w",
+   "text": "Commenta [RECENSIONI] e ti mando la checklist",
+   "prop": {
+    "type": "comment",
+    "word": "RECENSIONI",
+    "note": "te la mando in privato"
+   },
+   "say": "Commenta recensioni, e ti mando la checklist.",
+   "fx": "burst flash"
+  },
+  {
+   "dur": 3.6,
+   "bg": "v",
+   "text": "Segui WEBORA per la prossima [curiosità]",
+   "prop": {
+    "type": "end"
+   },
+   "say": "Segui Webora, per la prossima curiosità. Ora sai quale link ti serviva.",
+   "noLogo": true
+  }
+ ]
+}

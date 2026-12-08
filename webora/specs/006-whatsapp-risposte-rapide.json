@@ -1,0 +1,171 @@
+{
+ "id": "006-whatsapp-risposte-rapide",
+ "angolo": "WhatsApp Business: risposte rapide con la barra",
+ "scenes": [
+  {
+   "dur": 2.8,
+   "bg": "w",
+   "text": "Rispondi sempre alle [stesse domande]?",
+   "prop": {
+    "type": "chat",
+    "title": "Uozzap Business",
+    "a": "Siete aperti oggi?",
+    "b": "A che ora chiudete?"
+   },
+   "say": "Rispondi sempre alle stesse domande, su Uozzap?",
+   "fx": "shake"
+  },
+  {
+   "dur": 2.4,
+   "bg": "v",
+   "text": "Esistono le [risposte rapide]",
+   "prop": {
+    "type": "big",
+    "big": "/",
+    "fs": 240
+   },
+   "say": "Esistono le risposte rapide.",
+   "fx": "flash"
+  },
+  {
+   "dur": 2.8,
+   "bg": "w",
+   "text": "Scrivi [/] e scegli",
+   "prop": {
+    "type": "chat",
+    "title": "Uozzap Business",
+    "a": "/orari",
+    "b": "Ecco i nostri orari!"
+   },
+   "say": "Scrivi la barra, e scegli la risposta."
+  },
+  {
+   "dur": 2.8,
+   "bg": "v",
+   "text": "[1] Apri gli [strumenti per l'azienda]",
+   "prop": {
+    "type": "list",
+    "items": [
+     "Menu",
+     "Strumenti per l'azienda",
+     "Risposte rapide"
+    ]
+   },
+   "say": "Uno. Apri strumenti per l'azienda.",
+   "fx": "burst"
+  },
+  {
+   "dur": 2.8,
+   "bg": "w",
+   "text": "[2] Tocca [aggiungi]",
+   "prop": {
+    "type": "checklist",
+    "items": [
+     "Scrivi il messaggio",
+     "Scegli la scorciatoia"
+    ],
+    "n": "2"
+   },
+   "say": "Due. Tocca aggiungi, e scrivi il messaggio.",
+   "fx": "flash"
+  },
+  {
+   "dur": 2.6,
+   "bg": "v",
+   "text": "[3] Salva. [Fatto]",
+   "prop": {
+    "type": "big",
+    "big": "OK",
+    "fs": 170,
+    "color": "#1FAE6B"
+   },
+   "say": "Tre. Salva. Fatto.",
+   "fx": "burst"
+  },
+  {
+   "dur": 3.0,
+   "bg": "w",
+   "text": "Fino a [cinquanta] risposte",
+   "prop": {
+    "type": "timer",
+    "big": "50",
+    "small": "risposte",
+    "sticker": "Massimo"
+   },
+   "say": "Puoi salvarne fino a cinquanta.",
+   "fx": "flash"
+  },
+  {
+   "dur": 3.4,
+   "bg": "v",
+   "text": "Foto e file? [Solo dall'app]",
+   "prop": {
+    "type": "versus",
+    "left": {
+     "title": "Web e Desktop",
+     "items": [
+      "Niente media"
+     ]
+    },
+    "right": {
+     "title": "App",
+     "items": [
+      "Foto e video"
+     ]
+    }
+   },
+   "say": "Foto e file? Si aggiungono dall'app, non da Web o Desktop.",
+   "fx": "shake"
+  },
+  {
+   "dur": 3.0,
+   "bg": "w",
+   "text": "E ci sono [benvenuto] e [assenza]",
+   "prop": {
+    "type": "list",
+    "items": [
+     "Benvenuto ai nuovi clienti",
+     "Assenza fuori orario"
+    ]
+   },
+   "say": "E ci sono i messaggi di benvenuto, e di assenza.",
+   "fx": "burst"
+  },
+  {
+   "dur": 2.6,
+   "bg": "v",
+   "text": "Vuoi i [testi] pronti?",
+   "prop": {
+    "type": "big",
+    "big": "?",
+    "fs": 220,
+    "color": "#FF7AA8"
+   },
+   "say": "Vuoi i testi pronti da copiare?",
+   "fx": "flash",
+   "midcta": "WHATSAPP"
+  },
+  {
+   "dur": 3.8,
+   "bg": "w",
+   "text": "Commenta [WHATSAPP] e ti mando i testi pronti",
+   "prop": {
+    "type": "comment",
+    "word": "WHATSAPP",
+    "note": "te la mando in privato"
+   },
+   "say": "Commenta uozzap, e ti mando i testi pronti.",
+   "fx": "burst flash"
+  },
+  {
+   "dur": 4.0,
+   "bg": "v",
+   "text": "Segui WEBORA per la prossima [curiosità]",
+   "prop": {
+    "type": "end"
+   },
+   "say": "Segui Webora, per la prossima curiosità. Smetti di scrivere sempre le stesse risposte.",
+   "noLogo": true
+  }
+ ]
+}

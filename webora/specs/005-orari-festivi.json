@@ -1,0 +1,167 @@
+{
+ "id": "005-orari-festivi",
+ "angolo": "orari speciali Google per le feste",
+ "scenes": [
+  {
+   "dur": 3.2,
+   "bg": "w",
+   "text": "Natale: i tuoi orari su Google [sono giusti]?",
+   "prop": {
+    "type": "phone_search",
+    "query": "negozio aperto oggi",
+    "results": [
+     "Bottega Rossi",
+     "Studio Verdi"
+    ],
+    "missing": "Orari non aggiornati"
+   },
+   "say": "Natale è vicino. I tuoi orari su Google sono giusti?",
+   "fx": "shake"
+  },
+  {
+   "dur": 2.4,
+   "bg": "v",
+   "text": "Esistono gli [orari speciali]",
+   "prop": {
+    "type": "big",
+    "big": "!",
+    "fs": 220,
+    "color": "#E5484D"
+   },
+   "say": "Esistono gli orari speciali.",
+   "fx": "flash"
+  },
+  {
+   "dur": 2.8,
+   "bg": "w",
+   "text": "[1] Apri il tuo [profilo Google]",
+   "prop": {
+    "type": "online"
+   },
+   "say": "Uno. Apri il tuo profilo su Google."
+  },
+  {
+   "dur": 2.8,
+   "bg": "v",
+   "text": "[2] Modifica profilo, poi [Orari]",
+   "prop": {
+    "type": "list",
+    "items": [
+     "Modifica profilo",
+     "Orari",
+     "Orari speciali"
+    ]
+   },
+   "say": "Due. Modifica profilo, poi orari.",
+   "fx": "burst"
+  },
+  {
+   "dur": 2.8,
+   "bg": "w",
+   "text": "[3] Aggiungi una [data]",
+   "prop": {
+    "type": "checklist",
+    "items": [
+     "Scegli il giorno",
+     "Aperto o chiuso",
+     "Salva"
+    ],
+    "n": "3"
+   },
+   "say": "Tre. Negli orari speciali, aggiungi una data.",
+   "fx": "flash"
+  },
+  {
+   "dur": 2.6,
+   "bg": "v",
+   "text": "Esempio: 25 dicembre, [chiuso]",
+   "prop": {
+    "type": "list",
+    "items": [
+     "25 dicembre",
+     "Chiuso"
+    ]
+   },
+   "say": "Per esempio, il venticinque dicembre: chiuso.",
+   "fx": "shake"
+  },
+  {
+   "dur": 3.0,
+   "bg": "w",
+   "text": "Fino a [sei giorni] di fila",
+   "prop": {
+    "type": "timer",
+    "big": "6",
+    "small": "giorni",
+    "sticker": "Massimo"
+   },
+   "say": "Vale fino a sei giorni di chiusura di fila.",
+   "fx": "flash"
+  },
+  {
+   "dur": 2.8,
+   "bg": "v",
+   "text": "Di più? [Chiusura temporanea]",
+   "prop": {
+    "type": "big",
+    "big": "7+",
+    "fs": 170,
+    "color": "#E5484D"
+   },
+   "say": "Di più? Scegli: temporaneamente chiuso.",
+   "fx": "shake"
+  },
+  {
+   "dur": 3.4,
+   "bg": "w",
+   "text": "Orario uguale? [Confermalo] lo stesso",
+   "prop": {
+    "type": "list",
+    "items": [
+     "Natale",
+     "Capodanno",
+     "Epifania"
+    ],
+    "sticker": "Confermali"
+   },
+   "say": "Anche se l'orario è uguale, confermalo. Lo consiglia Google.",
+   "fx": "burst"
+  },
+  {
+   "dur": 2.6,
+   "bg": "v",
+   "text": "Vuoi la [checklist] pronta?",
+   "prop": {
+    "type": "big",
+    "big": "?",
+    "fs": 220,
+    "color": "#FF7AA8"
+   },
+   "say": "Vuoi la checklist completa, già pronta?",
+   "fx": "flash",
+   "midcta": "ORARI"
+  },
+  {
+   "dur": 3.8,
+   "bg": "w",
+   "text": "Commenta [ORARI] e ti mando la checklist",
+   "prop": {
+    "type": "comment",
+    "word": "ORARI",
+    "note": "te la mando in privato"
+   },
+   "say": "Commenta orari, e ti mando la checklist.",
+   "fx": "burst flash"
+  },
+  {
+   "dur": 3.7,
+   "bg": "v",
+   "text": "Segui WEBORA per la prossima [curiosità]",
+   "prop": {
+    "type": "end"
+   },
+   "say": "Segui Webora, per la prossima curiosità. E ora i tuoi orari sono giusti.",
+   "noLogo": true
+  }
+ ]
+}
