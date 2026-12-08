@@ -7,5 +7,8 @@ Ciao! Come promesso ecco <risorsa>: <testo o link>. Se ti serve una mano a mette
 ## Risposta pubblica al commento
 Te l'ho mandata in privato! Controlla anche le richieste di messaggio.
 
+## Primo commento
+Buffer (piano gratuito) non programma il primo commento: scrivilo a mano, con una domanda breve sul tema (proposte nel DIARIO.md del giorno).
+
 ## Come consegnare
 Instagram non permette a Buffer di rispondere ai commenti: l'invio e' manuale da parte di Marco, oppure con uno strumento di risposta automatica ai commenti (es. ManyChat) se Marco lo collega. Finche' non e' collegato, la didascalia dice solo "Commenta X e ti mando...".
