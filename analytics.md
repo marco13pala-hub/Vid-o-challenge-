@@ -30,3 +30,9 @@ Da oggi i reel di Libera di Amare hanno la voce italiana sintetica (--voice). So
 ## Nuove regole fisse (richiesta di Marco, 2026-12-07)
 - Video piu lunghi (28-36 s) per dare tempo alla voce; stesse linee guida di stile; cartoon piu dinamico (movimento continuo, non solo cambi scena).
 - L'agente deve ottimizzare ogni giorno non solo con le analytics del canale ma anche con gli schemi dei reel virali nel mondo (virali.md), cambiando una variabile alla volta. I video di oggi (15:00 e 20:00) restano quelli gia sostituiti: il nuovo stile parte da domani.
+
+## 2026-12-08 - Analisi profilo Instagram (Insights 28 giorni) e correzioni
+Dati forniti da Marco: 15 reel dal 26/11 al 07/12, 6 follower, 8.040 views, 6.279 viewers, 183 interazioni, 142 visite al profilo. 98% delle views da non-follower (7.895 vs 145). Commenti 0 su tutti i reel. Migliori: Giulia 29/11 (2.164 views, 54 like, 1 salvataggio, 1 follow) e Martina 01/12 (1.309 views, 50 like, 3 salvataggi, 4 repost, 1 follow). Tempo medio 9 s, skip nei primi 3 s 39,2% e 41,4%. Save rate 0,1% e 0,3%.
+Diagnosi (ipotesi, 15 reel): la distribuzione c'e, manca la conversione. Gancio che trattiene poco, nessun motivo per salvare o seguire, commento troppo faticoso, pubblicazione a strappi (nessun reel dal 02/12 al 06/12).
+Correzioni da oggi, vedi storie.md: racconti a episodi di 15 giorni (3 storie per guida, una dopo l'altra), un episodio al giorno per guida agli orari 09:00/15:00/20:00 senza buchi; scelta TRIPLICE A/B/C; gancio con conflitto e "Nome, giorno X di 15" subito; regola da salvare a scena 5; promessa "Domani scopri la scelta / Giorno X+1" in chiusa; durata 17,6 s (6 scene da 2,3 s). Da fare da Marco: in bio mettere in evidenza la serie in corso.
+Misura per la prossima analisi: commenti A/B/C (oggi 0), salvataggi, follow, skip nei primi 3 s per episodio; confrontare episodio 1 vs episodi successivi.

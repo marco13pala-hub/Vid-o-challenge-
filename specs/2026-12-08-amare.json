@@ -1,0 +1,48 @@
+{
+ "guida": "Libera di Amare",
+ "sottotitolo": "Come smettere di essere gelosi",
+ "bio": "Calmati prima di scrivere",
+ "chiusa": "Scrivi A, B o C. Domani Giorno 2",
+ "dur": 2.3,
+ "scene": [
+  {
+   "l1": "Lui dice: Torno tardi.",
+   "l2": "Elena, giorno 1 di 15.",
+   "art": "phone",
+   "mood": "worried",
+   "label": "Torno tardi",
+   "kind": "chat"
+  },
+  {
+   "l1": "La testa di Elena parte.",
+   "l2": "Con chi? Dove? Perché?",
+   "art": "girl",
+   "mood": "worried",
+   "shake": true
+  },
+  {
+   "l1": "A: chiedo dove sei.",
+   "l2": "B: respiro e aspetto.",
+   "art": "girl_phone",
+   "mood": "worried"
+  },
+  {
+   "l1": "C: auguro buona serata.",
+   "l2": "Tu cosa scegli?",
+   "art": "girl_phone",
+   "mood": "surprised"
+  },
+  {
+   "l1": "Regola: 3 respiri lenti",
+   "l2": "prima di scrivere.",
+   "art": "clock",
+   "mood": "calm"
+  },
+  {
+   "l1": "Domani scopri la scelta.",
+   "l2": "Giorno 2 di 15.",
+   "art": "heart",
+   "mood": "calm"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "guida": "Libera da Lui",
+ "sottotitolo": "Come dimenticare l'ex",
+ "bio": "Il piano è nella guida",
+ "chiusa": "Scrivi A, B o C. Domani Giorno 2",
+ "dur": 2.3,
+ "scene": [
+  {
+   "l1": "Lui ti scrive: Ti penso.",
+   "l2": "Giulia, giorno 1 di 15.",
+   "art": "phone",
+   "mood": "surprised",
+   "label": "Ti penso",
+   "kind": "chat"
+  },
+  {
+   "l1": "Sono tre settimane.",
+   "l2": "Giulia resiste ancora.",
+   "art": "girl_phone",
+   "mood": "worried"
+  },
+  {
+   "l1": "A: rispondo stasera.",
+   "l2": "B: aspetto domani.",
+   "art": "girl",
+   "mood": "worried"
+  },
+  {
+   "l1": "C: silenzio la chat.",
+   "l2": "Tu cosa scegli?",
+   "art": "phone",
+   "mood": "surprised"
+  },
+  {
+   "l1": "Salvala: prima respiri,",
+   "l2": "poi scegli.",
+   "art": "clock",
+   "mood": "calm"
+  },
+  {
+   "l1": "Domani scopri la scelta.",
+   "l2": "Giorno 2 di 15.",
+   "art": "girl",
+   "mood": "calm"
+  }
+ ]
+}
