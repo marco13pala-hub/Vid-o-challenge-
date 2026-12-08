@@ -59,3 +59,10 @@ Tecnica (da fare una volta, la fa Marco)
 1. Collegare Gmail (account weborastore.team@gmail.com) dai connettori di claude.ai.
 2. Dati del mittente per il piede dell'email (forniti da Marco il 07/12/2026): Palazzo Consulting (ditta individuale) - P.IVA 15001770963 - Via Claudio Varalli 27 int. 2, 20021 Bollate (MI). Il piede di ogni email, sotto la firma, e' solo: "Palazzo Consulting - P.IVA 15001770963". Mai indirizzo, mai codice fiscale.
 3. Ok esplicito per passare da bozze a invio diretto.
+
+## Se una fonte web non si apre (decisione Marco 08/12/2026)
+Marco ha autorizzato la lettura di qualsiasi sito pubblico: non chiedere conferme. L'08/12 sette giri non hanno inviato perché caasa.it dava PROVENANCE_REQUIRED. Non fermarti su una fonte bloccata:
+1. Cambia fonte: sito proprio dell'attività, altre directory (tuttocitta, paginegialle, hotfrog), Facebook pubblico, WebSearch "<nome> <città>".
+2. Il fatto da citare deve essere sempre verificato su una pagina che hai letto in quel giro. Mai scriverlo solo dal registro.
+3. Se un'attività non si riesce a verificare, passa alla successiva (anche di un altro settore). Prova almeno 8 attività prima di chiudere un giro senza invii.
+4. Se la quota è indietro, recupera nei giri successivi (2-3 invii a giro, distanziati, tra le 9:00 e le 18:00).
