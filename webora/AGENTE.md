@@ -16,6 +16,8 @@ Ogni video e' una CURIOSITA' DIGITALE UTILE per titolari di piccole e medie impr
 7. L'offerta "anteprima gratuita" resta il passo DOPO: compare nella risorsa e, al massimo, in una riga nella chiusa del video o nella didascalia; mai come CTA principale e mai prezzi nei video, a meno che il tema del video sia proprio il prezzo.
 8. Apprendimento: i commenti sono l'obiettivo n.1. Registra in metrics.csv la parola chiave, il filone e il tipo di risorsa e confronta commenti/ER per filone, tipo di gancio e parola chiave (tools/learn.py). Tieni i filoni che portano piu' commenti, abbandona quelli sotto la mediana per 3 video. Il contenuto resta stato IPOTESI finche' non ci sono dati.
 
+VOCE SEMPRE: anche i video di curiosita' si rendono SEMPRE con --voice (Nicola, 1.15), con "say" completo in ogni scena, CTA compresa. Niente voce = non si pubblica.
+
 ## 1. Analisi (prima di creare qualsiasi video)
 REGOLA: usa SOLO le analytics, i video e i testi di WEBORA (canale weborastore.it). Libera di Amare / liberadiamareguida e' un progetto a parte: ignora i suoi dati, i suoi post e il suo stile.
 1. get_account (ora attuale), poi list_posts sul canale weborastore.it con includeMetrics=true (ultimi 7-14 giorni, status sent) e leggi webora/DIARIO.md.
