@@ -36,3 +36,5 @@ Dati forniti da Marco: 15 reel dal 26/11 al 07/12, 6 follower, 8.040 views, 6.27
 Diagnosi (ipotesi, 15 reel): la distribuzione c'e, manca la conversione. Gancio che trattiene poco, nessun motivo per salvare o seguire, commento troppo faticoso, pubblicazione a strappi (nessun reel dal 02/12 al 06/12).
 Correzioni da oggi, vedi storie.md: racconti a episodi di 15 giorni (3 storie per guida, una dopo l'altra), un episodio al giorno per guida agli orari 09:00/15:00/20:00 senza buchi; scelta TRIPLICE A/B/C; gancio con conflitto e "Nome, giorno X di 15" subito; regola da salvare a scena 5; promessa "Domani scopri la scelta / Giorno X+1" in chiusa; durata 17,6 s (6 scene da 2,3 s). Da fare da Marco: in bio mettere in evidenza la serie in corso.
 Misura per la prossima analisi: commenti A/B/C (oggi 0), salvataggi, follow, skip nei primi 3 s per episodio; confrontare episodio 1 vs episodi successivi.
+
+08/12 (voce): i 3 reel di oggi sono stati rigenerati CON voce (make_video.py --voice, voce Piper paola), file *-voce.mp4. Le versioni solo musica sono state tolte. Da qui in poi: sempre --voice.
