@@ -18,6 +18,13 @@ Ogni video e' una CURIOSITA' DIGITALE UTILE per titolari di piccole e medie impr
 
 VOCE SEMPRE: anche i video di curiosita' si rendono SEMPRE con --voice (Nicola, 1.15), con "say" completo in ogni scena, CTA compresa. Niente voce = non si pubblica.
 
+9. ESTREMAMENTE DINAMICI, INTERESSANTI E UTILI (richiesta di Marco 08/12, prevale sulle regole di dinamismo piu' sotto, es. "1 effetto ogni 2-3 scene"):
+- Ritmo: una scena nuova ogni 1,8-2,6 secondi (14-18 scene in 30-35 s), mai una schermata ferma oltre 3 s. Alterna scene brevi (1,5 s, colpo secco) e scene piu' lunghe (3 s) per il respiro.
+- Effetti: fx su almeno 2 scene su 3, mai due uguali di fila: "shake" per l'errore/problema, "flash" per la svolta e ogni nuova curiosita', "burst" per il beneficio e la CTA. Entrate da lati alternati, zoom a ogni scena, prop diverse in scene consecutive, testo parola per parola. Pattern interrupt a meta' video (cambio brusco di sfondo/colore o di prop).
+- Utilita' visibile: ogni scena porta UN'informazione concreta (un passo, un errore, un dato verificato) mostrata con una prop che fa vedere la cosa vera (scheda Google, chat Uozzap, QR, checklist che si spunta, prima/dopo dimostrativo). Niente scene di riempimento, niente frasi generiche. Se una scena non insegna o non emoziona, tagliala.
+- Tensione e premio: gancio con un errore o una curiosita' che sorprende, "loop aperto" (annuncia che la cosa migliore arriva dopo), conto alla rovescia o numerazione dei passi ("Primo... Secondo... Terzo..."), ultimo passo = il piu' utile. La voce Nicola sempre energica, frasi di 5-9 parole.
+- Controllo qualita' prima di pubblicare: guarda i fotogrammi (almeno 8) e verifica durata scene, fx variati, nessun testo tagliato; se il ritmo e' lento o ci sono scene senza informazione, rifai lo spec. Se serve una prop o un movimento nuovo in webora/engine.html (contatore animato, spunta checklist, schermata Google/Uozzap, split prima/dopo, freccia che indica), aggiungilo e committalo.
+
 ## 1. Analisi (prima di creare qualsiasi video)
 REGOLA: usa SOLO le analytics, i video e i testi di WEBORA (canale weborastore.it). Libera di Amare / liberadiamareguida e' un progetto a parte: ignora i suoi dati, i suoi post e il suo stile.
 1. get_account (ora attuale), poi list_posts sul canale weborastore.it con includeMetrics=true (ultimi 7-14 giorni, status sent) e leggi webora/DIARIO.md.
