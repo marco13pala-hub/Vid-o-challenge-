@@ -6,7 +6,7 @@ Si usa il MODO di parlare, non gli argomenti. Niente AI/skill nei video WEBORA, 
 
 ## Regole che restano sopra la voce
 - Mai inventare statistiche, clienti, recensioni o numeri (vedi AGENTE.md). Nei video di Marco i numeri sono suoi: qui valgono solo quelli veri di WEBORA (es. "da 290 € una volta sola", "anteprima gratis in 24-48 ore").
-- La CTA di WEBORA resta quella di AGENTE.md ("Scrivi ANTEPRIMA nei commenti"). La chiusura "Salvalo tra gli appunti e segui il prof." è di Marco per i suoi canali: nei video WEBORA non si usa, a meno che non lo dica lui.
+- La CTA di WEBORA dal 08/12 e' quella di AGENTE.md sezione 0: "Commenta <PAROLA> e ti mando <risorsa>" + "Segui WEBORA per la prossima curiosita'". ANTEPRIMA resta solo come passo successivo nella risorsa. La chiusura "Salvalo tra gli appunti e segui il prof." è di Marco per i suoi canali: nei video WEBORA non si usa, a meno che non lo dica lui.
 
 ## Come parla
 1. **Dà del tu, sempre.** "Tu scrivi cosa vuoi fare", "Ti stai letteralmente perdendo...", "E tu, quale usi già?". Mai "voi", mai "gentile cliente".
@@ -62,3 +62,6 @@ La voce e' sintetica (Nicola, maschile, giovane e veloce) e legge il campo "say"
 - Dai del tu, frasi corte (6-12 parole), un'idea per scena, tono da ragazzo sveglio che parla a un amico che ha un'attivita'. Niente gergo, niente frasi lunghe con tante subordinate.
 - Scrivi per esteso numeri e prezzi ("duecentonovanta euro"), e a foni: WhatsApp = "Uozzap".
 - Le promesse restano quelle vere: niente risultati garantiti, niente clienti o numeri inventati.
+
+## Curiosita' digitali (dal 08/12)
+Stesso modo di parlare, nuovo contenuto: una cosa utile e vera per titolari di PMI. Esempi di gancio: "Il tuo negozio su Google ha un errore che costa clienti." / "Questa funzione di Uozzap la usano in pochi." / "Smetti di rispondere sempre alle stesse domande." Nel "say": dai del tu, frasi corte, una curiosita' per scena, poi "Commenta GOOGLE, e ti mando la checklist." Contrasto "non X, ma Y" e domanda al lettore restano. Mai numeri senza fonte.
