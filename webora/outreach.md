@@ -39,10 +39,10 @@ Contenuto
 - Oggetto coerente con il contenuto, mai ingannevole.
 Invio
 - Mittente reale e coerente (weborastore.team@gmail.com, nome "Marco - WEBORA"), mai cambiare mittente o aggirare i limiti.
-- Riscaldamento dell'indirizzo: giorni 1-3 massimo 5 email al giorno, poi +5 ogni 2-3 giorni fino a 20, solo se i rimbalzi restano sotto il 2% e nessuno segnala spam. Se il mittente e' nuovo o inattivo, prima qualche giorno di uso normale della casella.
+- Riscaldamento dell'indirizzo: giorni 1-3 massimo 5 email al giorno, poi +5 ogni 2-3 giorni fino a 20, senza fermarsi per i rimbalzi, solo se nessuno segnala spam. Se il mittente e' nuovo o inattivo, prima qualche giorno di uso normale della casella.
 - Spazia gli invii: tra 9:00 e 18:00, almeno 8-15 minuti (a caso) tra una email e l'altra, mai a raffica, mai nel weekend.
 - Un'email per attivita', mai due contatti dalla stessa azienda lo stesso giorno, nessun reinvio a chi ha gia' ricevuto il follow-up.
-- Ci si ferma subito (e si avvisa Marco) se i rimbalzi superano il 2% in un giorno, se arriva una segnalazione di spam o se Gmail avvisa di limiti.
+- Ci si ferma subito (e si avvisa Marco) solo se arriva una segnalazione di spam o se Gmail/Google avvisa di limiti. I rimbalzi NON fermano gli invii (decisione di Marco 08/12/2026): l'indirizzo inesistente va in outreach-optout.csv e si scrive a un'altra attivita'.
 Destinatari
 - Solo email pubbliche professionali lette sulla pagina dell'attivita' o su una directory; mai indirizzi indovinati o comprati. Controlla che l'indirizzo sia scritto bene (sintassi) e che il dominio esista; scarta "noreply", "postmaster" e simili.
 Tecnica (da fare una volta, la fa Marco)
@@ -53,7 +53,7 @@ Tecnica (da fare una volta, la fa Marco)
 ## Tracciamento e apprendimento
 - webora/outreach-log.csv: data, azienda, settore, citta', email, oggetto, osservazione usata, stato (bozza/inviata), follow-up, esito (risposta, interessato, STOP, nessuna risposta), note. Solo dati reali.
 - Ogni giorno l'agente aggiorna gli esiti dalla casella (risposte e rimbalzi), poi confronta tasso di risposta per oggetto, settore, lunghezza, tipo di osservazione e orario (stesse regole di LEARNING.md: pochi dati = ipotesi, una variabile alla volta) e mette le regole in webora/PLAYBOOK.md.
-- Rimbalzi (email inesistente) o segnalazioni di spam: ferma l'invio e avvisa Marco.
+- Rimbalzi (email inesistente): optout + log, si continua con altre attivita'. Segnalazioni di spam o avvisi Google: ferma l'invio e avvisa Marco.
 
 ## Da fornire a Marco prima di partire
 1. Collegare Gmail (account weborastore.team@gmail.com) dai connettori di claude.ai.
