@@ -38,3 +38,9 @@ Correzioni da oggi, vedi storie.md: racconti a episodi di 15 giorni (3 storie pe
 Misura per la prossima analisi: commenti A/B/C (oggi 0), salvataggi, follow, skip nei primi 3 s per episodio; confrontare episodio 1 vs episodi successivi.
 
 08/12 (voce): i 3 reel di oggi sono stati rigenerati CON voce (make_video.py --voice, voce Piper paola), file *-voce.mp4. Le versioni solo musica sono state tolte. Da qui in poi: sempre --voice.
+
+## 2026-12-08 (giro mattutino 07:10, apprendimento)
+Base ER: (like+commenti+salvataggi+condivisioni)/visualizzazioni da Buffer; 14 reel con metriche in metrics.csv (prima era vuoto). ER mediano 1,39%, migliore 4,13% ("E il suo compleanno. Invii o no?"), nessuno vicino al 10%. Commenti 0 su 14. I due reel del 07/12: 09:00 senza voce 70 views, 15:00 con voce 129 views, 0 interazioni, visione media 3,7 s e 5,3 s (metriche immature, meno di 24 h); quello delle 20:00 senza metriche. Con voce n=1: nessuna conclusione. Ganci "scelta" ER mediano 2,95% (n=2, ipotesi).
+Virali: nessun reel specifico trovato, vedi virali.md.
+Decisione: i 3 reel di oggi (episodio 1 delle storie, 09/15/20) erano gia programmati su Buffer da un giro precedente (02:26 UTC); non ne creo di duplicati ne cambio quelli esistenti. Variabile da testare dal prossimo giro: CTA all'invio.
+3 regole di oggi: 1) gancio con scelta concreta; 2) un solo test di variabile per volta; 3) CTA all'invio da provare.
