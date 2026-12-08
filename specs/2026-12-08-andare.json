@@ -24,7 +24,8 @@
    "l1": "A: dico sì, come sempre.",
    "l2": "B: dico ci penso.",
    "art": "girl",
-   "mood": "worried"
+   "mood": "worried",
+   "say": "A: dico sì. B: dico ci penso."
   },
   {
    "l1": "C: ci vediamo domani.",
@@ -36,13 +37,16 @@
    "l1": "Regola: mai sì subito.",
    "l2": "Prima 10 minuti per te.",
    "art": "clock",
-   "mood": "calm"
+   "mood": "calm",
+   "say": "Regola: mai sì subito."
   },
   {
    "l1": "Domani scopri la scelta.",
    "l2": "Giorno 2 di 15.",
    "art": "girl",
-   "mood": "happy"
+   "mood": "happy",
+   "say": "Domani scopri la scelta."
   }
- ]
+ ],
+ "say_chiusa": "Scrivi A, B o C."
 }

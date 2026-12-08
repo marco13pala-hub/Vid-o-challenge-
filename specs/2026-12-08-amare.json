@@ -18,31 +18,37 @@
    "l2": "Con chi? Dove? Perché?",
    "art": "girl",
    "mood": "worried",
-   "shake": true
+   "shake": true,
+   "say": "La testa parte. Con chi? Dove?"
   },
   {
    "l1": "A: chiedo dove sei.",
    "l2": "B: respiro e aspetto.",
    "art": "girl_phone",
-   "mood": "worried"
+   "mood": "worried",
+   "say": "A: chiedo dove sei. B: respiro."
   },
   {
    "l1": "C: auguro buona serata.",
    "l2": "Tu cosa scegli?",
    "art": "girl_phone",
-   "mood": "surprised"
+   "mood": "surprised",
+   "say": "C: buona serata. Tu cosa scegli?"
   },
   {
    "l1": "Regola: 3 respiri lenti",
    "l2": "prima di scrivere.",
    "art": "clock",
-   "mood": "calm"
+   "mood": "calm",
+   "say": "Regola: tre respiri lenti."
   },
   {
    "l1": "Domani scopri la scelta.",
    "l2": "Giorno 2 di 15.",
    "art": "heart",
-   "mood": "calm"
+   "mood": "calm",
+   "say": "Domani scopri la scelta."
   }
- ]
+ ],
+ "say_chiusa": "Scrivi A, B o C."
 }

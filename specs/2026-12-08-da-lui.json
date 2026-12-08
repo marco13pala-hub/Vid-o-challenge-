@@ -23,7 +23,8 @@
    "l1": "A: rispondo stasera.",
    "l2": "B: aspetto domani.",
    "art": "girl",
-   "mood": "worried"
+   "mood": "worried",
+   "say": "A: rispondo stasera. B: aspetto."
   },
   {
    "l1": "C: silenzio la chat.",
@@ -41,7 +42,9 @@
    "l1": "Domani scopri la scelta.",
    "l2": "Giorno 2 di 15.",
    "art": "girl",
-   "mood": "calm"
+   "mood": "calm",
+   "say": "Domani scopri la scelta."
   }
- ]
+ ],
+ "say_chiusa": "Scrivi A, B o C."
 }
