@@ -93,3 +93,5 @@ A analisi: c'erano motore 1 (make_video.py), learn.py, metrics.csv, PLAYBOOK, LE
 | Shareability (N5) | Implementato ma non verificato | share_reason, CTA invio | - |
 | Video Scoring (N6) | Implementato e verificato | 2 giri, 84/85/85 | valutazione interna, non previsione |
 | Technical Inspection (N7) | Implementato e verificato | ffprobe, livelli RMS, 9-10 fotogrammi per video | audio misurato, non ascoltato |
+### Programmazione
+Buffer: 09:00 da Lui (6b18f4ed638e076e19a248b2, thumb 1200 ms volto), 15:00 Amare (6b18f4f7e863bd92c5fc5763, thumb 1200 ms schermata 03:12), 20:00 Andare (6b18f4f822af886300e738e1, thumb 2700 ms numero 7). Primo commento rifiutato da Buffer ("First comment requires a paid plan"): testi in queue.json, da pubblicare a mano. Parola chiave DM attiva oggi: MEMORIA (risponde Marco).

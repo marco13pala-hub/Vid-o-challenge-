@@ -14,6 +14,8 @@ Aggiornato ogni giorno dall'agente (vedi LEARNING.md). Stato: IPOTESI = pochi da
 8. Episodi "giorno X di 15" con A/B/C: sospesi finche' non battono i singoli (85-109 views, 3,7-4,7 s). Stato: INDICATIVA debole (n=2) (09/12).
 9. Max 5 hashtag, keyword naturali in testo, voce e didascalia (limite riportato da fonti terze). Stato: IPOTESI.
 
+10. Primo commento: Buffer lo rifiuta su questo piano (09/12): preparare il testo e passarlo a Marco. Stato: dato verificato.
+
 ## Test in corso (dal 07/12 sera)
 - 09/12: motore 3 (stile vario) - E1 in lab.md; CTA privata (DM/invio) vs commento - E2.
 - Video lunghi con voce: primi dati (n=4) visione 3,7-5,9 s, ER 1,51% vs 1,60% senza voce: nessuna differenza chiara, test continua.
