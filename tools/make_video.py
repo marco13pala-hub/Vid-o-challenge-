@@ -209,9 +209,27 @@ def render(i,spec,pal,bg,n,starts,durs):
     f=u/durs[idx]; z=(1.0+0.045*f if idx%2==0 else 1.045-0.045*f)+0.055*math.exp(-u*7)
     cw,ch=W*S/z,H*S/z; x0=(W*S-cw)/2+(1 if idx%2 else -1)*14*S*(f-.5); y0=(H*S-ch)/2
     return im.crop((int(x0),int(y0),int(x0+cw),int(y0+ch))).resize((W,H),Image.LANCZOS)
-def music(dur,path):
-    ex="+".join(f"0.05*sin(2*PI*{f}*t)*(0.5+0.5*sin(2*PI*{r}*t))" for f,r in [(220,.5),(277.2,.4),(329.6,.33),(440,.25)])
-    subprocess.run(["ffmpeg","-y","-loglevel","error","-f","lavfi","-i",f"aevalsrc={ex}:s=44100:d={dur}","-af",f"afade=t=in:d=0.5,afade=t=out:st={dur-0.8}:d=0.8",path],check=True)
+def music(dur,path,guida="Libera di Amare"):
+    """Musichetta originale: pad caldo + arpeggio morbido (pluck) su 4 accordi; tonalita/tempo variano per guida. Sempre a volume basso sotto la voce."""
+    import scipy.io.wavfile as wav
+    sr=44100; n=int(sr*dur); t=np.arange(n)/sr; out=np.zeros(n)
+    cfg={"Libera di Amare":(96,[(220.0,261.63,329.63),(174.61,220.0,261.63),(261.63,329.63,392.0),(196.0,246.94,293.66)]),
+         "Libera da Lui":(84,[(196.0,246.94,293.66),(164.81,196.0,246.94),(220.0,261.63,329.63),(174.61,220.0,261.63)]),
+         "Libera di Andare":(104,[(261.63,329.63,392.0),(220.0,261.63,329.63),(174.61,220.0,261.63),(196.0,246.94,293.66)])}
+    bpm,ch=cfg.get(guida,cfg["Libera di Amare"]); beat=60.0/bpm; bar=beat*4
+    for i in range(int(dur/bar)+1):
+        c=ch[i%4]; t0=i*bar
+        for f in c:  # pad
+            m=(t>=t0)&(t<t0+bar+.4); x=np.clip((t[m]-t0)/.6,0,1)*np.clip((t0+bar+.4-t[m])/.6,0,1)
+            out[m]+=0.035*np.sin(2*np.pi*f*t[m])*x
+        for k in range(8):  # arpeggio ad ottavi
+            f=c[(0,1,2,1,0,2,1,2)[k]]*2; ts=t0+k*beat/2
+            if ts>=dur: break
+            L=int(.5*sr); j=int(ts*sr); e=min(n,j+L); tt=np.arange(e-j)/sr
+            out[j:e]+=0.07*(np.sin(2*np.pi*f*tt)+.25*np.sin(2*np.pi*2*f*tt))*np.exp(-tt*7)*np.minimum(tt/.004,1)
+    out*=np.minimum(1,t/1.0)*np.minimum(1,(dur-t)/1.0)
+    out/=max(1e-9,np.max(np.abs(out)))/0.6
+    wav.write(path,sr,(out*32767).astype(np.int16))
 def voice(spec,dur,path):
     import scipy.io.wavfile as wav, tts
     sr=44100; n=len(spec["scene"]); v=np.zeros(int(sr*dur)); prev=0.0; starts,durs,_=timeline(spec)
@@ -227,7 +245,7 @@ def main(sp,out,withvoice=False):
     spec=json.load(open(sp)); pal=PAL.get(spec["guida"],PAL["Libera di Amare"]); n=len(spec["scene"])
     starts,durs,dur=timeline(spec); total=int(dur*FPS); tmp=tempfile.mkdtemp(); bg=gradient(pal)
     for i in range(total): render(i,spec,pal,bg,n,starts,durs).save(f"{tmp}/{i:05d}.png")
-    music(dur,f"{tmp}/m.wav"); ain=["-i",f"{tmp}/m.wav"]; af=[]
+    music(dur,f"{tmp}/m.wav",spec.get("guida","Libera di Amare")); ain=["-i",f"{tmp}/m.wav"]; af=[]
     if withvoice:
         sys.path.insert(0,HERE); voice(spec,dur,f"{tmp}/v.wav"); ain=["-i",f"{tmp}/m.wav","-i",f"{tmp}/v.wav"]
         af=["-filter_complex","[1:a]volume=0.35[m];[2:a]volume=1.0[v];[m][v]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]"]
