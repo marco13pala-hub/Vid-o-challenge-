@@ -20,7 +20,6 @@ Regole dei primi 2 secondi: la frase gancio e' gia' sullo schermo e nella voce d
 Le voci dei reel sono quelle della skill universal-production-studio (Kokoro v1.0, modello a precisione piena), tramite tools/tts.py:
 - Libera di Amare: voce femminile "if_sara" (tools/motore3.py la usa di default; campo spec "voce" per cambiarla). La vecchia Piper "paola" resta in tools/tts_piper.py solo per i video vecchi.
 - WEBORA: voce maschile "im_nicola" (webora/make.py, velocita' base 1.1).
-PUNTEGGIATURA (Marco 09/12): tools/tts.py legge ogni frase separata e mette una pausa vera dopo . ? ! ... : ; (le virgole restano dentro la frase). Scrivi i testi parlati con la punteggiatura che da' il tempo giusto: frasi corte col punto per dare peso, puntini per la sospensione, due punti prima della rivelazione, la domanda con il punto interrogativo. Le pause occupano tempo: tieni il parlato piu' corto invece di accelerare.
 tools/tts.py installa da solo kokoro-onnx e scarica i modelli in ~/yt/models. Non accelerare la voce oltre 1,25: se il render stampa "ATTENZIONE voce", accorcia il "say". Il mix tiene la voce pulita (niente saturazione), la musica scende sotto la voce (ducking) e il volume finale e' normalizzato a -14 LUFS.
 
 ## COPERTINA CURATA OBBLIGATORIA (Marco, 09/12/2026 ore 13:50 - vale per ENTRAMBI gli agenti, prevale su ogni regola precedente sul thumbnail)
