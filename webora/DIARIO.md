@@ -14,3 +14,106 @@
   Ganci scartati: 004 "Perdi recensioni perche' non hai questo link" (claim non dimostrabile), "Una cosa vietata che fanno molti negozi", "Come chiedere una recensione in 10 secondi"; 005 "Un orario sbagliato su Google ti costa clienti" (claim non dimostrabile), "Festivi: Google vuole che confermi gli orari"; 006 "Smetti di rispondere sempre uguale".
   Variabile testata: formato curiosita' + parola chiave (al posto di ANTEPRIMA); thumbnail costante a 2000 ms (gancio). Ritmo: 12 scene in ~35 s (circa 0,34 scene/s, sotto la regola di 14-18: il parlato in italiano non regge scene piu' brevi senza tagliare la voce; da migliorare riducendo le parole). fx: shake/flash/burst su 11 scene su 12. Voce Nicola, nessun avviso di voce lunga.
   LIMITE: Buffer piano gratuito non accetta firstComment: la domanda al pubblico non e' programmata. Marco puo' scriverla a mano come primo commento (proposte: 004 "Hai gia' il link per le recensioni sul banco o sullo scontrino?"; 005 "Chiudi a Natale o resti aperto?"; 006 "Qual e' la domanda che ti fanno piu' spesso su Uozzap?").
+
+## 2026-12-09 (routine 05:17, PRIMA ESECUZIONE dopo le direttive A-O e i moduli J-N: video pilota)
+### Dati (onesta')
+6 reel pubblicati (07-08/12): visualizzazioni 0-4, copertura 0-3, 0 like, 0 commenti, 0 salvataggi, 0 condivisioni. Tempo medio di visione: 004 15,8 s, 005 11,9 s, 006 16,9 s (su 35-36 s), 001 9,7 s, 002 15,5 s, 003b 5,0 s. Campione troppo piccolo: nessuna conclusione, ER mediano 0%. Confronto ANTEPRIMA vs parola chiave (K10): 0 commenti da entrambe le parti, non valutabile. Buffer non fornisce visite al profilo, nuovi follower, completamento, quota non follower: colonne aggiunte a metrics.csv e lasciate vuote.
+### Pilota N11 (fasi A-C)
+A Analisi: motore webora/make.py + engine.html (spec JSON, prop HTML, voce Nicola, musica sintetizzata); motore2 sperimentale non legato agli spec; palette vecchia blu/nero non di brand; adesivo parola chiave in basso a destra (sotto i pulsanti di Instagram); prima scena che parte vuota per ~0,3 s; tutte le scene con lo stesso schema testo+icona.
+B Cosa c'e'/manca/duplicato: c'erano voce, fx, ritmo, risorse, PLAYBOOK, virali; mancavano audience.md, lab.md, prop narrative (notifiche, quiz, codici, recensioni, orologio), musica variabile, ducking, aree sicure; duplicato: due motori (si tiene make.py come motore di produzione).
+C Piano: evolvere make.py/engine.html (vedi STILE.md 09/12), creare audience.md e lab.md, registrare in queue.json i campi K8/N2/N6/J11, mappe di retention qui.
+### Variabile testata oggi
+Apertura "specchio" con oggetto diverso (E2 in lab.md) + thumbnail per tipo (E3). Atteso: tempo medio di visione sopra 12-17 s. Non e' un test pulito: cambiano anche palette, durata (42-44 s) e CTA. Lo dichiaro.
+### Ganci (5 per video, voto 0-12 sui 6 criteri di LEARNING.md) e scelta
+007: "Un contatto ti scrive: mi rimandi il codice?" (11, SCELTO) | "Il messaggio piu' pericoloso del tuo Uozzap e' gentile" (8) | "Il tuo account vale sei cifre" (8) | "Ti hanno mai chiesto un codice per sbaglio?" (9) | "Non crederesti mai quanto e' facile perdere Uozzap" (5, vago).
+008: "Tu lo guardi dal computer. E Google?" (10, SCELTO dopo correzione) | "Google guarda il tuo sito. Ma da dove?" (9, prima versione) | "Computer o telefono? Google ha scelto" (8) | "Il tuo sito e' perfetto. Sul computer." (8) | "Mito: Google guarda il sito come te" (7).
+009: "Ore 23. Una recensione da una stella." (11, SCELTO) | "La risposta che ti costa piu' della recensione" (8) | "Rispondere a caldo? Leggi qui" (7) | "POV: hai appena letto una recensione cattiva" (9) | "Quale risposta scegli, A o B?" (7).
+
+#### Visual Retention Map 007-codice-uozzap (42.1 s, mood tense)
+| t (s) | inquadratura/sfondo | azione e movimento elementi | camera | testo a schermo | grafica | suoni | voce |
+|---|---|---|---|---|---|---|---|
+| 0.0-3.1 | sfondo k | prop sms, nessuna (gancio gia' visibile al frame 1), fx shake | zoom lento in + colpo di zoom | Un contatto ti scrive: [«mi rimandi il codice?»] | sms | whoosh + doppio bip notifica | Un contatto ti scrive: mi rimandi il codice? |
+| 3.1-5.8 | sfondo w | prop code, ingresso da destra | zoom lento out + colpo di zoom | Sei cifre. Sembra [niente.] | code | whoosh + tick per cifra | Sei cifre. Sembra niente. |
+| 5.8-8.4 | sfondo r | prop big, ingresso da sinistra, fx flash | zoom lento in + colpo di zoom | È la [chiave] del tuo account | big | whoosh + thud | Invece, è la chiave del tuo account. |
+| 8.4-10.8 | sfondo w | prop ban, ingresso da destra, fx shake | zoom lento out + colpo di zoom | Lo mandi, e ti [rubano] l'account | ban | whoosh + thud timbro | Lo mandi, e ti rubano l'account. |
+| 10.8-13.8 | sfondo k | prop sms, ingresso da destra | zoom lento in + colpo di zoom | E scrivono ai [tuoi contatti] | sms | whoosh + doppio bip notifica | Poi scrivono ai tuoi contatti, col tuo nome. |
+| 13.8-17.1 | sfondo l | prop comment, ingresso da sinistra, fx burst, adesivo Commenta SICUREZZA: ti mando la guida | zoom lento out + colpo di zoom | La guida anti furto te la mando io | comment | whoosh + din + din | La guida completa? Commenta sicurezza. |
+| 17.1-19.4 | sfondo v | prop big, ingresso da destra, fx flash | zoom lento in + colpo di zoom | Ma allora, [come ti difendi?] | big | whoosh + thud | Ma allora, come ti difendi? |
+| 19.4-22.4 | sfondo w | prop code, ingresso da destra | zoom lento out + colpo di zoom | [1] Il codice [non si manda.] Mai. | code | whoosh + tick per cifra | Uno. Il codice non si manda. Mai. |
+| 22.4-25.5 | sfondo l | prop code, ingresso da sinistra, fx burst | zoom lento in + colpo di zoom | [2] Attiva la [verifica in due passaggi] | code | whoosh + tick per cifra + din | Due. Attiva la verifica in due passaggi. |
+| 25.5-29.2 | sfondo v | prop list, ingresso da destra | zoom lento out + colpo di zoom | La trovi nelle [impostazioni] | list | whoosh + blip per voce | È nelle impostazioni. Scegli un PIN solo tuo. |
+| 29.2-32.0 | sfondo k | prop chat, ingresso da destra, fx flash | zoom lento in + colpo di zoom | [3] Dubbi? [Chiamalo.] | chat | whoosh + 2 blip | Tre. Hai un dubbio? Chiamalo. |
+| 32.0-35.2 | sfondo r | prop checklist, ingresso da sinistra, fx shake | zoom lento out + colpo di zoom | Se succede: [avvisa] e denuncia | checklist | whoosh + blip per voce | Se succede, avvisa i contatti, e fai denuncia. |
+| 35.2-38.9 | sfondo v | prop list, ingresso da destra, fx burst, adesivo Commenta SICUREZZA: ti mando la guida | zoom lento in + colpo di zoom | [Mandalo] a un collega | list | whoosh + blip per voce + din | Mandalo a un collega. E commenta sicurezza. |
+| 38.9-42.1 | sfondo k | prop code, ingresso da destra | zoom lento out + colpo di zoom | La prossima volta: [«il codice? No.»] | code | whoosh + tick per cifra | Così, se ti chiedono il codice, sai cosa dire. |
+
+#### Visual Retention Map 008-google-dal-telefono (42.4 s, mood bright)
+| t (s) | inquadratura/sfondo | azione e movimento elementi | camera | testo a schermo | grafica | suoni | voce |
+|---|---|---|---|---|---|---|---|
+| 0.0-3.0 | sfondo l | prop devices, nessuna (gancio gia' visibile al frame 1) | zoom lento in + colpo di zoom | Google guarda il tuo sito. [Ma da dove?] | devices | whoosh + whoosh lente + din | Google guarda il tuo sito. Ma da dove? |
+| 3.0-6.0 | sfondo w | prop quiz, ingresso da destra | zoom lento out + colpo di zoom | [A] computer o [B] telefono? | quiz | whoosh + 3 tick + din | Computer, o telefono? |
+| 6.0-9.1 | sfondo v | prop big, ingresso da sinistra, fx flash | zoom lento in + colpo di zoom | Il [telefono.] Si chiama mobile first. | big | whoosh + thud | Il telefono. Si chiama mobile first. |
+| 9.1-13.3 | sfondo k | prop devices, ingresso da destra | zoom lento out + colpo di zoom | Google usa la [versione da telefono] | devices | whoosh + whoosh lente + din | Google usa la versione da telefono. Anche per posizionarti. |
+| 13.3-16.6 | sfondo r | prop checklist, ingresso da destra, fx shake | zoom lento in + colpo di zoom | Se lì [manca qualcosa]... | checklist | whoosh + blip per voce | Se lì manca qualcosa, Google rischia di non vederlo. |
+| 16.6-20.0 | sfondo v | prop comment, ingresso da sinistra, fx burst, adesivo Commenta MOBILE: ti mando la checklist | zoom lento out + colpo di zoom | La checklist completa te la mando | comment | whoosh + din + din | La checklist completa? Commenta mobile. |
+| 20.0-23.0 | sfondo w | prop big, ingresso da destra, fx flash | zoom lento in + colpo di zoom | Controlla [tre cose,] dal telefono | big | whoosh + thud | Controlla tre cose. Dal telefono. |
+| 23.0-26.1 | sfondo l | prop list, ingresso da destra | zoom lento out + colpo di zoom | [1] Stessi [contenuti] | list | whoosh + blip per voce | Uno. Stessi contenuti del computer. |
+| 26.1-28.3 | sfondo v | prop list, ingresso da sinistra | zoom lento in + colpo di zoom | [2] Stessi [titoli] | list | whoosh + blip per voce | Due. Stessi titoli. |
+| 28.3-32.0 | sfondo w | prop checklist, ingresso da destra, fx shake | zoom lento out + colpo di zoom | [3] Niente di [nascosto] dietro un tocco | checklist | whoosh + blip per voce | Tre. Niente contenuti nascosti dietro un tocco. |
+| 32.0-35.2 | sfondo k | prop devices, ingresso da destra, fx burst | zoom lento in + colpo di zoom | Prova ora: apri il sito [dal telefono] | devices | whoosh + whoosh lente + din + din | Prova ora. Apri il sito dal telefono. |
+| 35.2-38.6 | sfondo v | prop list, ingresso da sinistra, adesivo Commenta MOBILE: ti mando la checklist | zoom lento out + colpo di zoom | [Salvalo] e seguimi | list | whoosh + blip per voce | Salvalo, e seguimi. Un trucco al giorno. |
+| 38.6-42.4 | sfondo l | prop quiz, ingresso da destra | zoom lento in + colpo di zoom | Google ti guarda [dal telefono.] E tu? | quiz | whoosh + 3 tick + din | Google ti guarda dal telefono. E tu, da dove guardi? |
+
+#### Visual Retention Map 009-recensione-una-stella (44.3 s, mood warm)
+| t (s) | inquadratura/sfondo | azione e movimento elementi | camera | testo a schermo | grafica | suoni | voce |
+|---|---|---|---|---|---|---|---|
+| 0.0-3.6 | sfondo k | prop clock, nessuna (gancio gia' visibile al frame 1), fx shake | zoom lento in + colpo di zoom | Ore 23. Una recensione da [una stella.] | clock | whoosh + ticchettio | Undici di sera. Una recensione da una stella. |
+| 3.6-6.0 | sfondo w | prop review, ingresso da destra | zoom lento out + colpo di zoom | E ti viene da [rispondere subito] | review | whoosh + blip + bip risposta | Ti viene da rispondere subito. |
+| 6.0-9.1 | sfondo r | prop review, ingresso da sinistra, fx flash | zoom lento in + colpo di zoom | [Fermo.] La risposta la leggono tutti. | review | whoosh + blip + bip risposta | Fermo. La risposta la leggono tutti. |
+| 9.1-12.5 | sfondo v | prop big, ingresso da destra | zoom lento out + colpo di zoom | È [pubblica.] E chi ha scritto [viene avvisato.] | big | whoosh + thud | È pubblica. E chi ha scritto, viene avvisato. |
+| 12.5-15.7 | sfondo l | prop quiz, ingresso da destra | zoom lento in + colpo di zoom | Difenderti, o [la calma?] | quiz | whoosh + 3 tick + din | Cosa conviene? Difenderti, o la calma? |
+| 15.7-19.8 | sfondo k | prop chat, ingresso da sinistra, fx burst, adesivo Scrivimi RISPOSTE in DM | zoom lento out + colpo di zoom | Ti mando [5 risposte pronte] | chat | whoosh + 2 blip + din | Cinque risposte pronte? Scrivimi risposte in DM. |
+| 19.8-23.0 | sfondo w | prop big, ingresso da destra, fx flash | zoom lento in + colpo di zoom | Le regole le dà [Google] | big | whoosh + thud | Le regole le dà Google. Eccone quattro. |
+| 23.0-25.8 | sfondo v | prop checklist, ingresso da destra | zoom lento out + colpo di zoom | [1] Niente [attacchi personali] | checklist | whoosh + blip per voce | Uno. Niente attacchi personali. |
+| 25.8-28.6 | sfondo l | prop list, ingresso da sinistra | zoom lento in + colpo di zoom | [2] Sii [onesto] sui limiti | list | whoosh + blip per voce | Due. Sii onesto sui tuoi limiti. |
+| 28.6-31.3 | sfondo w | prop review, ingresso da destra | zoom lento out + colpo di zoom | [3] Scusati, se è [giusto] | review | whoosh + blip + bip risposta | Tre. Scusati, quando è giusto. |
+| 31.3-34.5 | sfondo k | prop clock, ingresso da destra, fx flash | zoom lento in + colpo di zoom | [4] Rispondi [presto,] a mente fredda | clock | whoosh + ticchettio | Quattro. Rispondi presto, ma a mente fredda. |
+| 34.5-37.0 | sfondo v | prop review, ingresso da sinistra, fx burst | zoom lento out + colpo di zoom | Chi legge dopo vede che [rispondi] | review | whoosh + blip + bip risposta + din | Chi legge dopo, vede che rispondi. |
+| 37.0-40.9 | sfondo l | prop chat, ingresso da destra, adesivo Scrivimi RISPOSTE in DM | zoom lento in + colpo di zoom | [Scrivimi RISPOSTE] in DM | chat | whoosh + 2 blip | Scrivimi risposte in DM. E se ti serve, un like. |
+| 40.9-44.3 | sfondo k | prop clock, ingresso da destra | zoom lento out + colpo di zoom | La prossima, alle 23, [non ti rovina la notte] | clock | whoosh + ticchettio | Così, la stella delle undici non ti rovina la notte. |
+
+(mappa 008 aggiornata dopo la correzione: scena 1 "Tu lo guardi dal computer. E Google?" 3,3 s, scena 11 con sticker "come un cliente" 4,0 s; totale 43,5 s)
+
+### Retention Doctor (L3), segmento per segmento in sintesi
+007: 0-3 s vede la notifica del "fornitore", sente la domanda, curiosita' "e allora?"; 3-11 s scopre che il codice e' la chiave e che il ladro scrive ai contatti (paura, motivo per restare: come difendermi); 14-16 s risorsa; 16-31 s tre azioni numerate (micro-ricompense); 31-35 s cosa fare se succede; finale ad anello sul codice protetto. Punti deboli trovati e corretti: primo fotogramma vuoto (pre-roll), bolle della chat illeggibili (testo bianco), parlato troppo lungo (accorciato). Rischio abbandono residuo: scena "impostazioni" (lista statica 3,7 s).
+008: 0-6 s quiz computer/telefono (open loop), 6-9 s rivelazione, 9-16 s perche' conta, 16-19 s risorsa, 19-31 s tre controlli, 31-35 s azione concreta, finale col quiz ripetuto. Debole: emozione bassa e scena "stessi titoli" vuota -> gancio reso specchio, lista ridotta. Rischio residuo: tono piu' tecnico.
+009: 0-3,6 s l'ora e la stella (identificazione), 3,6-10 s la risposta arrabbiata fermata da STOP (svolta), 10-17 s quiz "difenderti o calma", 17-21 s risorsa in DM, 21-34 s quattro regole di Google, 34-37 s ricompensa (chi legge vede che rispondi), finale ad anello alle 23. Debole: lunghezza 44 s; tenuta da verificare con i dati.
+
+### Report per video (N10)
+- 007 SICUREZZA 08:00: 1 obiettivo: proteggere l'account di lavoro, portare commenti e condivisioni; 2 titolari su WhatsApp; 3 gancio-situazione (notifica di un contatto) perche' e' il momento esatto del rischio; 4 paura -> sollievo; 5 storia + 3 passi numerati + cosa fare se succede + anello; 6 notte viola, telefono, caselle del codice rosse/verdi, rosso per l'allarme; 7 open loop "come ti difendi?", passi numerati, risorsa a meta'; 8 alto (avvisare un collega); 9 87/100; 10 primo frame vuoto, bolle illeggibili, voce lunga -> corretti; 11 prossimo: stesso schema "situazione specchio" su un altro rischio (email/Instagram).
+- 008 MOBILE 13:00: 1 far capire il mobile-first e far controllare il sito; 2 titolari con sito; 3 contrasto + quiz per coinvolgere; 4 sorpresa; 5 quiz -> rivelazione -> 3 controlli -> anello col quiz; 6 lavanda/viola, lente che salta; 7 quiz e countdown; 8 medio; 9 80/100 (77 al primo giro); 10 gancio poco emotivo e scena vuota -> corretti; 11 testare un gancio con il cliente che cerca dal telefono.
+- 009 RISPOSTE 19:00: 1 insegnare a rispondere alle negative; 2 titolari con recensioni Google; 3 ora + stella = momento riconoscibile; 4 identificazione/tensione -> calma; 5 situazione, svolta, quiz, 4 regole, payoff, anello; 6 orologio, recensione, risposta che si scrive; 7 STOP sulla risposta arrabbiata come pattern interrupt; 8 alto; 9 87/100; 10 parlato lungo -> accorciato; recensione etichettata "(esempio)"; 11 confrontare CTA in DM vs commento.
+
+### Ispezione tecnica (N7) e controllo visivo (M12)
+Letti con Read 15-16 fotogrammi per video (contact sheet: 0,1 s, 70% di ogni scena, finale) e i 3 fotogrammi thumbnail a piena risoluzione. Testi leggibili e dentro le aree sicure (testo da y=112, oggetti fino a y=1020, adesivo a y=960 a sinistra). Voce Nicola sopra la base: differenza p85-p15 dei livelli ~17 dB (007), ~14 dB (008), ~17 dB (009); max -2,3/-2,7 dB, nessun clipping. Nessun "ATTENZIONE voce piu lunga" nel render finale. Ancora statico: le liste (spunte una alla volta ma cartellino fermo) e la scena "impostazioni" del 007; domani: lista con evidenziatore che scorre e numeri animati.
+### Confronto con ieri (M13)
+Piu' dinamico: primo fotogramma diverso per ogni video (notifica, computer/telefono, orologio), 6 oggetti animati nuovi, suoni legati alle azioni, musica diversa per video. Ancora uguale: struttura testo in alto + oggetto al centro in tutte le scene; domani provo una scena a tutto schermo (testo gigante senza oggetto) come pattern interrupt.
+
+### Audit dei moduli (N11)
+| Modulo | Stato | Implementazione verificata | Problemi |
+|---|---|---|---|
+| Strategia virale (J) | Implementato ma non verificato | ganci x5, share_reason, qc, hashtag ruotati in queue.json | nessun dato di reach per verificarne l'effetto |
+| Audience Intelligence (K) | Parzialmente implementato | audience.md creato (nicchia, pubblico, cluster, interest graph, salute) | competitor su Instagram non leggibili senza login |
+| Trend Radar (L1) | Implementato e verificato | 3 opportunita' con punteggio e URL in audience.md | fonti di tendenza di parte (vendor) |
+| Creative Testing (L2) | Implementato ma non verificato | lab.md con E1-E3 e alternative A/B/C | test non a variabile singola oggi (dichiarato) |
+| Retention Doctor (L3) | Implementato e verificato | correzioni concrete prima/dopo il render (sopra) | - |
+| Follower Conversion (L4) | Parzialmente implementato | sezione Conversione + proposta bio | Buffer non da' visite al profilo ne' follower |
+| Self-Learning (L5) | Implementato ma non verificato | metrics.csv con colonne nuove, learn.py eseguito | dati quasi zero |
+| Viral Visual Engine (M) | Implementato e verificato | 6 prop nuove, suoni, mood, aree sicure, render controllato | liste ancora statiche |
+| Emotional Trigger (N2) | Implementato e verificato | campo "emozione" in queue.json per 3 video | - |
+| Storytelling (N3) | Implementato e verificato | open loop + micro-ricompense + anello in tutti e 3 | - |
+| Shareability (N5) | Implementato ma non verificato | share_reason + CTA "mandalo a un collega" (007) | nessun dato sends |
+| Video Scoring (N6) | Implementato e verificato | 87 / 80 / 87, 008 rigenerato dopo 77 | valutazione interna, non previsione |
+| Technical Inspection (N7) | Implementato e verificato | fotogrammi letti, livelli audio misurati | - |
+### Limiti di oggi
+upload_asset di Buffer rifiutato (permessi del connettore): i post usano l'URL raw di GitHub come nei giorni scorsi, funziona. firstComment non disponibile (piano gratuito): proposte nel campo primo_commento di queue.json. Pagine faq.whatsapp.com non leggibili dallo strumento: per il percorso del menu uso Altroconsumo (agg. 08/2026) e nel video non mostro il passaggio "Account".
