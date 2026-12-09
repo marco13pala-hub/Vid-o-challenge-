@@ -2,9 +2,10 @@
 
 > **REGOLE FISSE DI MARCO (09/12/2026) - OGNI VIDEO, ENTRAMBI GLI AGENTI, PREVALGONO SU TUTTO IL RESTO.** Prima di programmare un reel controlla tutte e 4:
 > 1. **Copertina curata** disegnata apposta (tools/thumb.py) e inserita nel video (tools/cover.py), thumbnailOffset 100. Dettagli: sezione COPERTINA CURATA OBBLIGATORIA.
-> 2. **Due CTA chiare: SALVA + CONDIVIDI**, ognuna con un motivo legato al video, in una scena dedicata (a schermo e a voce) e nella didascalia. Dettagli: sezione DUE CTA FISSE.
+> 2. **Tre CTA fisse: SALVA + CONDIVIDI + SEGUI**, ognuna con un motivo legato al video, in una scena dedicata (a schermo e a voce) e nella didascalia. Nessuna CTA a rotazione. Dettagli: sezione CTA FISSE.
 > 3. **Etichetta "creato con l'IA"**: metadata.instagram.isAiGenerated = true su ogni post Buffer, e verifica nella risposta. Dettagli: sezione ETICHETTA.
 > 4. **Voce**: Libera di Amare = Paola (Piper, tools/tts_piper.py, default di tools/motore3.py); WEBORA = Nicola (Kokoro im_nicola, tools/tts.py, webora/make.py). Lettura normale, senza pause aggiunte ne' cambi di tono. Dettagli: sezione VOCI.
+> Le istruzioni complete e aggiornate degli agenti sono in agenti/prompt-libera-di-amare.md e agenti/prompt-webora.md.
 > Nel riepilogo a Marco scrivi una riga che conferma le 4 regole per i 3 video del giorno.
 Obiettivo: ogni giorno i video devono andare meglio del giorno prima per gancio (hook), thumbnail, contenuto, stile, durata, CTA, orario. Si impara da DUE fonti: i dati del proprio canale e i reel virali nel mondo (virali.md). Mai inventare numeri; con pochi dati le conclusioni sono ipotesi e si dichiarano tali.
 
@@ -26,16 +27,16 @@ Regole dei primi 2 secondi: la frase gancio e' gia' sullo schermo e nella voce d
 ## ETICHETTA "CREATO CON L'IA" OBBLIGATORIA (Marco, 09/12/2026 ore 14:45 - vale per ENTRAMBI gli agenti)
 Ogni reel che programmi su Buffer (Libera di Amare e WEBORA) deve avere l'etichetta di Instagram "creato con l'IA": in create_post metti sempre metadata.instagram.isAiGenerated = true, insieme a type "reel" e shouldShareToFeed true. Dopo la creazione controlla nella risposta di Buffer che isAiGenerated sia true; se e' false, correggi con edit_post (metadata.instagram con type, shouldShareToFeed e isAiGenerated true).
 
-## DUE CTA FISSE IN OGNI VIDEO: SALVA + CONDIVIDI (Marco, 09/12/2026 ore 14:15 - vale per ENTRAMBI gli agenti, prevale sulle regole di rotazione delle CTA)
-Ogni reel chiude con DUE call to action chiare, sempre entrambe, ognuna con un MOTIVO legato al contenuto del video (mai generico):
-- SALVA + perche' conviene salvarlo (es. "Salvalo, per rileggerlo la prossima volta che sono le 03:12"; "Salvalo: ti serve alla prossima recensione").
-- CONDIVIDI + a chi e perche' (es. "Mandalo all'amica che controlla sempre il suo accesso"; "Mandalo a un collega che ha un locale").
-Dove: (1) nel video, in una scena dedicata prima della chiusa, a schermo e lette dalla voce (Libera di Amare: art "cta" di tools/motore3.py, label "Salva|motivo|Condividi|motivo", ~3,6 s; WEBORA: scena con prop "checklist", items ["Salva: motivo","Condividi: motivo"], testo con [Salvalo] e [mandalo]); (2) nella didascalia, due righe finali prima degli hashtag. I motivi cambiano a ogni video.
-Restano: Libera di Amare = guida a meta' video con LINK IN BIO e chiusa con la copertina della guida; WEBORA = parola chiave in DM a meta' video. Le altre CTA a rotazione (commenta, segui, mi piace, DM) diventano al massimo un accenno secondario: le due principali sono SEMPRE salva e condividi.
-Registra in queue.json il campo cta con le due formule esatte.
+## CTA FISSE: SALVA + CONDIVIDI + SEGUI (Marco, 09/12/2026 ore 14:55 - vale per ENTRAMBI gli agenti; le CTA a rotazione sono ABOLITE)
+Ogni reel chiude con TRE call to action, sempre tutte e tre, ognuna con un MOTIVO legato al contenuto del video (mai generico, diverso ogni giorno):
+- SALVA + perche' conviene salvarlo (es. "per rileggerlo la prossima volta che sono le 03:12"; "ti serve alla prossima recensione");
+- CONDIVIDI + a chi e perche' (es. "con l'amica che controlla sempre il suo accesso"; "a un collega che ha un locale");
+- SEGUI + cosa trova domani (es. "domani un altro passo"; "un trucco nuovo ogni giorno").
+Dove: (1) nel video, in una scena dedicata prima della chiusa, a schermo e lette dalla voce (Libera di Amare: art "cta" di tools/motore3.py, label "Salva|motivo|Condividi|motivo|Segui|motivo", ~4,6 s; WEBORA: prop "checklist" con items ["Salva: motivo","Condividi: motivo","Segui: motivo"], ~5,6 s); (2) nella didascalia, tre righe finali prima degli hashtag.
+Restano fissi: Libera di Amare = guida a meta' video con LINK IN BIO e chiusa con la copertina della guida; WEBORA = risorsa gratuita con la parola chiave a meta' video. Nessun'altra CTA (niente commenta / mi piace / DM a rotazione).
 
 ## VOCI (Marco, 09/12/2026, aggiornato alle 14:25)
-- Libera di Amare: voce femminile Piper "paola" (tools/tts_piper.py), quella di prima: Marco la preferisce a Sara. tools/motore3.py la usa di default (campo spec "voce": "paola"); serve pip install sherpa-onnx==1.12.26 (il modello si scarica da solo).
+- Libera di Amare: voce femminile Piper "paola" (tools/tts_piper.py), l'unica voce di Libera di Amare. tools/motore3.py la usa di default (campo spec "voce": "paola"); serve pip install sherpa-onnx==1.12.26 (il modello si scarica da solo).
 - WEBORA: voce maschile Kokoro "im_nicola" della skill universal-production-studio (tools/tts.py, velocita' base 1.1, accelerazione max 1.25), usata da webora/make.py; tools/tts.py installa da solo kokoro-onnx e scarica i modelli in ~/yt/models.
 - Lettura normale, tutta di seguito (niente pause aggiunte sulla punteggiatura, niente cambio di tono: Marco ha preferito com'era). Se il render stampa "ATTENZIONE voce", accorcia il "say" invece di accelerare.
 - Mix: voce pulita (niente saturazione), musica che scende sotto la voce, volume finale normalizzato a -14 LUFS.
@@ -63,7 +64,7 @@ Scegli il fotogramma con il gancio intero e leggibile, alto contrasto, nessun el
 
 ## Commenti e conversazione
 - Primo commento programmato: in create_post usa metadata.instagram.firstComment con una domanda breve e specifica al pubblico (o la parola chiave della CTA), diversa ogni giorno. Aumenta i commenti nei primi minuti.
-- La didascalia: prima riga = gancio, una sola CTA, 3-5 hashtag pertinenti e ruotati (confrontare l'effetto nel tempo).
+- La didascalia: prima riga = gancio, poi le tre CTA fisse (salva, condividi, segui) con il loro motivo, 3-5 hashtag pertinenti e ruotati.
 - Se i commenti sono sempre zero con CTA a commento, passa a CTA piu' semplici (mi piace / salva / segui) e tieni UN solo test di commento al giorno.
 
 ## Qualita' prima di programmare

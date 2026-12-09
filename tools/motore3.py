@@ -249,25 +249,29 @@ def art_bubbles(d,lines,u,pal,cy,t):
         RR(d,(x0,y0,x0+w*min(1,a),y0+h*min(1.05,a)),56,fill=CREAM if not mine else pal["light"])
         if a>.85: d.text(((x0+45)*S,(y0+30)*S),l,font=f,fill=INK)
 def art_cta(d,cx,cy,t,u,dur,pal,label):
-    """Due call to action fisse (Marco 09/12): label "Salva|motivo|Condividi|motivo". Icona segnalibro e aeroplanino."""
-    p=(label or "Salva|per rileggerlo|Condividi|con un'amica").split("|")
-    for i in range(2):
-        a=spring((u-.1-i*.55)/.45)
+    """CTA fisse (Marco 09/12): label "Salva|motivo|Condividi|motivo|Segui|motivo" (2 o 3 coppie). Icone: segnalibro, aeroplanino, persona+."""
+    p=(label or "Salva|per rileggerlo|Condividi|con un'amica|Segui|per domani").split("|")
+    n=max(1,min(3,len(p)//2)); hh=300 if n<3 else 236; gap=360 if n<3 else 272; top=cy-330 if n<3 else cy-430
+    for i in range(n):
+        a=spring((u-.1-i*.5)/.45)
         if a<=0: continue
-        y=cy-330+i*360+(1-a)*120; x0,x1=110,930
-        RR(d,(x0+10,y+14,x1+10,y+300+14),60,fill=mix(pal["top"],(0,0,0),.5))
-        RR(d,(x0,y,x1,y+300),60,fill=CREAM)
-        ix,iy=x0+120,y+150; c=pal["accent"] if sum(pal["accent"])<600 else mix(pal["accent"],INK,.45)
+        y=top+i*gap+(1-a)*120; x0,x1=110,930
+        RR(d,(x0+10,y+14,x1+10,y+hh+14),56,fill=mix(pal["top"],(0,0,0),.5))
+        RR(d,(x0,y,x1,y+hh),56,fill=CREAM)
+        ix,iy=x0+115,y+hh/2; c=pal["accent"] if sum(pal["accent"])<600 else mix(pal["accent"],INK,.45); k=hh/300
         if i==0:  # segnalibro
-            pts=[(ix-50,iy-75),(ix+50,iy-75),(ix+50,iy+80),(ix,iy+40),(ix-50,iy+80)]
+            pts=[(ix-50*k,iy-75*k),(ix+50*k,iy-75*k),(ix+50*k,iy+80*k),(ix,iy+40*k),(ix-50*k,iy+80*k)]
             d.polygon([(x*S,y_*S) for x,y_ in pts],fill=c)
-        else:     # aeroplanino
-            pts=[(ix-70,iy+5),(ix+70,iy-70),(ix+20,iy+75),(ix,iy+20)]
-            d.polygon([(x*S,y_*S) for x,y_ in pts],fill=c); LN(d,[(ix+70,iy-70),(ix,iy+20)],CREAM,6)
+        elif i==1:  # aeroplanino
+            pts=[(ix-70*k,iy+5*k),(ix+70*k,iy-70*k),(ix+20*k,iy+75*k),(ix,iy+20*k)]
+            d.polygon([(x*S,y_*S) for x,y_ in pts],fill=c); LN(d,[(ix+70*k,iy-70*k),(ix,iy+20*k)],CREAM,6)
+        else:       # persona con +
+            EL(d,(ix-30*k,iy-70*k,ix+30*k,iy-10*k),fill=c); d.chord([(ix-60*k)*S,(iy)*S,(ix+60*k)*S,(iy+120*k)*S],180,360,fill=c)
+            RR(d,(ix+48*k,iy-40*k,ix+66*k,iy+20*k),4,fill=c); RR(d,(ix+27*k,iy-19*k,ix+87*k,iy-1*k),4,fill=c)
         w=p[i*2].upper(); r=p[i*2+1] if len(p)>i*2+1 else ""
         sc=1+.06*math.sin(t*6+i) if a>=.99 else 1
-        d.text(((x0+220)*S,(y+50)*S),w,font=F(PB,fitF(d,w,PB,int(84*sc),560)),fill=INK)
-        if r: d.text(((x0+222)*S,(y+170)*S),r,font=F(PM,fitF(d,r,PM,40,580)),fill=mix(INK,(120,100,110),.4))
+        d.text(((x0+220)*S,(y+hh*.15)*S),w,font=F(PB,fitF(d,w,PB,int(84*k*sc),560)),fill=INK)
+        if r: d.text(((x0+222)*S,(y+hh*.56)*S),r,font=F(PM,fitF(d,r,PM,40,580)),fill=mix(INK,(120,100,110),.4))
 def art_old(d,name,cx,cy,t,u,pal):
     c=pal["accent"]
     if name=="clock":
@@ -477,7 +481,7 @@ def sfx(dur,spec,starts,durs,pops):
             lb=(s.get("label") or "7").split("|"); s0=int(lb[2]) if len(lb)>2 else 1; span=min(d*.6,1.0); st_=max(1,N-s0+1)
             for j in range(st_): add(st+.05+j*span/st_,pop(1500),0.16)
         if a=="contacts": add(st+d*.42,whoosh(),0.16); add(st+d*.6,ding(990),0.14)
-        if a=="cta": add(st+.1,pop(880),0.25); add(st+.65,pop(1100),0.25)
+        if a=="cta": add(st+.1,pop(880),0.25); add(st+.6,pop(1100),0.25); add(st+1.1,pop(1320),0.25)
         if a=="choice" and s.get("reveal"): add(st+d*.62,ding(1568),0.2)
         if s.get("svolta"): add(st,chime(),0.30)
         if s.get("bio") or (i==bio_idx(spec) and spec.get("bio")): add(st+.15,pop(660),0.25)

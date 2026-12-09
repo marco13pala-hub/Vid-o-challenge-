@@ -4,7 +4,7 @@ Obiettivo (dal 08/12): autorita' e commenti. Curiosita' digitale utile -> commen
 Profilo Buffer: weborastore.it (Instagram business), channelId 6b1617605ead0a865d3d2849, organizationId 6b0ccd360b67ee108ed4d0c8.
 NON pubblicare mai su liberadiamareguida (e' un altro progetto: usa la cartella videos/ e la queue.json in radice).
 IA (09/12, Marco): ogni reel con metadata.instagram.isAiGenerated = true (etichetta "creato con l'IA"), vedi LEARNING.md.
-CTA (09/12, Marco): in OGNI reel due CTA chiare SALVA + CONDIVIDI con un motivo legato al contenuto, scena dedicata prima della chiusa + didascalia (LEARNING.md, sezione DUE CTA FISSE). La parola chiave DM resta a meta' video.
+CTA (09/12, Marco): in OGNI reel tre CTA fisse SALVA + CONDIVIDI + SEGUI, ognuna con un motivo legato al contenuto, scena dedicata prima della chiusa + didascalia (LEARNING.md, sezione CTA FISSE). La risorsa con la parola chiave resta a meta' video. Niente CTA a rotazione. Istruzioni complete: agenti/prompt-webora.md.
 VOCE (09/12, Marco): im_nicola di Kokoro via tools/tts.py, vedi LEARNING.md sezione VOCI (sostituisce sherpa-onnx in webora/make.py).
 COPERTINA: ogni reel deve avere la copertina curata disegnata apposta (LEARNING.md, sezione COPERTINA CURATA OBBLIGATORIA, 09/12).
 Fuso: Europe/Rome. Slot: 08:00, 13:00, 19:00. Piano gratuito Buffer: max 10 post programmati, quindi programma SOLO i 3 del giorno.

@@ -147,12 +147,12 @@
    "say": "L'ottava volta, prova a dire: domani."
   },
   {
-   "l1": "Due cose, prima di andare.",
+   "l1": "Tre cose, prima di andare.",
    "l2": "",
    "art": "cta",
-   "label": "Salva|per l'ottava volta|Condividi|con chi dice sempre ultima volta",
-   "dur": 3.6,
-   "say": "Salvalo, per l'ottava volta. E mandalo a chi dice sempre: ultima volta."
+   "label": "Salva|per l'ottava volta|Condividi|con chi dice sempre ultima volta|Segui|domani un altro passo",
+   "dur": 4.6,
+   "say": "Salvalo, per l'ottava volta. Mandalo a chi dice sempre ultima volta. E seguimi: domani, un altro passo."
   }
  ]
 }

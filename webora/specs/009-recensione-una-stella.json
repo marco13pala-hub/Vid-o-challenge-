@@ -177,17 +177,18 @@
    "fx": "burst"
   },
   {
-   "dur": 4.6,
+   "dur": 5.6,
    "bg": "l",
-   "text": "[Salvalo] e [mandalo] a un collega",
+   "text": "[Salva], [condividi], [segui]",
    "prop": {
     "type": "checklist",
     "items": [
      "Salva: per la prossima stella",
-     "Condividi: a chi ha un locale"
+     "Condividi: a chi ha un locale",
+     "Segui: un trucco nuovo ogni giorno"
     ]
    },
-   "say": "Salvalo: ti serve alla prossima recensione. E mandalo a un collega che ha un locale.",
+   "say": "Salvalo: ti serve alla prossima recensione. Mandalo a un collega che ha un locale. E seguimi, per un trucco nuovo ogni giorno.",
    "fx": "flash"
   },
   {

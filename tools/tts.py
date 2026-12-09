@@ -1,9 +1,8 @@
-"""Voci italiane dei reel (dal 09/12/2026, scelta di Marco): le voci Kokoro della skill universal-production-studio.
-- Libera di Amare: voce femminile "if_sara".  - WEBORA: voce maschile "im_nicola".
+"""Voce Kokoro dei reel WEBORA (dal 09/12/2026, scelta di Marco): "im_nicola" della skill universal-production-studio.
+Libera di Amare NON usa questo file: la sua voce e' Paola (Piper) in tools/tts_piper.py.
 Motore: kokoro-onnx con il modello Kokoro v1.0 a precisione piena (kokoro-v1.0.onnx, migliore dell'int8) in ~/yt/models.
 Installazione (una volta per sessione): pip install --break-system-packages kokoro-onnx soundfile ; i modelli si scaricano da GitHub da soli.
-La vecchia voce Piper "paola" resta in tools/tts_piper.py solo per rigenerare i video vecchi.
-API: speak(text, room, maxspeed=1.25, voice="if_sara", speed=1.0) -> (campioni float64, sample_rate, durata).
+API: speak(text, room, maxspeed=1.25, voice="im_nicola", speed=1.0) -> (campioni float64, sample_rate, durata).
 Accelera al massimo fino a maxspeed per stare in 'room' secondi (oltre 1,25 la voce perde naturalezza: meglio accorciare il testo)."""
 import os, urllib.request
 import numpy as np
@@ -27,7 +26,7 @@ def _trim(x,sr):
     a=np.abs(x); idx=np.where(a>0.01)[0]
     if len(idx)==0: return x
     return x[max(0,idx[0]-int(.02*sr)):idx[-1]+int(.04*sr)]
-def speak(text,room,maxspeed=1.25,voice="if_sara",speed=1.0):
+def speak(text,room,maxspeed=1.25,voice="im_nicola",speed=1.0):
     k=load(); sp=speed
     for _ in range(4):
         s,sr=k.create(text,voice=voice,speed=sp,lang="it"); x=_trim(np.asarray(s,dtype=np.float64),sr); L=len(x)/sr
