@@ -231,7 +231,7 @@ def music(dur,path,guida="Libera di Amare"):
     out/=max(1e-9,np.max(np.abs(out)))/0.6
     wav.write(path,sr,(out*32767).astype(np.int16))
 def voice(spec,dur,path):
-    import scipy.io.wavfile as wav, tts
+    import scipy.io.wavfile as wav, tts_piper as tts
     sr=44100; n=len(spec["scene"]); v=np.zeros(int(sr*dur)); prev=0.0; starts,durs,_=timeline(spec)
     items=[(s.get("say") or (s["l1"]+" "+s.get("l2","")),starts[i],starts[i]+durs[i]+0.6) for i,s in enumerate(spec["scene"])]
     items.append((spec.get("say_chiusa") or spec.get("chiusa","Commenta e segui"),starts[n],dur-0.3))

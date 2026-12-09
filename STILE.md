@@ -13,3 +13,6 @@ Cosa cambia:
 - Aree sicure: pulsante LINK IN BIO spostato piu' in alto (y 1360) e a sinistra del bordo destro; testi chiave tra y 190 e 1560.
 - A meta' video la scena "bio" mostra la COPERTINA della guida (non piu' un cuore) + LINK IN BIO.
 Cosa osservare: tempo medio di visione (oggi ~4-6 s su 17-33 s), ER, salvataggi/condivisioni contro i reel motore 1.
+
+## 2026-12-09 pomeriggio - VOCE
+Da Piper "paola" a Kokoro "if_sara" (voce della skill universal-production-studio scelta da Marco), modello a precisione piena; accelerazione massima 1,25; mix normalizzato a -14 LUFS. I reel delle 15:00 e 20:00 di oggi sono stati rigenerati con la nuova voce.

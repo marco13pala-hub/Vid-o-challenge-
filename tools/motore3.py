@@ -468,7 +468,7 @@ def voice(spec,dur,starts,durs):
     items=[(s.get("say") or (s["l1"]+" "+s.get("l2","")).replace("*",""),starts[i],starts[i]+durs[i]+0.5) for i,s in enumerate(spec["scene"])]
     items.append((spec.get("say_chiusa") or spec.get("chiusa","Segui per il prossimo"),starts[n]+0.1,dur-0.25))
     for k,(txt,t0,tend) in enumerate(items):
-        st=max(t0+(0.0 if k==0 else 0.08),prev+0.08); x,r,L=tts.speak(txt,max(0.5,tend-st),maxspeed=1.3)
+        st=max(t0+(0.0 if k==0 else 0.08),prev+0.08); x,r,L=tts.speak(txt,max(0.5,tend-st),maxspeed=1.25,voice=spec.get("voce","if_sara"))
         if L>tend-st+0.01: warn.append(f"ATTENZIONE voce piu lunga del tempo disponibile: {L:.2f} > {tend-st:.2f} | {txt}")
         m=int(len(x)*SR/r); x=np.interp(np.linspace(0,len(x)-1,m),np.arange(len(x)),x)
         i=int(st*SR); j=min(len(v),i+m); v[i:j]+=x[:j-i]; prev=st+L
@@ -497,7 +497,7 @@ def main(sp,out,withvoice,frames=None):
     if withvoice:
         sys.path.insert(0,HERE); wavw(f"{tmp}/vo.wav",voice(spec,dur,starts,durs))
         fc=("[1:a]volume=0.30[m0];[3:a]asplit=2[vk][vv];[m0][vk]sidechaincompress=threshold=0.02:ratio=10:attack=15:release=350[md];"
-            "[2:a]volume=0.55[sx];[md][sx][vv]amix=inputs=3:duration=first:normalize=0:weights=1 1 1,alimiter=limit=0.95[a]")
+            "[2:a]volume=0.55[sx];[md][sx][vv]amix=inputs=3:duration=first:normalize=0:weights=1 1 1,alimiter=limit=0.95,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]")
         ins=["-i",f"{tmp}/m.wav","-i",f"{tmp}/s.wav","-i",f"{tmp}/vo.wav"]
     else:
         fc="[1:a]volume=0.5[m];[2:a]volume=0.6[sx];[m][sx]amix=inputs=2:duration=first:normalize=0[a]"; ins=["-i",f"{tmp}/m.wav","-i",f"{tmp}/s.wav"]

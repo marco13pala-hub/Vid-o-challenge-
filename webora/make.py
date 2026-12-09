@@ -108,33 +108,26 @@ def synth(spec,T,path,voice=None):
     if voice is not None:
         # ducking: la base scende quando parla Nicola (inviluppo della voce lisciato ~120 ms)
         e=np.abs(voice); w=int(.12*sr); e=np.convolve(e,np.ones(w)/w,'same'); e=np.minimum(1,e/0.08)
-        out=np.tanh(out*(0.36-0.16*e)+voice*1.0); out*=f
+        out=out*(0.30-0.17*e)*f+voice*0.72   # voce pulita (niente tanh sulla voce), base sotto
+        out/=max(1.0,np.max(np.abs(out))/0.97)
     wav.write(path,sr,(out*32767).astype(np.int16))
 # ---------------- voce (opzionale) ----------------
-# Voce maschile italiana "Nicola" (Kokoro v1.0 via sherpa-onnx), velocita' 1.15 = energica e giovanile (scelta di Marco).
-import re, tarfile, urllib.request
-VOICE_NAME='kokoro-multi-lang-v1_0'; VOICE_SID=36; VOICE_SPEED=1.15  # sid 36 = im_nicola
-VOICE_URL=f'https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/{VOICE_NAME}.tar.bz2'
+# Dal 09/12/2026 (scelta di Marco): voce maschile "im_nicola" della skill universal-production-studio, Kokoro v1.0 a precisione
+# piena via kokoro-onnx (tools/tts.py, condiviso con Libera di Amare). Velocita' base 1.1 (energica), accelerazione max 1.25:
+# oltre suona innaturale, meglio accorciare il "say". Prima la voce passava in una saturazione tanh: ora resta pulita (vedi synth).
+import re
+VOICE='im_nicola'; VOICE_SPEED=1.1; VOICE_MAX=1.25
 def say_text(s):
     if s.get('say'): return s['say']
     t=re.sub(r'^\[\d\]\s*','',s['text']); return t.replace('[','').replace(']','')
 def voice_track(spec,T):
-    import sherpa_onnx
-    d=os.path.expanduser('~/.cache/webora-tts'); m=f'{d}/{VOICE_NAME}'
-    if not os.path.isdir(m):
-        os.makedirs(d,exist_ok=True); tb=f'{d}/k.tar.bz2'; urllib.request.urlretrieve(VOICE_URL,tb)
-        with tarfile.open(tb) as t: t.extractall(d)
-        os.remove(tb)
-    cfg=sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(kokoro=sherpa_onnx.OfflineTtsKokoroModelConfig(model=m+'/model.onnx',voices=m+'/voices.bin',tokens=m+'/tokens.txt',data_dir=m+'/espeak-ng-data',dict_dir=m+'/dict',lexicon=m+'/lexicon-us-en.txt',lang='it'),num_threads=4))
-    tts=sherpa_onnx.OfflineTts(cfg); v=np.zeros(int(sr*T)); t0=0
+    sys.path.insert(0,os.path.join(HERE,'..','tools')); import tts
+    v=np.zeros(int(sr*T)); t0=0
     for s in spec['scenes']:
-        txt=say_text(s); room=s['dur']-0.4; sp=VOICE_SPEED
-        for _ in range(4):
-            a=tts.generate(txt,sid=VOICE_SID,speed=sp); x=np.array(a.samples,dtype=np.float64); L=len(x)/a.sample_rate
-            if L<=room or sp>=1.45: break
-            sp=min(1.45,sp*L/room*1.02)
+        txt=say_text(s); room=s['dur']-0.4
+        x,r,L=tts.speak(txt,room,maxspeed=VOICE_MAX,voice=VOICE,speed=VOICE_SPEED)
         if L>room: print('ATTENZIONE voce piu lunga della scena',round(L,2),'>',round(room,2),txt)
-        n=int(len(x)*sr/a.sample_rate); x=np.interp(np.linspace(0,len(x)-1,n),np.arange(len(x)),x)
+        n=int(len(x)*sr/r); x=np.interp(np.linspace(0,len(x)-1,n),np.arange(len(x)),x)
         i=int((t0+0.2)*sr); j=min(len(v),i+n); v[i:j]+=x[:j-i]; t0+=s['dur']
     return v/max(1e-9,np.max(np.abs(v)))*0.95
 def main():
@@ -163,6 +156,6 @@ def main():
     vo=voice_track(spec,T) if '--voice' in sys.argv else None
     synth(spec,T,f'{tmpdir}/a.wav',vo)
     os.makedirs(os.path.dirname(os.path.abspath(outp)),exist_ok=True)
-    subprocess.check_call(['ffmpeg','-v','error','-y','-i',f'{tmpdir}/v.mp4','-i',f'{tmpdir}/a.wav','-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','160k','-shortest','-movflags','+faststart',outp])
+    subprocess.check_call(['ffmpeg','-v','error','-y','-i',f'{tmpdir}/v.mp4','-i',f'{tmpdir}/a.wav','-map','0:v','-map','1:a','-c:v','copy','-af','loudnorm=I=-14:TP=-1.5:LRA=11','-ar','48000','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',outp])
     shutil.rmtree(tmpdir); print('ok',outp,round(T,1),'s')
 if __name__=='__main__': main()

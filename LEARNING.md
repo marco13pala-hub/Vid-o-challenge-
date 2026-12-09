@@ -16,6 +16,12 @@ Obiettivo: ogni giorno i video devono andare meglio del giorno prima per gancio 
 Scrivi 5 ganci diversi, dai un voto da 0 a 2 a ognuno su: (1) momento concreto e riconoscibile, (2) contiene una scelta o una tensione che chiede la risposta, (3) massimo 8 parole, (4) un dubbio che si chiude solo guardando fino in fondo, (5) un beneficio o un dolore preciso per il pubblico, (6) simile a uno schema che nel virali.md/playbook funziona. Usa il piu' alto e annota in diario i ganci scartati.
 Regole dei primi 2 secondi: la frase gancio e' gia' sullo schermo e nella voce dal frame 1, niente logo, niente preambolo, niente "ciao".
 
+## VOCI (Marco, 09/12/2026 ore 14:00 - vale per ENTRAMBI gli agenti)
+Le voci dei reel sono quelle della skill universal-production-studio (Kokoro v1.0, modello a precisione piena), tramite tools/tts.py:
+- Libera di Amare: voce femminile "if_sara" (tools/motore3.py la usa di default; campo spec "voce" per cambiarla). La vecchia Piper "paola" resta in tools/tts_piper.py solo per i video vecchi.
+- WEBORA: voce maschile "im_nicola" (webora/make.py, velocita' base 1.1).
+tools/tts.py installa da solo kokoro-onnx e scarica i modelli in ~/yt/models. Non accelerare la voce oltre 1,25: se il render stampa "ATTENZIONE voce", accorcia il "say". Il mix tiene la voce pulita (niente saturazione), la musica scende sotto la voce (ducking) e il volume finale e' normalizzato a -14 LUFS.
+
 ## COPERTINA CURATA OBBLIGATORIA (Marco, 09/12/2026 ore 13:50 - vale per ENTRAMBI gli agenti, prevale su ogni regola precedente sul thumbnail)
 Ogni reel che pubblichi (Libera di Amare e WEBORA) deve avere una COPERTINA DISEGNATA APPOSTA, curata come le prime del 09/12: thumbs/2026-12-09-amare-copertina.png, thumbs/2026-12-09-andare-copertina.png, webora/videos/009-copertina.png. Non basta piu' scegliere un fotogramma del video.
 1. DISEGNO (tools/thumb.py): per ogni video aggiungi una funzione nuova (riusa gli helper: grad, radial, glow_text, shadow, rot_layer, vignette, grain; font Anton, Playfair Display Italic, Poppins in fonts/). La copertina deve far capire l'ARGOMENTO del video a colpo d'occhio:
