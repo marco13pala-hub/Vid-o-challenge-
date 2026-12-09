@@ -1,4 +1,11 @@
 # Protocollo di apprendimento (valido per entrambi gli agenti: Libera di Amare e WEBORA)
+
+> **REGOLE FISSE DI MARCO (09/12/2026) - OGNI VIDEO, ENTRAMBI GLI AGENTI, PREVALGONO SU TUTTO IL RESTO.** Prima di programmare un reel controlla tutte e 4:
+> 1. **Copertina curata** disegnata apposta (tools/thumb.py) e inserita nel video (tools/cover.py), thumbnailOffset 100. Dettagli: sezione COPERTINA CURATA OBBLIGATORIA.
+> 2. **Due CTA chiare: SALVA + CONDIVIDI**, ognuna con un motivo legato al video, in una scena dedicata (a schermo e a voce) e nella didascalia. Dettagli: sezione DUE CTA FISSE.
+> 3. **Etichetta "creato con l'IA"**: metadata.instagram.isAiGenerated = true su ogni post Buffer, e verifica nella risposta. Dettagli: sezione ETICHETTA.
+> 4. **Voce**: Libera di Amare = Paola (Piper, tools/tts_piper.py, default di tools/motore3.py); WEBORA = Nicola (Kokoro im_nicola, tools/tts.py, webora/make.py). Lettura normale, senza pause aggiunte ne' cambi di tono. Dettagli: sezione VOCI.
+> Nel riepilogo a Marco scrivi una riga che conferma le 4 regole per i 3 video del giorno.
 Obiettivo: ogni giorno i video devono andare meglio del giorno prima per gancio (hook), thumbnail, contenuto, stile, durata, CTA, orario. Si impara da DUE fonti: i dati del proprio canale e i reel virali nel mondo (virali.md). Mai inventare numeri; con pochi dati le conclusioni sono ipotesi e si dichiarano tali.
 
 ## File (ognuno nel proprio progetto)
