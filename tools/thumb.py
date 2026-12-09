@@ -45,11 +45,12 @@ def amare():
     im=grad((14,6,24),(58,16,62))
     im.alpha_composite(radial(700,1050,620,(255,70,140),120,1.6))       # alone del telefono
     im.alpha_composite(radial(540,420,520,(120,40,140),90,2))
-    d=ImageDraw.Draw(im)
+    st=canvas(); d=ImageDraw.Draw(st)
     rs=np.random.RandomState(5)
     for i in range(70):
         x,y=rs.randint(0,W),rs.randint(0,900); r=rs.choice([1.2,1.8,2.6]); a=int(rs.randint(60,200))
         d.ellipse(P(x-r,y-r,x+r,y+r),fill=(255,230,245,a))
+    im.alpha_composite(st)
     # finestra con luna (in alto a destra, dietro il titolo, molto tenue)
     win=canvas(); dw=ImageDraw.Draw(win)
     dw.rounded_rectangle(P(760,70,1120,560),40,outline=(255,255,255,40),width=6*S)
@@ -209,8 +210,67 @@ def webora():
     d.text(P(186,1701),"WEBORA",font=font("Poppins-Bold.ttf",44),fill=INK,anchor="lm")
     vignette(im,.35)
     return im
+
+# ===================== LIBERA DI ANDARE: "e' l'ultima volta" x7 =====================
+def andare():
+    YEL=(255,232,110); CREAM=(255,240,226); INK=(60,20,24); TEAL=(38,140,140)
+    im=grad((120,34,44),(246,140,90))
+    im.alpha_composite(radial(540,1180,700,(255,200,140),130,1.5))
+    bk=canvas(); d=ImageDraw.Draw(bk); rs=np.random.RandomState(11)
+    for i in range(14):
+        x,y,r=rs.randint(0,W),rs.randint(900,1900),rs.randint(30,110); d.ellipse(P(x-r,y-r,x+r,y+r),fill=(255,220,190,34))
+    im.alpha_composite(bk.filter(ImageFilter.GaussianBlur(4*S)))
+    # citazione
+    f=font("PlayfairDisplay-Italic-VF.ttf",122,b"Black Italic")
+    for i,l in enumerate(["\u00abÈ l'ultima","volta.\u00bb"]):
+        lay=canvas(); ImageDraw.Draw(lay).text(P(540,330+i*140),l,font=f,fill=(60,0,10,190),anchor="mm")
+        im.alpha_composite(lay.filter(ImageFilter.GaussianBlur(12*S)))
+        ImageDraw.Draw(im).text(P(540,330+i*140),l,font=f,fill=CREAM,anchor="mm")
+    # "detto 7 volte" con tacche
+    d=ImageDraw.Draw(im)
+    d.text(P(300,660),"Detto",font=font("Poppins-Bold.ttf",70),fill=CREAM,anchor="mm")
+    glow_text(im,(470,650),"7",font("Anton-Regular.ttf",190),YEL,(255,160,60),blur=20,strength=2)
+    d=ImageDraw.Draw(im); d.text(P(670,660),"volte.",font=font("Poppins-Bold.ttf",70),fill=CREAM,anchor="mm")
+    tx0=300
+    for j in range(7):
+        x=tx0+j*72 if j<5 else tx0+5*72+40+(j-5)*72; y=800
+        if j==4: d.line(P(tx0-30,y+50,tx0+4*72-10,y-40),fill=YEL,width=int(16*S))
+        else: d.line(P(x+rs.randint(-6,6),y-55,x+rs.randint(-6,6),y+55),fill=YEL,width=int(16*S))
+    # telefono con la chat
+    ph=canvas(); p=ImageDraw.Draw(ph); px,py,pw,phh=700,1330,420,640
+    p.rounded_rectangle(P(px-pw/2-8,py-phh/2-8,px+pw/2+8,py+phh/2+8),66,fill=(30,10,14))
+    p.rounded_rectangle(P(px-pw/2+10,py-phh/2+10,px+pw/2-10,py+phh/2-10),54,fill=(255,248,242))
+    top=py-phh/2+40
+    p.text(P(px,top+30),"Lui",font=font("Poppins-Bold.ttf",40),fill=INK,anchor="mm")
+    def bub(y,txt,mine,sz=34):
+        fnt=font("Poppins-Bold.ttf" if mine else "Poppins-Medium.ttf",sz); w=p.textlength(txt,font=fnt)/S+56
+        x0=px-pw/2+34 if not mine else px+pw/2-34-w
+        p.rounded_rectangle(P(x0,y,x0+w,y+76),38,fill=(236,226,222) if not mine else (255,214,150))
+        p.text(P(x0+28,y+38),txt,font=fnt,fill=INK,anchor="lm")
+    bub(top+90,"Mi manchi.",0); bub(top+186,"Vediamoci?",0); bub(top+300,"Solo stasera.",1); bub(top+396,"Ultima volta.",1)
+    ph=rot_layer(ph,6,px,py)
+    def phs(dd,c,o): dd.rounded_rectangle(P(px-pw/2+o[0],py-phh/2+o[1],px+pw/2+o[0],py+phh/2+o[1]),66,fill=c)
+    shadow(im,phs,(14,34),30,170); im.alpha_composite(ph)
+    # ragazza con la coda, occhi bassi (vergogna)
+    hd=canvas(); h=ImageDraw.Draw(hd); cx,cy,r=290,1330,150; HA=(214,164,86); SK=(250,214,186)
+    h.ellipse(P(cx+r*.55,cy-r*.3,cx+r*1.35,cy+r*.95),fill=HA)
+    h.rounded_rectangle(P(cx-r*1.6,cy+r*.95,cx+r*1.6,cy+r*3.2),r*.9,fill=TEAL)
+    h.rounded_rectangle(P(cx-r*.24,cy+r*.7,cx+r*.24,cy+r*1.12),r*.1,fill=SK)
+    h.ellipse(P(cx-r,cy-r,cx+r,cy+r*1.02),fill=SK)
+    h.chord(P(cx-r*1.06,cy-r*1.14,cx+r*1.06,cy+r*.5),180,360,fill=HA)
+    h.pieslice(P(cx-r*1.06,cy-r*1.14,cx+r*.3,cy+r*.4),150,280,fill=HA)
+    ey=cy+r*.22
+    for sg in (-1,1):
+        x=cx+sg*r*.38
+        h.arc(P(x-r*.16,ey-r*.05,x+r*.16,ey+r*.2),20,160,fill=(50,24,24),width=int(7*S))
+        h.line(P(x-r*.18,ey-r*.24+(0 if sg<0 else -6),x+r*.16,ey-r*.3+(-6 if sg<0 else 0)),fill=(150,100,50),width=int(7*S))
+        h.ellipse(P(x+sg*r*.12-r*.15,ey+r*.24,x+sg*r*.12+r*.15,ey+r*.4),fill=(240,120,120))
+    h.arc(P(cx-r*.16,cy+r*.58,cx+r*.16,cy+r*.78),200,340,fill=(190,80,90),width=int(6*S))
+    im.alpha_composite(rot_layer(hd,-6,cx,cy))
+    vignette(im,.4)
+    return im
 if __name__=="__main__":
     which,out=sys.argv[1],sys.argv[2]
-    im={"amare-0312":amare,"webora-009":webora}[which]()
+    im={"amare-0312":amare,"webora-009":webora,"andare-7":andare}[which]()
     grain(im.resize((W,H),Image.LANCZOS) if False else im,0).resize((W,H),Image.LANCZOS).save(out)
     g=grain(Image.open(out),5); g.save(out); print("ok",out)
