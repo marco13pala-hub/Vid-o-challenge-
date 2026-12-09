@@ -204,7 +204,7 @@ function build(spec){
    dec+=`<i class="dec" data-flt="${6+Math.floor(r()*10)},${1+r()*2}" style="left:${Math.floor(r()*680)}px;top:${Math.floor(r()*1180)}px;width:${sz}px;height:${sz}px;${r()>.5?'border:3px solid '+col:'background:'+col};${r()>.6?'border-radius:4px;':''}"></i>`;}
   let k=0;const parts=sc.txt.split(/(\[[^\]]+\])/).filter(Boolean);let th='';
   parts.forEach(p=>{if(p[0]==='['){const ws=p.slice(1,-1).split(' ');ws.forEach((w,wi)=>{th+=`<span class="chip" style="${wi<ws.length-1?'margin-right:.1em':''}" data-d="${(0.06+k*STEP(i)).toFixed(2)}" data-a="pop" data-u=".35" data-flt="3,3.2">${esc(w)}</span>`;k++})}
-   else p.split(' ').filter(Boolean).forEach(w=>{th+=`<span class="w" data-d="${(0.06+k*STEP(i)).toFixed(2)}" data-a="pop" data-u=".3">${esc(w)}</span>`;k++})});
+   else p.split(' ').filter(Boolean).forEach(w=>{if(/^[,.;:!?]+$/.test(w)&&th.endsWith('</span>')){th=th.slice(0,-7)+esc(w)+'</span>';return}th+=`<span class="w" data-d="${(0.06+k*STEP(i)).toFixed(2)}" data-a="pop" data-u=".3">${esc(w)}</span>`;k++})});
   const pr=PROPS[sc.prop.type](sc.prop,i);sc.upd=pr.upd;
   d.innerHTML=dec+`<div class="txt" style="${sc.tsize?'font-size:'+sc.tsize+'px':''}">${th}</div><div class="pw" style="position:absolute;left:0;top:0;width:720px;height:1280px">`+pr.html+`</div>`+(sc.midcta?`<div class="abs pill" data-d="0.9" data-a="slam" data-u=".25" data-t="rotate(-3deg)" style="left:40px;top:960px;z-index:41;background:#FFD23F;color:#1f1580;border:4px solid #1f1580;box-shadow:5px 5px 0 #1f1580;padding:10px 24px;font-size:30px;max-width:580px;text-align:center">${esc(sc.midtxt||("Commenta "+sc.midcta))}</div>`:'');
   const cols=['#FFD23F','#4430e6','#1FAE6B','#E5484D','#fff'];let bu='';
