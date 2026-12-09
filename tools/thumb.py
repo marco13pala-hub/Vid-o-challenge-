@@ -1,0 +1,216 @@
+#!/usr/bin/env python3
+"""Copertine curate (thumbnail) 1080x1920 per i reel. Uso: python3 tools/thumb.py amare-0312|webora-009 out.png
+Regole: una sola idea, gancio leggibile in grande, oggetto-simbolo dell'argomento, contrasto alto,
+elementi chiave dentro la zona 3:4 della griglia del profilo (y 240-1680) e lontano dai pulsanti di Instagram.
+Font: Poppins (repo), Anton e Playfair Display (Google Fonts, OFL) in fonts/."""
+import sys, os, math
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+W,H,S=1080,1920,2
+HERE=os.path.dirname(os.path.abspath(__file__)); FD=os.path.join(HERE,"..","fonts")
+def font(name,size,var=None):
+    f=ImageFont.truetype(os.path.join(FD,name),int(size*S))
+    if var: f.set_variation_by_name(var)
+    return f
+def canvas(c=(0,0,0,0)): return Image.new("RGBA",(W*S,H*S),c)
+def P(*v): return [x*S for x in v]
+def grad(top,bot,stops=None):
+    y=np.linspace(0,1,H*S)[:,None,None]; a=np.array(top,float); b=np.array(bot,float)
+    arr=np.repeat(a+(b-a)*y**1.1,W*S,axis=1); return Image.fromarray(arr.astype(np.uint8)).convert("RGBA")
+def radial(cx,cy,r,col,alpha=255,power=2.0):
+    yy,xx=np.mgrid[0:H*S:2,0:W*S:2]; d=np.sqrt((xx-cx*S)**2+(yy-cy*S)**2)/(r*S); k=np.clip(1-d,0,1)**power
+    k=np.kron(k,np.ones((2,2)))[:H*S,:W*S]
+    arr=np.zeros((H*S,W*S,4),np.uint8); arr[...,:3]=col; arr[...,3]=(k*alpha).astype(np.uint8); return Image.fromarray(arr)
+def glow_text(base,xy,txt,f,fill,glow,blur=18,anchor="mm",strength=2):
+    lay=canvas(); d=ImageDraw.Draw(lay); d.text(P(*xy),txt,font=f,fill=glow+(255,),anchor=anchor)
+    g=lay.filter(ImageFilter.GaussianBlur(blur*S))
+    for _ in range(strength): base.alpha_composite(g)
+    d2=ImageDraw.Draw(base); d2.text(P(*xy),txt,font=f,fill=fill,anchor=anchor)
+def shadow(base,shape_fn,off=(0,18),blur=24,alpha=150):
+    lay=canvas(); d=ImageDraw.Draw(lay); shape_fn(d,(0,0,0,alpha),off)
+    base.alpha_composite(lay.filter(ImageFilter.GaussianBlur(blur*S)))
+def grain(im,amt=7):
+    a=np.array(im.convert("RGB")).astype(np.int16); n=np.random.RandomState(3).randint(-amt,amt+1,a.shape[:2])[...,None]
+    return Image.fromarray(np.clip(a+n,0,255).astype(np.uint8))
+def vignette(im,strength=.55):
+    yy,xx=np.mgrid[0:H*S:4,0:W*S:4]; d=np.sqrt(((xx-W*S/2)/(W*S*.62))**2+((yy-H*S*.5)/(H*S*.62))**2)
+    k=np.clip((d-.55)/.6,0,1)*strength; k=np.kron(k,np.ones((4,4)))[:H*S,:W*S]
+    arr=np.zeros((H*S,W*S,4),np.uint8); arr[...,3]=(k*255).astype(np.uint8); im.alpha_composite(Image.fromarray(arr))
+def rot_layer(lay,deg,cx,cy):
+    return lay.rotate(deg,resample=Image.BICUBIC,center=(cx*S,cy*S))
+
+# ===================== LIBERA DI AMARE: 03:12 =====================
+def amare():
+    PINK=(255,92,150); LPINK=(255,205,225); INK=(30,10,36)
+    im=grad((14,6,24),(58,16,62))
+    im.alpha_composite(radial(700,1050,620,(255,70,140),120,1.6))       # alone del telefono
+    im.alpha_composite(radial(540,420,520,(120,40,140),90,2))
+    d=ImageDraw.Draw(im)
+    rs=np.random.RandomState(5)
+    for i in range(70):
+        x,y=rs.randint(0,W),rs.randint(0,900); r=rs.choice([1.2,1.8,2.6]); a=int(rs.randint(60,200))
+        d.ellipse(P(x-r,y-r,x+r,y+r),fill=(255,230,245,a))
+    # finestra con luna (in alto a destra, dietro il titolo, molto tenue)
+    win=canvas(); dw=ImageDraw.Draw(win)
+    dw.rounded_rectangle(P(760,70,1120,560),40,outline=(255,255,255,40),width=6*S)
+    dw.line(P(940,70,940,560),fill=(255,255,255,35),width=5*S); dw.line(P(760,315,1120,315),fill=(255,255,255,35),width=5*S)
+    dw.ellipse(P(950,120,1050,220),fill=(255,240,220,120)); dw.ellipse(P(925,105,1025,205),fill=(20,8,30,255))
+    im.alpha_composite(win)
+    # --- cuscino e piumone
+    def pillow(dd,c,o):
+        dd.rounded_rectangle(P(-160+o[0],1160+o[1],640+o[0],1560+o[1]),190,fill=c)
+    shadow(im,pillow,(0,30),30,170)
+    dd=ImageDraw.Draw(im); pillow(dd,(214,190,230,255),(0,0))
+    dd.rounded_rectangle(P(-160,1160,640,1360),190,fill=(232,214,244,255))
+    # --- testa sul cuscino (volto ben visibile, guarda il telefono)
+    hd=canvas(); h=ImageDraw.Draw(hd); cx,cy,r=300,1300,165
+    HAIR=(26,14,22); SKIN=(204,146,112)
+    for k in range(18):
+        a=k/18*2*math.pi; x=cx+math.cos(a)*r*1.05; y=cy-20+math.sin(a)*r*1.0
+        h.ellipse(P(x-78,y-78,x+78,y+78),fill=HAIR)
+    for k in range(6):
+        x=cx-250+k*40; y=cy+60+math.sin(k*1.7)*26; h.ellipse(P(x-58,y-58,x+58,y+58),fill=HAIR)
+    h.ellipse(P(cx-r,cy-r,cx+r,cy+r*1.05),fill=SKIN)
+    h.chord(P(cx-r*1.08,cy-r*1.22,cx+r*1.08,cy+r*.28),190,350,fill=HAIR)
+    hd.alpha_composite(radial(cx+170,cy+30,230,(255,110,165),150,1.2))
+    h=ImageDraw.Draw(hd); ey=cy+18
+    for sg in (-1,1):
+        x=cx+sg*64+18
+        h.ellipse(P(x-32,ey-29,x+32,ey+29),fill=(255,250,252))
+        h.ellipse(P(x-2,ey-19,x+32,ey+17),fill=(40,18,30))
+        h.ellipse(P(x+8,ey-13,x+19,ey-2),fill=(255,255,255))
+        h.ellipse(P(x+20,ey+3,x+26,ey+9),fill=(255,170,215))
+        h.arc(P(x-34,ey-32,x+34,ey+32),200,340,fill=(26,12,20),width=int(6*S))
+        for q in range(3):
+            an=math.radians(200+q*20) if sg<0 else math.radians(340-q*20)
+            h.line(P(x+math.cos(an)*34,ey+math.sin(an)*32,x+math.cos(an)*47,ey+math.sin(an)*45),fill=(26,12,20),width=int(4*S))
+        h.arc(P(x-28,ey+20,x+28,ey+46),20,160,fill=(140,80,80),width=int(3*S))
+        h.line(P(x-30,ey-58+(8 if sg<0 else 0),x+28,ey-58+(0 if sg<0 else 8)),fill=HAIR,width=int(9*S))
+    h.ellipse(P(cx+2,cy+96,cx+34,cy+118),fill=(150,60,70))
+    h.ellipse(P(cx-140,cy+62,cx-84,cy+94),fill=(230,120,130,130)); h.ellipse(P(cx+120,cy+62,cx+176,cy+94),fill=(230,120,130,130))
+    hd=rot_layer(hd,6,cx,cy); im.alpha_composite(hd)
+    # piumone
+    def duvet(dd,c,o):
+        pts=[(-40,1500)]+[(x,1490+math.sin(x/140)*36+o[1]) for x in range(-40,1121,20)]+[(1120,1940),(-40,1940)]
+        dd.polygon([(a*S,b*S) for a,b in pts],fill=c)
+    shadow(im,duvet,(0,-20),26,160)
+    dd=ImageDraw.Draw(im); duvet(dd,(96,46,120,255),(0,0))
+    for k in range(5):
+        y=1600+k*80; dd.arc(P(-200+k*90,y,700+k*120,y+260),200,330,fill=(120,64,148,255),width=int(8*S))
+    # --- mano + telefono (layer ruotato)
+    ph=canvas(); p=ImageDraw.Draw(ph); px,py,pw,phh=730,1250,400,760
+    halo=radial(px,py,520,(255,90,150),170,1.4); ph.alpha_composite(halo); p=ImageDraw.Draw(ph)
+    p.rounded_rectangle(P(px-pw/2-8,py-phh/2-8,px+pw/2+8,py+phh/2+8),70,fill=(8,4,10))
+    p.rounded_rectangle(P(px-pw/2+10,py-phh/2+10,px+pw/2-10,py+phh/2-10),58,fill=(252,244,248))
+    p.rounded_rectangle(P(px-62,py-phh/2+24,px+62,py-phh/2+52),14,fill=(8,4,10))
+    top=py-phh/2+70
+    p.rectangle(P(px-pw/2+10,top,px+pw/2-10,top+150),fill=(58,20,66))
+    p.ellipse(P(px-pw/2+36,top+30,px-pw/2+126,top+120),fill=(255,180,205))
+    p.text(P(px-pw/2+146,top+30),"Lui",font=font("Poppins-Bold.ttf",46),fill=(255,255,255))
+    p.text(P(px-pw/2+148,top+94),"ultimo accesso",font=font("Poppins-Medium.ttf",26),fill=(255,205,225))
+    for i,(l,mine) in enumerate([(220,0),(270,1),(170,0),(240,1)]):
+        y=top+190+i*104; x0=px-pw/2+36 if not mine else px+pw/2-36-l
+        p.rounded_rectangle(P(x0,y,x0+l,y+76),38,fill=(236,228,234) if not mine else (255,214,230))
+    # lente d'ingrandimento sull'ora
+    lx,ly,lr=px+10,top+330,130
+    p.ellipse(P(lx-lr-14,ly-lr-14,lx+lr+14,ly+lr+14),fill=(30,10,36))
+    p.ellipse(P(lx-lr,ly-lr,lx+lr,ly+lr),fill=(255,250,252))
+    p.text(P(lx,ly-18),"02:47",font=font("Anton-Regular.ttf",92),fill=PINK+(255,),anchor="mm")
+    p.text(P(lx,ly+52),"accesso",font=font("Poppins-Bold.ttf",26),fill=(90,40,80),anchor="mm")
+    p.line(P(lx+lr*.72,ly+lr*.72,lx+lr*1.5,ly+lr*1.5),fill=(30,10,36),width=int(30*S))
+    ph=rot_layer(ph,-6,px,py)
+    def phs(dd,c,o): dd.rounded_rectangle(P(px-pw/2+20+o[0],py-phh/2+o[1],px+pw/2+20+o[0],py+phh/2+o[1]),70,fill=c)
+    shadow(im,phs,(10,40),34,200); im.alpha_composite(ph)
+    # --- titolo
+    d=ImageDraw.Draw(im)
+    d.rounded_rectangle(P(390,232,690,302),35,outline=LPINK+(255,),width=int(4*S))
+    d.text(P(540,267),"POV",font=font("Poppins-Bold.ttf",40),fill=LPINK,anchor="mm")
+    glow_text(im,(540,460),"03:12",font("Anton-Regular.ttf",300),(255,240,246),(255,70,140),blur=26,strength=3)
+    f=font("PlayfairDisplay-Italic-VF.ttf",72,b"ExtraBold Italic")
+    for i,l in enumerate(["e controlli","il suo accesso."]):
+        lay=canvas(); ImageDraw.Draw(lay).text(P(540,668+i*84),l,font=f,fill=(0,0,0,200),anchor="mm")
+        im.alpha_composite(lay.filter(ImageFilter.GaussianBlur(10*S)))
+        ImageDraw.Draw(im).text(P(540,668+i*84),l,font=f,fill=(255,255,255),anchor="mm")
+    vignette(im,.5)
+    return im
+
+# ===================== WEBORA 009: una stella alle 23 =====================
+def webora():
+    V1,V2,INK,LAV,YEL,WH=(123,108,255),(68,48,230),(31,21,128),(214,208,255),(255,205,60),(255,255,255)
+    im=grad((22,14,92),(68,48,230))
+    im.alpha_composite(radial(540,1120,700,(123,108,255),150,1.5))
+    d=ImageDraw.Draw(im); rs=np.random.RandomState(9)
+    for i in range(26):                                     # coriandoli geometrici del brand
+        x,y=rs.choice([rs.randint(20,90),rs.randint(990,1060)]),rs.randint(80,1800); s=rs.randint(10,26)
+        if rs.rand()<.5: d.rounded_rectangle(P(x,y,x+s,y+s),4,outline=(214,208,255,70),width=int(3*S))
+        else: d.ellipse(P(x,y,x+s,y+s),outline=(214,208,255,70),width=int(3*S))
+    # --- titolo stile WEBORA (Anton + evidenziatori gialli)
+    glow_text(im,(540,400),"1 STELLA.",font("Anton-Regular.ttf",250),WH,(150,130,255),blur=24,strength=2)
+    f=font("Poppins-Bold.ttf",74)
+    def chip(y,txt,bg,fg):
+        tw=ImageDraw.Draw(im).textlength(txt,font=f)/S
+        def sh(dd,c,o): dd.rounded_rectangle(P(540-tw/2-26+o[0],y-50+o[1],540+tw/2+26+o[0],y+50+o[1]),22,fill=c)
+        dd=ImageDraw.Draw(im); sh(dd,INK+(255,),(8,10)); sh(dd,bg+(255,),(0,0))
+        dd.text(P(540,y+4),txt,font=f,fill=fg,anchor="mm")
+    chip(620,"Alle 23:00.",YEL,INK)
+    chip(740,"Cosa rispondi?",WH,INK)
+    # --- scheda recensione (stile flat con bordo inchiostro e ombra piena)
+    cx,cy,cw,ch=520,1150,900,430; x0,y0=cx-cw/2,cy-ch/2
+    lay=canvas(); l=ImageDraw.Draw(lay)
+    l.rounded_rectangle(P(x0+16,y0+20,x0+cw+16,y0+ch+20),44,fill=INK)
+    l.rounded_rectangle(P(x0,y0,x0+cw,y0+ch),44,fill=WH,outline=INK,width=int(7*S))
+    av=radial(x0+105,y0+100,60,(255,140,90),255,0.4); lay.alpha_composite(av); l=ImageDraw.Draw(lay)
+    l.ellipse(P(x0+50,y0+45,x0+160,y0+155),outline=INK,width=int(5*S))
+    l.text(P(x0+190,y0+58),"Cliente (esempio)",font=font("Poppins-Bold.ttf",44),fill=INK)
+    def star(dd,x,y,r,fill):
+        pts=[]
+        for k in range(10):
+            a=-math.pi/2+k*math.pi/5; rr=r if k%2==0 else r*.45; pts.append(((x+math.cos(a)*rr)*S,(y+math.sin(a)*rr)*S))
+        dd.polygon(pts,fill=fill,outline=INK,width=int(4*S))
+    for i in range(5): star(l,x0+215+i*72,y0+150,32,YEL if i==0 else (226,222,245))
+    l.text(P(x0+56,y0+220),"Attesa lunghissima, e nessuno",font=font("Poppins-Medium.ttf",44),fill=INK)
+    l.text(P(x0+56,y0+278),"mi ha salutato.",font=font("Poppins-Medium.ttf",44),fill=INK)
+    # pulsante Rispondi
+    bx0,by0=x0+cw-330,y0+ch-110
+    l.rounded_rectangle(P(bx0,by0,bx0+270,by0+76),38,fill=V2,outline=INK,width=int(5*S))
+    l.text(P(bx0+135,by0+40),"Rispondi",font=font("Poppins-Bold.ttf",38),fill=WH,anchor="mm")
+    lay=rot_layer(lay,-3,cx,cy)
+    im.alpha_composite(lay)
+    # bollino orologio 23:12 (come nel video)
+    cl=canvas(); c=ImageDraw.Draw(cl); kx,ky=870,900
+    c.ellipse(P(kx-120+10,ky-120+12,kx+120+10,ky+120+12),fill=INK)
+    c.ellipse(P(kx-120,ky-120,kx+120,ky+120),fill=WH,outline=INK,width=int(7*S))
+    for k in range(12):
+        a=k*math.pi/6; c.line(P(kx+math.sin(a)*92,ky-math.cos(a)*92,kx+math.sin(a)*106,ky-math.cos(a)*106),fill=INK,width=int(5*S))
+    c.line(P(kx,ky,kx+math.sin(math.radians(335))*62,ky-math.cos(math.radians(335))*62),fill=INK,width=int(12*S))
+    c.line(P(kx,ky,kx+math.sin(math.radians(72))*88,ky-math.cos(math.radians(72))*88),fill=(236,72,88),width=int(7*S))
+    c.ellipse(P(kx-12,ky-12,kx+12,ky+12),fill=INK)
+    c.rounded_rectangle(P(kx-110,ky+100,kx+110,ky+170),30,fill=YEL,outline=INK,width=int(5*S))
+    c.text(P(kx,ky+136),"23:12",font=font("Poppins-Bold.ttf",44),fill=INK,anchor="mm")
+    im.alpha_composite(rot_layer(cl,8,kx,ky))
+    # --- tocco esitante sul pulsante "Rispondi" (cerchi di tocco, niente mano)
+    rx,ry=bx0+268,by0+70
+    tl=canvas(); t=ImageDraw.Draw(tl)
+    for k,(rr,al) in enumerate([(150,60),(110,110),(72,170)]):
+        t.ellipse(P(rx-rr,ry-rr,rx+rr,ry+rr),outline=(255,255,255,al),width=int(6*S))
+    t.ellipse(P(rx-30,ry-30,rx+30,ry+30),fill=(255,255,255,90),outline=(255,255,255,230),width=int(5*S))
+    im.alpha_composite(tl)
+    # fumetto del pensiero del titolare
+    bxx,byy=300,1520
+    d=ImageDraw.Draw(im)
+    d.rounded_rectangle(P(bxx-210+10,byy-62+10,bxx+210+10,byy+62+10),62,fill=INK)
+    d.rounded_rectangle(P(bxx-210,byy-62,bxx+210,byy+62),62,fill=YEL,outline=INK,width=int(6*S))
+    d.text(P(bxx,byy+4),"Prima respira.",font=font("Poppins-Bold.ttf",50),fill=INK,anchor="mm")
+    # --- pillola logo ufficiale
+    lg=Image.open(os.path.join(HERE,"..","webora","logo-brand.jpg")).convert("RGBA").resize((96*S,96*S),Image.LANCZOS)
+    m=Image.new("L",lg.size,0); ImageDraw.Draw(m).rounded_rectangle((0,0,lg.size[0]-1,lg.size[1]-1),22*S,fill=255); lg.putalpha(m)
+    d=ImageDraw.Draw(im); d.rounded_rectangle(P(56+8,1640+8,430+8,1760+8),60,fill=INK); d.rounded_rectangle(P(56,1640,430,1760),60,fill=WH,outline=INK,width=int(5*S))
+    im.alpha_composite(lg,(int(68*S),int(1652*S)))
+    d.text(P(186,1701),"WEBORA",font=font("Poppins-Bold.ttf",44),fill=INK,anchor="lm")
+    vignette(im,.35)
+    return im
+if __name__=="__main__":
+    which,out=sys.argv[1],sys.argv[2]
+    im={"amare-0312":amare,"webora-009":webora}[which]()
+    grain(im.resize((W,H),Image.LANCZOS) if False else im,0).resize((W,H),Image.LANCZOS).save(out)
+    g=grain(Image.open(out),5); g.save(out); print("ok",out)
