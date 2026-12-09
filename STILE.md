@@ -1,0 +1,15 @@
+# STILE e motore (Libera di Amare) - direttiva O
+Cosa e' cambiato nello stile e nel motore, e perche'. I video vecchi si rigenerano con tools/make_video.py (motore 1, invariato).
+
+## 2026-12-09 - MOTORE 3 (tools/motore3.py)
+Perche': dal 07/12 i reel erano tutti uguali (stesso sfondo per guida, stessa ragazza, stesso primo fotogramma) e sono scesi a 85-137 views contro 850-2.100 di fine novembre (correlazione, non causa: nel frattempo e' cambiato anche il formato e c'e' stato un buco di pubblicazione 02-05/12). Marco li vede "piatti".
+Cosa cambia:
+- Palette libera per video (non piu' blu/rosso/arancio fissi): oggi notte verde-acqua (da Lui), notte prugna + rosa acceso (Amare), corallo luminoso + giallo (Andare).
+- Personaggi diversi per video (capelli, taglio, carnagione, maglione), con occhi a pupilla che guardano (giu', telefono, camera), sopracciglia espressive, ciglia, lacrime (cry), vergogna (shy), decisione (firm). Primo piano "face" per i momenti emotivi.
+- Scene-oggetto nuove con un'azione: schermata di blocco con ora e notifica, chat con "ultimo accesso" e occhio che controlla, contatto che si cancella e il numero che riappare da solo (momento memorabile), carte A/B con rivelazione, contatore che conta e tacche che si moltiplicano, parola gigante, chat con "sta scrivendo".
+- Tipografia cinetica: *parole chiave* in colore accento, piu' grandi, con pop e micro-shake; va a capo invece di rimpicciolire; ombra per leggibilita'. Il gancio e' completo al fotogramma 0.
+- Transizioni alternate (scorrimento, punch, flash) e camere diverse (push, pull, pan, punch).
+- Audio: musica sintetizzata in due tempi (tensione minore con battito di cuore, poi luminosa in maggiore dalla scena "svolta"), effetti sonori sintetizzati (impatto iniziale, whoosh, pop, tick, ding, campanella sulla svolta), musica in sidechain sotto la voce.
+- Aree sicure: pulsante LINK IN BIO spostato piu' in alto (y 1360) e a sinistra del bordo destro; testi chiave tra y 190 e 1560.
+- A meta' video la scena "bio" mostra la COPERTINA della guida (non piu' un cuore) + LINK IN BIO.
+Cosa osservare: tempo medio di visione (oggi ~4-6 s su 17-33 s), ER, salvataggi/condivisioni contro i reel motore 1.

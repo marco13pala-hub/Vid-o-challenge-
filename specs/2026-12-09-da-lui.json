@@ -1,0 +1,20 @@
+{"guida":"Libera da Lui","sottotitolo":"Come dimenticare l'ex","bio":"Ricomincia da te",
+ "palette":{"top":[10,30,48],"bot":[24,78,100],"accent":[110,232,210],"light":[190,240,232]},
+ "personaggio":{"hair":[150,70,40],"style":"bob","skin":[246,204,176],"sweater":[230,180,70]},
+ "musica":{"bpm":80,"root":196.0,"heartbeat":true},
+ "chiusa":"Scrivimi MEMORIA in DM","say_chiusa":"Scrivimi MEMORIA in DM. Ti rispondo io.",
+ "scene":[
+  {"l1":"Hai *cancellato* il suo numero.","l2":"Ma lo sai ancora a memoria.","art":"face","mood":"sad","look":"down","bg":"night","dur":3.0,"say":"Hai cancellato il suo numero. Ma lo sai ancora a memoria."},
+  {"l1":"Un tocco. Contatto eliminato.","l2":"E la mente lo *riscrive*.","art":"contacts","label":"Lui|333 123 4567","bg":"night","dur":3.2,"say":"Un tocco, ed è sparito. Ma la mente lo riscrive."},
+  {"l1":"Lo ripeti al semaforo.","l2":"Sotto la doccia. Alle *tre*.","art":"girl","mood":"worried","look":"up","dur":2.4,"say":"Al semaforo. Sotto la doccia. Alle tre di notte."},
+  {"l1":"Le dita lo sanno.","l2":"Il cuore *aspetta*.","art":"bubbles","label":"> Ciao, come stai?|> scrivo... cancello|> scrivo... cancello","dur":2.8,"say":"Le dita lo sanno a memoria. E il cuore aspetta."},
+  {"l1":"Allora perché non","l2":"riesci a *dimenticarlo*?","art":"bigword","label":"PERCHÉ?","bg":"spot","dur":2.2,"say":"Allora perché non riesci a dimenticarlo?"},
+  {"l1":"Non è *amore* che resta.","l2":"È una paura.","art":"girl","mood":"surprised","mood2":"sad","look":"cam","dur":2.4,"say":"Non è amore che resta. È una paura."},
+  {"l1":"Se dimentichi il numero,","l2":"*cancelli* anche voi due?","art":"face","mood":"cry","look":"cam","bg":"night","dur":2.8,"say":"La paura che, se dimentichi il numero, cancelli anche voi due."},
+  {"l1":"Nella guida c'è un piano","l2":"di *30 giorni*, passo passo.","art":"cover","bio":true,"dur":3.2,"say":"Nella guida Libera da Lui c'è un piano di trenta giorni. Link in bio."},
+  {"l1":"Prima cosa, semplice:","l2":"non *combattere* il ricordo.","art":"wave","dur":2.4,"say":"Prima cosa: non combattere il ricordo."},
+  {"l1":"Quando torna, dì: *lo so*.","l2":"E fai una cosa per te.","art":"clock","svolta":true,"bg":"spot","dur":3.0,"say":"Quando torna, dì solo: lo so. E fai una cosa per te."},
+  {"l1":"Stasera, quando torna:","l2":"tu cosa fai, *A* o *B*?","art":"choice","label":"A: Lo ripeto|B: Esco a camminare","reveal":"B","dur":3.0,"say":"Stasera, quando torna. A, lo ripeti. B, esci."},
+  {"l1":"La memoria non è un *segno*.","l2":"È solo un'abitudine.","art":"girl","mood":"calm","look":"cam","dur":2.6,"say":"La memoria non è un segno. È solo un'abitudine."},
+  {"l1":"Lo saprai ancora a memoria.","l2":"Ma smetterà di *chiamarti*.","art":"face","mood":"happy","look":"cam","bg":"spot","dur":3.0,"say":"Forse lo saprai ancora a memoria. Ma smetterà di chiamarti."}
+ ]}

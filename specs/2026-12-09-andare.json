@@ -1,0 +1,19 @@
+{"guida":"Libera di Andare","sottotitolo":"Come smettere di dipendere","bio":"Il silenzio fa meno paura",
+ "palette":{"top":[176,62,58],"bot":[246,146,92],"accent":[255,236,110],"light":[255,226,196]},
+ "personaggio":{"hair":[214,164,86],"style":"pony","skin":[250,214,186],"sweater":[38,140,140]},
+ "musica":{"bpm":104,"root":261.63,"heartbeat":false},
+ "bg":"spot",
+ "chiusa":"Mandalo a un'amica che lo fa","say_chiusa":"Mandalo a un'amica che lo dice sempre. E salvalo.",
+ "scene":[
+  {"l1":"Hai detto *è l'ultima volta*.","l2":"Sette volte.","art":"counter","label":"7|volte","dur":3.0,"say":"Hai detto: è l'ultima volta. Sette volte."},
+  {"l1":"Lui scrive: *mi manchi*.","l2":"","art":"bubbles","label":"Mi manchi. Vediamoci?|> Solo stasera.|> Ultima volta, giuro.","dur":3.0,"say":"Lui scrive: mi manchi. E tu: solo stasera."},
+  {"l1":"Il giorno dopo, la *vergogna*.","l2":"Perché ci sei ricascata?","art":"girl","mood":"shy","look":"down","dur":2.8,"say":"Il giorno dopo, la vergogna. Perché ci sei ricascata?"},
+  {"l1":"Ti chiami *debole*.","l2":"Ma non lo sei.","art":"face","mood":"sad","mood2":"surprised","look":"cam","dur":2.4,"say":"Ti chiami debole. Ma non lo sei."},
+  {"l1":"Hai paura di una cosa:","l2":"del *silenzio* dopo.","art":"bigword","label":"SILENZIO","bg":"grad","dur":2.6,"say":"Hai paura di una cosa sola. Del silenzio dopo."},
+  {"l1":"Di restare *sola*,","l2":"con la casa che tace.","art":"face","mood":"cry","look":"down","bg":"grad","dur":2.6,"say":"Di restare sola, con la casa che tace."},
+  {"l1":"Nella guida Libera di Andare","l2":"c'è un piano di *30 giorni*.","art":"cover","bio":true,"dur":3.2,"say":"Nella guida Libera di Andare c'è un piano di trenta giorni. Link in bio."},
+  {"l1":"Il trucco: non dire *no*.","l2":"Dì: ti rispondo domani.","art":"clock","svolta":true,"dur":3.0,"say":"Il trucco: non dire no. Dì: ti rispondo domani."},
+  {"l1":"Dieci minuti. Poi un'ora.","l2":"Poi un *giorno*.","art":"door","dur":2.6,"say":"Prima dieci minuti. Poi un'ora. Poi un giorno."},
+  {"l1":"Il silenzio fa paura.","l2":"Poi diventa *spazio*.","art":"girl","mood":"firm","mood2":"happy","look":"cam","dur":2.6,"say":"Il silenzio fa paura. Poi diventa spazio."},
+  {"l1":"L'ottava volta, prova a dire:","l2":"*domani*.","art":"counter","label":"8|l'ottava|7","dur":3.0,"say":"L'ottava volta, prova a dire: domani."}
+ ]}

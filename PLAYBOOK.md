@@ -9,8 +9,14 @@ Aggiornato ogni giorno dall'agente (vedi LEARNING.md). Stato: IPOTESI = pochi da
 
 5. CTA all'invio ("manda a un'amica") al posto del commento: da testare. Evidenza: schema di terzi (Mosseri via highstyle.ai, non verificato) + 0 commenti su 14 reel. Stato: IPOTESI (08/12).
 
+6. Apertura sempre diversa (volto, oggetto-simbolo, numero) e gancio-specchio leggibile al fotogramma 0. Evidenza: reel 07-08/12 con apertura uguale 85-137 views e visione 3,7-5,9 s vs fine novembre 7,1 s (correlazione, n=5 vs 12) + schema sintomo-prima (hookmafia). Stato: IPOTESI (09/12).
+7. Struttura gesto nascosto -> paura sotto -> svolta -> gesto pratico -> anello, 34-40 s. Evidenza: schema di nicchia, nessun dato proprio. Stato: IPOTESI (09/12), test E1.
+8. Episodi "giorno X di 15" con A/B/C: sospesi finche' non battono i singoli (85-109 views, 3,7-4,7 s). Stato: INDICATIVA debole (n=2) (09/12).
+9. Max 5 hashtag, keyword naturali in testo, voce e didascalia (limite riportato da fonti terze). Stato: IPOTESI.
+
 ## Test in corso (dal 07/12 sera)
-- Video lunghi 28-36 s con voce italiana sintetica e movimento dinamico, contro i 15 s senza voce di prima. Confronto: ER, tempo di visione, salvataggi+condivisioni. Nessun dato ancora.
+- 09/12: motore 3 (stile vario) - E1 in lab.md; CTA privata (DM/invio) vs commento - E2.
+- Video lunghi con voce: primi dati (n=4) visione 3,7-5,9 s, ER 1,51% vs 1,60% senza voce: nessuna differenza chiara, test continua.
 - Thumbnail a 1200 ms (gancio) come base.
 
 ## Ritirate

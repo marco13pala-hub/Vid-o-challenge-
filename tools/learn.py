@@ -24,7 +24,7 @@ def main():
     srt=sorted(rows,key=lambda r:-r['_er'])
     print('Top 3:',' | '.join(f"{r.get('file') or r.get('post_id')} ER {r['_er']:.2f}% (hook: {r.get('hook','?')[:40]})" for r in srt[:3]))
     print('Flop 3:',' | '.join(f"{r.get('file') or r.get('post_id')} ER {r['_er']:.2f}%" for r in srt[-3:]),'\n')
-    VARS=['hook_type','hook_words_bucket','thumb_type','thumb_offset_ms','cta_type','voice','fx','duration_bucket','slot','topic']
+    VARS=['format','visual_style','cluster','hook_type','hook_words_bucket','thumb_type','thumb_offset_ms','cta_type','voice','fx','duration_bucket','slot','topic']
     untested=[]
     for var in VARS:
         g={}
