@@ -187,7 +187,7 @@
    "primo_commento_note": "piano gratuito Buffer: firstComment non disponibile, da scrivere a mano"
   },
   {
-   "file": "009-recensione-una-stella-cop.mp4",
+   "file": "009-recensione-una-stella-nicola-cop.mp4",
    "durata_s": 44.3,
    "scene": 14,
    "angolo": "Rispondere a una recensione negativa: le regole di Google",
@@ -225,7 +225,8 @@
    "nota": "con voce Nicola",
    "primo_commento_note": "piano gratuito Buffer: firstComment non disponibile, da scrivere a mano",
    "copertina": "webora/videos/009-copertina.png",
-   "nota_copertina": "post Buffer aggiornato il 09/12 13:47 con URL raw a SHA 2f2fc19"
+   "nota_copertina": "post Buffer aggiornato il 09/12 13:47 con URL raw a SHA 2f2fc19",
+   "voce_tts": "Kokoro im_nicola (skill), mix -14 LUFS"
   }
  ]
 }
