@@ -165,15 +165,15 @@
       "voce_tts": "Piper paola"
     },
     {
-      "file": "2026-12-09-andare-paola-cop.mp4",
+      "file": "2026-12-09-andare-v3-cop.mp4",
       "guida": "Libera di Andare",
       "ora": "20:00",
       "didascalia": "Hai detto \"è l'ultima volta\". Sette volte.\n\nLui scrive: mi manchi. Tu rispondi: solo stasera. Il giorno dopo arriva la vergogna. Ma non sei debole: hai paura del silenzio dopo, di restare sola con la casa che tace.\n\nIl trucco non è dire no. È dire: ti rispondo domani. Dieci minuti, poi un'ora, poi un giorno. Il silenzio fa paura, poi diventa spazio.\n\nNella guida Libera di Andare c'è un piano di 30 giorni per uscire dalla dipendenza affettiva. Il link è in bio.\n\nMandalo a un'amica che lo dice sempre. E salvalo per l'ottava volta.\n\n#dipendenzaaffettiva #liberadiandare #amorproprio #restaresola",
       "angolo": "contatore delle 'ultime volte': ricadere per paura del silenzio dopo (Libera di Andare)",
       "gancio": "Hai detto è l'ultima volta. Sette volte.",
       "hook_type": "confessione con numero",
-      "cta": "SALVA 'per l'ottava volta' + CONDIVIDI 'con chi dice sempre ultima volta' (scena cta + didascalia); guida a meta' LINK IN BIO",
-      "durata_s": 38.2,
+      "cta": "SALVA 'per l'ottava volta' + CONDIVIDI 'con chi dice sempre ultima volta' + SEGUI 'domani un altro passo'; guida a meta' LINK IN BIO",
+      "durata_s": 39.2,
       "thumbnailOffset": 100,
       "thumb_type": "copertina curata: citazione 'E l'ultima volta' + 7 tacche + chat",
       "topic": "dipendenza affettiva: ricadute",

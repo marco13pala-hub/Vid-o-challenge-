@@ -187,13 +187,13 @@
    "primo_commento_note": "piano gratuito Buffer: firstComment non disponibile, da scrivere a mano"
   },
   {
-   "file": "009-recensione-una-stella-cta-cop.mp4",
-   "durata_s": 45.0,
+   "file": "009-recensione-una-stella-v3-cop.mp4",
+   "durata_s": 46.0,
    "scene": 14,
    "angolo": "Rispondere a una recensione negativa: le regole di Google",
    "gancio": "Ore 23. Una recensione da una stella.",
    "hook_type": "POV ora/gesto nascosto",
-   "cta": "DM RISPOSTE a meta' + finale SALVA 'per la prossima stella' + CONDIVIDI 'a un collega che ha un locale'",
+   "cta": "DM RISPOSTE a meta' + finale SALVA 'per la prossima stella' + CONDIVIDI 'a un collega' + SEGUI 'un trucco al giorno'",
    "cta_principale": "scrivimi la parola in DM",
    "cta_secondaria": "mi piace",
    "parola_chiave": "RISPOSTE",
