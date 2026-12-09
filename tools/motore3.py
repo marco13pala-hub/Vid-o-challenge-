@@ -485,12 +485,13 @@ def sfx(dur,spec,starts,durs,pops):
     for ts in pops: add(ts,pop(1000),0.08)
     return out
 def voice(spec,dur,starts,durs):
-    import tts
+    import tts, tts_piper
     v=np.zeros(int(SR*dur)); prev=0.0; n=len(spec["scene"]); warn=[]
     items=[(s.get("say") or (s["l1"]+" "+s.get("l2","")).replace("*",""),starts[i],starts[i]+durs[i]+0.5) for i,s in enumerate(spec["scene"])]
     items.append((spec.get("say_chiusa") or spec.get("chiusa","Segui per il prossimo"),starts[n]+0.1,dur-0.25))
     for k,(txt,t0,tend) in enumerate(items):
-        st=max(t0+(0.0 if k==0 else 0.08),prev+0.08); x,r,L=tts.speak(txt,max(0.5,tend-st),maxspeed=1.25,voice=spec.get("voce","if_sara"))
+        st=max(t0+(0.0 if k==0 else 0.08),prev+0.08); vo=spec.get("voce","paola")
+        x,r,L=(tts_piper.speak(txt,max(0.5,tend-st),maxspeed=1.3) if vo=="paola" else tts.speak(txt,max(0.5,tend-st),maxspeed=1.25,voice=vo))
         if L>tend-st+0.01: warn.append(f"ATTENZIONE voce piu lunga del tempo disponibile: {L:.2f} > {tend-st:.2f} | {txt}")
         m=int(len(x)*SR/r); x=np.interp(np.linspace(0,len(x)-1,m),np.arange(len(x)),x)
         i=int(st*SR); j=min(len(v),i+m); v[i:j]+=x[:j-i]; prev=st+L

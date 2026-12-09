@@ -24,11 +24,11 @@ Dove: (1) nel video, in una scena dedicata prima della chiusa, a schermo e lette
 Restano: Libera di Amare = guida a meta' video con LINK IN BIO e chiusa con la copertina della guida; WEBORA = parola chiave in DM a meta' video. Le altre CTA a rotazione (commenta, segui, mi piace, DM) diventano al massimo un accenno secondario: le due principali sono SEMPRE salva e condividi.
 Registra in queue.json il campo cta con le due formule esatte.
 
-## VOCI (Marco, 09/12/2026 ore 14:00 - vale per ENTRAMBI gli agenti)
-Le voci dei reel sono quelle della skill universal-production-studio (Kokoro v1.0, modello a precisione piena), tramite tools/tts.py:
-- Libera di Amare: voce femminile "if_sara" (tools/motore3.py la usa di default; campo spec "voce" per cambiarla). La vecchia Piper "paola" resta in tools/tts_piper.py solo per i video vecchi.
-- WEBORA: voce maschile "im_nicola" (webora/make.py, velocita' base 1.1).
-tools/tts.py installa da solo kokoro-onnx e scarica i modelli in ~/yt/models. Non accelerare la voce oltre 1,25: se il render stampa "ATTENZIONE voce", accorcia il "say". Il mix tiene la voce pulita (niente saturazione), la musica scende sotto la voce (ducking) e il volume finale e' normalizzato a -14 LUFS.
+## VOCI (Marco, 09/12/2026, aggiornato alle 14:25)
+- Libera di Amare: voce femminile Piper "paola" (tools/tts_piper.py), quella di prima: Marco la preferisce a Sara. tools/motore3.py la usa di default (campo spec "voce": "paola"); serve pip install sherpa-onnx==1.12.26 (il modello si scarica da solo).
+- WEBORA: voce maschile Kokoro "im_nicola" della skill universal-production-studio (tools/tts.py, velocita' base 1.1, accelerazione max 1.25), usata da webora/make.py; tools/tts.py installa da solo kokoro-onnx e scarica i modelli in ~/yt/models.
+- Lettura normale, tutta di seguito (niente pause aggiunte sulla punteggiatura, niente cambio di tono: Marco ha preferito com'era). Se il render stampa "ATTENZIONE voce", accorcia il "say" invece di accelerare.
+- Mix: voce pulita (niente saturazione), musica che scende sotto la voce, volume finale normalizzato a -14 LUFS.
 
 ## COPERTINA CURATA OBBLIGATORIA (Marco, 09/12/2026 ore 13:50 - vale per ENTRAMBI gli agenti, prevale su ogni regola precedente sul thumbnail)
 Ogni reel che pubblichi (Libera di Amare e WEBORA) deve avere una COPERTINA DISEGNATA APPOSTA, curata come le prime del 09/12: thumbs/2026-12-09-amare-copertina.png, thumbs/2026-12-09-andare-copertina.png, webora/videos/009-copertina.png. Non basta piu' scegliere un fotogramma del video.

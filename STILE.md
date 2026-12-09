@@ -15,4 +15,4 @@ Cosa cambia:
 Cosa osservare: tempo medio di visione (oggi ~4-6 s su 17-33 s), ER, salvataggi/condivisioni contro i reel motore 1.
 
 ## 2026-12-09 pomeriggio - VOCE
-Da Piper "paola" a Kokoro "if_sara" (voce della skill universal-production-studio scelta da Marco), modello a precisione piena; accelerazione massima 1,25; mix normalizzato a -14 LUFS. I reel delle 15:00 e 20:00 di oggi sono stati rigenerati con la nuova voce.
+Provata Kokoro "if_sara" (skill universal-production-studio); Marco preferisce la voce di prima, Piper "paola", che resta la voce di Libera di Amare. Restano il mix pulito e la normalizzazione a -14 LUFS. I reel delle 15:00 e 20:00 sono stati rigenerati con Paola.
