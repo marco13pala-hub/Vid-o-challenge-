@@ -16,6 +16,9 @@ Obiettivo: ogni giorno i video devono andare meglio del giorno prima per gancio 
 Scrivi 5 ganci diversi, dai un voto da 0 a 2 a ognuno su: (1) momento concreto e riconoscibile, (2) contiene una scelta o una tensione che chiede la risposta, (3) massimo 8 parole, (4) un dubbio che si chiude solo guardando fino in fondo, (5) un beneficio o un dolore preciso per il pubblico, (6) simile a uno schema che nel virali.md/playbook funziona. Usa il piu' alto e annota in diario i ganci scartati.
 Regole dei primi 2 secondi: la frase gancio e' gia' sullo schermo e nella voce dal frame 1, niente logo, niente preambolo, niente "ciao".
 
+## ETICHETTA "CREATO CON L'IA" OBBLIGATORIA (Marco, 09/12/2026 ore 14:45 - vale per ENTRAMBI gli agenti)
+Ogni reel che programmi su Buffer (Libera di Amare e WEBORA) deve avere l'etichetta di Instagram "creato con l'IA": in create_post metti sempre metadata.instagram.isAiGenerated = true, insieme a type "reel" e shouldShareToFeed true. Dopo la creazione controlla nella risposta di Buffer che isAiGenerated sia true; se e' false, correggi con edit_post (metadata.instagram con type, shouldShareToFeed e isAiGenerated true).
+
 ## DUE CTA FISSE IN OGNI VIDEO: SALVA + CONDIVIDI (Marco, 09/12/2026 ore 14:15 - vale per ENTRAMBI gli agenti, prevale sulle regole di rotazione delle CTA)
 Ogni reel chiude con DUE call to action chiare, sempre entrambe, ognuna con un MOTIVO legato al contenuto del video (mai generico):
 - SALVA + perche' conviene salvarlo (es. "Salvalo, per rileggerlo la prossima volta che sono le 03:12"; "Salvalo: ti serve alla prossima recensione").

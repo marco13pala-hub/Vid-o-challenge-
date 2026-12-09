@@ -3,6 +3,7 @@
 Obiettivo (dal 08/12): autorita' e commenti. Curiosita' digitale utile -> commento con parola chiave -> risorsa in privato -> anteprima gratis -> vendita. Vedi sezione 0.
 Profilo Buffer: weborastore.it (Instagram business), channelId 6b1617605ead0a865d3d2849, organizationId 6b0ccd360b67ee108ed4d0c8.
 NON pubblicare mai su liberadiamareguida (e' un altro progetto: usa la cartella videos/ e la queue.json in radice).
+IA (09/12, Marco): ogni reel con metadata.instagram.isAiGenerated = true (etichetta "creato con l'IA"), vedi LEARNING.md.
 CTA (09/12, Marco): in OGNI reel due CTA chiare SALVA + CONDIVIDI con un motivo legato al contenuto, scena dedicata prima della chiusa + didascalia (LEARNING.md, sezione DUE CTA FISSE). La parola chiave DM resta a meta' video.
 VOCE (09/12, Marco): im_nicola di Kokoro via tools/tts.py, vedi LEARNING.md sezione VOCI (sostituisce sherpa-onnx in webora/make.py).
 COPERTINA: ogni reel deve avere la copertina curata disegnata apposta (LEARNING.md, sezione COPERTINA CURATA OBBLIGATORIA, 09/12).
@@ -57,7 +58,7 @@ Regola dati: non inventare mai statistiche, clienti, recensioni, premi. Prezzi v
 
 ## 3. Pubblicazione
 1. git add webora/videos webora/specs webora/queue.json webora/DIARIO.md; commit; push su main (il link e' https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/main/webora/videos/NNN-nome.mp4 ; attendi che risponda 200 prima di usarlo).
-2. Buffer create_post per ognuno: channelId sopra, schedulingType automatic, mode customScheduled, dueAt di oggi alle 08:00/13:00/19:00 +01:00 (+02:00 in ora legale), assets [{video:{url, metadata:{thumbnailOffset:MS}}}] (THUMBNAIL OBBLIGATORIO: vedi regola sotto), metadata.instagram {type:"reel", shouldShareToFeed:true}, text = didascalia come da sezione 0 punto 6 (CTA: commenta la parola chiave) + hashtag. Non programmare orari gia' passati: salta lo slot o usa shareNext solo se l'utente lo ha chiesto.
+2. Buffer create_post per ognuno: channelId sopra, schedulingType automatic, mode customScheduled, dueAt di oggi alle 08:00/13:00/19:00 +01:00 (+02:00 in ora legale), assets [{video:{url, metadata:{thumbnailOffset:MS}}}] (THUMBNAIL OBBLIGATORIO: vedi regola sotto), metadata.instagram {type:"reel", shouldShareToFeed:true, isAiGenerated:true}, text = didascalia come da sezione 0 punto 6 (CTA: commenta la parola chiave) + hashtag. Non programmare orari gia' passati: salta lo slot o usa shareNext solo se l'utente lo ha chiesto.
 3. Prima controlla list_posts status scheduled sul canale: se i 3 slot di oggi sono gia' occupati non duplicare.
 4. Aggiorna webora/queue.json (file, didascalia, angolo, durata, slot, id del post Buffer) e committa.
 
