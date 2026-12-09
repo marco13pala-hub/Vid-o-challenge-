@@ -187,7 +187,7 @@
    "primo_commento_note": "piano gratuito Buffer: firstComment non disponibile, da scrivere a mano"
   },
   {
-   "file": "009-recensione-una-stella.mp4",
+   "file": "009-recensione-una-stella-cop.mp4",
    "durata_s": 44.3,
    "scene": 14,
    "angolo": "Rispondere a una recensione negativa: le regole di Google",
@@ -204,8 +204,8 @@
    "fonte": "https://support.google.com/business/answer/3474050 ; https://support.google.com/business/answer/3474122",
    "slot": "2026-12-09 19:00",
    "post_buffer": "6b18dd08e1411cd0877891f1",
-   "thumb_offset_ms": 1800,
-   "thumb_type": "orologio (gancio + ora)",
+   "thumb_offset_ms": 100,
+   "thumb_type": "copertina curata: 1 STELLA + scheda recensione + orologio 23:12",
    "schema_virale": "timestamp a schermo come gancio (chatfuel 'appointment timestamps'); situazione riconoscibile",
    "variabile_testata": "apertura ora/POV (E2); thumbnail orologio (E3); CTA DM al posto del commento",
    "esperimento_lab": "E2, E3",
@@ -223,7 +223,9 @@
    "primo_commento": "Rispondi alle recensioni la sera o il mattino dopo?",
    "stato": "programmato",
    "nota": "con voce Nicola",
-   "primo_commento_note": "piano gratuito Buffer: firstComment non disponibile, da scrivere a mano"
+   "primo_commento_note": "piano gratuito Buffer: firstComment non disponibile, da scrivere a mano",
+   "copertina": "webora/videos/009-copertina.png",
+   "nota_copertina": "post Buffer aggiornato il 09/12 13:47 con URL raw a SHA 2f2fc19"
   }
  ]
 }

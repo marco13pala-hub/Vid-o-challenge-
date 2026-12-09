@@ -3,6 +3,7 @@
 Obiettivo (dal 08/12): autorita' e commenti. Curiosita' digitale utile -> commento con parola chiave -> risorsa in privato -> anteprima gratis -> vendita. Vedi sezione 0.
 Profilo Buffer: weborastore.it (Instagram business), channelId 6b1617605ead0a865d3d2849, organizationId 6b0ccd360b67ee108ed4d0c8.
 NON pubblicare mai su liberadiamareguida (e' un altro progetto: usa la cartella videos/ e la queue.json in radice).
+COPERTINA: ogni reel deve avere la copertina curata disegnata apposta (LEARNING.md, sezione COPERTINA CURATA OBBLIGATORIA, 09/12).
 Fuso: Europe/Rome. Slot: 08:00, 13:00, 19:00. Piano gratuito Buffer: max 10 post programmati, quindi programma SOLO i 3 del giorno.
 
 ## 0. CONTENUTO DEI VIDEO (dal 08/12, richiesta di Marco: prevale su ogni altra indicazione di contenuto e di CTA)
@@ -61,7 +62,7 @@ Regola dati: non inventare mai statistiche, clienti, recensioni, premi. Prezzi v
 ## 4. Chiusura
 Riporta a Marco in 5 righe: cosa ha funzionato ieri, cosa hai cambiato, i 3 video di oggi con orari. Non annunciare nulla che non sia vero.
 
-## 5. Thumbnail (regola fissa, richiesta da Marco)
+## 5. Thumbnail -> dal 09/12 COPERTINA CURATA OBBLIGATORIA (Marco): segui la sezione "COPERTINA CURATA OBBLIGATORIA" di LEARNING.md (tools/thumb.py + tools/cover.py, thumbnailOffset 100, palette viola di brand e logo ufficiale). Le regole qui sotto valgono solo come storico.
 - OGNI reel deve avere il thumbnail scelto: assets [{video:{url, metadata:{thumbnailOffset:<millisecondi>}}}] (Buffer non accetta immagini caricate per i video: si sceglie un fotogramma).
 - Scegli il fotogramma in cui il gancio e' tutto leggibile e non tagliato (verifica con ffmpeg -ss). Valore di partenza: 2000 ms (prima scena).
 - Migliora ogni giorno in base alle analytics: annota in DIARIO.md l'offset usato per ogni video e confrontalo con views/reach/engagement (il thumbnail pesa sui click dal profilo e dal feed). Cambia UNA variabile alla volta (es. gancio a 2 s vs scena offerta vs chiusa) e tieni la scelta che rende di piu'. Con pochi dati e' solo un'ipotesi: dillo.

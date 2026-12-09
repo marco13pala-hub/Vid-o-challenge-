@@ -16,7 +16,20 @@ Obiettivo: ogni giorno i video devono andare meglio del giorno prima per gancio 
 Scrivi 5 ganci diversi, dai un voto da 0 a 2 a ognuno su: (1) momento concreto e riconoscibile, (2) contiene una scelta o una tensione che chiede la risposta, (3) massimo 8 parole, (4) un dubbio che si chiude solo guardando fino in fondo, (5) un beneficio o un dolore preciso per il pubblico, (6) simile a uno schema che nel virali.md/playbook funziona. Usa il piu' alto e annota in diario i ganci scartati.
 Regole dei primi 2 secondi: la frase gancio e' gia' sullo schermo e nella voce dal frame 1, niente logo, niente preambolo, niente "ciao".
 
-## Thumbnail
+## COPERTINA CURATA OBBLIGATORIA (Marco, 09/12/2026 ore 13:50 - vale per ENTRAMBI gli agenti, prevale su ogni regola precedente sul thumbnail)
+Ogni reel che pubblichi (Libera di Amare e WEBORA) deve avere una COPERTINA DISEGNATA APPOSTA, curata come le prime del 09/12: thumbs/2026-12-09-amare-copertina.png, thumbs/2026-12-09-andare-copertina.png, webora/videos/009-copertina.png. Non basta piu' scegliere un fotogramma del video.
+1. DISEGNO (tools/thumb.py): per ogni video aggiungi una funzione nuova (riusa gli helper: grad, radial, glow_text, shadow, rot_layer, vignette, grain; font Anton, Playfair Display Italic, Poppins in fonts/). La copertina deve far capire l'ARGOMENTO del video a colpo d'occhio:
+   - UNA sola idea: il gancio in grande (2-6 parole, es. "03:12", "1 STELLA.", "E' l'ultima volta"), con una seconda riga breve;
+   - un OGGETTO-SIMBOLO dell'argomento disegnato bene (telefono con la chat/ultimo accesso, scheda recensione con le stelle, contatore, orologio, schermata...) e, quando serve, un personaggio con un'espressione chiara;
+   - profondita': luce/alone, ombre morbide, vignetta, grana leggera; contrasto alto; palette coerente con il video (WEBORA: SEMPRE viola/indigo di brand e pillola con il logo ufficiale webora/logo-brand.jpg cosi' com'e');
+   - zona utile: tutto cio' che conta tra y 240 e 1680 (ritaglio 3:4 della griglia del profilo), lontano dal bordo destro in basso (pulsanti di Instagram);
+   - mai uguale alla copertina precedente (cambia composizione, colore dominante, oggetto); niente nomi o marchi reali, esempi etichettati "(esempio)"; niente gesti ambigui (es. mano con un solo dito alzato: usa cerchi di tocco o un oggetto).
+2. CONTROLLO: guarda la PNG con Read a piena grandezza E ridotta a ~270 px di larghezza (come appare nella griglia): il gancio deve restare leggibile; nessun testo sovrapposto o tagliato.
+3. INSERIMENTO: Buffer accetta come copertina solo un fotogramma, quindi: python3 tools/cover.py <video.mp4> <copertina.png> <video>-cop.mp4 (la copertina occupa i primi 0,5 s e sfuma nel video; audio invariato; si adatta da sola a 1080x1920 o 720x1280). Pubblica il file -cop.mp4 con thumbnailOffset = 100. Se ricarichi un file con lo stesso nome usa l'URL raw con lo SHA del commit (raw.githubusercontent.com/.../<sha>/...) perche' la cache di GitHub serve per qualche minuto la versione vecchia.
+4. REGISTRO: salva la PNG (Libera di Amare: thumbs/AAAA-MM-GG-<guida>-copertina.png; WEBORA: webora/videos/NNN-copertina.png), committala, e in queue.json/metrics.csv scrivi copertina (percorso), thumb_type "copertina curata: <oggetto-simbolo>", thumb_offset_ms 100. Confronta nei giorni le copertine per tipo di simbolo/composizione (una variabile alla volta) e scrivilo nel diario.
+5. Nel riepilogo a Marco: una riga per video con l'idea della copertina.
+
+## Thumbnail (fotogramma: superata dalla copertina curata qui sopra)
 Scegli il fotogramma con il gancio intero e leggibile, alto contrasto, nessun elemento a meta' animazione; varia una cosa per volta (offset, scena gancio vs scena offerta/bio); registra thumb_offset_ms e thumb_type in metrics.csv e confrontali con learn.py.
 
 ## Retention e rewatch
