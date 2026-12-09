@@ -1,19 +1,173 @@
-{"guida":"Libera di Amare","sottotitolo":"Come smettere di essere gelosi","bio":"Prima di controllare",
- "palette":{"top":[34,14,44],"bot":[96,30,86],"accent":[255,96,150],"light":[255,200,225]},
- "personaggio":{"hair":[30,20,24],"style":"curly","skin":[198,140,105],"sweater":[170,130,220]},
- "musica":{"bpm":96,"root":233.08,"heartbeat":true},
- "chiusa":"Scrivi A o B e seguimi","say_chiusa":"Scrivi A o B. E segui per la prossima notte.",
- "scene":[
-  {"l1":"POV: sono le *03:12*.","l2":"E controlli il suo accesso.","art":"lockscreen","label":"03:12|Nessun messaggio","bg":"night","dur":3.0,"say":"Sono le tre e dodici. E controlli il suo ultimo accesso."},
-  {"l1":"Era online alle 02:47.","l2":"Con *chi* parlava?","art":"lastseen","label":"Lui|ultimo accesso alle 02:47","bg":"night","dur":2.8,"say":"Era online alle due e quarantasette. Con chi parlava?"},
-  {"l1":"Ingrandisci. Aggiorni.","l2":"Aggiorni *ancora*.","art":"girl_phone","mood":"worried","shake":true,"bg":"night","dur":2.4,"say":"Ingrandisci. Aggiorni. Aggiorni ancora."},
-  {"l1":"La testa scrive da sola.","l2":"","art":"bubbles","label":"Chi era?|Perché era online?|Mi sta mentendo?","bg":"night","dur":3.0,"say":"E la testa scrive da sola. Chi era? Perché era online?"},
-  {"l1":"Ma non stai cercando *lui*.","l2":"Stai cercando una cosa sola.","art":"girl","mood":"surprised","look":"cam","bg":"spot","dur":2.6,"say":"Ma non cerchi lui. Cerchi una cosa sola."},
-  {"l1":"La prova che *resterà*.","l2":"Che non ti lascerà.","art":"bigword","label":"RESTERÀ?","bg":"spot","dur":2.6,"say":"La prova che resterà. Che non ti lascerà."},
-  {"l1":"Ma nessun accesso","l2":"ti darà quella *pace*.","art":"face","mood":"sad","look":"down","bg":"night","dur":2.6,"say":"Ma nessun ultimo accesso ti darà quella pace."},
-  {"l1":"Nella guida Libera di Amare","l2":"impari a *calmare* l'ansia.","art":"cover","bio":true,"dur":3.2,"say":"Nella guida Libera di Amare impari a calmare l'ansia. Link in bio."},
-  {"l1":"Ore 03:13. Cosa fai?","l2":"*A* o *B*?","art":"choice","label":"A: Gli scrivo: con chi eri?|B: Giro il telefono e respiro","reveal":"B","bg":"night","dur":3.2,"say":"Tre e tredici. A, gli scrivi. B, respiri."},
-  {"l1":"Telefono a faccia in giù.","l2":"Tre respiri *lenti*.","art":"lock","svolta":true,"dur":2.8,"say":"Telefono a faccia in giù. Tre respiri lenti."},
-  {"l1":"Domani, se ti serve,","l2":"chiedi con *calma*. Di giorno.","art":"girl","mood":"calm","look":"cam","dur":2.8,"say":"Domani, se ti serve, chiedi con calma. Di giorno."},
-  {"l1":"Alle 03:12 vince la paura.","l2":"Di giorno, vinci *tu*.","art":"face","mood":"happy","look":"cam","bg":"spot","dur":2.8,"say":"Alle tre e dodici vince la paura. Di giorno, vinci tu."}
- ]}
+{
+ "guida": "Libera di Amare",
+ "sottotitolo": "Come smettere di essere gelosi",
+ "bio": "Prima di controllare",
+ "palette": {
+  "top": [
+   34,
+   14,
+   44
+  ],
+  "bot": [
+   96,
+   30,
+   86
+  ],
+  "accent": [
+   255,
+   96,
+   150
+  ],
+  "light": [
+   255,
+   200,
+   225
+  ]
+ },
+ "personaggio": {
+  "hair": [
+   30,
+   20,
+   24
+  ],
+  "style": "curly",
+  "skin": [
+   198,
+   140,
+   105
+  ],
+  "sweater": [
+   170,
+   130,
+   220
+  ]
+ },
+ "musica": {
+  "bpm": 96,
+  "root": 233.08,
+  "heartbeat": true
+ },
+ "chiusa": "Salva e condividi",
+ "say_chiusa": "La guida è nel link in bio.",
+ "scene": [
+  {
+   "l1": "POV: sono le *03:12*.",
+   "l2": "E controlli il suo accesso.",
+   "art": "lockscreen",
+   "label": "03:12|Nessun messaggio",
+   "bg": "night",
+   "dur": 3.0,
+   "say": "Sono le tre e dodici. E controlli il suo ultimo accesso."
+  },
+  {
+   "l1": "Era online alle 02:47.",
+   "l2": "Con *chi* parlava?",
+   "art": "lastseen",
+   "label": "Lui|ultimo accesso alle 02:47",
+   "bg": "night",
+   "dur": 2.8,
+   "say": "Era online alle due e quarantasette. Con chi parlava?"
+  },
+  {
+   "l1": "Ingrandisci. Aggiorni.",
+   "l2": "Aggiorni *ancora*.",
+   "art": "girl_phone",
+   "mood": "worried",
+   "shake": true,
+   "bg": "night",
+   "dur": 2.4,
+   "say": "Ingrandisci. Aggiorni. Aggiorni ancora."
+  },
+  {
+   "l1": "La testa scrive da sola.",
+   "l2": "",
+   "art": "bubbles",
+   "label": "Chi era?|Perché era online?|Mi sta mentendo?",
+   "bg": "night",
+   "dur": 3.0,
+   "say": "E la testa scrive da sola. Chi era? Perché era online?"
+  },
+  {
+   "l1": "Ma non stai cercando *lui*.",
+   "l2": "Stai cercando una cosa sola.",
+   "art": "girl",
+   "mood": "surprised",
+   "look": "cam",
+   "bg": "spot",
+   "dur": 2.6,
+   "say": "Ma non cerchi lui. Cerchi una cosa sola."
+  },
+  {
+   "l1": "La prova che *resterà*.",
+   "l2": "Che non ti lascerà.",
+   "art": "bigword",
+   "label": "RESTERÀ?",
+   "bg": "spot",
+   "dur": 2.6,
+   "say": "La prova che resterà. Che non ti lascerà."
+  },
+  {
+   "l1": "Ma nessun accesso",
+   "l2": "ti darà quella *pace*.",
+   "art": "face",
+   "mood": "sad",
+   "look": "down",
+   "bg": "night",
+   "dur": 2.6,
+   "say": "Ma nessun ultimo accesso ti darà quella pace."
+  },
+  {
+   "l1": "Nella guida Libera di Amare",
+   "l2": "impari a *calmare* l'ansia.",
+   "art": "cover",
+   "bio": true,
+   "dur": 3.2,
+   "say": "Nella guida Libera di Amare impari a calmare l'ansia. Link in bio."
+  },
+  {
+   "l1": "Ore 03:13. Cosa fai?",
+   "l2": "*A* o *B*?",
+   "art": "choice",
+   "label": "A: Gli scrivo: con chi eri?|B: Giro il telefono e respiro",
+   "reveal": "B",
+   "bg": "night",
+   "dur": 3.2,
+   "say": "Tre e tredici. A, gli scrivi. B, respiri."
+  },
+  {
+   "l1": "Telefono a faccia in giù.",
+   "l2": "Tre respiri *lenti*.",
+   "art": "lock",
+   "svolta": true,
+   "dur": 2.8,
+   "say": "Telefono a faccia in giù. Tre respiri lenti."
+  },
+  {
+   "l1": "Domani, se ti serve,",
+   "l2": "chiedi con *calma*. Di giorno.",
+   "art": "girl",
+   "mood": "calm",
+   "look": "cam",
+   "dur": 2.8,
+   "say": "Domani, se ti serve, chiedi con calma. Di giorno."
+  },
+  {
+   "l1": "Alle 03:12 vince la paura.",
+   "l2": "Di giorno, vinci *tu*.",
+   "art": "face",
+   "mood": "happy",
+   "look": "cam",
+   "bg": "spot",
+   "dur": 2.8,
+   "say": "Alle tre e dodici vince la paura. Di giorno, vinci tu."
+  },
+  {
+   "l1": "Due cose, prima di andare.",
+   "l2": "",
+   "art": "cta",
+   "label": "Salva|per rileggerlo alle 03:12|Condividi|con l'amica che controlla",
+   "dur": 3.6,
+   "say": "Salvalo, per rileggerlo alle tre di notte. E mandalo all'amica che controlla."
+  }
+ ]
+}

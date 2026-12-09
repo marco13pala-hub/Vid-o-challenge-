@@ -248,6 +248,26 @@ def art_bubbles(d,lines,u,pal,cy,t):
         x0=110 if not mine else 930-w; y0=cy-400+k*230+(1-a)*40
         RR(d,(x0,y0,x0+w*min(1,a),y0+h*min(1.05,a)),56,fill=CREAM if not mine else pal["light"])
         if a>.85: d.text(((x0+45)*S,(y0+30)*S),l,font=f,fill=INK)
+def art_cta(d,cx,cy,t,u,dur,pal,label):
+    """Due call to action fisse (Marco 09/12): label "Salva|motivo|Condividi|motivo". Icona segnalibro e aeroplanino."""
+    p=(label or "Salva|per rileggerlo|Condividi|con un'amica").split("|")
+    for i in range(2):
+        a=spring((u-.1-i*.55)/.45)
+        if a<=0: continue
+        y=cy-330+i*360+(1-a)*120; x0,x1=110,930
+        RR(d,(x0+10,y+14,x1+10,y+300+14),60,fill=mix(pal["top"],(0,0,0),.5))
+        RR(d,(x0,y,x1,y+300),60,fill=CREAM)
+        ix,iy=x0+120,y+150; c=pal["accent"] if sum(pal["accent"])<600 else mix(pal["accent"],INK,.45)
+        if i==0:  # segnalibro
+            pts=[(ix-50,iy-75),(ix+50,iy-75),(ix+50,iy+80),(ix,iy+40),(ix-50,iy+80)]
+            d.polygon([(x*S,y_*S) for x,y_ in pts],fill=c)
+        else:     # aeroplanino
+            pts=[(ix-70,iy+5),(ix+70,iy-70),(ix+20,iy+75),(ix,iy+20)]
+            d.polygon([(x*S,y_*S) for x,y_ in pts],fill=c); LN(d,[(ix+70,iy-70),(ix,iy+20)],CREAM,6)
+        w=p[i*2].upper(); r=p[i*2+1] if len(p)>i*2+1 else ""
+        sc=1+.06*math.sin(t*6+i) if a>=.99 else 1
+        d.text(((x0+220)*S,(y+50)*S),w,font=F(PB,fitF(d,w,PB,int(84*sc),560)),fill=INK)
+        if r: d.text(((x0+222)*S,(y+170)*S),r,font=F(PM,fitF(d,r,PM,40,580)),fill=mix(INK,(120,100,110),.4))
 def art_old(d,name,cx,cy,t,u,pal):
     c=pal["accent"]
     if name=="clock":
@@ -358,6 +378,7 @@ def scene_img(idx,u,t,spec,pal,bgs,n,durs,who):
         elif art=="counter": art_counter(d,540,cy+80,t,u,dur,pal,s.get("label"))
         elif art=="bigword": art_bigword(d,540,cy+60,t,u,dur,pal,s.get("label"))
         elif art=="bubbles": art_bubbles(d,(s.get("label") or "ciao").split("|"),u,pal,cy+60,t)
+        elif art=="cta": art_cta(d,540,cy+40,t,u,dur,pal,s.get("label"))
         elif art=="cover": cover(d,im,pal,520+lean*.3,cy-20+(1-sc)*120+bob*.5,380*sc,540*sc,t)
         else: art_old(d,art,540,cy+40+(1-sc)*120,t,u,pal)
         bi=bio_idx(spec)
@@ -456,6 +477,7 @@ def sfx(dur,spec,starts,durs,pops):
             lb=(s.get("label") or "7").split("|"); s0=int(lb[2]) if len(lb)>2 else 1; span=min(d*.6,1.0); st_=max(1,N-s0+1)
             for j in range(st_): add(st+.05+j*span/st_,pop(1500),0.16)
         if a=="contacts": add(st+d*.42,whoosh(),0.16); add(st+d*.6,ding(990),0.14)
+        if a=="cta": add(st+.1,pop(880),0.25); add(st+.65,pop(1100),0.25)
         if a=="choice" and s.get("reveal"): add(st+d*.62,ding(1568),0.2)
         if s.get("svolta"): add(st,chime(),0.30)
         if s.get("bio") or (i==bio_idx(spec) and spec.get("bio")): add(st+.15,pop(660),0.25)
