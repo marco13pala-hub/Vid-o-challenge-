@@ -177,18 +177,18 @@
    "fx": "burst"
   },
   {
-   "dur": 3.9,
+   "dur": 4.6,
    "bg": "l",
-   "text": "[Scrivimi RISPOSTE] in DM",
+   "text": "[Salvalo] e [mandalo] a un collega",
    "prop": {
-    "type": "chat",
-    "title": "Messaggio a @weborastore.it",
-    "a": "RISPOSTE",
-    "b": "Eccole: cinque modelli pronti."
+    "type": "checklist",
+    "items": [
+     "Salva: per la prossima stella",
+     "Condividi: a chi ha un locale"
+    ]
    },
-   "say": "Scrivimi risposte in DM. E se ti serve, un like.",
-   "midcta": "RISPOSTE",
-   "midcta_text": "Scrivimi RISPOSTE in DM"
+   "say": "Salvalo: ti serve alla prossima recensione. E mandalo a un collega che ha un locale.",
+   "fx": "flash"
   },
   {
    "dur": 3.4,
