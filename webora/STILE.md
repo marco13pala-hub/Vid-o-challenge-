@@ -1,0 +1,5 @@
+# STILE WEBORA (direttiva O di Marco, 09/12/2026)
+- VINCOLO DI MARCO (09/12 ore 03:36, sostituisce la liberta' della direttiva O solo sul colore): il colore di brand WEBORA e' il VIOLA/INDIGO del logo (gradiente da #7b6cff a #4430e6, bianco, lavanda #d6d0ff, inchiostro #1f1580). Tutti i video WEBORA usano questa palette. Logo ufficiale: webora/logo-brand.jpg (da usare cosi' com'e', mai ridisegnato).
+- Tutto il resto (personaggi, tipografia, layout, motore) resta libero.
+- Nuovo motore: tools/motore2.html + tools/motore2.py (canvas, tipografia cinetica, Anton + Poppins). Scene di esempio: webA, webB (WEBORA), ldaA, ldaB (Libera di Amare). Uso: python3 tools/motore2.py <scena> <durata> <audio.m4a> <out.mp4> <W> <H>. L'audio si ricava dal motore vecchio (voce + musica) con lo stesso timing.
+- REGOLA ANTI-SOVRAPPOSIZIONE (Marco): nessun testo o elemento deve coprirne un altro. Controllare con un contact sheet di almeno 10 fotogrammi per video, includendo gli istanti di transizione e tenendo conto dello zoom di camera.
