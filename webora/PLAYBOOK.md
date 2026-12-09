@@ -22,3 +22,11 @@ Aggiornato ogni giorno dall'agente (vedi LEARNING.md nella radice del repo). Sta
 
 ## Ritirate
 (nessuna)
+
+## Aggiornamento 09/12 (dati: 6 video, reach 0-4, 0 interazioni: NESSUNA regola puo' essere promossa o ritirata)
+- Regola 7 (nuova, schema virale con fonte): progettare ogni video per la CONDIVISIONE via DM a un collega (situazione riconoscibile o rischio concreto), perche' per i non follower le "sends" pesano di piu' (Mosseri citato da zoomsphere.com e buffer.com, vedi virali.md 09/12). Stato: IPOTESI.
+- Regola 8 (nuova): primo fotogramma = situazione "specchio" del titolare (notifica, orologio, quiz) con testo completo leggibile senza audio; mai lo stesso oggetto/sfondo di apertura nello stesso giorno o negli ultimi 10 reel. Stato: IPOTESI (esperimento E2 in lab.md).
+- Regola 9 (nuova): risorsa annunciata a meta' video (adesivo + voce) e CTA principale a rotazione (commento / DM / segui+salva / condividi / mi piace), mai la stessa combinazione nello stesso giorno. Stato: regola di processo (direttiva F).
+- Regola 10: parlato misurato prima del render (voce Nicola ~2,7 parole/s a 1.15): durata scena = durata voce + 0,5 s; scene da 2,2-4,2 s; video 42-45 s. Stato: regola di processo (evita "ATTENZIONE voce").
+- Regola 6 (durata): portata a 40-45 s come chiesto da Marco (direttiva D); tempo medio di visione da misurare per durata. Stato: IPOTESI.
+- Dati 08/12: tempo medio di visione 15,8 s (004), 11,9 s (005), 16,9 s (006) su 35-36 s, ma su 0-4 visualizzazioni: rumore, non evidenza.

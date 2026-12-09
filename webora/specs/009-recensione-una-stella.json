@@ -1,0 +1,206 @@
+{
+ "id": "009-recensione-una-stella",
+ "angolo": "Rispondere a una recensione negativa: le regole di Google",
+ "mood": "warm",
+ "scenes": [
+  {
+   "dur": 3.6,
+   "bg": "k",
+   "text": "Ore 23. Una recensione da [una stella.]",
+   "prop": {
+    "type": "clock",
+    "time": "23:12"
+   },
+   "say": "Undici di sera. Una recensione da una stella.",
+   "fx": "shake",
+   "tsize": 68
+  },
+  {
+   "dur": 2.4,
+   "bg": "w",
+   "text": "E ti viene da [rispondere subito]",
+   "prop": {
+    "type": "review",
+    "name": "Cliente (esempio)",
+    "stars": 1,
+    "text": "Attesa lunghissima, e nessuno mi ha salutato."
+   },
+   "say": "Ti viene da rispondere subito."
+  },
+  {
+   "dur": 3.1,
+   "bg": "r",
+   "text": "[Fermo.] La risposta la leggono tutti.",
+   "prop": {
+    "type": "review",
+    "name": "Cliente (esempio)",
+    "stars": 1,
+    "text": "Attesa lunghissima, e nessuno mi ha salutato.",
+    "reply": "Ma come si permette? Lei non sa...",
+    "replyAt": 0.3,
+    "sticker": "STOP",
+    "stickerAt": 1.9
+   },
+   "say": "Fermo. La risposta la leggono tutti.",
+   "fx": "flash",
+   "tsize": 66
+  },
+  {
+   "dur": 3.4,
+   "bg": "v",
+   "text": "È [pubblica.] E chi ha scritto [viene avvisato.]",
+   "prop": {
+    "type": "big",
+    "big": "Tutti",
+    "fs": 110,
+    "small": "la vedono sotto la recensione",
+    "color": "#1f1580"
+   },
+   "say": "È pubblica. E chi ha scritto, viene avvisato.",
+   "tsize": 64
+  },
+  {
+   "dur": 3.2,
+   "bg": "l",
+   "text": "Difenderti, o [la calma?]",
+   "prop": {
+    "type": "quiz",
+    "a": {
+     "label": "Ti difendi",
+     "sub": "a caldo"
+    },
+    "b": {
+     "label": "Rispondi",
+     "sub": "con calma"
+    },
+    "reveal": "b",
+    "revealAt": 2.5
+   },
+   "say": "Cosa conviene? Difenderti, o la calma?"
+  },
+  {
+   "dur": 4.1,
+   "bg": "k",
+   "text": "Ti mando [5 risposte pronte]",
+   "prop": {
+    "type": "chat",
+    "title": "Messaggio a @weborastore.it",
+    "a": "RISPOSTE",
+    "b": "Eccole: cinque modelli pronti."
+   },
+   "say": "Cinque risposte pronte? Scrivimi risposte in DM.",
+   "fx": "burst",
+   "midcta": "RISPOSTE",
+   "midcta_text": "Scrivimi RISPOSTE in DM"
+  },
+  {
+   "dur": 3.2,
+   "bg": "w",
+   "text": "Le regole le dà [Google]",
+   "prop": {
+    "type": "big",
+    "big": "4",
+    "small": "regole per le recensioni negative",
+    "color": "#4430e6"
+   },
+   "say": "Le regole le dà Google. Eccone quattro.",
+   "fx": "flash"
+  },
+  {
+   "dur": 2.8,
+   "bg": "v",
+   "text": "[1] Niente [attacchi personali]",
+   "prop": {
+    "type": "checklist",
+    "items": [
+     "Niente attacchi",
+     "Proteggi la privacy"
+    ]
+   },
+   "say": "Uno. Niente attacchi personali."
+  },
+  {
+   "dur": 2.8,
+   "bg": "l",
+   "text": "[2] Sii [onesto] sui limiti",
+   "prop": {
+    "type": "list",
+    "items": [
+     "Spiega i tuoi limiti veri"
+    ]
+   },
+   "say": "Due. Sii onesto sui tuoi limiti."
+  },
+  {
+   "dur": 2.7,
+   "bg": "w",
+   "text": "[3] Scusati, se è [giusto]",
+   "prop": {
+    "type": "review",
+    "name": "Cliente (esempio)",
+    "stars": 1,
+    "text": "Attesa lunghissima, e nessuno mi ha salutato.",
+    "reply": "Ha ragione, sabato eravamo pochi. Ci scusi per l'attesa.",
+    "replyAt": 0.4
+   },
+   "say": "Tre. Scusati, quando è giusto."
+  },
+  {
+   "dur": 3.2,
+   "bg": "k",
+   "text": "[4] Rispondi [presto,] a mente fredda",
+   "prop": {
+    "type": "clock",
+    "time": "08:30",
+    "sticker": "il mattino dopo"
+   },
+   "say": "Quattro. Rispondi presto, ma a mente fredda.",
+   "fx": "flash",
+   "tsize": 66
+  },
+  {
+   "dur": 2.5,
+   "bg": "v",
+   "text": "Chi legge dopo vede che [rispondi]",
+   "prop": {
+    "type": "review",
+    "name": "Cliente (esempio)",
+    "stars": 1,
+    "text": "Attesa lunghissima, e nessuno mi ha salutato.",
+    "reply": "Ha ragione, sabato eravamo pochi. Ci scusi per l'attesa.",
+    "replyAt": 0.2,
+    "sticker": "risposta da titolare",
+    "stickerColor": "#1FAE6B",
+    "stickerAt": 1.2
+   },
+   "say": "Chi legge dopo, vede che rispondi.",
+   "fx": "burst"
+  },
+  {
+   "dur": 3.9,
+   "bg": "l",
+   "text": "[Scrivimi RISPOSTE] in DM",
+   "prop": {
+    "type": "chat",
+    "title": "Messaggio a @weborastore.it",
+    "a": "RISPOSTE",
+    "b": "Eccole: cinque modelli pronti."
+   },
+   "say": "Scrivimi risposte in DM. E se ti serve, un like.",
+   "midcta": "RISPOSTE",
+   "midcta_text": "Scrivimi RISPOSTE in DM"
+  },
+  {
+   "dur": 3.4,
+   "bg": "k",
+   "text": "La prossima, alle 23, [non ti rovina la notte]",
+   "prop": {
+    "type": "clock",
+    "time": "23:12",
+    "sticker": "respira"
+   },
+   "say": "Così, la stella delle undici non ti rovina la notte.",
+   "tsize": 62
+  }
+ ]
+}

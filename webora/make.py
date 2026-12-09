@@ -50,15 +50,20 @@ def synth(spec,T,path,voice=None):
     def blip(f=880,L=.12): return tone(f,L,'sin')*env(int(L*sr),.002,.05)
     def ding(): L=.6; return (tone(1320,L,'sin')+.5*tone(1980,L,'sin'))*env(int(L*sr),.002,.18)
     def thud(): L=int(.5*sr); t=np.arange(L)/sr; f=60+120*np.exp(-t*30); return np.sin(2*np.pi*np.cumsum(f)/sr)*np.exp(-t*8)+0.3*rng.randn(L)*np.exp(-t*40)
-    bpm=spec.get('bpm',112); beat=60/bpm
-    chords=[(220,261.63,329.63),(174.61,220,261.63),(261.63,329.63,392),(196,246.94,293.66)]
-    bass=[55,43.65,65.41,49]; b=0
+    # musichetta originale sintetizzata: atmosfera per video (spec "mood"), sempre sotto la voce (ducking piu' sotto)
+    MOODS={'bright':dict(bpm=118,ch=[(261.63,329.63,392),(196,246.94,293.66),(220,261.63,329.63),(174.61,220,261.63)],bs=[65.41,49,55,43.65],kick=1,arp=1),
+           'tense':dict(bpm=96,ch=[(220,261.63,329.63),(174.61,220,261.63),(164.81,207.65,246.94),(220,261.63,329.63)],bs=[55,43.65,41.2,55],kick=.6,arp=.7),
+           'warm':dict(bpm=86,ch=[(174.61,220,261.63,329.63),(220,261.63,329.63,392),(146.83,174.61,220,261.63),(196,246.94,293.66,349.23)],bs=[43.65,55,36.71,49],kick=.35,arp=.8),
+           'drive':dict(bpm=112,ch=[(220,261.63,329.63),(174.61,220,261.63),(261.63,329.63,392),(196,246.94,293.66)],bs=[55,43.65,65.41,49],kick=1,arp=1)}
+    M=MOODS.get(spec.get('mood','drive'),MOODS['drive'])
+    bpm=spec.get('bpm',M['bpm']); beat=60/bpm; chords=M['ch']; bass=M['bs']; b=0
     while b*beat<T:
         t=b*beat; bar=(b//4)%4
-        add(kick(),t,.55); add(hat(),t+beat/2,.18)
+        add(kick(),t,.55*M['kick']); add(hat(),t+beat/2,.18*M['kick'])
         if b%2: add(hat(),t+beat/4*3,.07)
         for k in range(2): add(tone(bass[bar],beat/2,'saw')*env(int(beat/2*sr),.005,.2),t+k*beat/2,.16)
-        for k,f in enumerate((chords[bar]*2)[:4]): add(tone(f*2,.2,'tri')*env(int(.2*sr),.003,.09),t+k*beat/4,.10)
+        for k,f in enumerate((list(chords[bar])*2)[:4]): add(tone(f*2,.2,'tri')*env(int(.2*sr),.003,.09),t+k*beat/4,.10*M['arp'])
+        if b%4==0: add(sum(tone(f,beat*4,'sin') for f in chords[bar])*env(int(beat*4*sr),.3,beat*2)*.5,t,.06)
         b+=1
     t0=0
     for i,s in enumerate(spec['scenes']):
@@ -69,7 +74,7 @@ def synth(spec,T,path,voice=None):
         if 'flash' in fx: add(whoosh(.2),t0+.08,.3)
         if ty=='ban': add(thud(),o+1.7+.1,.9)
         elif ty in('preview','free'): add(ding(),o+.7+.15,.35)
-        elif ty=='chat': add(blip(500,.12),o+1.0,.3); add(blip(420,.12),o+2.0,.3)
+        elif ty=='chat': add(blip(500,.12),o+.5,.3); add(blip(420,.12),o+1.2,.3)
         elif ty=='checklist':
             for k in range(len(p.get('items',[]))): add(blip(1100+120*k,.1),o+.9+k*.8,.3)
         elif ty=='list':
@@ -81,10 +86,29 @@ def synth(spec,T,path,voice=None):
         elif ty=='price': add(blip(900,.1),o+2.4,.3)
         elif ty=='comment': add(ding(),o+2.0,.3)
         elif ty=='big': add(thud(),o+.35,.6)
+        elif ty=='sms':
+            for k in range(len(p.get('notes',[]))): add(blip(1320,.08),o+.5+k*.9,.3); add(blip(1760,.1),o+.58+k*.9,.25)
+            if p.get('sticker'): add(thud(),o+.6+len(p.get('notes',[]))*.9,.6)
+        elif ty=='code':
+            for k in range(6): add(blip(1500,.05),o+.5+k*.22,.28)
+            if p.get('sticker'): add(thud() if p.get('state')=='danger' else ding(),o+p.get('stickerAt',2.1),.5)
+        elif ty=='quiz':
+            R=p.get('revealAt',2.4)
+            for k in range(3): add(blip(880,.07),o+.8+k*(R-.8)/3,.3)
+            add(ding(),o+R,.45)
+        elif ty=='devices': add(whoosh(.8),o+p.get('moveAt',1.0),.35); add(ding(),o+p.get('moveAt',1.0)+1.0,.3)
+        elif ty=='review':
+            add(blip(520,.1),o+.3,.25)
+            if p.get('reply'): add(blip(1200,.08),o+p.get('replyAt',1.4),.3)
+        elif ty=='clock':
+            for k in range(int(s['dur']*2)): add(blip(2400 if k%2 else 1800,.03),o+k*.5,.12)
         t0+=s['dur']
     f=np.ones(n); k=int((T-1.0)*sr); f[k:]=np.linspace(1,0,n-k); out*=f
     out=np.tanh(out*1.1); out/=np.max(np.abs(out))/0.8
-    if voice is not None: out=np.tanh(out*0.38+voice*1.0); out*=f
+    if voice is not None:
+        # ducking: la base scende quando parla Nicola (inviluppo della voce lisciato ~120 ms)
+        e=np.abs(voice); w=int(.12*sr); e=np.convolve(e,np.ones(w)/w,'same'); e=np.minimum(1,e/0.08)
+        out=np.tanh(out*(0.36-0.16*e)+voice*1.0); out*=f
     wav.write(path,sr,(out*32767).astype(np.int16))
 # ---------------- voce (opzionale) ----------------
 # Voce maschile italiana "Nicola" (Kokoro v1.0 via sherpa-onnx), velocita' 1.15 = energica e giovanile (scelta di Marco).

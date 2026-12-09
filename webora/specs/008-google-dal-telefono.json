@@ -1,0 +1,194 @@
+{
+ "id": "008-google-dal-telefono",
+ "angolo": "Mobile-first: Google guarda la versione da telefono del sito",
+ "mood": "bright",
+ "scenes": [
+  {
+   "dur": 3.3,
+   "bg": "l",
+   "text": "Tu lo guardi dal computer. [E Google?]",
+   "prop": {
+    "type": "devices",
+    "moveAt": 99
+   },
+   "say": "Tu il sito lo guardi dal computer. E Google?",
+   "tsize": 68
+  },
+  {
+   "dur": 3.0,
+   "bg": "w",
+   "text": "[A] computer o [B] telefono?",
+   "prop": {
+    "type": "quiz",
+    "a": {
+     "label": "Computer",
+     "sub": "lo schermo grande"
+    },
+    "b": {
+     "label": "Telefono",
+     "sub": "lo schermo in tasca"
+    },
+    "reveal": "b",
+    "revealAt": 2.4
+   },
+   "say": "Computer, o telefono?"
+  },
+  {
+   "dur": 3.1,
+   "bg": "v",
+   "text": "Il [telefono.] Si chiama mobile first.",
+   "prop": {
+    "type": "big",
+    "big": "1°",
+    "small": "prima il telefono",
+    "color": "#1FAE6B"
+   },
+   "say": "Il telefono. Si chiama mobile first.",
+   "fx": "flash"
+  },
+  {
+   "dur": 4.2,
+   "bg": "k",
+   "text": "Google usa la [versione da telefono]",
+   "prop": {
+    "type": "devices",
+    "moveAt": 0.5,
+    "sticker": "conta questa"
+   },
+   "say": "Google usa la versione da telefono. Anche per posizionarti.",
+   "tsize": 66
+  },
+  {
+   "dur": 3.3,
+   "bg": "r",
+   "text": "Se lì [manca qualcosa]...",
+   "prop": {
+    "type": "checklist",
+    "icon": "x",
+    "items": [
+     "Prezzi spariti",
+     "Testo tagliato",
+     "Orari nascosti"
+    ]
+   },
+   "say": "Se lì manca qualcosa, Google rischia di non vederlo.",
+   "fx": "shake"
+  },
+  {
+   "dur": 3.4,
+   "bg": "v",
+   "text": "La checklist completa te la mando",
+   "prop": {
+    "type": "comment",
+    "word": "MOBILE",
+    "note": "checklist in privato"
+   },
+   "say": "La checklist completa? Commenta mobile.",
+   "fx": "burst",
+   "midcta": "MOBILE",
+   "midcta_text": "Commenta MOBILE: ti mando la checklist"
+  },
+  {
+   "dur": 3.0,
+   "bg": "w",
+   "text": "Controlla [tre cose,] dal telefono",
+   "prop": {
+    "type": "big",
+    "big": "3",
+    "color": "#4430e6"
+   },
+   "say": "Controlla tre cose. Dal telefono.",
+   "fx": "flash"
+  },
+  {
+   "dur": 3.1,
+   "bg": "l",
+   "text": "[1] Stessi [contenuti]",
+   "prop": {
+    "type": "list",
+    "items": [
+     "Stessi testi",
+     "Stesse foto",
+     "Stessi prezzi"
+    ]
+   },
+   "say": "Uno. Stessi contenuti del computer."
+  },
+  {
+   "dur": 2.2,
+   "bg": "v",
+   "text": "[2] Stessi [titoli]",
+   "prop": {
+    "type": "list",
+    "items": [
+     "Titoli chiari, uguali al computer"
+    ]
+   },
+   "say": "Due. Stessi titoli."
+  },
+  {
+   "dur": 3.7,
+   "bg": "w",
+   "text": "[3] Niente di [nascosto] dietro un tocco",
+   "prop": {
+    "type": "checklist",
+    "icon": "x",
+    "items": [
+     "Testo che compare solo se tocchi"
+    ]
+   },
+   "say": "Tre. Niente contenuti nascosti dietro un tocco.",
+   "fx": "shake",
+   "tsize": 66
+  },
+  {
+   "dur": 4.0,
+   "bg": "k",
+   "text": "Prova ora: apri il sito [dal telefono]",
+   "prop": {
+    "type": "devices",
+    "moveAt": 0.4,
+    "sticker": "come un cliente"
+   },
+   "say": "Prova ora. Apri il sito dal telefono, come un cliente.",
+   "fx": "burst"
+  },
+  {
+   "dur": 3.4,
+   "bg": "v",
+   "text": "[Salvalo] e seguimi",
+   "prop": {
+    "type": "list",
+    "items": [
+     "Salva il video",
+     "Segui @weborastore.it"
+    ],
+    "sticker": "un trucco al giorno",
+    "stickerTop": 340
+   },
+   "say": "Salvalo, e seguimi. Un trucco al giorno.",
+   "midcta": "MOBILE",
+   "midcta_text": "Commenta MOBILE: ti mando la checklist"
+  },
+  {
+   "dur": 3.8,
+   "bg": "l",
+   "text": "Google ti guarda [dal telefono.] E tu?",
+   "prop": {
+    "type": "quiz",
+    "a": {
+     "label": "Computer",
+     "sub": "lo schermo grande"
+    },
+    "b": {
+     "label": "Telefono",
+     "sub": "lo schermo in tasca"
+    },
+    "reveal": "b",
+    "revealAt": 1.6
+   },
+   "say": "Google ti guarda dal telefono. E tu, da dove guardi?",
+   "tsize": 66
+  }
+ ]
+}

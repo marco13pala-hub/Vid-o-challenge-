@@ -1,0 +1,213 @@
+{
+ "id": "007-codice-uozzap",
+ "angolo": "Furto account Uozzap col codice a 6 cifre: verifica in due passaggi",
+ "mood": "tense",
+ "scenes": [
+  {
+   "dur": 3.1,
+   "bg": "k",
+   "text": "Un contatto ti scrive: [«mi rimandi il codice?»]",
+   "prop": {
+    "type": "sms",
+    "time": "10:42",
+    "day": "martedì",
+    "notes": [
+     {
+      "app": "Uozzap",
+      "from": "Luca, fornitore",
+      "msg": "Ciao, ti ho inviato un codice per sbaglio, me lo rimandi?"
+     }
+    ]
+   },
+   "say": "Un contatto ti scrive: mi rimandi il codice?",
+   "fx": "shake",
+   "tsize": 66
+  },
+  {
+   "dur": 2.7,
+   "bg": "w",
+   "text": "Sei cifre. Sembra [niente.]",
+   "prop": {
+    "type": "code",
+    "code": "582914",
+    "label": "Codice via SMS"
+   },
+   "say": "Sei cifre. Sembra niente."
+  },
+  {
+   "dur": 2.6,
+   "bg": "r",
+   "text": "È la [chiave] del tuo account",
+   "prop": {
+    "type": "big",
+    "big": "6",
+    "small": "cifre = il tuo Uozzap",
+    "color": "#1f1580"
+   },
+   "say": "Invece, è la chiave del tuo account.",
+   "fx": "flash"
+  },
+  {
+   "dur": 2.4,
+   "bg": "w",
+   "text": "Lo mandi, e ti [rubano] l'account",
+   "prop": {
+    "type": "ban",
+    "sticker": "ACCOUNT RUBATO"
+   },
+   "say": "Lo mandi, e ti rubano l'account.",
+   "fx": "shake"
+  },
+  {
+   "dur": 3.0,
+   "bg": "k",
+   "text": "E scrivono ai [tuoi contatti]",
+   "prop": {
+    "type": "sms",
+    "time": "10:44",
+    "notes": [
+     {
+      "app": "Uozzap",
+      "from": "Il tuo negozio",
+      "msg": "Ciao, ti ho inviato un codice per sbaglio..."
+     },
+     {
+      "app": "Uozzap",
+      "from": "Il tuo negozio",
+      "msg": "Ciao, ti ho inviato un codice per sbaglio..."
+     }
+    ],
+    "sticker": "A CATENA"
+   },
+   "say": "Poi scrivono ai tuoi contatti, col tuo nome."
+  },
+  {
+   "dur": 3.3,
+   "bg": "l",
+   "text": "La guida anti furto te la mando io",
+   "prop": {
+    "type": "comment",
+    "word": "SICUREZZA",
+    "note": "guida in privato"
+   },
+   "say": "La guida completa? Commenta sicurezza.",
+   "fx": "burst",
+   "midcta": "SICUREZZA",
+   "midcta_text": "Commenta SICUREZZA: ti mando la guida"
+  },
+  {
+   "dur": 2.3,
+   "bg": "v",
+   "text": "Ma allora, [come ti difendi?]",
+   "prop": {
+    "type": "big",
+    "big": "?",
+    "fs": 220
+   },
+   "say": "Ma allora, come ti difendi?",
+   "fx": "flash"
+  },
+  {
+   "dur": 3.0,
+   "bg": "w",
+   "text": "[1] Il codice [non si manda.] Mai.",
+   "prop": {
+    "type": "code",
+    "code": "582914",
+    "state": "danger",
+    "sticker": "NON SI GIRA",
+    "stickerAt": 1.9
+   },
+   "say": "Uno. Il codice non si manda. Mai."
+  },
+  {
+   "dur": 3.1,
+   "bg": "l",
+   "text": "[2] Attiva la [verifica in due passaggi]",
+   "prop": {
+    "type": "code",
+    "code": "193746",
+    "state": "pin",
+    "label": "PIN di sei cifre",
+    "sticker": "PROTETTO"
+   },
+   "say": "Due. Attiva la verifica in due passaggi.",
+   "fx": "burst",
+   "tsize": 64
+  },
+  {
+   "dur": 3.7,
+   "bg": "v",
+   "text": "La trovi nelle [impostazioni]",
+   "prop": {
+    "type": "list",
+    "items": [
+     "Impostazioni",
+     "Verifica in due passaggi",
+     "Attiva e scegli il PIN"
+    ]
+   },
+   "say": "È nelle impostazioni. Scegli un PIN solo tuo."
+  },
+  {
+   "dur": 2.8,
+   "bg": "k",
+   "text": "[3] Dubbi? [Chiamalo.]",
+   "prop": {
+    "type": "chat",
+    "title": "Luca, fornitore",
+    "a": "Mi rimandi il codice?",
+    "b": "Ti chiamo un attimo."
+   },
+   "say": "Tre. Hai un dubbio? Chiamalo.",
+   "fx": "flash"
+  },
+  {
+   "dur": 3.2,
+   "bg": "r",
+   "text": "Se succede: [avvisa] e denuncia",
+   "prop": {
+    "type": "checklist",
+    "items": [
+     "Avvisa i tuoi contatti",
+     "Fai denuncia alla Polizia"
+    ]
+   },
+   "say": "Se succede, avvisa i contatti, e fai denuncia.",
+   "fx": "shake"
+  },
+  {
+   "dur": 3.7,
+   "bg": "v",
+   "text": "[Mandalo] a un collega",
+   "prop": {
+    "type": "list",
+    "items": [
+     "Il collega del bar",
+     "La parrucchiera di fronte",
+     "Il tuo fornitore"
+    ],
+    "sticker": "INVIA",
+    "stickerTop": 340
+   },
+   "say": "Mandalo a un collega. E commenta sicurezza.",
+   "fx": "burst",
+   "midcta": "SICUREZZA",
+   "midcta_text": "Commenta SICUREZZA: ti mando la guida"
+  },
+  {
+   "dur": 3.2,
+   "bg": "k",
+   "text": "La prossima volta: [«il codice? No.»]",
+   "prop": {
+    "type": "code",
+    "code": "193746",
+    "state": "pin",
+    "sticker": "PROTETTO",
+    "stickerAt": 1.6
+   },
+   "say": "Così, se ti chiedono il codice, sai cosa dire.",
+   "tsize": 64
+  }
+ ]
+}
