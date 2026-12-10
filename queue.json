@@ -264,7 +264,10 @@
    },
    "variabile_testata": "protagonista con un nome in un momento preciso (Sara, 23:00) con una scelta (archiviare o rileggere)",
    "primo_commento": "Quando rileggi, a quale messaggio ti fermi? Basta la data.",
-   "stato": "programmato"
+   "stato": "programmato",
+   "buffer_id": "6b1a4588eaf8fcd7acaafc9e",
+   "isAiGenerated": true,
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/7e4cb44fba2233c4f7293048a0c49f61d234db7e/videos/2026-12-10-da-lui-cop.mp4"
   },
   {
    "file": "2026-12-10-amare-cop.mp4",
@@ -319,7 +322,10 @@
    },
    "variabile_testata": "protagonista con un nome (Marta) in un momento preciso con una scelta A/B",
    "primo_commento": "Sincera: A (chiedi) o B (fai finta di niente)? Scrivi solo la lettera.",
-   "stato": "programmato"
+   "stato": "programmato",
+   "buffer_id": "6b1a4589c0e3979f17cccd02",
+   "isAiGenerated": true,
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/7e4cb44fba2233c4f7293048a0c49f61d234db7e/videos/2026-12-10-amare-cop.mp4"
   },
   {
    "file": "2026-12-10-andare-cop.mp4",
@@ -374,7 +380,10 @@
    },
    "variabile_testata": "protagonista con un nome (Irene) in un momento preciso (domenica 21:00) con una scelta (aspettare o fare una cosa per sé)",
    "primo_commento": "Se stasera non aspettassi nessun messaggio, che cosa piccola faresti per te?",
-   "stato": "programmato"
+   "stato": "programmato",
+   "buffer_id": "6b1a4589ea9a707d3949bfac",
+   "isAiGenerated": true,
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/7e4cb44fba2233c4f7293048a0c49f61d234db7e/videos/2026-12-10-andare-cop.mp4"
   }
  ]
 }
