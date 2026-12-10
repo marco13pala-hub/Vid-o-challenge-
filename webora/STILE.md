@@ -21,3 +21,4 @@
 - Voce Nicola (tools/tts.py) a 1.2; la durata di ogni scena = durata della voce (niente "ATTENZIONE voce").
 - Disegni: plane, coins, piggy, phone, box, receipt, clock, check, warn, comment (sito + barra che scrive ANTEPRIMA + GRATIS), follow (logo + "+ SEGUI"), save (segnalibro). Aggiungere nuovi art_<nome> nello stesso stile.
 - Modello: specs/000-modello-veloce-volo.json -> videos/000-modello-veloce-volo.mp4 (31,5 s; ganci a 0 / 5,0 / 7,9 s, ANTEPRIMA a 10,4 s, SALVA 24,9 s, SEGUI 26,6 s).
+- Aggiornato: CTA del mezzo = scena art "follow" (SEGUIMI per risparmiare o fare soldi); chiusura = "save" + "Seguimi: ogni giorno un nuovo metodo". La scena "comment" con ANTEPRIMA resta nel motore ma non si usa.

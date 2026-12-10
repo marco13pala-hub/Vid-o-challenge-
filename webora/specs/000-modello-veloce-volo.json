@@ -1,15 +1,126 @@
-{"id":"000-modello-veloce-volo","metodo":"Compensazione per volo in ritardo (Reg. CE 261/2004)","fonte":"https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_it.htm",
-"scenes":[
-{"art":"plane","say":"Volo in ritardo di tre ore? Ti spettano fino a seicento euro.","words":["VOLO IN","*RITARDO?","TI SPETTANO","FINO A","*600 €"]},
-{"art":"coins","say":"E quasi nessuno li chiede.","words":["E QUASI","*NESSUNO","LI CHIEDE"]},
-{"art":"warn","say":"La compagnia non te lo dice. Ma è una regola europea.","words":["NON TE","LO DICE","*REGOLA","*EUROPEA"]},
-{"art":"clock","say":"E se ti dicono sciopero? Attento: non sempre vale.","words":["SCIOPERO?","*ATTENTO","NON SEMPRE","*VALE"]},
-{"art":"comment","say":"Hai un'attività? Commenta anteprima: ti preparo gratis l'anteprima del tuo sito.","words":["HAI UN'","*ATTIVITÀ?","COMMENTA","*ANTEPRIMA","IL TUO SITO","*GRATIS"],"cta":true},
-{"art":"check","say":"Uno. Arrivi con tre ore o più di ritardo.","words":["1.","*3 ORE","O PIÙ"]},
-{"art":"receipt","say":"Due. Reclamo scritto alla compagnia.","words":["2.","*RECLAMO","ALLA COMPAGNIA"]},
-{"art":"phone","say":"Tre. Nessuna risposta in due mesi? Autorità nazionale.","words":["3.","DUE MESI?","*AUTORITÀ","NAZIONALE"]},
-{"art":"warn","say":"Maltempo, o circostanze eccezionali? Lì non ti spetta.","words":["MALTEMPO?","*NON TI","*SPETTA"]},
-{"art":"save","say":"Salvalo, per il prossimo volo.","words":["*SALVALO","PER IL","PROSSIMO VOLO"],"cta":true},
-{"art":"follow","say":"Seguimi: un metodo nuovo ogni giorno.","words":["*SEGUIMI","UN METODO","*OGNI GIORNO"],"cta":true},
-{"art":"plane","say":"Ritardo? Non arrabbiarti. Chiedi i tuoi soldi.","words":["RITARDO?","*CHIEDI","I TUOI SOLDI"]}
-]}
+{
+ "id": "000-modello-veloce-volo",
+ "metodo": "Compensazione per volo in ritardo (Reg. CE 261/2004)",
+ "fonte": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_it.htm",
+ "scenes": [
+  {
+   "art": "plane",
+   "say": "Volo in ritardo di tre ore? Ti spettano fino a seicento euro.",
+   "words": [
+    "VOLO IN",
+    "*RITARDO?",
+    "TI SPETTANO",
+    "FINO A",
+    "*600 €"
+   ]
+  },
+  {
+   "art": "coins",
+   "say": "E quasi nessuno li chiede.",
+   "words": [
+    "E QUASI",
+    "*NESSUNO",
+    "LI CHIEDE"
+   ]
+  },
+  {
+   "art": "warn",
+   "say": "La compagnia non te lo dice. Ma è una regola europea.",
+   "words": [
+    "NON TE",
+    "LO DICE",
+    "*REGOLA",
+    "*EUROPEA"
+   ]
+  },
+  {
+   "art": "clock",
+   "say": "E se ti dicono sciopero? Attento: non sempre vale.",
+   "words": [
+    "SCIOPERO?",
+    "*ATTENTO",
+    "NON SEMPRE",
+    "*VALE"
+   ]
+  },
+  {
+   "art": "follow",
+   "say": "Vuoi risparmiare, o fare soldi? Seguimi, e non perderti il prossimo.",
+   "words": [
+    "VUOI",
+    "*RISPARMIARE",
+    "O FARE",
+    "*SOLDI?",
+    "*SEGUIMI"
+   ],
+   "cta": true
+  },
+  {
+   "art": "check",
+   "say": "Uno. Arrivi con tre ore o più di ritardo.",
+   "words": [
+    "1.",
+    "*3 ORE",
+    "O PIÙ"
+   ]
+  },
+  {
+   "art": "receipt",
+   "say": "Due. Reclamo scritto alla compagnia.",
+   "words": [
+    "2.",
+    "*RECLAMO",
+    "ALLA COMPAGNIA"
+   ]
+  },
+  {
+   "art": "phone",
+   "say": "Tre. Nessuna risposta in due mesi? Autorità nazionale.",
+   "words": [
+    "3.",
+    "DUE MESI?",
+    "*AUTORITÀ",
+    "NAZIONALE"
+   ]
+  },
+  {
+   "art": "warn",
+   "say": "Maltempo, o circostanze eccezionali? Lì non ti spetta.",
+   "words": [
+    "MALTEMPO?",
+    "*NON TI",
+    "*SPETTA"
+   ]
+  },
+  {
+   "art": "save",
+   "say": "Salvalo, per il prossimo volo.",
+   "words": [
+    "*SALVALO",
+    "PER IL",
+    "PROSSIMO VOLO"
+   ],
+   "cta": true
+  },
+  {
+   "art": "coins",
+   "say": "Seguimi: ogni giorno un nuovo metodo.",
+   "words": [
+    "*SEGUIMI",
+    "OGNI GIORNO",
+    "*UN NUOVO",
+    "*METODO"
+   ],
+   "cta": true
+  },
+  {
+   "art": "plane",
+   "say": "Ritardo? Non arrabbiarti. Chiedi i tuoi soldi.",
+   "words": [
+    "RITARDO?",
+    "*CHIEDI",
+    "I TUOI SOLDI"
+   ]
+  }
+ ]
+}
