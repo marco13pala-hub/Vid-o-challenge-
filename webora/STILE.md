@@ -15,3 +15,9 @@
 - tools/thumb.py: helper comuni WEBORA (w_logo pillola col logo ufficiale, w_chip etichetta con bordo inchiostro, w_confetti, w_phone, w_taps cerchi di tocco colorabili) + copertine webora-010/011/012. Riutilizzarli per le prossime copertine.
 - Struttura dei reel: tre ganci (0-2, 7-8, 11-12 s) e scena risorsa a 15-16 s (regola fissa di Marco del 10/12). Nessuna modifica a make.py/engine.html oggi.
 - Attenzione: la prop "free" accetta solo parole brevi nel cerchio (max ~4 caratteri); per parole lunghe usare "big" con fs 72.
+
+## 10/12 tardi: motore veloce webora/fast.py (Marco: "piu' veloce e dinamico, vedi automation Lumi")
+- Adattato dal modello Lumi approvato (lumi/fast.py): 1080x1920, parole giganti a tempo con la voce (Anton, "*" = gialla gigante; con "cta": true pillola verde), colpo di zoom e scossa a ogni parola, stacchi con scorrimento + flash + sdoppiamento RGB, cassa a 128 bpm con whoosh e colpi, barra di avanzamento gialla, pillola logo.
+- Voce Nicola (tools/tts.py) a 1.2; la durata di ogni scena = durata della voce (niente "ATTENZIONE voce").
+- Disegni: plane, coins, piggy, phone, box, receipt, clock, check, warn, comment (sito + barra che scrive ANTEPRIMA + GRATIS), follow (logo + "+ SEGUI"), save (segnalibro). Aggiungere nuovi art_<nome> nello stesso stile.
+- Modello: specs/000-modello-veloce-volo.json -> videos/000-modello-veloce-volo.mp4 (31,5 s; ganci a 0 / 5,0 / 7,9 s, ANTEPRIMA a 10,4 s, SALVA 24,9 s, SEGUI 26,6 s).

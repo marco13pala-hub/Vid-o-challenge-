@@ -15,7 +15,9 @@ Marco: "i trucchi digitali per titolari non sono interessanti". Da 11/12 ogni re
 - Pubblico: italiani che vogliono arrotondare partendo con pochi soldi o a costo zero.
 - Filoni: soldi che ti spettano e non chiedi (rimborsi per legge, detrazioni, bonus ufficiali, somme dormienti); vendere cio' che hai gia'; micro-servizi con un'abilita' che hai; affittare cose che non usi; servizi semplici per attivita' locali (ponte verso WEBORA); risparmi che diventano entrate; lavoretti con domanda vera; errori che fanno perdere soldi.
 - Onesta': solo metodi legali e verificati con fonte ufficiale; mai guadagni promessi o cifre inventate (solo importi fissati da norme/fonti ufficiali, con le condizioni); sempre il limite vero in una frase (tempo, condizioni, tasse); vietati trading, cripto, scommesse, multilevel, "metodi segreti", corsi da comprare.
-- Restano tutte le regole fisse: voce Nicola, risorsa con parola chiave al secondo 15 (mini guida del metodo in risorse/), salva + condividi + segui in chiusura, copertina curata viola/indigo con logo, etichetta IA.
+- AGGIORNATO 10/12 tardi (Marco: "piu' veloce e dinamico, vedi Lumi"): motore webora/fast.py (1080x1920, 22-32 s, parole giganti a tempo con la voce, stacchi con flash, cassa a 128 bpm), modello webora/videos/000-modello-veloce-volo.mp4.
+- CTA nuove: COMMENTA ANTEPRIMA nel mezzo (10-15 s) per l'anteprima gratuita del sito web dell'azienda; in chiusura SALVA + SEGUI. Niente piu' risorse con parola chiave, niente condividi.
+- Restano: voce Nicola, tre ganci nei primi ~11 s, copertina curata viola/indigo con logo, etichetta IA, fonti verificate.
 - Le istruzioni complete sono nel prompt della pianificata "INSTAGRAM AUTOMATION WEBORA" (aggiornato il 10/12 sera).
 
 ## 0. CONTENUTO DEI VIDEO (STORICO fino al 10/12: superato dalla sezione 0-BIS) (dal 08/12, richiesta di Marco: prevale su ogni altra indicazione di contenuto e di CTA)

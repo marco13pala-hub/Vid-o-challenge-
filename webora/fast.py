@@ -1,0 +1,300 @@
+#!/usr/bin/env python3
+"""Reel WEBORA versione VELOCE (dal 10/12/2026 sera, richiesta di Marco: "piu' veloce e dinamico, vedi Lumi").
+Stesso schema del modello Lumi approvato (lumi/fast.py): parole giganti a tempo con la voce, stacchi con
+scorrimento + flash + sdoppiamento colore, colpo di zoom e scossa a ogni parola, cassa a 128 bpm, barra di avanzamento.
+Voce: Nicola (Kokoro im_nicola, tools/tts.py). Palette WEBORA (indigo/viola/lavanda + giallo/verde come accenti), logo ufficiale.
+
+Uso: python3 webora/fast.py webora/specs/NNN-nome.json webora/videos/NNN-nome.mp4 [--stills cartella]
+Spec: {"id":..., "scenes":[{"art":"plane","say":"testo parlato","words":["*PAROLA","ALTRE PAROLE"],"cta":false}, ...]}
+- art: plane | coins | phone | box | piggy | receipt | clock | comment | follow | save | check | warn
+- words: gruppi da 1-3 parole che compaiono a tempo con la voce; "*" = parola gigante gialla.
+- "cta": true colora le parole "*" in verde (scene COMMENTA ANTEPRIMA / SEGUI / SALVA).
+Stampa i secondi di inizio di ogni scena: servono per controllare i tre ganci (0-2, ~7, ~11 s) e ANTEPRIMA a meta'.
+"""
+import sys, os, math, json, subprocess, wave
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(HERE, '..')
+sys.path.insert(0, os.path.join(ROOT, 'tools'))
+import tts
+
+W, H, FPS = 1080, 1920, 30
+INK, V2, V1, LAV, WH = (31, 21, 128), (68, 48, 230), (123, 108, 255), (214, 208, 255), (255, 255, 255)
+YEL, GRN, RED, NIGHT = (255, 210, 63), (31, 174, 107), (229, 72, 77), (14, 9, 56)
+SR = 24000
+_F = {}
+def font(kind, size):
+    key = (kind, size)
+    if key not in _F:
+        name = {'a': 'Anton-Regular.ttf', 'b': 'Poppins-Bold.ttf', 'x': 'Poppins-ExtraBold.ttf'}[kind]
+        p = os.path.join(ROOT, 'fonts', name)
+        if not os.path.exists(p): p = os.path.join(ROOT, 'fonts', 'Poppins-Bold.ttf')
+        _F[key] = ImageFont.truetype(p, size)
+    return _F[key]
+def ease(t): t = min(1, max(0, t)); return 1 - (1 - t) ** 3
+def back(t): t = min(1, max(0, t)); c = 1.7; return 1 + (c + 1) * (t - 1) ** 3 + c * (t - 1) ** 2
+
+BGS = [((14, 9, 56), (68, 48, 230)), ((40, 22, 150), (123, 108, 255)), ((22, 12, 80), (90, 60, 240)), ((10, 6, 40), (52, 34, 190))]
+_bgcache = {}
+def background(k):
+    if k not in _bgcache:
+        top, bot = BGS[k % len(BGS)]
+        y = np.linspace(0, 1, H)[:, None, None]
+        a = np.array(top, float); b = np.array(bot, float)
+        arr = np.repeat(a + (b - a) * y ** 1.2, W, axis=1)
+        yy, xx = np.mgrid[0:H, 0:W]
+        g = np.clip(1 - np.sqrt((xx - W / 2) ** 2 + (yy - 760) ** 2) / 700, 0, 1) ** 2
+        arr = arr + g[..., None] * np.array([90, 80, 120])
+        _bgcache[k] = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8))
+    return _bgcache[k].copy()
+
+# ---------------- disegni (oggetti-simbolo) centrati intorno a y=740 ----------------
+def shadowed(d, fn, off=14):
+    fn(d, INK, off); fn(d, None, 0)
+def r_rect(d, box, rad, fill, outline=INK, w=8, off=0):
+    x0, y0, x1, y1 = box
+    if off: d.rounded_rectangle((x0 + off, y0 + off, x1 + off, y1 + off), rad, fill=INK); return
+    d.rounded_rectangle(box, rad, fill=fill, outline=outline, width=w)
+def card(d, box, rad, fill, w=8):
+    r_rect(d, box, rad, fill, off=16); r_rect(d, box, rad, fill, w=w)
+def coin(d, cx, cy, r):
+    d.ellipse((cx - r + 8, cy - r + 10, cx + r + 8, cy + r + 10), fill=INK)
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=YEL, outline=INK, width=8)
+    d.ellipse((cx - r * .72, cy - r * .72, cx + r * .72, cy + r * .72), outline=(230, 170, 30), width=6)
+    d.text((cx, cy + 4), '€', font=font('a', int(r * 1.15)), fill=INK, anchor='mm')
+
+def art_plane(img, t, p):
+    d = ImageDraw.Draw(img); q = (t / 1.8) % 1; x = -200 + 1480 * q; y = 820 - 160 * q
+    lay = Image.new('RGBA', (560, 300), (0, 0, 0, 0)); l = ImageDraw.Draw(lay)
+    l.rounded_rectangle((40, 120, 520, 190), 35, fill=WH, outline=INK, width=8)
+    l.polygon([(220, 130), (330, 130), (210, 20), (150, 20)], fill=V1, outline=INK)
+    l.polygon([(220, 180), (330, 180), (210, 290), (150, 290)], fill=V1, outline=INK)
+    l.polygon([(60, 130), (110, 130), (60, 60), (30, 60)], fill=V1, outline=INK)
+    for k in range(5): l.ellipse((330 + k * 34, 140, 352 + k * 34, 162), fill=LAV)
+    lay = lay.rotate(12, Image.BICUBIC, expand=True)
+    img.paste(lay, (int(x - lay.width / 2), int(y - lay.height / 2)), lay)
+    # tabellone ritardo
+    k = back(min(1, max(0, (t - .3) / .35)))
+    if k > 0:
+        b = Image.new('RGBA', (520, 170), (0, 0, 0, 0)); bd = ImageDraw.Draw(b)
+        bd.rounded_rectangle((10, 10, 510, 160), 30, fill=(20, 14, 60), outline=YEL, width=8)
+        bd.text((260, 88), 'RITARDO +3h', font=font('a', 86), fill=YEL, anchor='mm')
+        b = b.resize((max(1, int(520 * k)), max(1, int(170 * k))))
+        img.paste(b, (540 - b.width // 2, 470 - b.height // 2), b)
+
+def art_coins(img, t, p):
+    d = ImageDraw.Draw(img)
+    for k in range(7):
+        fall = ease(min(1, max(0, (t - k * .12) / .45)))
+        cx = 300 + (k % 4) * 160 + (40 if k > 3 else 0); cy = -100 + (900 - (k // 4) * 120) * fall
+        if fall > 0: coin(d, cx, cy, 78)
+def art_piggy(img, t, p):
+    d = ImageDraw.Draw(img); s = 1 + .04 * math.sin(t * 9)
+    cx, cy = 540, 780
+    d.ellipse((cx - 250 * s + 14, cy - 190 * s + 16, cx + 250 * s + 14, cy + 190 * s + 16), fill=INK)
+    d.ellipse((cx - 250 * s, cy - 190 * s, cx + 250 * s, cy + 190 * s), fill=(255, 150, 190), outline=INK, width=9)
+    d.ellipse((cx + 190, cy - 40, cx + 300, cy + 60), fill=(255, 120, 170), outline=INK, width=8)
+    d.ellipse((cx + 225, cy - 5, cx + 245, cy + 15), fill=INK); d.ellipse((cx + 255, cy - 5, cx + 275, cy + 15), fill=INK)
+    d.ellipse((cx + 90, cy - 90, cx + 120, cy - 60), fill=INK)
+    d.rounded_rectangle((cx - 80, cy - 200, cx + 80, cy - 175), 10, fill=INK)
+    for lx in (-150, -40, 60, 160): d.rounded_rectangle((cx + lx - 30, cy + 150, cx + lx + 30, cy + 240), 18, fill=(255, 150, 190), outline=INK, width=8)
+    fall = ease((t % 1.1) / .6); coin(d, cx, cy - 420 + 230 * fall, 62)
+def phone_frame(img, x0, y0, w, h, screen=WH):
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle((x0 + 18, y0 + 22, x0 + w + 18, y0 + h + 22), 60, fill=INK)
+    d.rounded_rectangle((x0, y0, x0 + w, y0 + h), 60, fill=INK)
+    d.rounded_rectangle((x0 + 16, y0 + 16, x0 + w - 16, y0 + h - 16), 48, fill=screen)
+    return d
+def art_phone(img, t, p, msg=('Notifica', 'Ti spetta un rimborso?')):
+    x0, y0 = 310, 360; d = phone_frame(img, x0, y0, 460, 780, (40, 28, 140))
+    d.text((x0 + 230, y0 + 120), '09:41', font=font('a', 110), fill=WH, anchor='mm')
+    k = back(min(1, max(0, (t - .2) / .3)))
+    if k > 0:
+        b = Image.new('RGBA', (400, 170), (0, 0, 0, 0)); bd = ImageDraw.Draw(b)
+        bd.rounded_rectangle((0, 0, 399, 169), 34, fill=WH)
+        bd.text((26, 24), msg[0], font=font('b', 28), fill=(98, 105, 117))
+        bd.text((26, 70), msg[1], font=font('b', 34), fill=INK)
+        b = b.resize((max(1, int(400 * k)), max(1, int(170 * k)))); img.paste(b, (x0 + 230 - b.width // 2, y0 + 300), b)
+def art_box(img, t, p):
+    d = ImageDraw.Draw(img); bob = 14 * math.sin(t * 8); cx, cy = 540, 780 + bob
+    card(d, (cx - 260, cy - 170, cx + 260, cy + 220), 20, (214, 160, 100))
+    d.rectangle((cx - 40, cy - 170, cx + 40, cy + 220), fill=(240, 200, 140), outline=INK, width=6)
+    k = back(min(1, max(0, (t - .25) / .3)))
+    if k > 0: d.rounded_rectangle((cx + 120, cy - 260, cx + 120 + 230 * k, cy - 160), 30, fill=GRN, outline=INK, width=7); d.text((cx + 120 + 115 * k, cy - 210), 'VENDUTO' if k > .9 else '', font=font('a', 58), fill=WH, anchor='mm')
+def art_receipt(img, t, p):
+    d = ImageDraw.Draw(img); x0, y0 = 330, 380; h = 120 + 640 * ease(min(1, t / .8))
+    d.rectangle((x0 + 16, y0 + 16, x0 + 436, y0 + h + 16), fill=INK); d.rectangle((x0, y0, x0 + 420, y0 + h), fill=WH, outline=INK, width=7)
+    for k in range(int((h - 80) / 70)):
+        d.rounded_rectangle((x0 + 40, y0 + 50 + k * 70, x0 + 260, y0 + 72 + k * 70), 10, fill=LAV)
+        d.rounded_rectangle((x0 + 300, y0 + 50 + k * 70, x0 + 380, y0 + 72 + k * 70), 10, fill=V1)
+def art_clock(img, t, p):
+    d = ImageDraw.Draw(img); cx, cy, r = 540, 760, 280
+    d.ellipse((cx - r + 16, cy - r + 18, cx + r + 16, cy + r + 18), fill=INK); d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=WH, outline=INK, width=12)
+    for k in range(12):
+        a = k * math.pi / 6; d.line((cx + math.sin(a) * (r - 50), cy - math.cos(a) * (r - 50), cx + math.sin(a) * (r - 20), cy - math.cos(a) * (r - 20)), fill=INK, width=10)
+    a = t * 6; d.line((cx, cy, cx + math.sin(a) * 200, cy - math.cos(a) * 200), fill=RED, width=12)
+    a = t * .5; d.line((cx, cy, cx + math.sin(a) * 140, cy - math.cos(a) * 140), fill=INK, width=18)
+    d.ellipse((cx - 22, cy - 22, cx + 22, cy + 22), fill=INK)
+def art_check(img, t, p):
+    d = ImageDraw.Draw(img); k = back(min(1, t / .35)); r = 260 * k; cx, cy = 540, 760
+    if r > 2:
+        d.ellipse((cx - r + 16, cy - r + 18, cx + r + 16, cy + r + 18), fill=INK); d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=GRN, outline=INK, width=10)
+        d.line((cx - .45 * r, cy, cx - .1 * r, cy + .35 * r, cx + .5 * r, cy - .35 * r), fill=WH, width=int(max(4, .14 * r)), joint='curve')
+def art_warn(img, t, p):
+    d = ImageDraw.Draw(img); k = back(min(1, t / .35)); s = 300 * k; cx, cy = 540, 780
+    if s > 2:
+        pts = [(cx, cy - s), (cx + s * 1.05, cy + s * .75), (cx - s * 1.05, cy + s * .75)]
+        d.polygon([(x + 16, y + 18) for x, y in pts], fill=INK); d.polygon(pts, fill=YEL, outline=INK, width=10)
+        d.text((cx, cy + s * .2), '!', font=font('a', int(s * .9)), fill=INK, anchor='mm')
+def art_comment(img, t, p):
+    """Scena COMMENTA ANTEPRIMA: sito che si sblocca + barra commento che scrive ANTEPRIMA."""
+    d = ImageDraw.Draw(img); x0, y0 = 150, 360
+    card(d, (x0, y0, x0 + 780, y0 + 520), 30, WH)
+    d.rounded_rectangle((x0, y0, x0 + 780, y0 + 70), 30, fill=LAV, outline=INK, width=8)
+    for k, c in enumerate((RED, YEL, GRN)): d.ellipse((x0 + 30 + k * 40, y0 + 22, x0 + 56 + k * 40, y0 + 48), fill=c)
+    d.text((x0 + 400, y0 + 36), 'la-tua-azienda.it (esempio)', font=font('b', 30), fill=INK, anchor='mm')
+    d.rounded_rectangle((x0 + 40, y0 + 110, x0 + 740, y0 + 300), 24, fill=V2)
+    d.text((x0 + 80, y0 + 170), 'Il tuo sito', font=font('a', 70), fill=WH)
+    for k in range(3): d.rounded_rectangle((x0 + 40 + k * 240, y0 + 330, x0 + 250 + k * 240, y0 + 480), 20, fill=LAV)
+    k = back(min(1, max(0, (t - .3) / .3)))
+    if k > 0:
+        b = Image.new('RGBA', (300, 110), (0, 0, 0, 0)); bd = ImageDraw.Draw(b); bd.rounded_rectangle((0, 0, 299, 109), 40, fill=GRN, outline=INK, width=7)
+        bd.text((150, 56), 'GRATIS', font=font('a', 66), fill=WH, anchor='mm'); b = b.rotate(-8, Image.BICUBIC, expand=True)
+        b = b.resize((max(1, int(b.width * k)), max(1, int(b.height * k)))); img.paste(b, (x0 + 690 - b.width // 2, y0 - 75 - b.height // 2), b)
+    # barra commento
+    yb = 960; card(d, (90, yb, 990, yb + 130), 65, WH)
+    word = 'ANTEPRIMA'; n = int(min(1, max(0, (t - .2) / .9)) * len(word))
+    d.text((150, yb + 65), word[:n] + ('|' if int(t * 4) % 2 else ''), font=font('a', 76), fill=V2, anchor='lm')
+def art_follow(img, t, p):
+    d = ImageDraw.Draw(img); cx, cy = 540, 700
+    d.ellipse((cx - 170 + 14, cy - 170 + 16, cx + 170 + 14, cy + 170 + 16), fill=INK)
+    d.ellipse((cx - 170, cy - 170, cx + 170, cy + 170), fill=WH, outline=INK, width=10)
+    lg = logo(240); img.paste(lg, (cx - 120, cy - 120), lg)
+    s = 1 + .08 * math.sin(t * 10); bw, bh = 420 * s, 120 * s
+    d.rounded_rectangle((cx - bw / 2 + 12, 950 - bh / 2 + 14, cx + bw / 2 + 12, 950 + bh / 2 + 14), 60, fill=INK)
+    d.rounded_rectangle((cx - bw / 2, 950 - bh / 2, cx + bw / 2, 950 + bh / 2), 60, fill=V2, outline=WH, width=8)
+    d.text((cx, 952), '+ SEGUI', font=font('a', int(70 * s)), fill=WH, anchor='mm')
+def art_save(img, t, p):
+    d = ImageDraw.Draw(img); cx, cy = 540, 760; k = back(min(1, t / .35)); s = 260 * k
+    if s > 2:
+        pts = [(cx - s * .7, cy - s), (cx + s * .7, cy - s), (cx + s * .7, cy + s), (cx, cy + s * .45), (cx - s * .7, cy + s)]
+        d.polygon([(x + 16, y + 18) for x, y in pts], fill=INK); d.polygon(pts, fill=YEL, outline=INK, width=10)
+ARTS = {'plane': art_plane, 'coins': art_coins, 'piggy': art_piggy, 'phone': art_phone, 'box': art_box, 'receipt': art_receipt,
+        'clock': art_clock, 'check': art_check, 'warn': art_warn, 'comment': art_comment, 'follow': art_follow, 'save': art_save}
+
+_logo = {}
+def logo(size):
+    if size not in _logo:
+        lg = Image.open(os.path.join(HERE, 'logo-brand.jpg')).convert('RGBA').resize((size, size), Image.LANCZOS)
+        m = Image.new('L', lg.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, size - 1, size - 1), int(size * .22), fill=255); lg.putalpha(m)
+        _logo[size] = lg
+    return _logo[size]
+def logo_pill(img):
+    d = ImageDraw.Draw(img); d.rounded_rectangle((40, 1740, 330, 1830), 45, fill=WH, outline=INK, width=5)
+    lg = logo(70); img.paste(lg, (52, 1750), lg); d.text((135, 1786), 'WEBORA', font=font('b', 38), fill=INK, anchor='lm')
+def sparks(img, T):
+    d = ImageDraw.Draw(img); rng = np.random.default_rng(7)
+    for k in range(18):
+        x = rng.uniform(40, W - 40); sp = rng.uniform(.05, .14); y = (rng.uniform(0, H) - T * sp * H) % H; r = rng.uniform(4, 10)
+        d.ellipse((x - r, y - r, x + r, y + r), fill=(214, 208, 255))
+
+def big(img, word, age, idx, cta):
+    gold = word.startswith('*'); txt = word.strip('*')
+    size = 210 if gold else 130
+    m = ImageDraw.Draw(img)
+    while m.textlength(txt, font=font('a', size)) > 960: size -= 6
+    f = font('a', size); w = int(m.textlength(txt, font=f)) + 130; h = int(size * 1.35)
+    lay = Image.new('RGBA', (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    if cta and gold: d.rounded_rectangle((20, int(h * .06), w - 20, int(h * .94)), 50, fill=GRN + (255,))
+    d.text((w / 2, h / 2), txt, font=f, anchor='mm', fill=WH if (cta and gold) else YEL if gold else WH, stroke_width=10, stroke_fill=INK)
+    k = min(1, age / .14); sc = 1 + .55 * (1 - ease(k))
+    ang = (4 if idx % 2 else -4) * (1.0 if gold else .5)
+    lay = lay.rotate(ang + 10 * (1 - ease(k)), Image.BICUBIC, expand=True)
+    lay = lay.resize((max(1, int(lay.width * sc)), max(1, int(lay.height * sc))), Image.BILINEAR)
+    img.paste(lay, (540 - lay.width // 2, 1350 - lay.height // 2), lay)
+
+class Reel:
+    def __init__(self, spec):
+        self.SC = spec['scenes']; self.voices = []
+        for s in self.SC:
+            x, r, L = tts.speak(s['say'], 99, voice='im_nicola', speed=1.2)
+            if r != SR: x = np.interp(np.linspace(0, len(x) - 1, int(len(x) * SR / r)), np.arange(len(x)), x)
+            self.voices.append(np.asarray(x, float))
+        self.durs = [len(v) / SR + .06 for v in self.voices]; self.durs[-1] += .5
+        self.starts = np.cumsum([0] + self.durs); self.TOTAL = float(self.starts[-1])
+        self.words = []
+        for i, s in enumerate(self.SC):
+            L = np.array([len(w.strip('*')) + 3 for w in s['words']], float); L /= L.sum(); t = float(self.starts[i])
+            for w, l in zip(s['words'], L): self.words.append((t, i, w)); t += l * (len(self.voices[i]) / SR)
+    def frame(self, T):
+        starts, durs, SC = self.starts, self.durs, self.SC
+        i = min(max(0, int(np.searchsorted(starts, T, 'right')) - 1), len(SC) - 1)
+        t = T - float(starts[i]); p = min(1, t / durs[i]); sc = SC[i]
+        wi = max(k for k, w in enumerate(self.words) if w[0] <= T + 1e-6); wt, _, word = self.words[wi]; age = T - wt
+        img = background(i)
+        ImageDraw.Draw(img)
+        ARTS.get(sc.get('art', 'coins'), art_coins)(img, t, p)
+        if i == 0 and T < .3: img = Image.blend(img, Image.new('RGB', (W, H), NIGHT), .6 if T < .1 or .18 < T < .24 else 0)
+        punch = .13 * (1 - ease(age / .3)) if word.startswith('*') else .06 * (1 - ease(age / .25))
+        z = 1 + punch + .05 * p + (.04 if wi % 2 else 0)
+        shake = (1 - min(1, age / .22)) * (26 if word.startswith('*') else 8)
+        dx, dy = shake * math.sin(T * 95), shake * math.cos(T * 83)
+        cw, ch = W / z, H / z; cx, cy = W / 2 + dx + (16 if wi % 2 else -16), 760 + (H / 2 - 760) / z + dy
+        cx = min(max(cx, cw / 2), W - cw / 2); cy = min(max(cy, ch / 2), H - ch / 2)
+        img = img.resize((W, H), Image.BILINEAR, box=(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2))
+        sparks(img, T)
+        if i > 0 and t < .16:
+            off = int((1 - ease(t / .16)) * (W * .55)) * (1 if i % 2 else -1)
+            base = Image.new('RGB', (W, H), NIGHT); base.paste(img, (off, 0)); img = base
+            r, g, b = img.split(); sh = int(30 * (1 - t / .16)) + 1
+            r = r.transform(r.size, Image.AFFINE, (1, 0, sh, 0, 1, 0)); b = b.transform(b.size, Image.AFFINE, (1, 0, -sh, 0, 1, 0)); img = Image.merge('RGB', (r, g, b))
+        if i > 0 and t < .1: img = Image.blend(img, Image.new('RGB', (W, H), (235, 230, 255)), .75 * (1 - t / .1))
+        big(img, word, age, wi, sc.get('cta', False))
+        logo_pill(img)
+        d = ImageDraw.Draw(img); d.rectangle((0, 0, int(W * T / self.TOTAL), 12), fill=YEL)
+        return img
+    def audio(self, path):
+        n = int(self.TOTAL * SR); voice = np.zeros(n); music = np.zeros(n); rng = np.random.default_rng(1)
+        for s, v in zip(self.starts, self.voices):
+            a = int(s * SR); v = v[:n - a]; voice[a:a + len(v)] += v
+        voice *= .92 / np.abs(voice).max()
+        def add(at, sig):
+            a = int(at * SR)
+            if 0 <= a < n: sig = sig[:n - a]; music[a:a + len(sig)] += sig
+        def u(L): return np.arange(int(L * SR)) / SR
+        beat = 60 / 128; roots = [110, 87.3, 130.8, 98]
+        for k in range(int(self.TOTAL / (beat / 2)) + 1):
+            at = k * beat / 2; r = roots[(k // 16) % 4]
+            if k % 2 == 0: x = u(.22); add(at, .9 * np.sin(2 * np.pi * (55 * x + 60 * (1 - np.exp(-x * 30)) / 30)) * np.exp(-14 * x))
+            else: x = u(.05); add(at, .22 * np.diff(rng.standard_normal(len(x) + 1)) * np.exp(-60 * x))
+            if k % 4 == 2: x = u(.14); add(at, .28 * rng.standard_normal(len(x)) * np.exp(-28 * x))
+            x = u(beat / 2 * .9); add(at, .35 * np.sign(np.sin(2 * np.pi * r * x)) * np.exp(-7 * x) * (k % 2))
+            x = u(.18); f = r * 4 * [1, 1.5, 2, 1.5][k % 4]; add(at, .2 * np.sin(2 * np.pi * f * x) * np.exp(-16 * x))
+        for s in self.starts[1:-1]:
+            x = u(.22); add(s - .2, .55 * rng.standard_normal(len(x)) * (x / x[-1]) ** 3)
+            x = u(.35); add(s, .9 * np.sin(2 * np.pi * 50 * x) * np.exp(-9 * x))
+        for t, i, w in self.words:
+            if w.startswith('*'): x = u(.09); add(t, .4 * np.sin(2 * np.pi * (500 + 2600 * x) * x) * np.exp(-30 * x))
+        music *= .16 / np.abs(music).max()
+        e = np.convolve(np.abs(voice), np.ones(2400) / 2400, 'same'); duck = 1 - .45 * np.minimum(1, e / .05)
+        mix = np.clip(voice + music * duck, -1, 1)
+        with wave.open(path, 'wb') as w:
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix * 32000).astype(np.int16).tobytes())
+
+if __name__ == '__main__':
+    args = [a for a in sys.argv[1:] if not a.startswith('--')]
+    stills = sys.argv[sys.argv.index('--stills') + 1] if '--stills' in sys.argv else None
+    if stills: args = [a for a in args if a != stills]
+    spec = json.load(open(args[0])); out = args[1]; R = Reel(spec)
+    print('durata', round(R.TOTAL, 1), '| inizio scene', [round(float(s), 1) for s in R.starts[:-1]])
+    if stills:
+        os.makedirs(stills, exist_ok=True)
+        for k in range(int(R.TOTAL)): R.frame(k + .5).resize((360, 640)).save(f'{stills}/f{k:02d}.png')
+        sys.exit()
+    wav = out + '.wav'; R.audio(wav)
+    ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', wav,
+                           '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', '-pix_fmt', 'yuv420p', '-af', 'loudnorm=I=-14:TP=-1.5', '-ar', '44100', '-c:a', 'aac', '-b:a', '160k',
+                           '-shortest', '-movflags', '+faststart', out], stdin=subprocess.PIPE)
+    for k in range(int(R.TOTAL * FPS)): ff.stdin.write(R.frame(k / FPS).tobytes())
+    ff.stdin.close(); ff.wait(); os.remove(wav)
+    print('ok', out)

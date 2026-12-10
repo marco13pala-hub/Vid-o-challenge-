@@ -149,3 +149,6 @@ Gancio scritto e detto dal fotogramma 1; "micro-mistero" nei primi 2 s risolto n
 
 ## 10/12 sera - cambio di focus deciso da Marco
 Marco: "DEVI CAMBIARE FOCUS. NON e' INTERESSANTE." Nuovo focus dal 11/12: nicchia money maker, ogni giorno un metodo per fare soldi nel modo piu' economico, veloce e facile, stra curioso, tre ganci. Regole fisse mantenute (ipotesi: Marco non ha risposto su questo punto). Aggiornati il prompt della pianificata, AGENTE.md (0-BIS) e PLAYBOOK.md.
+
+## 10/12 tardi - stile veloce + CTA nuove (Marco)
+Marco: "devi essere piu' veloce, dinamico, vedi automation Lumi. CTA: segui e salva, e commenta ANTEPRIMA nel mezzo per ricevere un'anteprima del sito web per l'azienda". Creato webora/fast.py e il video modello 000-modello-veloce-volo (rimborso per volo in ritardo, fonte https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_it.htm). Aggiornato il prompt della pianificata.
