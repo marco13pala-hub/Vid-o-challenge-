@@ -146,3 +146,6 @@ Gancio scritto e detto dal fotogramma 1; "micro-mistero" nei primi 2 s risolto n
 - Punteggi: 010 88, 011 82, 012 81.
 - Copertine (tools/thumb.py webora-010/011/012): telefono che squilla + NON E' GOOGLE (indigo scuro); 4 GIORNI + scheda con campo blu (lavanda chiara); UN TOCCO + chat con link wa.me (viola). Controllate a piena grandezza e a 270 px; corretti sovrapposizioni del calendario e dei cerchi di tocco.
 - Buffer: 010 -> 6b1a2ad1daef79825d7a9cf0 (08:00), 011 -> 6b1a2adcc0e3979f17c6353a (13:00), 012 -> 6b1a2adceaf8fcd7aca48192 (19:00); isAiGenerated true verificato nella risposta. Primo commento da incollare a mano (piano gratuito).
+
+## 10/12 sera - cambio di focus deciso da Marco
+Marco: "DEVI CAMBIARE FOCUS. NON e' INTERESSANTE." Nuovo focus dal 11/12: nicchia money maker, ogni giorno un metodo per fare soldi nel modo piu' economico, veloce e facile, stra curioso, tre ganci. Regole fisse mantenute (ipotesi: Marco non ha risposto su questo punto). Aggiornati il prompt della pianificata, AGENTE.md (0-BIS) e PLAYBOOK.md.

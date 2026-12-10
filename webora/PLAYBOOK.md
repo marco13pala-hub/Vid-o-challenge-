@@ -37,3 +37,7 @@ Aggiornato ogni giorno dall'agente (vedi LEARNING.md nella radice del repo). Sta
 - Regola 12 (nuova, fissa da Marco 10/12): tre ganci (0-2 s, 7-8 s, 11-12 s) + risorsa al secondo 15-16. Motivo coerente col dato: 007 perde il pubblico entro 4 s, quindi serve trattenere prima e rilanciare. Stato: regola fissa; effetto da misurare sul tempo medio di visione (obiettivo: oltre 3,6 s).
 - Regola 10 (parlato misurato): confermata come processo, nessun "ATTENZIONE voce" con ~2,7-3 parole/s.
 - Regole 1-9: nessun dato per promuoverle o ritirarle (0 interazioni). Buffer non da' visite al profilo ne' nuovi follower.
+
+## Cambio di focus (10/12 sera, Marco)
+- Le "curiosita' digitali per titolari" (video 004-012) vengono abbandonate per scelta di Marco ("non e' interessante"), non per i dati (0 interazioni ovunque, n troppo piccolo). Dal 11/12 nicchia MONEY MAKER (AGENTE.md sezione 0-BIS).
+- Le regole di struttura (tre ganci, risorsa al 15 s, salva+condividi+segui, copertina curata) restano; si misura il nuovo filone contro i vecchi sul tempo medio di visione e sulle interazioni. Stato: IPOTESI.
