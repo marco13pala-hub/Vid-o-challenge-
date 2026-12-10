@@ -299,8 +299,8 @@ def arrow(d,pts,col,w,head=46):
     hp=[(x2+math.cos(a)*head*.35,y2+math.sin(a)*head*.35),(x2+math.cos(a+2.5)*head,y2+math.sin(a+2.5)*head),(x2+math.cos(a-2.5)*head,y2+math.sin(a-2.5)*head)]
     d.polygon([(x*S,y*S) for x,y in hp],fill=col)
 def art_segui(d,cx,cy,t,u,dur,pal,label,who=None):
-    """Intermezzo SEGUI (Marco 10/12): scritta grande SEGUI, pillola "+ Segui" disegnata e freccia animata che punta in basso
-    a sinistra, verso il vero pulsante Segui accanto al nome del profilo. Tutto sopra y 1600. label = riga piccola (motivo)."""
+    """Intermezzo SEGUI (Marco 10/12): scritta grande SEGUI, pillola "+ Segui" disegnata e freccia animata che scende in basso
+    fino alla FINE del nome del profilo, dove c'e' il vero pulsante Segui. Tutto sopra y 1600. label = riga piccola (motivo)."""
     a=spring((u-.05)/.45); sc=.75+.25*a
     sz=int(250*sc); ctext(d,"SEGUI",470-sz*.55,F(PA,sz),pal["accent"] if sum(pal["accent"])<640 else WHITE)
     if label:
@@ -317,7 +317,7 @@ def art_segui(d,cx,cy,t,u,dur,pal,label,who=None):
     k=ease((u-.55)/.5)
     if k>0:
         bob=math.sin(t*7)*14*(1 if k>=1 else 0)
-        pts=[(330,1320),(320,1400),(285,1470),(230+bob*.4,1530+bob*.6),(175+bob,1585+bob)]
+        pts=[(330,1320),(420,1390),(520,1450),(605+bob*.4,1515+bob*.6),(665+bob*.5,1585+bob*.6)]  # fine del nome profilo = pulsante Segui (Marco 10/12)
         n=max(2,int(len(pts)*k+.999)); col=WHITE
         LN(d,[(x+4,y+5) for x,y in pts[:n]],(0,0,0),26)
         arrow(d,pts[:n],col,22,60)

@@ -72,7 +72,7 @@ def art(spec, pal, who, s, u, t, dur, bgs):
 
 def segui(d, pal, who, u, t):
     """Intermezzo SEGUI: la freccia arriva fino alla FINE del nome del profilo (li' c'e' il vero pulsante Segui), sopra y 1600."""
-    m3.girl(d, 540, 700 + math.sin(t * 3) * 8, 190, "happy", t, pal, who, "down", u=u)
+    m3.girl(d, 540, 780 + math.sin(t * 3) * 8, 180, "happy", t, pal, who, "down", u=u)
     pa = m3.spring((u - .1) / .35)
     if pa > 0:
         x0, x1, y0 = 330, 750, 1080 + (1 - pa) * 80; pul = 1 + .04 * math.sin(t * 7)
@@ -120,6 +120,14 @@ def render(T, C):
         r = r.transform(r.size, Image.AFFINE, (1, 0, k, 0, 1, 0)); b = b.transform(b.size, Image.AFFINE, (1, 0, -k, 0, 1, 0)); img = Image.merge("RGB", (r, g, b))
     if i > 0 and t < .09: img = Image.blend(img, Image.new("RGB", (W, H), pal["light"]), .6 * (1 - t / .09))
     if cand: big(img, words[wi][2], age, wi, pal, s.get("wy", 1400))
+    if s.get("sub"):   # frase fissa e completa (es. la promessa Segui), sempre leggibile per tutta la scena
+        d = ImageDraw.Draw(img); f = m3.ImageFont.truetype(m3.PB, 50); lines = []; cur = ""
+        for wd in s["sub"].split():
+            if d.textlength((cur + " " + wd).strip(), font=f) > 900: lines.append(cur); cur = wd
+            else: cur = (cur + " " + wd).strip()
+        lines.append(cur)
+        for k, l in enumerate(lines):
+            d.text((540, 420 + k * 64), l, font=f, anchor="mm", fill=pal["light"], stroke_width=6, stroke_fill=(20, 10, 18))
     d = ImageDraw.Draw(img); d.rectangle((0, 0, int(W * T / total), 12), fill=pal["accent"])
     return img
 

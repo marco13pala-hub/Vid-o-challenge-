@@ -7,6 +7,7 @@
 > 4. **Voce**: Libera di Amare = Paola (Piper, tools/tts_piper.py, default di tools/motore3.py); WEBORA = Nicola (Kokoro im_nicola, tools/tts.py, webora/make.py). Lettura normale, senza pause aggiunte ne' cambi di tono. Dettagli: sezione VOCI.
 > Le istruzioni complete e aggiornate degli agenti sono in agenti/prompt-libera-di-amare.md e agenti/prompt-webora.md.
 > Nel riepilogo a Marco scrivi una riga che conferma le 4 regole per i 3 video del giorno.
+> **10/12 sera (Marco, Libera di Amare): PROMESSA SEGUI SEMPRE CHIARA.** Nell'intermezzo Segui, nella scena cta e in didascalia si dice in una frase completa COSA trova domani e A COSA serve ("Premi Segui: domani ti do la frase esatta per chiedergli di lei, senza litigare"). Vietate formule vaghe ("domani la frase", "domani il passo dopo"). La freccia scende fino alla FINE del nome del profilo.
 Obiettivo: ogni giorno i video devono andare meglio del giorno prima per gancio (hook), thumbnail, contenuto, stile, durata, CTA, orario. Si impara da DUE fonti: i dati del proprio canale e i reel virali nel mondo (virali.md). Mai inventare numeri; con pochi dati le conclusioni sono ipotesi e si dichiarano tali.
 
 ## File (ognuno nel proprio progetto)

@@ -48,7 +48,7 @@
   {
    "art": "choice",
    "label": "A: Chiedi chi è|B: Fai finta di niente",
-   "say": "Lui segue una nuova. Chiedi, o fai finta di niente?",
+   "say": "Lui segue una nuova. Chiedi, o fai finta?",
    "words": [
     "LUI SEGUE",
     "*UNA NUOVA",
@@ -61,32 +61,35 @@
   {
    "art": "lastseen",
    "label": "Nuova persona|lui ha iniziato a seguirla",
-   "say": "Marta apre il suo profilo. Tre volte. Di notte.",
+   "say": "Marta apre il suo profilo tre volte. Ti succede?",
    "words": [
     "MARTA APRE",
     "IL SUO",
     "*PROFILO",
     "*TRE VOLTE",
-    "DI NOTTE"
+    "TI SUCCEDE?"
    ],
    "wy": 1470
   },
   {
    "art": "segui",
-   "say": "Ti è successo? Premi Segui: domani la frase.",
+   "say": "Premi Segui: domani ti do la frase per chiederglielo, senza litigare.",
    "words": [
-    "TI È",
-    "*SUCCESSO?",
     "PREMI",
-    "*SEGUI"
+    "*SEGUI",
+    "DOMANI",
+    "LA FRASE",
+    "*PER CHIEDERGLIELO",
+    "SENZA LITIGARE"
    ],
-   "wy": 250
+   "wy": 250,
+   "sub": "domani: la frase per chiedergli di lei senza litigare"
   },
   {
    "art": "face",
    "mood": "worried",
    "look": "down",
-   "say": "Ora confronta. Il sorriso. I capelli. I like.",
+   "say": "Ora confronta: il sorriso, i capelli, i like.",
    "words": [
     "ORA",
     "*CONFRONTA",
@@ -107,10 +110,9 @@
   {
    "art": "face",
    "mood": "firm",
-   "say": "Non chiede niente. Ma per tre giorni è di ghiaccio.",
+   "say": "Non chiede. Ma per tre giorni è di ghiaccio.",
    "words": [
     "NON CHIEDE",
-    "*NIENTE",
     "PER TRE GIORNI",
     "*DI GHIACCIO"
    ]
@@ -188,8 +190,8 @@
   },
   {
    "art": "cta",
-   "label": "Salva|per quando riapri quel profilo|Condividi|con l'amica che si confronta sempre|Segui|domani: la frase per chiederlo con calma",
-   "say": "Salvalo per quando riapri quel profilo. Mandalo all'amica che si confronta. E seguimi: domani la frase.",
+   "label": "Salva|per quando riapri quel profilo|Condividi|con l'amica che si confronta sempre|Segui|domani la frase per chiedergli di lei senza litigare",
+   "say": "Salvalo per quando riapri quel profilo. Mandalo all'amica che si confronta. E seguimi: domani la frase per chiederglielo senza litigare.",
    "words": [],
    "min": 4.6
   }
