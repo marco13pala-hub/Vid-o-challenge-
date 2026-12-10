@@ -1,0 +1,197 @@
+{
+ "guida": "Libera di Amare",
+ "palette": {
+  "top": [
+   8,
+   38,
+   40
+  ],
+  "bot": [
+   28,
+   96,
+   90
+  ],
+  "accent": [
+   255,
+   112,
+   92
+  ],
+  "light": [
+   255,
+   216,
+   202
+  ]
+ },
+ "personaggio": {
+  "hair": [
+   24,
+   18,
+   20
+  ],
+  "style": "bob",
+  "skin": [
+   236,
+   190,
+   160
+  ],
+  "sweater": [
+   250,
+   196,
+   84
+  ]
+ },
+ "speed": 1.15,
+ "bpm": 112,
+ "chiusa": "e ti mando la guida Libera di Amare",
+ "say_chiusa": "Scrivimi Lìbera. Ti mando la guida.",
+ "scene": [
+  {
+   "art": "choice",
+   "label": "A: Chiedi chi è|B: Fai finta di niente",
+   "say": "Lui segue una nuova. Chiedi, o fai finta di niente?",
+   "words": [
+    "LUI SEGUE",
+    "*UNA NUOVA",
+    "CHIEDI",
+    "O FAI",
+    "*FINTA?"
+   ],
+   "wy": 1460
+  },
+  {
+   "art": "lastseen",
+   "label": "Nuova persona|lui ha iniziato a seguirla",
+   "say": "Marta apre il suo profilo. Tre volte. Di notte.",
+   "words": [
+    "MARTA APRE",
+    "IL SUO",
+    "*PROFILO",
+    "*TRE VOLTE",
+    "DI NOTTE"
+   ],
+   "wy": 1470
+  },
+  {
+   "art": "segui",
+   "say": "Ti è successo? Premi Segui: domani la frase.",
+   "words": [
+    "TI È",
+    "*SUCCESSO?",
+    "PREMI",
+    "*SEGUI"
+   ],
+   "wy": 250
+  },
+  {
+   "art": "face",
+   "mood": "worried",
+   "look": "down",
+   "say": "Ora confronta. Il sorriso. I capelli. I like.",
+   "words": [
+    "ORA",
+    "*CONFRONTA",
+    "IL SORRISO",
+    "I CAPELLI",
+    "*I LIKE"
+   ]
+  },
+  {
+   "art": "girl",
+   "mood": "sad",
+   "say": "E si chiede: perché lei?",
+   "words": [
+    "E SI CHIEDE",
+    "*PERCHÉ LEI?"
+   ]
+  },
+  {
+   "art": "face",
+   "mood": "firm",
+   "say": "Non chiede niente. Ma per tre giorni è di ghiaccio.",
+   "words": [
+    "NON CHIEDE",
+    "*NIENTE",
+    "PER TRE GIORNI",
+    "*DI GHIACCIO"
+   ]
+  },
+  {
+   "art": "girl",
+   "mood": "worried",
+   "look": "left",
+   "say": "E lui non capisce perché.",
+   "words": [
+    "LUI NON",
+    "*CAPISCE"
+   ]
+  },
+  {
+   "art": "dm",
+   "label": "e ti mando la guida Libera di Amare",
+   "say": "Scrivimi Lìbera in di emme, e ti mando la guida.",
+   "words": [
+    "SCRIVIMI",
+    "*LIBERA",
+    "IN DM"
+   ],
+   "wy": 250,
+   "min": 2.6
+  },
+  {
+   "art": "lock",
+   "svolta": true,
+   "say": "Ferma. La gelosia parla di te. Non di lei.",
+   "words": [
+    "*FERMA",
+    "LA GELOSIA",
+    "*PARLA DI TE",
+    "NON DI LEI"
+   ]
+  },
+  {
+   "art": "phone",
+   "label": "~Note|> Ho paura che...|> ...non basti io.",
+   "say": "Chiudi quel profilo. Apri una nota. Scrivi: ho paura che.",
+   "words": [
+    "CHIUDI",
+    "IL PROFILO",
+    "APRI UNA",
+    "*NOTA",
+    "*HO PAURA CHE..."
+   ],
+   "wy": 1480
+  },
+  {
+   "art": "choice",
+   "label": "A: Chi è lei?|B: Io mi sento così",
+   "reveal": "B",
+   "say": "Poi parlagli. Non chi è lei: cosa senti tu.",
+   "words": [
+    "POI",
+    "*PARLAGLI",
+    "NON CHI È LEI",
+    "*COSA SENTI TU"
+   ],
+   "wy": 1460
+  },
+  {
+   "art": "face",
+   "mood": "calm",
+   "mood2": "happy",
+   "say": "Chiedere, o fingere? C'è una terza strada: dirlo.",
+   "words": [
+    "CHIEDERE?",
+    "FINGERE?",
+    "TERZA STRADA:",
+    "*DIRLO"
+   ]
+  },
+  {
+   "art": "cta",
+   "label": "Salva|per quando riapri quel profilo|Condividi|con l'amica che si confronta sempre|Segui|domani: la frase per chiederlo con calma",
+   "say": "Salvalo per quando riapri quel profilo. Mandalo all'amica che si confronta. E seguimi: domani la frase.",
+   "words": [],
+   "min": 4.6
+  }
+ ]
+}
