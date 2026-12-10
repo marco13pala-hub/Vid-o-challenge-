@@ -268,7 +268,10 @@
    "voce_tts": "Kokoro im_nicola via tools/tts.py, base 1.1, mix -14 LUFS",
    "isAiGenerated": true,
    "stato": "programmato",
-   "variabile_testata": "struttura a tre ganci (0-2 / 7-8 / 11-12 s) + risorsa al 15 s, rispetto a 007 (gancio unico, risorsa al 14 s)"
+   "variabile_testata": "struttura a tre ganci (0-2 / 7-8 / 11-12 s) + risorsa al 15 s, rispetto a 007 (gancio unico, risorsa al 14 s)",
+   "post_buffer": "6b1a2ad1daef79825d7a9cf0",
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/097644401140dbedf2684ae7d5e3533008936175/webora/videos/010-chiamata-finta-google-cop.mp4",
+   "isAiGenerated_verificato": true
   },
   {
    "file": "011-modifiche-suggerite-cop.mp4",
@@ -310,7 +313,10 @@
    "voce_tts": "Kokoro im_nicola via tools/tts.py, base 1.1, mix -14 LUFS",
    "isAiGenerated": true,
    "stato": "programmato",
-   "variabile_testata": "struttura a tre ganci (0-2 / 7-8 / 11-12 s) + risorsa al 15 s, rispetto a 007 (gancio unico, risorsa al 14 s)"
+   "variabile_testata": "struttura a tre ganci (0-2 / 7-8 / 11-12 s) + risorsa al 15 s, rispetto a 007 (gancio unico, risorsa al 14 s)",
+   "post_buffer": "6b1a2adcc0e3979f17c6353a",
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/097644401140dbedf2684ae7d5e3533008936175/webora/videos/011-modifiche-suggerite-cop.mp4",
+   "isAiGenerated_verificato": true
   },
   {
    "file": "012-link-uozzap-cop.mp4",
@@ -352,7 +358,10 @@
    "voce_tts": "Kokoro im_nicola via tools/tts.py, base 1.1, mix -14 LUFS",
    "isAiGenerated": true,
    "stato": "programmato",
-   "variabile_testata": "struttura a tre ganci (0-2 / 7-8 / 11-12 s) + risorsa al 15 s, rispetto a 007 (gancio unico, risorsa al 14 s)"
+   "variabile_testata": "struttura a tre ganci (0-2 / 7-8 / 11-12 s) + risorsa al 15 s, rispetto a 007 (gancio unico, risorsa al 14 s)",
+   "post_buffer": "6b1a2adceaf8fcd7aca48192",
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/097644401140dbedf2684ae7d5e3533008936175/webora/videos/012-link-uozzap-cop.mp4",
+   "isAiGenerated_verificato": true
   }
  ]
 }
