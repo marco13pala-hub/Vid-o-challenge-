@@ -217,7 +217,7 @@ class Reel:
     def __init__(self, spec):
         self.SC = spec['scenes']; self.voices = []
         for s in self.SC:
-            x, r, L = tts.speak(s['say'], 99, voice='im_nicola', speed=1.2)
+            x, r, L = tts.speak(s['say'], 99, voice='im_nicola', speed=1.05)  # Marco 10/12: voce pulita e scandita
             if r != SR: x = np.interp(np.linspace(0, len(x) - 1, int(len(x) * SR / r)), np.arange(len(x)), x)
             self.voices.append(np.asarray(x, float))
         self.durs = [len(v) / SR + .06 for v in self.voices]; self.durs[-1] += .5
@@ -275,8 +275,8 @@ class Reel:
             x = u(.35); add(s, .9 * np.sin(2 * np.pi * 50 * x) * np.exp(-9 * x))
         for t, i, w in self.words:
             if w.startswith('*'): x = u(.09); add(t, .4 * np.sin(2 * np.pi * (500 + 2600 * x) * x) * np.exp(-30 * x))
-        music *= .16 / np.abs(music).max()
-        e = np.convolve(np.abs(voice), np.ones(2400) / 2400, 'same'); duck = 1 - .45 * np.minimum(1, e / .05)
+        music *= .13 / np.abs(music).max()
+        e = np.convolve(np.abs(voice), np.ones(2400) / 2400, 'same'); duck = 1 - .55 * np.minimum(1, e / .05)
         mix = np.clip(voice + music * duck, -1, 1)
         with wave.open(path, 'wb') as w:
             w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix * 32000).astype(np.int16).tobytes())

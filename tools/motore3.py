@@ -19,7 +19,7 @@ Novita' rispetto a make_video.py (che resta per rigenerare i vecchi video):
   personaggio che guarda la freccia, musica abbassata; label = riga piccola col motivo
 - art "dm" (10/12): copertina della guida + pillola "Scrivimi LIBERA in DM" (al secondo 15); label = riga piccola. La chiusa usa la
   stessa pillola (spec "chiusa" = riga piccola). Niente piu' LINK IN BIO.
-- lockscreen: label "ora|notifica|giorno"; spec "maxspeed" (default 1.3): massima accelerazione della voce (1.0 = lettura normale)
+- lockscreen: label "ora|notifica|giorno"; spec "maxspeed" (default 1.05 dal 10/12: voce scandita; se non entra, accorcia il say): massima accelerazione della voce (1.0 = lettura normale)
 - aree sicure: testi chiave tra y 190 e 1560, x 90-930 (a destra e in basso restano liberi i controlli di Instagram)
 Campi scena: l1, l2, say, art, mood, mood2, look, shake, label, kind, dur, pos, bg, cam, tr, svolta, reveal, bio.
 Spec: guida, palette, personaggio, musica {"bpm":..,"root":Hz,"heartbeat":bool}, bio, sottotitolo, chiusa, say_chiusa, dur_chiusa."""
@@ -574,7 +574,7 @@ def voice(spec,dur,starts,durs):
     items.append((spec.get("say_chiusa") or spec.get("chiusa","Segui per il prossimo"),starts[n]+0.1,dur-0.25))
     for k,(txt,t0,tend) in enumerate(items):
         st=max(t0+(0.0 if k==0 else 0.08),prev+0.08); vo=spec.get("voce","paola")
-        x,r,L=(tts_piper.speak(txt,max(0.5,tend-st),maxspeed=spec.get("maxspeed",1.3)) if vo=="paola" else tts.speak(txt,max(0.5,tend-st),maxspeed=1.25,voice=vo))
+        x,r,L=(tts_piper.speak(txt,max(0.5,tend-st),maxspeed=spec.get("maxspeed",1.05)) if vo=="paola" else tts.speak(txt,max(0.5,tend-st),maxspeed=1.25,voice=vo))
         if L>tend-st+0.01: warn.append(f"ATTENZIONE voce piu lunga del tempo disponibile: {L:.2f} > {tend-st:.2f} | {txt}")
         m=int(len(x)*SR/r); x=np.interp(np.linspace(0,len(x)-1,m),np.arange(len(x)),x)
         i=int(st*SR); j=min(len(v),i+m); v[i:j]+=x[:j-i]; prev=st+L
