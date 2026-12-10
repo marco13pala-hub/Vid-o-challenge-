@@ -23,3 +23,12 @@ Nota onesta': Instagram non e' leggibile senza login, quindi niente analisi di s
 - Parola chiave: UNA parola in maiuscolo + cosa ricevi, nei primi ~125 caratteri della didascalia e ripetuta come ultima riga; primo DM con la risorsa nella prima frase - fonte: https://www.replyrush.com/post/instagram-lead-generation-tool
 - Musica: per account business l'audio con licenza spesso non e' disponibile; base originale/strumentale e' il ripiego normale (coerente con la nostra musica sintetizzata, direttiva H) - fonte: chatfuel (sopra). Non ho trovato fonti affidabili su QUALE sottofondo accompagni i reel migliori della nicchia: da osservare.
 Cosa applico oggi: (1) progettare per le condivisioni via DM (007 "mandalo a un collega", situazioni riconoscibili), (2) orario a schermo come gancio (009, schema "timestamp"), (3) quiz/rivelazione progressiva (008), (4) parola chiave nei primi 125 caratteri della didascalia e ripetuta in fondo, (5) testo completo dal primo frame per chi guarda senza audio.
+
+## 2026-12-10
+Nota onesta': nessuna delle fonti lette parla di "ri-ganci" a meta' video o di cali di visione ai secondi 3 o 7-8: i tre ganci restano una regola di Marco, non uno schema verificato. Fonti = blog di tendenza/vendor (di parte; le loro statistiche NON le uso).
+- Gancio in 1-2 secondi, niente intro o cartelli titolo; gancio scritto grande sul primo fotogramma per chi guarda senza audio (lo stesso fotogramma fa da copertina) - fonti: https://blog.hootsuite.com/instagram-reels/ ("The first 1-2 seconds of your Reel are the most important"), https://moonya.ai/blog/reels-hooks/ (vendor)
+- "Micro-mistero" nei primi 2 secondi che si risolve nei 5 successivi (inquadratura stretta che si allarga) - fonte: https://newengen.com/insights/instagram-trends/
+- CTA a parola chiave verso i DM: "Comment 'RECAP' and I'll send the checklist" / "DM '2027' for the planning template" - fonte: https://blog.mean.ceo/instagram-reels-trends-december-2026/
+- Didascalia educativa in 3 righe: tema con le parole del pubblico / angolo o beneficio / CTA corta - stessa fonte.
+- Contenuti educativi: voce fuori campo o audio originale (non audio di tendenza) - fonte: https://blog.hootsuite.com/instagram-reels/
+Cosa applico oggi: (1) gancio scritto e detto dal fotogramma 1, "micro-mistero" risolto entro ~8 s col gancio 2; (2) parola chiave "nei commenti o in DM" con risorsa nominata; (3) prima riga della didascalia = tema con parole del titolare, seconda = beneficio, poi CTA.

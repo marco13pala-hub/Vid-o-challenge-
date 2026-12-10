@@ -1,0 +1,182 @@
+{
+ "id": "011-modifiche-suggerite",
+ "angolo": "Modifiche suggerite dagli utenti alla scheda Google: 4 giorni per accettare o rifiutare, poi Google puo' pubblicarle",
+ "mood": "drive",
+ "scenes": [
+  {
+   "dur": 2.8,
+   "bg": "k",
+   "text": "Uno sconosciuto [cambia] la tua scheda Google?",
+   "prop": {
+    "type": "sms",
+    "day": "martedì",
+    "time": "09:15",
+    "notes": [
+     {
+      "app": "Email (esempio)",
+      "from": "Modifica suggerita",
+      "msg": "Un utente propone di cambiare la tua scheda",
+      "col": "#4430e6"
+     }
+    ]
+   },
+   "say": "Uno sconosciuto cambia la tua scheda Google?",
+   "fx": "shake",
+   "tsize": 62
+  },
+  {
+   "dur": 2.6,
+   "bg": "w",
+   "text": "Sì: chiunque può [suggerire modifiche]",
+   "prop": {
+    "type": "big",
+    "big": "+1",
+    "fs": 160,
+    "small": "modifica suggerita (esempio)",
+    "color": "#4430e6"
+   },
+   "say": "Sì. Chiunque può suggerire una modifica."
+  },
+  {
+   "dur": 2.4,
+   "bg": "l",
+   "text": "Google [ti avvisa.] Ma non sempre.",
+   "prop": {
+    "type": "chat",
+    "title": "Avviso (esempio)",
+    "a": "Modifica suggerita alla scheda",
+    "b": "Accetti o rifiuti?"
+   },
+   "say": "Google ti avvisa, ma non sempre."
+  },
+  {
+   "dur": 3.4,
+   "bg": "r",
+   "text": "Hai [4 giorni.] Poi può pubblicarla.",
+   "prop": {
+    "type": "timer",
+    "big": "4",
+    "small": "giorni",
+    "sticker": "poi si pubblica"
+   },
+   "say": "Hai quattro giorni. Poi Google può pubblicarla da sola.",
+   "fx": "shake",
+   "tsize": 64
+  },
+  {
+   "dur": 4.2,
+   "bg": "v",
+   "text": "E tu, [quell'avviso,] l'hai mai visto?",
+   "prop": {
+    "type": "checklist",
+    "icon": "x",
+    "items": [
+     "Avviso letto",
+     "Modifica controllata"
+    ]
+   },
+   "say": "E tu, quell'avviso, l'hai mai visto? O è finito tra le email?",
+   "fx": "flash"
+  },
+  {
+   "dur": 4.8,
+   "bg": "k",
+   "text": "Ti mando [i 3 controlli] della scheda",
+   "prop": {
+    "type": "chat",
+    "title": "Messaggio a @weborastore.it",
+    "a": "SCHEDA",
+    "b": "Eccoli: i 3 controlli da fare."
+   },
+   "say": "Scrivimi scheda nei commenti o in DM: ti mando i tre controlli.",
+   "fx": "burst",
+   "midcta": "SCHEDA",
+   "midcta_text": "Scrivimi SCHEDA: ti mando i 3 controlli"
+  },
+  {
+   "dur": 4.0,
+   "bg": "w",
+   "text": "[1] Apri il profilo: il [blu] l'ha cambiato Google",
+   "prop": {
+    "type": "list",
+    "items": [
+     "Dati in blu = cambiati da Google"
+    ]
+   },
+   "say": "Uno. Apri il profilo: in blu, vedi cosa ha cambiato Google.",
+   "tsize": 60
+  },
+  {
+   "dur": 3.2,
+   "bg": "l",
+   "text": "[2] [Accetta o rifiuta] entro 4 giorni",
+   "prop": {
+    "type": "checklist",
+    "items": [
+     "Accetta se è giusta",
+     "Rifiuta se è sbagliata"
+    ]
+   },
+   "say": "Due. Accetta, o rifiuta, entro quattro giorni.",
+   "fx": "flash"
+  },
+  {
+   "dur": 3.8,
+   "bg": "v",
+   "text": "[3] Tieni il [sito] aggiornato",
+   "prop": {
+    "type": "online"
+   },
+   "say": "Tre. Tieni il sito aggiornato: Google lo usa come conferma."
+  },
+  {
+   "dur": 2.8,
+   "bg": "k",
+   "text": "Se taci, [può decidere Google.]",
+   "prop": {
+    "type": "clock",
+    "time": "09:15",
+    "sticker": "quarto giorno"
+   },
+   "say": "Se non rispondi, può decidere Google.",
+   "fx": "shake"
+  },
+  {
+   "dur": 5.8,
+   "bg": "l",
+   "text": "[Salva], [condividi], [segui]",
+   "prop": {
+    "type": "checklist",
+    "items": [
+     "Salva: per il prossimo avviso",
+     "Condividi: a chi ha una scheda",
+     "Segui: un trucco al giorno"
+    ]
+   },
+   "say": "Salvalo, per il prossimo avviso. Mandalo a chi ha una scheda. Seguimi: un trucco al giorno.",
+   "fx": "flash"
+  },
+  {
+   "dur": 2.8,
+   "bg": "w",
+   "text": "La tua scheda la decidi [tu.]",
+   "prop": {
+    "type": "sms",
+    "day": "martedì",
+    "time": "09:20",
+    "notes": [
+     {
+      "app": "Scheda (esempio)",
+      "from": "Modifica rifiutata",
+      "msg": "I tuoi dati restano quelli giusti",
+      "col": "#1FAE6B"
+     }
+    ],
+    "sticker": "controllata",
+    "stickerColor": "#1FAE6B"
+   },
+   "say": "Così, la tua scheda la decidi tu.",
+   "fx": "burst"
+  }
+ ]
+}

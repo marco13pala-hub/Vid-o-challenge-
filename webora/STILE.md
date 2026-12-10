@@ -10,3 +10,8 @@
 - Nuove prop narrative (M5-M7): "sms" (schermata di blocco con notifiche che arrivano), "code" (6 caselle che si riempiono cifra per cifra, stato pericolo o PIN protetto), "quiz" (A/B con conto alla rovescia 3-2-1 e rivelazione), "devices" (computer vs telefono con lente che salta sul telefono), "review" (recensione a stelle con risposta del titolare che si scrive da sola), "clock" (orologio con lancette che girano e ora in evidenza). Campo scena "tsize" per la dimensione del testo e "midcta_text" per il testo dell'adesivo.
 - Sound design: suoni dedicati alle nuove prop (doppio bip notifica, tick per ogni cifra, conto alla rovescia + din alla rivelazione, whoosh della lente, ticchettio dell'orologio). Musica: 4 atmosfere ("mood": bright, tense, warm, drive) con accordi, tempo e batteria diversi + pad; ducking automatico: la base scende quando parla Nicola.
 - Perche': Marco vedeva video piatti e tutti uguali; ora ogni video ha primo fotogramma, sfondo dominante, oggetto e musica diversi. Motore2 (tools/motore2.*) resta come motore sperimentale a scene scritte a mano: non usato per i reel quotidiani perche' non legge gli spec.
+
+## 10/12 (video 010-012)
+- tools/thumb.py: helper comuni WEBORA (w_logo pillola col logo ufficiale, w_chip etichetta con bordo inchiostro, w_confetti, w_phone, w_taps cerchi di tocco colorabili) + copertine webora-010/011/012. Riutilizzarli per le prossime copertine.
+- Struttura dei reel: tre ganci (0-2, 7-8, 11-12 s) e scena risorsa a 15-16 s (regola fissa di Marco del 10/12). Nessuna modifica a make.py/engine.html oggi.
+- Attenzione: la prop "free" accetta solo parole brevi nel cerchio (max ~4 caratteri); per parole lunghe usare "big" con fs 72.

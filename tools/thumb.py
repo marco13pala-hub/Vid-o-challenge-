@@ -269,8 +269,122 @@ def andare():
     im.alpha_composite(rot_layer(hd,-6,cx,cy))
     vignette(im,.4)
     return im
+
+# ===================== WEBORA 010-012 (10/12/2026): helper comuni =====================
+V1,V2,INK,LAV,YEL,WH,RED,GRN=(123,108,255),(68,48,230),(31,21,128),(214,208,255),(255,205,60),(255,255,255),(229,72,77),(31,174,107)
+def w_logo(im,y=1640):
+    lg=Image.open(os.path.join(HERE,"..","webora","logo-brand.jpg")).convert("RGBA").resize((96*S,96*S),Image.LANCZOS)
+    m=Image.new("L",lg.size,0); ImageDraw.Draw(m).rounded_rectangle((0,0,lg.size[0]-1,lg.size[1]-1),22*S,fill=255); lg.putalpha(m)
+    d=ImageDraw.Draw(im); d.rounded_rectangle(P(56+8,y+8,430+8,y+128),60,fill=INK); d.rounded_rectangle(P(56,y,430,y+120),60,fill=WH,outline=INK,width=int(5*S))
+    im.alpha_composite(lg,(int(68*S),int((y+12)*S)))
+    d.text(P(186,y+61),"WEBORA",font=font("Poppins-Bold.ttf",44),fill=INK,anchor="lm")
+def w_chip(im,y,txt,bg,fg,size=74,cx=540,rot=0):
+    f=font("Poppins-Bold.ttf",size); tw=ImageDraw.Draw(im).textlength(txt,font=f)/S
+    lay=canvas(); dd=ImageDraw.Draw(lay)
+    dd.rounded_rectangle(P(cx-tw/2-28+8,y-size*.68+10,cx+tw/2+28+8,y+size*.68+10),24,fill=INK+(255,))
+    dd.rounded_rectangle(P(cx-tw/2-28,y-size*.68,cx+tw/2+28,y+size*.68),24,fill=bg+(255,),outline=INK+(255,),width=int(5*S))
+    dd.text(P(cx,y+4),txt,font=f,fill=fg,anchor="mm")
+    im.alpha_composite(rot_layer(lay,rot,cx,y) if rot else lay)
+def w_confetti(im,seed,col=(214,208,255,70)):
+    d=ImageDraw.Draw(im); rs=np.random.RandomState(seed)
+    for i in range(24):
+        x,y=rs.choice([rs.randint(20,90),rs.randint(990,1060)]),rs.randint(80,1800); s=rs.randint(10,26)
+        if rs.rand()<.5: d.rounded_rectangle(P(x,y,x+s,y+s),4,outline=col,width=int(3*S))
+        else: d.ellipse(P(x,y,x+s,y+s),outline=col,width=int(3*S))
+def w_phone(lay,x0,y0,w,h):
+    l=ImageDraw.Draw(lay)
+    l.rounded_rectangle(P(x0+18,y0+22,x0+w+18,y0+h+22),70,fill=INK)
+    l.rounded_rectangle(P(x0,y0,x0+w,y0+h),70,fill=INK)
+    l.rounded_rectangle(P(x0+18,y0+18,x0+w-18,y0+h-18),56,fill=WH)
+    return l
+def w_taps(im,rx,ry,col=(255,255,255)):
+    tl=canvas(); t=ImageDraw.Draw(tl)
+    for rr,al in [(150,60),(110,110),(72,170)]: t.ellipse(P(rx-rr,ry-rr,rx+rr,ry+rr),outline=col+(al,),width=int(6*S))
+    t.ellipse(P(rx-30,ry-30,rx+30,ry+30),fill=col+(90,),outline=col+(230,),width=int(5*S)); im.alpha_composite(tl)
+
+def webora010():  # chiamata finta da "Google": telefono che squilla + NON E' GOOGLE
+    im=grad((14,8,60),(52,34,190)); im.alpha_composite(radial(540,1150,720,(123,108,255),140,1.4))
+    w_confetti(im,21)
+    glow_text(im,(540,330),"NON È GOOGLE.",font("Anton-Regular.ttf",190),WH,(150,130,255),blur=22,strength=2)
+    w_chip(im,545,"Ti chiede soldi al telefono?",YEL,INK,62)
+    # telefono con chiamata in arrivo
+    lay=canvas(); x0,y0,w,h=250,700,580,800; l=w_phone(lay,x0,y0,w,h)
+    l.rounded_rectangle(P(x0+18,y0+18,x0+w-18,y0+h-18),56,fill=(40,28,140))
+    l.text(P(x0+w/2,y0+110),"Chiamata in arrivo",font=font("Poppins-Medium.ttf",36),fill=(214,208,255),anchor="mm")
+    l.ellipse(P(x0+w/2-80,y0+170,x0+w/2+80,y0+330),fill=LAV,outline=WH,width=int(5*S))
+    l.text(P(x0+w/2,y0+252),"?",font=font("Anton-Regular.ttf",110),fill=INK,anchor="mm")
+    l.text(P(x0+w/2,y0+395),"Numero sconosciuto",font=font("Poppins-Bold.ttf",44),fill=WH,anchor="mm")
+    l.rounded_rectangle(P(x0+50,y0+450,x0+w-50,y0+570),40,fill=WH)
+    l.text(P(x0+w/2,y0+490),"«Sono Google,",font=font("Poppins-Bold.ttf",40),fill=INK,anchor="mm")
+    l.text(P(x0+w/2,y0+538),"la sua scheda scade»",font=font("Poppins-Bold.ttf",40),fill=INK,anchor="mm")
+    for bx,col in [(x0+140,RED),(x0+w-140,GRN)]:
+        l.ellipse(P(bx-70,y0+610,bx+70,y0+750),fill=col,outline=WH,width=int(5*S))
+    # cornetta stilizzata: barra arrotondata
+    for bx,deg in [(x0+140,135),(x0+w-140,0)]:
+        c=canvas(); cc=ImageDraw.Draw(c); cc.rounded_rectangle(P(bx-40,y0+668,bx+40,y0+692),12,fill=WH); lay.alpha_composite(rot_layer(c,deg,bx,y0+680))
+    im.alpha_composite(rot_layer(lay,-5,x0+w/2,y0+h/2))
+    # onde dello squillo
+    d=ImageDraw.Draw(im)
+    for k in range(3):
+        r=70+k*45; d.arc(P(180-r,860-r,180+r,860+r),200,250,fill=(255,205,60,230),width=int(9*S))
+        d.arc(P(900-r,830-r,900+r,830+r),290,340,fill=(255,205,60,230),width=int(9*S))
+    w_chip(im,1585,"NEL DUBBIO, RIATTACCA",RED,WH,50,cx=700,rot=-4)
+    w_logo(im); vignette(im,.35); return im
+
+def webora011():  # modifiche suggerite: scheda con campo in blu + 4 GIORNI
+    im=grad((236,232,255),(196,186,255)); im.alpha_composite(radial(540,1100,650,(255,255,255),170,1.3))
+    w_confetti(im,33,(68,48,230,60))
+    glow_text(im,(540,330),"4 GIORNI.",font("Anton-Regular.ttf",250),V2,(255,255,255),blur=18,strength=1)
+    w_chip(im,560,"Poi può decidere Google",INK,WH,62)
+    lay=canvas(); l=ImageDraw.Draw(lay); x0,y0,cw,ch=110,700,860,690
+    l.rounded_rectangle(P(x0+18,y0+22,x0+cw+18,y0+ch+22),44,fill=INK)
+    l.rounded_rectangle(P(x0,y0,x0+cw,y0+ch),44,fill=WH,outline=INK,width=int(7*S))
+    l.text(P(x0+50,y0+50),"La tua scheda (esempio)",font=font("Poppins-Bold.ttf",46),fill=INK)
+    rows=[("Orari","8:30 - 19:30",False),("Telefono","modifica suggerita",True),("Sito web","iltuonegozio.it",False)]
+    for i,(k,v,hi) in enumerate(rows):
+        yy=y0+150+i*125
+        if hi: l.rounded_rectangle(P(x0+30,yy-12,x0+cw-30,yy+92),24,fill=(226,233,255),outline=(40,90,230),width=int(5*S))
+        l.text(P(x0+60,yy),k,font=font("Poppins-Medium.ttf",34),fill=(98,105,117))
+        l.text(P(x0+60,yy+40),v,font=font("Poppins-Bold.ttf",40),fill=(40,90,230) if hi else INK)
+    bx=x0+60; by=y0+ch-150
+    l.rounded_rectangle(P(bx,by,bx+330,by+96),48,fill=GRN,outline=INK,width=int(5*S)); l.text(P(bx+165,by+50),"Accetta",font=font("Poppins-Bold.ttf",42),fill=WH,anchor="mm")
+    bx2=x0+cw-390
+    l.rounded_rectangle(P(bx2,by,bx2+330,by+96),48,fill=WH,outline=INK,width=int(5*S)); l.text(P(bx2+165,by+50),"Rifiuta",font=font("Poppins-Bold.ttf",42),fill=INK,anchor="mm")
+    im.alpha_composite(rot_layer(lay,2.5,x0+cw/2,y0+ch/2))
+    # calendario con 4 giorni barrati
+    cl=canvas(); c=ImageDraw.Draw(cl); kx,ky=860,1545
+    c.rounded_rectangle(P(kx-120+10,ky-110+12,kx+120+10,ky+120+12),30,fill=INK)
+    c.rounded_rectangle(P(kx-120,ky-110,kx+120,ky+120),30,fill=WH,outline=INK,width=int(6*S))
+    c.rounded_rectangle(P(kx-120,ky-110,kx+120,ky-50),30,fill=RED,outline=INK,width=int(6*S))
+    for i in range(4):
+        cx_=kx-50+(i%2)*100; cy_=ky+5+(i//2)*62
+        c.text(P(cx_,cy_),str(i+1),font=font("Poppins-Bold.ttf",40),fill=INK,anchor="mm")
+        c.line(P(cx_-26,cy_-22,cx_+26,cy_+22),fill=RED,width=int(7*S))
+    im.alpha_composite(rot_layer(cl,-8,kx,ky))
+    w_logo(im); vignette(im,.22); return im
+
+def webora012():  # link WhatsApp: telefono con link wa.me + chat che si apre + UN TOCCO
+    im=grad((44,26,170),(123,108,255)); im.alpha_composite(radial(540,1150,700,(214,208,255),120,1.5))
+    w_confetti(im,45)
+    glow_text(im,(540,320),"UN TOCCO.",font("Anton-Regular.ttf",230),WH,(150,130,255),blur=22,strength=2)
+    w_chip(im,545,"Numero scritto o link?",YEL,INK,64)
+    lay=canvas(); x0,y0,w,h=170,690,560,900; l=w_phone(lay,x0,y0,w,h)
+    l.rounded_rectangle(P(x0+18,y0+18,x0+w-18,y0+150),56,fill=GRN)
+    l.rectangle(P(x0+18,y0+100,x0+w-18,y0+150),fill=GRN)
+    l.text(P(x0+70,y0+84),"Il tuo negozio (esempio)",font=font("Poppins-Bold.ttf",34),fill=WH,anchor="lm")
+    l.rounded_rectangle(P(x0+120,y0+210,x0+w-40,y0+320),28,fill=(217,247,232),outline=INK,width=int(4*S))
+    l.text(P(x0+140,y0+265),"Ciao! Vorrei prenotare.",font=font("Poppins-Bold.ttf",30),fill=INK,anchor="lm")
+    l.rounded_rectangle(P(x0+50,y0+360,x0+w-170,y0+460),28,fill=(239,241,246),outline=INK,width=int(4*S))
+    l.text(P(x0+75,y0+410),"Certo! Per che ora?",font=font("Poppins-Bold.ttf",30),fill=INK,anchor="lm")
+    l.rounded_rectangle(P(x0+40,y0+h-140,x0+w-40,y0+h-60),40,fill=(239,241,246))
+    im.alpha_composite(rot_layer(lay,4,x0+w/2,y0+h/2))
+    # bollino link
+    w_chip(im,1220,"wa.me/39...",GRN,WH,62,cx=450,rot=4)
+    w_taps(im,560,1440,(68,48,230))
+    w_logo(im); vignette(im,.35); return im
+
 if __name__=="__main__":
     which,out=sys.argv[1],sys.argv[2]
-    im={"amare-0312":amare,"webora-009":webora,"andare-7":andare}[which]()
+    im={"amare-0312":amare,"webora-009":webora,"andare-7":andare,"webora-010":webora010,"webora-011":webora011,"webora-012":webora012}[which]()
     grain(im.resize((W,H),Image.LANCZOS) if False else im,0).resize((W,H),Image.LANCZOS).save(out)
     g=grain(Image.open(out),5); g.save(out); print("ok",out)

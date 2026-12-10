@@ -117,3 +117,31 @@ Piu' dinamico: primo fotogramma diverso per ogni video (notifica, computer/telef
 | Technical Inspection (N7) | Implementato e verificato | fotogrammi letti, livelli audio misurati | - |
 ### Limiti di oggi
 upload_asset di Buffer rifiutato (permessi del connettore): i post usano l'URL raw di GitHub come nei giorni scorsi, funziona. firstComment non disponibile (piano gratuito): proposte nel campo primo_commento di queue.json. Pagine faq.whatsapp.com non leggibili dallo strumento: per il percorso del menu uso Altroconsumo (agg. 08/2026) e nel video non mostro il passaggio "Account".
+
+## 10/12/2026 - video 010-012 (regole fisse di Marco del 10/12: tre ganci + risorsa al secondo 15)
+### Dati (Buffer, aggiornati 10/12 01:18 UTC)
+- 007 SICUREZZA (08:00 del 09/12): 106 visualizzazioni, reach 102, tempo medio 3,6 s su 42 s. Unico video con distribuzione vera.
+- 008 MOBILE: 3 visualizzazioni, 10 s di media. 009 RISPOSTE: 0 visualizzazioni (dati di meno di 8 ore). 001-006: 0-6 visualizzazioni.
+- 0 like, 0 commenti, 0 salvataggi, 0 condivisioni su tutti i 9 video. Buffer non da' visite al profilo ne' nuovi follower: non stimati.
+- Lettura: 007 e' stato mostrato a ~100 persone ma quasi tutte sono andate via entro 4 s. Il gancio-situazione ha "vinto" la distribuzione, non la tenuta. n=1: ipotesi.
+### Virali (virali.md 10/12)
+Gancio scritto e detto dal fotogramma 1; "micro-mistero" nei primi 2 s risolto nei 5 dopo (newengen.com); CTA a parola chiave verso DM (blog.mean.ceo). Nessuna fonte su ri-ganci a meta' video: i tre ganci sono regola di Marco.
+### Decisione e variabile testata
+- UNA variabile rispetto al migliore (007): la STRUTTURA a tre ganci (0-2, 7-8, 11-12 s) con risorsa al 15 s. 010 tiene lo stesso filone di 007 (sicurezza, gancio-situazione) per isolare la variabile; 011 e 012 la applicano a filoni diversi.
+- Risultato atteso: tempo medio di visione sopra 3,6 s (meta' sopra 6 s) su 010; se 010 ha reach simile a 007 e visione piu' lunga, la struttura a tre ganci diventa INDICATIVA.
+### Ganci (5 per video, voto 0-12 sui 6 criteri di LEARNING.md)
+- 010: [POV] "«Sono Google: la tua scheda scade»" 11 (scelto) | [errore] "Stai per dare la carta a un finto Google" 9 | [mito] "Google non ti chiama per farti pagare" 8 | [domanda] "Paghi per stare su Google?" 7 | [A/B] "Paghi o riattacchi?" 7.
+- 011: [domanda scomoda] "Uno sconosciuto cambia la tua scheda Google?" 10 (scelto) | [errore] "Hai 4 giorni e non lo sai" 9 | [POV] "Martedi', 09:15: un'email che non apri" 8 | [mito] "La scheda la modifichi solo tu? No." 8 | [A/B] "Accetti o rifiuti?" 6.
+- 012: [A/B] "Numero scritto, o link WhatsApp?" 10 (scelto) | [gesto nascosto] "Il cliente copia il tuo numero... e si ferma" 9 | [errore] "Il tuo numero in bio fa fatica" 7 | [POV] "Sabato 18:30, vuole prenotare" 8 | [mito] "Serve salvare il numero? No." 8.
+- Ganci 2 e 3 = escalation della stessa storia (vedi queue.json "ganci" con i secondi).
+### Fonti verificate oggi
+- Google, chiamate automatiche: https://support.google.com/business/answer/7690269 ("Google will never ask for payment, credit card information, or account passwords")
+- Google, chiamate fraudolente: https://support.google.com/business/answer/6212928 ("If someone calls you pretending to be from Google, hang up")
+- Blog Google 2022: https://blog.google/technology/safety-security/protecting-small-businesses-from-scammers/ ("a service we provide for free"; "When in doubt, hang up")
+- Google, aggiornamenti di Google: https://support.google.com/business/answer/3480441 (4 giorni; pubblicazione automatica se confermata da info pubbliche come il sito; "Blue: Shows info changed by Google")
+- WhatsApp click to chat: https://whatsapp.com/faq/en/general/26000030 (faq.whatsapp.com non leggibile dallo strumento)
+### Controllo qualita'
+- Render con --voice, nessun "ATTENZIONE voce"; durate 41,4 / 42,6 / 45,0 s; 720x1280 con audio; voce sopra la base (p85-p15 ~13-15 dB, max -1,3 dBFS).
+- Fotogrammi a 1 fps letti per tutti e tre: ganci a 0 / 7,8 / 11,0 s (010), 0 / 7,8 / 11,2 s (011), 0 / 7,2 / 11,0 s (012); risorsa a 15,4 s in tutti. Corretto prima del render: in 010 la prop "free" faceva uscire la scritta dal cerchio -> sostituita con "big GRATIS"; in 011 "decide Google" -> "puo' decidere Google" (la fonte dice "may").
+- Punteggi: 010 88, 011 82, 012 81.
+- Copertine (tools/thumb.py webora-010/011/012): telefono che squilla + NON E' GOOGLE (indigo scuro); 4 GIORNI + scheda con campo blu (lavanda chiara); UN TOCCO + chat con link wa.me (viola). Controllate a piena grandezza e a 270 px; corretti sovrapposizioni del calendario e dei cerchi di tocco.

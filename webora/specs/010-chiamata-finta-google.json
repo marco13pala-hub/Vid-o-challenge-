@@ -1,0 +1,211 @@
+{
+ "id": "010-chiamata-finta-google",
+ "angolo": "Chiamate finte da 'Google' che chiedono soldi per la scheda: Google non chiede pagamenti al telefono",
+ "mood": "tense",
+ "scenes": [
+  {
+   "dur": 2.8,
+   "bg": "k",
+   "text": "«Sono Google: [la tua scheda scade]»",
+   "prop": {
+    "type": "sms",
+    "day": "lunedì",
+    "time": "10:42",
+    "notes": [
+     {
+      "app": "Chiamata in arrivo",
+      "from": "Numero sconosciuto",
+      "msg": "«Sono Google, la sua scheda scade»",
+      "col": "#E5484D"
+     }
+    ]
+   },
+   "say": "Ti chiama Google: la tua scheda scade.",
+   "fx": "shake",
+   "tsize": 64
+  },
+  {
+   "dur": 2.6,
+   "bg": "r",
+   "text": "Per salvarla, [devi pagare. Subito.]",
+   "prop": {
+    "type": "big",
+    "big": "€",
+    "fs": 200,
+    "small": "pagamento al telefono",
+    "color": "#E5484D"
+   },
+   "say": "Per salvarla, devi pagare subito."
+  },
+  {
+   "dur": 2.4,
+   "bg": "w",
+   "text": "E tu stai per [dettare la carta]",
+   "prop": {
+    "type": "code",
+    "label": "Numero della carta",
+    "code": "453912",
+    "state": "danger",
+    "sticker": "FERMO",
+    "stickerAt": 1.5
+   },
+   "say": "E tu detti la carta."
+  },
+  {
+   "dur": 3.2,
+   "bg": "v",
+   "text": "Fermo: Google [non chiede mai] soldi al telefono",
+   "prop": {
+    "type": "big",
+    "big": "MAI",
+    "fs": 120,
+    "small": "carta o pagamenti al telefono",
+    "color": "#1f1580"
+   },
+   "say": "Fermo. Google non chiede mai soldi al telefono.",
+   "fx": "flash",
+   "tsize": 62
+  },
+  {
+   "dur": 2.4,
+   "bg": "k",
+   "text": "Allora [chi ti sta chiamando?]",
+   "prop": {
+    "type": "sms",
+    "day": "lunedì",
+    "time": "10:43",
+    "notes": [
+     {
+      "app": "Chiamata in arrivo",
+      "from": "Numero sconosciuto",
+      "msg": "«Prema 1 per non perdere la scheda»",
+      "col": "#E5484D"
+     }
+    ],
+    "sticker": "NON È GOOGLE"
+   },
+   "say": "Allora, chi ti sta chiamando?",
+   "fx": "shake"
+  },
+  {
+   "dur": 2.0,
+   "bg": "l",
+   "text": "La scheda Google è [gratis]",
+   "prop": {
+    "type": "big",
+    "big": "GRATIS",
+    "fs": 72,
+    "small": "la scheda Google",
+    "color": "#1FAE6B"
+   },
+   "say": "La scheda è gratis."
+  },
+  {
+   "dur": 4.8,
+   "bg": "k",
+   "text": "Ti mando [il copione anti-truffa]",
+   "prop": {
+    "type": "chat",
+    "title": "Messaggio a @weborastore.it",
+    "a": "CHIAMATA",
+    "b": "Eccolo: cosa dire, cosa fare, chi avvisare."
+   },
+   "say": "Scrivimi chiamata nei commenti o in DM: ti mando il copione anti-truffa.",
+   "fx": "burst",
+   "midcta": "CHIAMATA",
+   "midcta_text": "Scrivimi CHIAMATA: ti mando il copione"
+  },
+  {
+   "dur": 3.0,
+   "bg": "w",
+   "text": "[1] [Riattacca.] Niente tasti.",
+   "prop": {
+    "type": "checklist",
+    "items": [
+     "Riattacca",
+     "Non premere tasti"
+    ]
+   },
+   "say": "Uno. Riattacca, e non premere nessun tasto.",
+   "fx": "flash"
+  },
+  {
+   "dur": 3.0,
+   "bg": "l",
+   "text": "[2] Mai [carta o password] al telefono",
+   "prop": {
+    "type": "code",
+    "label": "Dati protetti",
+    "code": "000000",
+    "state": "pin",
+    "sticker": "restano tuoi",
+    "stickerAt": 2.0
+   },
+   "say": "Due. Mai carta, né password, al telefono."
+  },
+  {
+   "dur": 3.6,
+   "bg": "v",
+   "text": "[3] [Segnala] la chiamata a Google",
+   "prop": {
+    "type": "list",
+    "items": [
+     "Modulo di segnalazione Google",
+     "Chi ha chiamato e quando"
+    ]
+   },
+   "say": "Tre. Segnala la chiamata a Google, con il suo modulo."
+  },
+  {
+   "dur": 2.8,
+   "bg": "k",
+   "text": "Lo dice Google: nel dubbio, [riattacca.]",
+   "prop": {
+    "type": "sms",
+    "day": "lunedì",
+    "time": "10:44",
+    "notes": [
+     {
+      "app": "Telefono",
+      "from": "Chiamata terminata",
+      "msg": "Numero sconosciuto · 0:12",
+      "col": "#1FAE6B"
+     }
+    ],
+    "sticker": "riattaccato",
+    "stickerColor": "#1FAE6B"
+   },
+   "say": "Lo dice Google: nel dubbio, riattacca.",
+   "fx": "burst"
+  },
+  {
+   "dur": 6.0,
+   "bg": "l",
+   "text": "[Salva], [condividi], [segui]",
+   "prop": {
+    "type": "checklist",
+    "items": [
+     "Salva: per la prossima chiamata",
+     "Condividi: a chi ha un negozio",
+     "Segui: un trucco al giorno"
+    ]
+   },
+   "say": "Salvalo, per la prossima chiamata. Mandalo a chi ha un negozio. Seguimi: un trucco al giorno.",
+   "fx": "flash"
+  },
+  {
+   "dur": 2.8,
+   "bg": "k",
+   "text": "«Sono Google»? [Non è Google.]",
+   "prop": {
+    "type": "big",
+    "big": "NO",
+    "fs": 150,
+    "small": "Google non ti chiede soldi",
+    "color": "#E5484D"
+   },
+   "say": "Sono Google? No. Non è Google.",
+   "tsize": 64
+  }
+ ]
+}

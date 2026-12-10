@@ -227,6 +227,132 @@
    "copertina": "webora/videos/009-copertina.png",
    "nota_copertina": "post Buffer aggiornato il 09/12 13:47 con URL raw a SHA 2f2fc19",
    "voce_tts": "Kokoro im_nicola (skill), mix -14 LUFS"
+  },
+  {
+   "file": "010-chiamata-finta-google-cop.mp4",
+   "durata_s": 41.4,
+   "scene": 13,
+   "angolo": "Chiamate finte da 'Google' che chiedono soldi per la scheda",
+   "filone": "sicurezza",
+   "cluster": "google",
+   "ganci": [
+    {
+     "s": 0.0,
+     "testo": "«Sono Google: la tua scheda scade»"
+    },
+    {
+     "s": 7.8,
+     "testo": "Fermo: Google non chiede mai soldi al telefono"
+    },
+    {
+     "s": 11.0,
+     "testo": "Allora chi ti sta chiamando?"
+    }
+   ],
+   "hook_type": "POV / gesto nascosto (situazione specchio)",
+   "parola_chiave": "CHIAMATA",
+   "risorsa": "webora/risorse/chiamata.md",
+   "midcta_s": 15.4,
+   "cta": "15,4 s: 'Scrivimi chiamata nei commenti o in DM: ti mando il copione anti-truffa.' | chiusura: 'Salvalo, per la prossima chiamata. Mandalo a chi ha un negozio. Seguimi: un trucco al giorno.'",
+   "fonte": "https://support.google.com/business/answer/7690269 ; https://support.google.com/business/answer/6212928 ; https://blog.google/technology/safety-security/protecting-small-businesses-from-scammers/",
+   "copertina": "webora/videos/010-copertina.png",
+   "thumb_type": "copertina curata: telefono con chiamata in arrivo + NON E' GOOGLE",
+   "slot": "2026-12-10 08:00",
+   "score": "88 (gancio 18, ritmo 22, storia 14, visivo 13, emozione 9, condivisione 8, chiarezza 4)",
+   "primo_commento": "Ti e' mai arrivata una chiamata di 'Google' per la scheda?",
+   "cta_fisse": {
+    "risorsa_15s": "Scrivimi <PAROLA> nei commenti o in DM: ti mando <risorsa>",
+    "chiusura": "Salva + Condividi + Segui (scena checklist prima dell'ultima)"
+   },
+   "thumb_offset_ms": 100,
+   "voce_tts": "Kokoro im_nicola via tools/tts.py, base 1.1, mix -14 LUFS",
+   "isAiGenerated": true,
+   "stato": "programmato",
+   "variabile_testata": "struttura a tre ganci (0-2 / 7-8 / 11-12 s) + risorsa al 15 s, rispetto a 007 (gancio unico, risorsa al 14 s)"
+  },
+  {
+   "file": "011-modifiche-suggerite-cop.mp4",
+   "durata_s": 42.6,
+   "scene": 12,
+   "angolo": "Modifiche suggerite alla scheda Google: 4 giorni per accettare/rifiutare",
+   "filone": "google business",
+   "cluster": "google",
+   "ganci": [
+    {
+     "s": 0.0,
+     "testo": "Uno sconosciuto cambia la tua scheda Google?"
+    },
+    {
+     "s": 7.8,
+     "testo": "Hai 4 giorni. Poi puo' pubblicarla."
+    },
+    {
+     "s": 11.2,
+     "testo": "E tu, quell'avviso, l'hai mai visto?"
+    }
+   ],
+   "hook_type": "domanda scomoda",
+   "parola_chiave": "SCHEDA",
+   "risorsa": "webora/risorse/scheda.md",
+   "midcta_s": 15.4,
+   "cta": "15,4 s: 'Scrivimi scheda nei commenti o in DM: ti mando i tre controlli.' | chiusura: 'Salvalo, per il prossimo avviso. Mandalo a chi ha una scheda. Seguimi: un trucco al giorno.'",
+   "fonte": "https://support.google.com/business/answer/3480441 ; https://www.seroundtable.com/google-business-profiles-4-days-42139.html",
+   "copertina": "webora/videos/011-copertina.png",
+   "thumb_type": "copertina curata: 4 GIORNI + scheda con campo blu e Accetta/Rifiuta + calendario",
+   "slot": "2026-12-10 13:00",
+   "score": "82 (gancio 16, ritmo 21, storia 13, visivo 13, emozione 7, condivisione 7, chiarezza 5)",
+   "primo_commento": "Controlli mai le modifiche suggerite alla tua scheda?",
+   "cta_fisse": {
+    "risorsa_15s": "Scrivimi <PAROLA> nei commenti o in DM: ti mando <risorsa>",
+    "chiusura": "Salva + Condividi + Segui (scena checklist prima dell'ultima)"
+   },
+   "thumb_offset_ms": 100,
+   "voce_tts": "Kokoro im_nicola via tools/tts.py, base 1.1, mix -14 LUFS",
+   "isAiGenerated": true,
+   "stato": "programmato",
+   "variabile_testata": "struttura a tre ganci (0-2 / 7-8 / 11-12 s) + risorsa al 15 s, rispetto a 007 (gancio unico, risorsa al 14 s)"
+  },
+  {
+   "file": "012-link-uozzap-cop.mp4",
+   "durata_s": 45.0,
+   "scene": 12,
+   "angolo": "Link diretto WhatsApp wa.me con messaggio gia' scritto",
+   "filone": "whatsapp business",
+   "cluster": "whatsapp",
+   "ganci": [
+    {
+     "s": 0.0,
+     "testo": "Numero scritto, o link WhatsApp?"
+    },
+    {
+     "s": 7.2,
+     "testo": "E se intanto scrive a un altro?"
+    },
+    {
+     "s": 11.0,
+     "testo": "Con un link, la chat si apre gia'"
+    }
+   ],
+   "hook_type": "scelta A/B",
+   "parola_chiave": "LINK",
+   "risorsa": "webora/risorse/link.md",
+   "midcta_s": 15.4,
+   "cta": "15,4 s: 'Scrivimi link nei commenti o in DM: ti mando la guida per crearlo.' | chiusura: 'Salvalo per la bio. Mandalo a chi usa Uozzap. Seguimi: un trucco al giorno.'",
+   "fonte": "https://whatsapp.com/faq/en/general/26000030",
+   "copertina": "webora/videos/012-copertina.png",
+   "thumb_type": "copertina curata: UN TOCCO + chat con link wa.me e cerchi di tocco",
+   "slot": "2026-12-10 19:00",
+   "score": "81 (gancio 15, ritmo 21, storia 12, visivo 13, emozione 7, condivisione 8, chiarezza 5)",
+   "primo_commento": "I clienti ti scrivono di piu' su WhatsApp o ti chiamano?",
+   "cta_fisse": {
+    "risorsa_15s": "Scrivimi <PAROLA> nei commenti o in DM: ti mando <risorsa>",
+    "chiusura": "Salva + Condividi + Segui (scena checklist prima dell'ultima)"
+   },
+   "thumb_offset_ms": 100,
+   "voce_tts": "Kokoro im_nicola via tools/tts.py, base 1.1, mix -14 LUFS",
+   "isAiGenerated": true,
+   "stato": "programmato",
+   "variabile_testata": "struttura a tre ganci (0-2 / 7-8 / 11-12 s) + risorsa al 15 s, rispetto a 007 (gancio unico, risorsa al 14 s)"
   }
  ]
 }

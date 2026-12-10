@@ -30,3 +30,10 @@ Aggiornato ogni giorno dall'agente (vedi LEARNING.md nella radice del repo). Sta
 - Regola 10: parlato misurato prima del render (voce Nicola ~2,7 parole/s a 1.15): durata scena = durata voce + 0,5 s; scene da 2,2-4,2 s; video 42-45 s. Stato: regola di processo (evita "ATTENZIONE voce").
 - Regola 6 (durata): portata a 40-45 s come chiesto da Marco (direttiva D); tempo medio di visione da misurare per durata. Stato: IPOTESI.
 - Dati 08/12: tempo medio di visione 15,8 s (004), 11,9 s (005), 16,9 s (006) su 35-36 s, ma su 0-4 visualizzazioni: rumore, non evidenza.
+
+## Aggiornamento 10/12 (dati: 9 video; UN solo video con distribuzione vera)
+- DATO NUOVO: 007 (SICUREZZA, gancio "situazione specchio": notifica di un contatto che chiede il codice) = 106 visualizzazioni, reach 102; tutti gli altri 0-6. Tempo medio di visione 007: 3,6 s su 42 s (molti scorrono via subito). 0 like, 0 commenti, 0 salvataggi, 0 condivisioni su tutti i 9 video.
+- Regola 11 (nuova): il filone SICUREZZA / truffe con gancio-situazione e' l'unico che ha avuto distribuzione: replicarlo con tema nuovo (oggi 010, chiamata finta di "Google"). Stato: IPOTESI (n=1, puo' essere caso).
+- Regola 12 (nuova, fissa da Marco 10/12): tre ganci (0-2 s, 7-8 s, 11-12 s) + risorsa al secondo 15-16. Motivo coerente col dato: 007 perde il pubblico entro 4 s, quindi serve trattenere prima e rilanciare. Stato: regola fissa; effetto da misurare sul tempo medio di visione (obiettivo: oltre 3,6 s).
+- Regola 10 (parlato misurato): confermata come processo, nessun "ATTENZIONE voce" con ~2,7-3 parole/s.
+- Regole 1-9: nessun dato per promuoverle o ritirarle (0 interazioni). Buffer non da' visite al profilo ne' nuovi follower.

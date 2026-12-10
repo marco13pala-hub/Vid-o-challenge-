@@ -1,0 +1,189 @@
+{
+ "id": "012-link-uozzap",
+ "angolo": "Link diretto WhatsApp wa.me con messaggio gia' scritto (click to chat)",
+ "mood": "bright",
+ "scenes": [
+  {
+   "dur": 3.0,
+   "bg": "l",
+   "text": "Numero scritto, o [link WhatsApp?]",
+   "prop": {
+    "type": "quiz",
+    "a": {
+     "label": "Numero",
+     "sub": "da copiare"
+    },
+    "b": {
+     "label": "Link",
+     "sub": "un tocco"
+    },
+    "reveal": "b",
+    "revealAt": 2.4
+   },
+   "say": "Numero scritto, o link Uozzap?",
+   "tsize": 64
+  },
+  {
+   "dur": 4.2,
+   "bg": "w",
+   "text": "Col numero, il cliente [deve copiarlo] e cercarlo",
+   "prop": {
+    "type": "list",
+    "items": [
+     "Copia il numero",
+     "Apre WhatsApp",
+     "Cerca la chat"
+    ]
+   },
+   "say": "Col numero, il cliente deve copiarlo, aprire Uozzap e cercarlo.",
+   "tsize": 60
+  },
+  {
+   "dur": 3.8,
+   "bg": "r",
+   "text": "E se intanto [scrive a un altro?]",
+   "prop": {
+    "type": "sms",
+    "day": "sabato",
+    "time": "18:30",
+    "notes": [
+     {
+      "app": "WhatsApp",
+      "from": "Altro negozio (esempio)",
+      "msg": "Ciao! Sì, abbiamo posto.",
+      "col": "#1FAE6B"
+     }
+    ]
+   },
+   "say": "E se intanto, il cliente scrive a un altro negozio?",
+   "fx": "shake"
+  },
+  {
+   "dur": 4.4,
+   "bg": "v",
+   "text": "Con un link, [la chat si apre già]",
+   "prop": {
+    "type": "chat",
+    "title": "Chat con il tuo negozio (esempio)",
+    "a": "Ciao! Vorrei prenotare.",
+    "b": "Certo! Per che ora?"
+   },
+   "say": "Con un link, la chat si apre già. Con il messaggio già scritto.",
+   "fx": "flash"
+  },
+  {
+   "dur": 4.6,
+   "bg": "k",
+   "text": "Ti mando [la guida] per crearlo",
+   "prop": {
+    "type": "comment",
+    "word": "LINK",
+    "note": "te la mando in DM"
+   },
+   "say": "Scrivimi link nei commenti o in DM: ti mando la guida per crearlo.",
+   "fx": "burst",
+   "midcta": "LINK",
+   "midcta_text": "Scrivimi LINK: ti mando la guida"
+  },
+  {
+   "dur": 3.0,
+   "bg": "w",
+   "text": "[1] Scrivi [wa.me/] e il tuo numero",
+   "prop": {
+    "type": "big",
+    "big": "wa.me/",
+    "fs": 84,
+    "small": "+ il tuo numero, con 39",
+    "color": "#1FAE6B"
+   },
+   "say": "Uno. Scrivi questo, poi il tuo numero."
+  },
+  {
+   "dur": 3.4,
+   "bg": "l",
+   "text": "[2] [Niente +,] parentesi o trattini",
+   "prop": {
+    "type": "checklist",
+    "icon": "x",
+    "items": [
+     "Niente +",
+     "Niente parentesi o trattini"
+    ]
+   },
+   "say": "Due. Prefisso trentanove, senza più, parentesi o trattini.",
+   "fx": "flash"
+  },
+  {
+   "dur": 3.6,
+   "bg": "v",
+   "text": "[3] Aggiungi [?text=] e il messaggio",
+   "prop": {
+    "type": "list",
+    "items": [
+     "?text= + il tuo messaggio"
+    ]
+   },
+   "say": "Tre. Aggiungi il messaggio pronto, dopo il punto interrogativo."
+  },
+  {
+   "dur": 3.0,
+   "bg": "k",
+   "text": "Il cliente tocca: [chat già aperta]",
+   "prop": {
+    "type": "chat",
+    "title": "Chat con il tuo negozio (esempio)",
+    "a": "Ciao! Vorrei prenotare.",
+    "b": "Certo! Ti aspettiamo."
+   },
+   "say": "Il cliente tocca: chat già aperta.",
+   "fx": "burst"
+  },
+  {
+   "dur": 3.0,
+   "bg": "w",
+   "text": "Mettilo in [bio] o sul sito",
+   "prop": {
+    "type": "devices",
+    "left": "sito",
+    "right": "bio",
+    "sticker": "un tocco"
+   },
+   "say": "Mettilo in bio, o sul tuo sito."
+  },
+  {
+   "dur": 5.8,
+   "bg": "l",
+   "text": "[Salva], [condividi], [segui]",
+   "prop": {
+    "type": "checklist",
+    "items": [
+     "Salva: per quando rifai la bio",
+     "Condividi: a chi usa WhatsApp",
+     "Segui: un trucco al giorno"
+    ]
+   },
+   "say": "Salvalo per la bio. Mandalo a chi usa Uozzap. Seguimi: un trucco al giorno.",
+   "fx": "flash"
+  },
+  {
+   "dur": 3.2,
+   "bg": "k",
+   "text": "Numero scritto? No: [un tocco, e ti scrivono]",
+   "prop": {
+    "type": "quiz",
+    "a": {
+     "label": "Numero",
+     "sub": "da copiare"
+    },
+    "b": {
+     "label": "Link",
+     "sub": "un tocco"
+    },
+    "reveal": "b",
+    "revealAt": 1.6
+   },
+   "say": "Numero scritto? No. Un tocco, e ti scrivono.",
+   "tsize": 60
+  }
+ ]
+}
