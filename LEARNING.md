@@ -1,5 +1,6 @@
 # Protocollo di apprendimento (valido per entrambi gli agenti: Libera di Amare e WEBORA)
 
+> **THUMBNAIL SEMPRE (Marco, 10/12/2026 sera, vale per WEBORA, Lumi e Libera di Amare):** nessun reel si programma senza copertina curata (tools/thumb.py), file -cop.mp4 (tools/cover.py) e thumbnailOffset 100; dopo create_post controlla nella risposta di Buffer che il video sia il -cop.mp4 e che thumbnailOffset sia 100, altrimenti correggi con edit_post. Se la copertina non si puo' fare, quel reel non si programma.
 > **REGOLE FISSE DI MARCO (09/12/2026) - OGNI VIDEO, ENTRAMBI GLI AGENTI, PREVALGONO SU TUTTO IL RESTO.** Prima di programmare un reel controlla tutte e 4:
 > 1. **Copertina curata** disegnata apposta (tools/thumb.py) e inserita nel video (tools/cover.py), thumbnailOffset 100. Dettagli: sezione COPERTINA CURATA OBBLIGATORIA.
 > 2. **Tre CTA fisse: SALVA + CONDIVIDI + SEGUI**, ognuna con un motivo legato al video, in una scena dedicata (a schermo e a voce) e nella didascalia. Nessuna CTA a rotazione. Dettagli: sezione CTA FISSE.
