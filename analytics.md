@@ -95,3 +95,26 @@ A analisi: c'erano motore 1 (make_video.py), learn.py, metrics.csv, PLAYBOOK, LE
 | Technical Inspection (N7) | Implementato e verificato | ffprobe, livelli RMS, 9-10 fotogrammi per video | audio misurato, non ascoltato |
 ### Programmazione
 Buffer: 09:00 da Lui (6b18f4ed638e076e19a248b2, thumb 1200 ms volto), 15:00 Amare (6b18f4f7e863bd92c5fc5763, thumb 1200 ms schermata 03:12), 20:00 Andare (6b18f4f822af886300e738e1, thumb 2700 ms numero 7). Primo commento rifiutato da Buffer ("First comment requires a paid plan"): testi in queue.json, da pubblicare a mano. Parola chiave DM attiva oggi: MEMORIA (risponde Marco).
+
+## 2026-12-10 (giro 07:10) - prime regole di Marco del 10/12: tre ganci, intermezzo SEGUI, guida in DM al secondo 15
+### Dati (Buffer, metriche aggiornate al 09/12 sera; ER = interazioni / visualizzazioni)
+- 09/12 09:00 da Lui (numero a memoria, gesto nascosto): 198 views, 8 like, 0 commenti, 0 salvataggi, 0 condivisioni, ER 4,04%, visione media 6,8 s.
+- 09/12 15:00 Amare (POV 03:12): il post delle 14:00 su Buffer non ha metriche; c'e' un secondo post delle 14:26 con lo stesso video (172 views, 7 like, ER 4,07%, visione media 9,4 s, la piu' alta dal 01/12). Lo uso come dato del video.
+- 09/12 20:00 Andare: inviato alle 20:03, metriche non ancora disponibili.
+- Confronto: motore 3 (n=2) ER 4,05%, visione 8,1 s; motore 1 (07-08/12, n=6) ER 1,24%, 4,6 s; fine novembre (n=12) ER 1,69%, 7,1 s. Campione piccolo: IPOTESI.
+- Salvataggi e condivisioni ancora 0 nei reel di dicembre (1 salvataggio il 07/12). Commenti 0 su tutti.
+- Non disponibili da Buffer: visite al profilo, nuovi follower, DM ricevuti, completamento. Non li stimo.
+### Variabile testata oggi (UNA, rispetto al migliore = POV 03:12)
+Protagonista con un NOME in un momento preciso, con una scelta: Sara (23:00, rilegge la chat), Marta (lui segue una nuova, A/B), Irene (domenica 21:00). Risultato atteso: visione media >= 8 s e ER >= 4% su almeno 2 dei 3. Confondente: oggi entrano anche le regole fisse di Marco (tre ganci, intermezzo Segui, DM al 15), quindi se migliora non so quale delle due cose ha aiutato; lo dico nei prossimi giorni.
+### Ganci (5 per video, voto 0-2 sui 6 criteri di LEARNING; max 12)
+da Lui: "Sara rilegge la chat con lui. Ogni sera." (gesto nascosto) 11 SCELTO | "POV: scorri fino al primo buongiorno" 9 | "Confessa: hai ancora la sua felpa" 7 | "Rileggere la chat aiuta a chiudere? No." (mito) 8 | "Archivi o rileggi? A o B" 8.
+Amare: "Lui segue una nuova. Chiedi o fai finta di niente?" (scelta A/B) 11 SCELTO | "Hai aperto il suo profilo tre volte" 10 | "POV: confronti il suo sorriso col tuo" 9 | "La gelosia non e' amore: e' paura" (mito) 6 | "Ti senti meno di lei?" 8.
+Andare: "Senza un suo messaggio, Irene chi e'?" (domanda scomoda) 11 SCELTO | "Domenica, 21:00. Lui non scrive." 10 | "Confessa: aspetti col telefono in mano" 9 | "Mito: meglio male accompagnata" 7 | "Stasera: aspetti o esci? A/B" 8.
+Ganci 2 e 3 (escalation della stessa storia): da Lui 7,4 s "Ma non cerca lui. Cerca la prova che era vero." / 11,4 s "Rilegge per essere pronta. Se lui torna." | Amare 7,7 s "Ora Marta confronta. Il sorriso. I like." / 11,3 s "Alla fine non chiede. Ma per tre giorni e' fredda." | Andare 7,5 s "Non esce. Aspetta col telefono in mano." / 11,4 s "Poi arriva: ehi. E Irene torna a esistere."
+### Controllo (fotogramma ogni secondo guardato, ffprobe, livelli)
+- 1080x1920 h264+aac, 41,0 / 41,2 / 40,4 s; nessun "ATTENZIONE voce"; voce a velocita' quasi normale (max 1,08, testi accorciati prima del render).
+- Intermezzo SEGUI 4,6-7,4 s con freccia e pillola "+ Segui" sopra y 1600, musica abbassata; guida in DM a 15,0 s in tutti e tre; scena cta con SALVA, CONDIVIDI e SEGUI; nessun "link in bio" ne' scritto ne' detto.
+- Voce (p90) circa 20-21 dB sopra il fondo (p10). Misurato, non ascoltato.
+- Corretto prima del render finale: telefoni vuoti nelle scene "gesto" (ora mostrano chat, nota, scelte), carta A/B con la lettera ripetuta, copertina della guida troppo piccola nella scena DM, schermo vuoto nel gancio di Sara, gancio 3 di Irene su una sola bolla (ora primo piano sorpreso -> felice).
+- Punteggi interni (gancio 20, ritmo 25, storia 15, visivo 15, emozione 10, condivisibilita' 10, chiarezza 5): 1o giro 76/77/75 (telefoni vuoti, gancio di Sara mezzo vuoto) -> 2o giro da Lui 83, Amare 84, Andare 82.
+- Ancora da migliorare: personaggio senza braccia ne' ambiente (stanza), scene "lock"/"door" generiche.

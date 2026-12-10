@@ -14,7 +14,12 @@ Novita' rispetto a make_video.py (che resta per rigenerare i vecchi video):
 - "svolta": true su una scena = la musica passa da tensione (minore, battito) a luminosa (maggiore) + accento sonoro
 - effetti sonori sintetizzati: impatto iniziale, whoosh agli stacchi, pop sulle parole chiave, tick sui conteggi, ding su notifiche/messaggi
 - mix: musica in sidechain sotto la voce (ducking) e livelli controllati
-- "bio": a meta' video (scena con "bio":true, altrimenti n//2) pulsante "<motivo> / LINK IN BIO" dentro l'area sicura
+- "bio": (VECCHIO, non usare dal 10/12) pulsante LINK IN BIO a meta' video
+- art "segui" (10/12): intermezzo SEGUI con pillola "+ Segui" e freccia animata verso il pulsante Segui in basso a sinistra (sopra y 1600),
+  personaggio che guarda la freccia, musica abbassata; label = riga piccola col motivo
+- art "dm" (10/12): copertina della guida + pillola "Scrivimi LIBERA in DM" (al secondo 15); label = riga piccola. La chiusa usa la
+  stessa pillola (spec "chiusa" = riga piccola). Niente piu' LINK IN BIO.
+- lockscreen: label "ora|notifica|giorno"; spec "maxspeed" (default 1.3): massima accelerazione della voce (1.0 = lettura normale)
 - aree sicure: testi chiave tra y 190 e 1560, x 90-930 (a destra e in basso restano liberi i controlli di Instagram)
 Campi scena: l1, l2, say, art, mood, mood2, look, shake, label, kind, dur, pos, bg, cam, tr, svolta, reveal, bio.
 Spec: guida, palette, personaggio, musica {"bpm":..,"root":Hz,"heartbeat":bool}, bio, sottotitolo, chiusa, say_chiusa, dur_chiusa."""
@@ -141,10 +146,25 @@ def phone_frame(d,cx,cy,w,h,t,screen=(250,240,242)):
     y0=cy-h/2+math.sin(t*2.2)*6
     RR(d,(cx-w/2,y0,cx+w/2,y0+h),w*.12,fill=(22,16,24)); RR(d,(cx-w/2+14,y0+14,cx+w/2-14,y0+h-14),w*.09,fill=screen)
     RR(d,(cx-w*.14,y0+26,cx+w*.14,y0+48),11,fill=(22,16,24)); return y0
+def art_phonechat(d,cx,cy,t,u,dur,pal,label,step=0.3):
+    """Telefono con contenuto (10/12): righe di label separate da |: "~testo" intestazione piccola, "> testo" messaggio mio,
+    "# testo" pulsante grande in colore accento, altrimenti messaggio ricevuto. Le righe compaiono una dopo l'altra."""
+    w,h=560,900; y0=phone_frame(d,cx,cy+40,w,h,t); y=y0+90
+    for k,l in enumerate(label.split("|")):
+        a=spring((u-0.1-k*step)/.3)
+        if a<=0: break
+        dy=(1-a)*30
+        if l.startswith("~"):
+            l=l[1:].strip(); RR(d,(cx-w/2+14,y-20,cx+w/2-14,y+70),0,fill=mix(pal["top"],WHITE,.15)); d.text(((cx-w/2+50)*S,(y-2+dy)*S),l,font=F(PB,40),fill=WHITE); y+=120; continue
+        if l.startswith("#"):
+            l=l[1:].strip(); f=F(PB,fitF(d,l,PB,44,w-120)); RR(d,(cx-w/2+40,y+dy,cx+w/2-40,y+110+dy),40,fill=pal["accent"]); ctext(d,l,y+28+dy,f,INK if sum(pal["accent"])>500 else WHITE,cx,False); y+=140; continue
+        mine=l.startswith(">"); l=l.lstrip("> ").strip(); f=F(PB,fitF(d,l,PB,38,w-150)); tw_=tw(d,l,f)+60
+        x0=cx+w/2-40-tw_ if mine else cx-w/2+40
+        RR(d,(x0,y+dy,x0+tw_,y+90+dy),40,fill=pal["light"] if mine else (232,226,230)); d.text(((x0+30)*S,(y+22+dy)*S),l,font=f,fill=INK); y+=115
 def art_lockscreen(d,cx,cy,t,u,dur,pal,label):
     p=(label or "03:12|notifica").split("|"); w,h=540,900; cy=cy+70
     y0=phone_frame(d,cx,cy,w,h,t,screen=mix(pal["top"],(0,0,0),.5))
-    ctext(d,"mercoledi",y0+120,F(PM,34),pal["light"],cx,False)
+    ctext(d,p[2] if len(p)>2 else "mercoledi",y0+120,F(PM,34),pal["light"],cx,False)
     ctext(d,p[0],y0+165,F(PB,150),WHITE,cx,False)
     if len(p)>1:
         a=spring((u-dur*.35)/.5)
@@ -235,9 +255,9 @@ def art_bigword(d,cx,cy,t,u,dur,pal,label):
     for k in range(10):
         ang=k/10*2*math.pi+t*.4; rr=300+200*ease(u/.8)
         EL(d,(cx+math.cos(ang)*rr-10,cy+math.sin(ang)*rr*.7-10,cx+math.cos(ang)*rr+10,cy+math.sin(ang)*rr*.7+10),fill=pal["light"])
-def art_bubbles(d,lines,u,pal,cy,t):
+def art_bubbles(d,lines,u,pal,cy,t,step=0.85):
     for k,l in enumerate(lines):
-        mine=l.startswith(">"); l=l.lstrip("> ").strip(); ts=0.25+k*0.85
+        mine=l.startswith(">"); l=l.lstrip("> ").strip(); ts=0.25+k*step
         if u>ts-0.55 and u<ts and not mine:  # sta scrivendo
             x0=110; y0=cy-400+k*230
             RR(d,(x0,y0,x0+170,y0+90),45,fill=CREAM)
@@ -272,6 +292,57 @@ def art_cta(d,cx,cy,t,u,dur,pal,label):
         sc=1+.06*math.sin(t*6+i) if a>=.99 else 1
         d.text(((x0+220)*S,(y+hh*.15)*S),w,font=F(PB,fitF(d,w,PB,int(84*k*sc),560)),fill=INK)
         if r: d.text(((x0+222)*S,(y+hh*.56)*S),r,font=F(PM,fitF(d,r,PM,40,580)),fill=mix(INK,(120,100,110),.4))
+PA=fp("Anton-Regular.ttf")
+def arrow(d,pts,col,w,head=46):
+    """Freccia lungo una polilinea (ultimo punto = punta)."""
+    LN(d,pts,col,w); (x1,y1),(x2,y2)=pts[-2],pts[-1]; a=math.atan2(y2-y1,x2-x1)
+    hp=[(x2+math.cos(a)*head*.35,y2+math.sin(a)*head*.35),(x2+math.cos(a+2.5)*head,y2+math.sin(a+2.5)*head),(x2+math.cos(a-2.5)*head,y2+math.sin(a-2.5)*head)]
+    d.polygon([(x*S,y*S) for x,y in hp],fill=col)
+def art_segui(d,cx,cy,t,u,dur,pal,label,who=None):
+    """Intermezzo SEGUI (Marco 10/12): scritta grande SEGUI, pillola "+ Segui" disegnata e freccia animata che punta in basso
+    a sinistra, verso il vero pulsante Segui accanto al nome del profilo. Tutto sopra y 1600. label = riga piccola (motivo)."""
+    a=spring((u-.05)/.45); sc=.75+.25*a
+    sz=int(250*sc); ctext(d,"SEGUI",470-sz*.55,F(PA,sz),pal["accent"] if sum(pal["accent"])<640 else WHITE)
+    if label:
+        ctext(d,label,640,F(PM,fitF(d,label,PM,44,860)),pal["light"])
+    if who is not None:
+        girl(d,770+math.sin(t*1.6)*8,1080+math.sin(t*3.1)*8,170,"happy",t,pal,who,"left",u=u)
+    pa=spring((u-.35)/.4)
+    if pa>0:
+        x0,y0=110,1170+(1-pa)*80; x1,y1=470,1290+(1-pa)*80; pul=1+.03*math.sin(t*5)
+        RR(d,(x0+8,y0+12,x1+8,y1+12),60,fill=mix(pal["top"],(0,0,0),.5))
+        RR(d,(x0-6*pul,y0-4*pul,x1+6*pul,y1+4*pul),60,fill=pal["accent"] if sum(pal["accent"])<640 else CREAM)
+        tc=WHITE if sum(pal["accent"])<640 else INK
+        ctext(d,"+ Segui",y0+18,F(PB,64),tc,(x0+x1)/2,False)
+    k=ease((u-.55)/.5)
+    if k>0:
+        bob=math.sin(t*7)*14*(1 if k>=1 else 0)
+        pts=[(330,1320),(320,1400),(285,1470),(230+bob*.4,1530+bob*.6),(175+bob,1585+bob)]
+        n=max(2,int(len(pts)*k+.999)); col=WHITE
+        LN(d,[(x+4,y+5) for x,y in pts[:n]],(0,0,0),26)
+        arrow(d,pts[:n],col,22,60)
+def dm_pill(d,small,big,y,pa,pal,t):
+    """Pillola grande 'Scrivimi LIBERA in DM' (sostituisce LINK IN BIO, Marco 10/12)."""
+    if pa<=0: return
+    yy=y+(1-pa)*140; pul=1+.03*math.sin(t*6); x0,x1=90-10*pul,950+10*pul
+    RR(d,(x0+8,yy+14,x1+8,yy+214),70,fill=mix(pal["top"],(0,0,0),.5))
+    RR(d,(x0,yy,x1,yy+200),70,fill=CREAM)
+    ac=pal["accent"] if sum(pal["accent"])<600 else mix(pal["accent"],INK,.45)
+    ctext(d,small,yy+18,F(PM,fitF(d,small,PM,40,780)),mix(INK,(120,100,110),.3),520,False)
+    # "Scrivimi LIBERA in DM" con LIBERA in colore accento
+    parts=big.split("LIBERA") if "LIBERA" in big else [big]
+    sz=fitF(d,big,PB,70,800); f=F(PB,sz); wtot=tw(d,big,f); x=520-wtot/2
+    for i,pt in enumerate(parts):
+        d.text((x*S,(yy+80)*S),pt,font=f,fill=INK); x+=tw(d,pt,f)
+        if i<len(parts)-1: d.text((x*S,(yy+80)*S),"LIBERA",font=f,fill=ac); x+=tw(d,"LIBERA",f)
+def art_dm(d,im,cx,cy,t,u,dur,pal,label):
+    """Guida in DM al secondo 15 (Marco 10/12): copertina della guida + 'Scrivimi LIBERA in DM'. label = riga piccola."""
+    a=spring(u/.6); cover(d,im,pal,540,800+(1-a)*120,440*(.75+.25*a),620*(.75+.25*a),t)
+    # aeroplanino che vola verso la pillola
+    k=ease((u-.2)/.8); px,py=860-k*160,560+k*640
+    if k<1: d.polygon([(x*S,y*S) for x,y in [(px-50,py),(px+50,py-40),(px+15,py+45),(px,py+12)]],fill=WHITE)
+    dm_pill(d,label or "e ti mando la guida",DM_BIG,1250,ease((u-.25)/.4),pal,t)
+DM_BIG="Scrivimi LIBERA in DM"
 def art_old(d,name,cx,cy,t,u,pal):
     c=pal["accent"]
     if name=="clock":
@@ -374,6 +445,7 @@ def scene_img(idx,u,t,spec,pal,bgs,n,durs,who):
         if art=="girl": girl(d,540+lean+jit,cy-60+bob+(1-sc)*160,230*sc,mood,t,pal,who,look,u=u)
         elif art=="face": girl(d,540+jit,cy+40+bob*.5+(1-sc)*120,330*(0.92+0.08*sc)*(1+0.04*ease(u/dur)),mood,t,pal,who,look,u=u)
         elif art=="girl_phone": girl(d,470+lean*.6+jit,cy-40+bob+(1-sc)*140,210*sc,mood,t,pal,who,"phone",phone_up=True,u=u)
+        elif art=="phone" and s.get("label"): art_phonechat(d,540,cy+20+(1-sc)*120,t,u+(2 if idx==0 else 0),dur,pal,s["label"],s.get("step",0.3))
         elif art=="phone": phone_frame(d,540+jit,cy+20+(1-sc)*160,470*sc,860*sc,t)
         elif art=="lockscreen": art_lockscreen(d,540+jit*.6,cy+30+(1-sc)*160,t,u,dur,pal,s.get("label"))
         elif art=="lastseen": art_lastseen(d,540+jit*.5,cy+30+(1-sc)*160,t,u,dur,pal,s.get("label"))
@@ -381,8 +453,10 @@ def scene_img(idx,u,t,spec,pal,bgs,n,durs,who):
         elif art=="choice": art_choice(d,540,cy+40,t,u,dur,pal,s.get("label"),s.get("reveal"))
         elif art=="counter": art_counter(d,540,cy+80,t,u,dur,pal,s.get("label"))
         elif art=="bigword": art_bigword(d,540,cy+60,t,u,dur,pal,s.get("label"))
-        elif art=="bubbles": art_bubbles(d,(s.get("label") or "ciao").split("|"),u,pal,cy+60,t)
+        elif art=="bubbles": art_bubbles(d,(s.get("label") or "ciao").split("|"),u,pal,cy+60,t,s.get("step",0.85))
         elif art=="cta": art_cta(d,540,cy+40,t,u,dur,pal,s.get("label"))
+        elif art=="segui": art_segui(d,540,cy,t,u,dur,pal,s.get("label"),who)
+        elif art=="dm": art_dm(d,im,540,cy+40,t,u,dur,pal,s.get("label"))
         elif art=="cover": cover(d,im,pal,520+lean*.3,cy-20+(1-sc)*120+bob*.5,380*sc,540*sc,t)
         else: art_old(d,art,540,cy+40+(1-sc)*120,t,u,pal)
         bi=bio_idx(spec)
@@ -393,7 +467,7 @@ def scene_img(idx,u,t,spec,pal,bgs,n,durs,who):
         a=spring(u/0.7); ctext(d,spec["guida"],200+(1-ease(u/.35))*30,F(PB,82),WHITE)
         sub=spec.get("sottotitolo",pal["sub"]); ctext(d,sub,315,F(PM,fitF(d,sub,PM,44,860)),pal["light"])
         cover(d,im,pal,520,820+(1-a)*160,470*(0.7+0.3*a),670*(0.7+0.3*a),t)
-        pill(d,spec.get("chiusa","Segui per il prossimo"),"LINK IN BIO",1270,ease(u/.4),pal,t)
+        dm_pill(d,spec.get("chiusa","e ti mando la guida"),DM_BIG,1250,ease(u/.4),pal,t)
     return im
 def render(i,spec,pal,bgs,n,starts,durs,who):
     t=i/FPS; idx=max(k for k in range(n+1) if t>=starts[k]-1e-9); u=t-starts[idx]
@@ -450,6 +524,9 @@ def music(dur,spec,starts):
                 j=int((t0+k*beat)*SR); L=int(.08*SR); e=min(n,j+L); tt=np.arange(e-j)/SR
                 if j<n: out[j:e]+=0.03*np.random.RandomState(k).randn(e-j)*np.exp(-tt*60)
     out*=np.minimum(1,t/0.6)*np.minimum(1,(dur-t)/1.2)
+    for i,s in enumerate(spec["scene"]):   # musica che si abbassa nell'intermezzo Segui (Marco 10/12)
+        if s.get("art")=="segui" or s.get("music_low"):
+            a=starts[i]; b=a+s.get("dur",DUR); env=np.clip(np.minimum(t-a+.3,b+.3-t)/.3,0,1); out*=1-0.6*env
     return out/max(1e-9,np.max(np.abs(out)))*0.6
 def sfx(dur,spec,starts,durs,pops):
     n=int(SR*dur); out=np.zeros(n); rs=np.random.RandomState(7)
@@ -475,12 +552,14 @@ def sfx(dur,spec,starts,durs,pops):
         a=s.get("art")
         if a=="lockscreen": add(st+d*.35,ding(),0.22)
         if a=="bubbles":
-            for k,l in enumerate((s.get("label") or "").split("|")): add(st+0.25+k*.85,pop(1200 if l.startswith(">") else 900),0.22)
+            for k,l in enumerate((s.get("label") or "").split("|")): add(st+0.25+k*s.get("step",.85),pop(1200 if l.startswith(">") else 900),0.22)
         if a=="counter":
             N=int((s.get("label") or "7").split("|")[0])
             lb=(s.get("label") or "7").split("|"); s0=int(lb[2]) if len(lb)>2 else 1; span=min(d*.6,1.0); st_=max(1,N-s0+1)
             for j in range(st_): add(st+.05+j*span/st_,pop(1500),0.16)
         if a=="contacts": add(st+d*.42,whoosh(),0.16); add(st+d*.6,ding(990),0.14)
+        if a=="segui": add(st+.4,pop(1046),0.22); add(st+.6,whoosh(),0.10)
+        if a=="dm": add(st+.3,whoosh(),0.12); add(st+.7,pop(784),0.22)
         if a=="cta": add(st+.1,pop(880),0.25); add(st+.6,pop(1100),0.25); add(st+1.1,pop(1320),0.25)
         if a=="choice" and s.get("reveal"): add(st+d*.62,ding(1568),0.2)
         if s.get("svolta"): add(st,chime(),0.30)
@@ -495,7 +574,7 @@ def voice(spec,dur,starts,durs):
     items.append((spec.get("say_chiusa") or spec.get("chiusa","Segui per il prossimo"),starts[n]+0.1,dur-0.25))
     for k,(txt,t0,tend) in enumerate(items):
         st=max(t0+(0.0 if k==0 else 0.08),prev+0.08); vo=spec.get("voce","paola")
-        x,r,L=(tts_piper.speak(txt,max(0.5,tend-st),maxspeed=1.3) if vo=="paola" else tts.speak(txt,max(0.5,tend-st),maxspeed=1.25,voice=vo))
+        x,r,L=(tts_piper.speak(txt,max(0.5,tend-st),maxspeed=spec.get("maxspeed",1.3)) if vo=="paola" else tts.speak(txt,max(0.5,tend-st),maxspeed=1.25,voice=vo))
         if L>tend-st+0.01: warn.append(f"ATTENZIONE voce piu lunga del tempo disponibile: {L:.2f} > {tend-st:.2f} | {txt}")
         m=int(len(x)*SR/r); x=np.interp(np.linspace(0,len(x)-1,m),np.arange(len(x)),x)
         i=int(st*SR); j=min(len(v),i+m); v[i:j]+=x[:j-i]; prev=st+L

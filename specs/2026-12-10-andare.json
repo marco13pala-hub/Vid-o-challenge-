@@ -1,0 +1,173 @@
+{
+ "guida": "Libera di Andare",
+ "sottotitolo": "Come smettere di dipendere",
+ "maxspeed": 1.08,
+ "palette": {
+  "top": [
+   48,
+   14,
+   32
+  ],
+  "bot": [
+   128,
+   44,
+   72
+  ],
+  "accent": [
+   120,
+   228,
+   188
+  ],
+  "light": [
+   214,
+   250,
+   236
+  ]
+ },
+ "personaggio": {
+  "hair": [
+   150,
+   62,
+   32
+  ],
+  "style": "pony",
+  "skin": [
+   250,
+   214,
+   192
+  ],
+  "sweater": [
+   92,
+   160,
+   204
+  ]
+ },
+ "musica": {
+  "bpm": 88,
+  "root": 196.0,
+  "heartbeat": true
+ },
+ "chiusa": "e ti mando la guida Libera di Andare",
+ "say_chiusa": "Scrivimi Lìbera. Ti mando la guida.",
+ "dur_chiusa": 3.6,
+ "scene": [
+  {
+   "l1": "Senza un suo *messaggio*,",
+   "say": "Senza un suo messaggio, Irene chi è?",
+   "dur": 2.4,
+   "art": "lockscreen",
+   "l2": "Irene chi è?",
+   "label": "21:00|Nessuna notifica|domenica",
+   "bg": "night",
+   "tr": "punch"
+  },
+  {
+   "l1": "Domenica. Lui non *scrive*.",
+   "say": "Domenica sera. Lui non scrive.",
+   "dur": 2.3,
+   "art": "girl_phone",
+   "l2": "E la serata si ferma.",
+   "mood": "worried",
+   "bg": "night"
+  },
+  {
+   "l1": "Succede anche a *te*?",
+   "say": "Anche tu? Premi Segui: domani un esercizio.",
+   "dur": 2.8,
+   "art": "segui",
+   "label": "domani: un esercizio per la domenica sera",
+   "bg": "spot"
+  },
+  {
+   "l1": "Non esce.",
+   "say": "Non esce. Aspetta, col telefono in mano.",
+   "dur": 2.4,
+   "art": "face",
+   "l2": "*Aspetta*. Col telefono in mano.",
+   "mood": "sad",
+   "look": "down",
+   "bg": "night",
+   "tr": "flash"
+  },
+  {
+   "l1": "Le 21. Le 22. Le *23*.",
+   "say": "Le nove. Le undici.",
+   "dur": 1.5,
+   "art": "clock",
+   "bg": "night"
+  },
+  {
+   "l1": "Poi arriva: *ehi*.",
+   "say": "Poi: ehi. E Irene torna a esistere.",
+   "dur": 2.2,
+   "art": "face",
+   "l2": "E Irene torna a *esistere*.",
+   "bg": "night",
+   "tr": "punch",
+   "mood": "surprised",
+   "mood2": "happy"
+  },
+  {
+   "l1": "Ma tu *non* sei una notifica.",
+   "say": "Tu non sei una notifica.",
+   "dur": 1.4,
+   "art": "face",
+   "mood": "firm",
+   "bg": "spot"
+  },
+  {
+   "l1": "Ritrova la *tua* serata.",
+   "say": "Scrivimi Lìbera in di emme e ti mando la guida.",
+   "dur": 3.4,
+   "art": "dm",
+   "label": "e ti mando la guida Libera di Andare",
+   "bg": "spot"
+  },
+  {
+   "l1": "Prova questa *domanda*.",
+   "say": "Prova questa domanda.",
+   "dur": 2.0,
+   "art": "door",
+   "svolta": true,
+   "bg": "grad"
+  },
+  {
+   "l1": "Se lui non ci fosse,",
+   "say": "Se lui non ci fosse, stasera cosa farei?",
+   "dur": 2.8,
+   "art": "girl",
+   "l2": "stasera *cosa* farei?",
+   "mood": "calm",
+   "look": "up"
+  },
+  {
+   "l1": "Scegli *una* cosa piccola.",
+   "say": "Scegli una cosa piccola. Un bagno, una telefonata, una pasta.",
+   "dur": 3.2,
+   "art": "heart",
+   "l2": "Un bagno. Una telefonata. Una pasta."
+  },
+  {
+   "l1": "Falla *prima* di guardare il telefono.",
+   "say": "E falla prima di guardare il telefono.",
+   "dur": 2.4,
+   "art": "phone",
+   "label": "~Stasera, per me|# Bagno caldo|# Chiamo un'amica|# Pasta al sugo"
+  },
+  {
+   "l1": "Senza un suo messaggio,",
+   "say": "Senza un suo messaggio, Irene è ancora Irene.",
+   "dur": 2.8,
+   "art": "face",
+   "l2": "Irene è ancora *Irene*.",
+   "mood": "happy"
+  },
+  {
+   "l1": "Prima di andare:",
+   "say": "Salvalo per domenica sera. Condividilo con l'amica che aspetta il suo ehi. Seguimi: domani un esercizio.",
+   "dur": 5.2,
+   "art": "cta",
+   "label": "Salva|per domenica sera, alle 21|Condividi|con l'amica che aspetta il suo \"ehi\"|Segui|domani: un esercizio per la domenica sera"
+  }
+ ]
+}

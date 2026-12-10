@@ -1,0 +1,176 @@
+{
+ "guida": "Libera da Lui",
+ "sottotitolo": "Come dimenticare l'ex",
+ "maxspeed": 1.08,
+ "palette": {
+  "top": [
+   28,
+   30,
+   70
+  ],
+  "bot": [
+   90,
+   100,
+   168
+  ],
+  "accent": [
+   255,
+   168,
+   112
+  ],
+  "light": [
+   255,
+   226,
+   204
+  ]
+ },
+ "personaggio": {
+  "hair": [
+   112,
+   62,
+   40
+  ],
+  "style": "long",
+  "skin": [
+   240,
+   198,
+   168
+  ],
+  "sweater": [
+   236,
+   176,
+   160
+  ]
+ },
+ "musica": {
+  "bpm": 84,
+  "root": 207.65,
+  "heartbeat": true
+ },
+ "chiusa": "e ti mando la guida Libera da Lui",
+ "say_chiusa": "Scrivimi Lìbera. Ti mando la guida.",
+ "dur_chiusa": 3.6,
+ "scene": [
+  {
+   "l1": "Sara rilegge la *chat* con lui.",
+   "say": "Sara rilegge la chat con lui. Ogni sera.",
+   "dur": 2.4,
+   "art": "phone",
+   "l2": "Dall'inizio. Ogni sera.",
+   "label": "~Lui · 14 marzo|Buongiorno bella|> Buongiorno a te|Passo a prenderti?",
+   "bg": "night",
+   "tr": "punch",
+   "step": 0.25
+  },
+  {
+   "l1": "Scorre fino al *primo* buongiorno.",
+   "say": "Fino al primo buongiorno, quando era suo.",
+   "dur": 2.2,
+   "art": "girl_phone",
+   "l2": "Quando lui era ancora suo.",
+   "mood": "sad",
+   "bg": "night"
+  },
+  {
+   "l1": "Lo fai anche *tu*?",
+   "say": "Sei tu? Premi Segui: domani il passo dopo.",
+   "dur": 2.8,
+   "art": "segui",
+   "label": "domani: cosa fare alle 23 al posto di rileggerla",
+   "bg": "spot"
+  },
+  {
+   "l1": "Ma non cerca *lui*.",
+   "say": "Non cerca lui. Cerca la prova che era vero.",
+   "dur": 2.4,
+   "art": "face",
+   "l2": "Cerca la prova che era *vero*.",
+   "mood": "cry",
+   "bg": "night",
+   "tr": "flash"
+  },
+  {
+   "l1": "Le 23. Poi *mezzanotte*.",
+   "say": "Undici. Mezzanotte.",
+   "dur": 1.6,
+   "art": "clock",
+   "bg": "night"
+  },
+  {
+   "l1": "Rilegge per essere *pronta*.",
+   "say": "Per essere pronta, se torna.",
+   "dur": 2.2,
+   "art": "lockscreen",
+   "l2": "Se lui torna.",
+   "label": "00:12|Lui: ehi, come stai?|giovedi",
+   "bg": "night",
+   "tr": "punch"
+  },
+  {
+   "l1": "Ma il rimpianto *non* è un piano.",
+   "say": "Il rimpianto non è un piano.",
+   "dur": 1.4,
+   "art": "face",
+   "mood": "worried",
+   "bg": "spot"
+  },
+  {
+   "l1": "Ti aiuto a *chiudere* quella chat.",
+   "say": "Scrivimi Lìbera in di emme e ti mando la guida.",
+   "dur": 3.4,
+   "art": "dm",
+   "label": "e ti mando la guida Libera da Lui",
+   "bg": "spot"
+  },
+  {
+   "l1": "Stasera prova *così*.",
+   "say": "Stasera prova così.",
+   "dur": 2.2,
+   "art": "lock",
+   "svolta": true,
+   "bg": "grad",
+   "mood": "calm"
+  },
+  {
+   "l1": "*Archivia* la chat.",
+   "say": "Archivia la chat. Non cancellarla. Toglila dagli occhi.",
+   "dur": 2.9,
+   "art": "phone",
+   "l2": "Non cancellarla. Toglila dagli occhi.",
+   "label": "~Chat con Lui|Buongiorno bella|# Archivia chat"
+  },
+  {
+   "l1": "Se ti viene voglia, scrivi a *te*:",
+   "say": "Se ti viene voglia, scrivi a te: cosa mi manca davvero?",
+   "dur": 3.0,
+   "art": "girl_phone",
+   "l2": "cosa mi manca davvero?",
+   "mood": "calm"
+  },
+  {
+   "l1": "Spesso non è *lui*.",
+   "say": "Spesso non è lui. È come ti sentivi tu.",
+   "dur": 2.5,
+   "art": "face",
+   "l2": "È come ti sentivi *tu*.",
+   "mood": "calm",
+   "mood2": "happy"
+  },
+  {
+   "l1": "Quel buongiorno resta *vero*.",
+   "say": "Quel buongiorno resta vero. Anche se non lo rileggi.",
+   "dur": 2.8,
+   "art": "girl",
+   "l2": "Anche se non lo rileggi.",
+   "mood": "happy",
+   "look": "up"
+  },
+  {
+   "l1": "Prima di andare:",
+   "say": "Salvalo per stasera alle undici. Condividilo con l'amica che rilegge. Seguimi: domani il seguito.",
+   "dur": 5.6,
+   "art": "cta",
+   "label": "Salva|per le 23 di stasera, prima di riaprirla|Condividi|con l'amica che rilegge i vecchi messaggi|Segui|domani: cosa fare al posto di rileggere"
+  }
+ ]
+}

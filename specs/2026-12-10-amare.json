@@ -1,0 +1,177 @@
+{
+ "guida": "Libera di Amare",
+ "sottotitolo": "Come smettere di essere gelosi",
+ "maxspeed": 1.08,
+ "palette": {
+  "top": [
+   8,
+   38,
+   40
+  ],
+  "bot": [
+   28,
+   96,
+   90
+  ],
+  "accent": [
+   255,
+   112,
+   92
+  ],
+  "light": [
+   255,
+   216,
+   202
+  ]
+ },
+ "personaggio": {
+  "hair": [
+   24,
+   18,
+   20
+  ],
+  "style": "bob",
+  "skin": [
+   236,
+   190,
+   160
+  ],
+  "sweater": [
+   250,
+   196,
+   84
+  ]
+ },
+ "musica": {
+  "bpm": 100,
+  "root": 220.0,
+  "heartbeat": true
+ },
+ "chiusa": "e ti mando la guida Libera di Amare",
+ "say_chiusa": "Scrivimi Lìbera. Ti mando la guida.",
+ "dur_chiusa": 3.6,
+ "scene": [
+  {
+   "l1": "Lui segue *una nuova*.",
+   "say": "Lui segue una nuova. Chiedi, o fai finta di niente?",
+   "dur": 2.6,
+   "art": "choice",
+   "l2": "Chiedi o fai finta di niente?",
+   "label": "A: Chiedi chi è|B: Fai finta di niente",
+   "bg": "grad",
+   "tr": "punch"
+  },
+  {
+   "l1": "Marta apre il profilo di *lei*.",
+   "say": "Marta apre il suo profilo. Tre volte.",
+   "dur": 2.3,
+   "art": "lastseen",
+   "l2": "Tre volte.",
+   "label": "Nuova persona|lui ha iniziato a seguirla",
+   "bg": "night"
+  },
+  {
+   "l1": "Ti è *successo*?",
+   "say": "Ti è successo? Premi Segui: domani la frase.",
+   "dur": 2.8,
+   "art": "segui",
+   "label": "domani: la frase per chiederlo con calma",
+   "bg": "spot"
+  },
+  {
+   "l1": "Ora Marta *confronta*.",
+   "say": "Ora confronta: il sorriso, i like.",
+   "dur": 2.3,
+   "art": "face",
+   "l2": "Il sorriso. I like.",
+   "mood": "worried",
+   "look": "down",
+   "bg": "night",
+   "tr": "flash"
+  },
+  {
+   "l1": "E si chiede:",
+   "say": "Perché lei?",
+   "dur": 1.3,
+   "art": "bigword",
+   "label": "PERCHÉ LEI?",
+   "bg": "night"
+  },
+  {
+   "l1": "Alla fine *non* chiede.",
+   "say": "Non chiede. Ma per tre giorni è fredda.",
+   "dur": 2.2,
+   "art": "girl",
+   "l2": "Ma per tre giorni è *fredda*.",
+   "mood": "sad",
+   "bg": "night",
+   "tr": "punch"
+  },
+  {
+   "l1": "E lui non *capisce*.",
+   "say": "E lui non capisce.",
+   "dur": 1.5,
+   "art": "face",
+   "mood": "worried",
+   "bg": "spot"
+  },
+  {
+   "l1": "Esci dal *confronto*.",
+   "say": "Scrivimi Lìbera in di emme e ti mando la guida.",
+   "dur": 3.4,
+   "art": "dm",
+   "label": "e ti mando la guida Libera di Amare",
+   "bg": "spot"
+  },
+  {
+   "l1": "La gelosia parla di *te*.",
+   "say": "La gelosia parla di te. Non di lei.",
+   "dur": 2.4,
+   "art": "lock",
+   "l2": "Non di lei.",
+   "svolta": true,
+   "bg": "grad"
+  },
+  {
+   "l1": "Chiudi il *suo* profilo.",
+   "say": "Chiudi il profilo di lei. Apri una nota.",
+   "dur": 2.6,
+   "art": "phone",
+   "l2": "Apri una nota sul *tuo* telefono.",
+   "label": "~Note|> Ho paura che...|> ...non basti io.",
+   "step": 0.5
+  },
+  {
+   "l1": "Scrivi: *ho paura che*...",
+   "say": "Scrivi: ho paura che. E finisci la frase.",
+   "dur": 2.8,
+   "art": "girl_phone",
+   "l2": "e finisci la frase. Solo per te.",
+   "mood": "calm"
+  },
+  {
+   "l1": "Poi, se vuoi, *parlagli*.",
+   "say": "Poi parlagli. Non chi è lei: cosa senti tu.",
+   "dur": 3.0,
+   "art": "choice",
+   "label": "A: Chi è lei?|B: Io mi sento così",
+   "reveal": "B"
+  },
+  {
+   "l1": "Chiedi o fai finta?",
+   "say": "Chiedere o fare finta? C'è una terza strada: dirlo.",
+   "dur": 2.8,
+   "art": "face",
+   "l2": "C'è una terza strada: *dirlo*.",
+   "mood": "calm",
+   "mood2": "happy"
+  },
+  {
+   "l1": "Prima di andare:",
+   "say": "Salvalo per quando riapri quel profilo. Condividilo con l'amica che si confronta. Seguimi: domani la frase.",
+   "dur": 5.6,
+   "art": "cta",
+   "label": "Salva|per quando riapri quel profilo|Condividi|con l'amica che si confronta sempre|Segui|domani: la frase per chiederlo con calma"
+  }
+ ]
+}

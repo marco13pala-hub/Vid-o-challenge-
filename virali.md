@@ -24,3 +24,12 @@ Ricerca: 3 query extended + lettura di 9 pagine pubbliche (blog di settore, pagi
 - Italia (temi caldi negli articoli, non virali misurati): controllo dei social e dell'ultimo accesso, no contact, rimuginio, paura della solitudine, rinforzo intermittente - https://www.freepressonline.it/2026/11/06/senza-di-te-non-esisto-quando-amare-diventa-una-tossicodipendenza/ , https://www.psicologi-italia.it/disturbi-e-terapie/problemi-relazionali/articoli/non-riesco-a-togliermelo-a-dalla-testa-quando-una-relazione-finita-non-finisce-davvero-3954.html , https://www.my-personaltrainer.it/salute-benessere/lasciarsi-nell-era-dei-social-la-regola-d-oro-del-no-contact-per-non-impazzire.html
 - Musica/sottofondo: nessuna fonte con dati sul tipo di musica dei reel della nicchia; scelta mia (ipotesi): sottofondo morbido, tensione con battito nella parte del problema, piu' luminoso dalla svolta, sempre sotto la voce.
 Cosa applico oggi: gancio = gesto nascosto/sintomo nei primi 2 s (3 tipi diversi: gesto nascosto, POV, confessione con numero); 34-40 s; struttura sintomo -> paura sotto -> svolta -> gesto pratico -> anello; CTA a rotazione con un invito all'invio (DM share) per la guida arancio; 4-5 hashtag.
+
+## 2026-12-10
+Ricerca: 2 query extended + lettura di 4 pagine (blog di strumenti per reel e DM). Nessun reel specifico con numeri verificabili; tutte opinioni di venditori (Inro e Creatorflow vendono automazioni DM, BoostMaus vende follower): li uso come schemi, non come prove.
+- Cambio visivo o di testo ogni 1,8-2,5 s (opinione, senza fonte) - https://www.boostmaus.com/en/guides/instagram-reels-3-second-hook-retention-blueprint ; "Change the visual every 2-3 seconds" - https://www.zocialone.ai/blog/instagram-reels-strategy-hook-retention-cta/
+- Anello aperto chiuso solo nell'ultimo 20% del video (opinione) - BoostMaus, stesso URL.
+- Parola chiave in DM: "One word. All caps. Memorable.", detta a voce, scritta a schermo e in didascalia (opinione) - https://creatorflow.so/blog/instagram-call-to-action-examples/
+- Durata: 30-60 s con la portata piu' alta nel dataset di Socialinsider 2026, riportato da Inro (dato di terzi, non Instagram) - https://www.inro.social/blog/instagram-reels-3-second-hook-leads
+- Segnali watch time, like e invii citati dalla pagina di trasparenza di Meta (riportati da Inro, stessa pagina).
+Cosa applico oggi: un cambio visivo ogni ~2 s nei primi 15 s (7 scene), LIBERA in maiuscolo come parola unica detta e scritta, anello aperto (il nome e la domanda del gancio) chiuso nell'ultima scena prima delle CTA, durata 40-41 s.

@@ -16,3 +16,10 @@ Cosa osservare: tempo medio di visione (oggi ~4-6 s su 17-33 s), ER, salvataggi/
 
 ## 2026-12-09 pomeriggio - VOCE
 Provata Kokoro "if_sara" (skill universal-production-studio); Marco preferisce la voce di prima, Piper "paola", che resta la voce di Libera di Amare. Restano il mix pulito e la normalizzazione a -14 LUFS. I reel delle 15:00 e 20:00 sono stati rigenerati con Paola.
+
+## 2026-12-10 - Intermezzo SEGUI, guida in DM, tre ganci (regole di Marco)
+- art "segui": scritta SEGUI grande (Anton) nel colore accento, riga col motivo, pillola "+ Segui" disegnata a sinistra e freccia bianca animata che si disegna e oscilla verso il basso a sinistra (punta a y 1585, sopra il limite 1600), personaggio sorridente che guarda la freccia; la musica scende del 60% per la durata della scena (sfx pop + whoosh leggeri).
+- art "dm": copertina della guida grande + aeroplanino che vola verso la pillola "Scrivimi LIBERA in DM" (LIBERA nel colore accento). La chiusa usa la stessa pillola: LINK IN BIO non compare piu' nei video nuovi.
+- lockscreen con il giorno come terzo campo; bubbles con "step" (velocita' dei messaggi, 0,3 s nel gancio cosi' lo schermo non resta vuoto); spec "maxspeed" (1,08 = lettura quasi normale; i testi si accorciano invece di accelerare).
+- Copertine 10/12 (tools/thumb.py dalui_chat, amare_nuova, andare_domenica): helper tface/torso/tphone/two_lines riusabili per volto cartoon con busto, telefono e titolo in corsivo.
+- Pronuncia: nel solo testo parlato "Lìbera" con l'accento grafico; "DM" detto "di emme".

@@ -11,15 +11,22 @@ Aggiornato ogni giorno dall'agente (vedi LEARNING.md). Stato: IPOTESI = pochi da
 
 6. Apertura sempre diversa (volto, oggetto-simbolo, numero) e gancio-specchio leggibile al fotogramma 0. Evidenza: reel 07-08/12 con apertura uguale 85-137 views e visione 3,7-5,9 s vs fine novembre 7,1 s (correlazione, n=5 vs 12) + schema sintomo-prima (hookmafia). Stato: IPOTESI (09/12).
 7. Struttura gesto nascosto -> paura sotto -> svolta -> gesto pratico -> anello, 34-40 s. Evidenza: schema di nicchia, nessun dato proprio. Stato: IPOTESI (09/12), test E1.
-8. Episodi "giorno X di 15" con A/B/C: sospesi finche' non battono i singoli (85-109 views, 3,7-4,7 s). Stato: INDICATIVA debole (n=2) (09/12).
 9. Max 5 hashtag, keyword naturali in testo, voce e didascalia (limite riportato da fonti terze). Stato: IPOTESI.
+
+11. Motore 3 + gancio-specchio (gesto nascosto / POV) + 40 s: i 2 reel del 09/12 con dati hanno ER 4,04-4,07% (interazioni/visualizzazioni) e visione media 6,8-9,4 s, contro motore 1 (07-08/12) ER mediano 1,24% e 4,6 s (n=2 vs 6). Il POV 03:12 e' il migliore dal 01/12. Correlazione, non causa. Stato: IPOTESI forte (10/12); serve il dato del 09/12 sera (Andare) per arrivare a n=3.
+12. REGOLE DI MARCO dal 10/12 (fisse): tre ganci (0-2 s, 7-8 s, 11-12 s), intermezzo SEGUI con freccia (5-7 s, musica bassa, promessa mantenuta il giorno dopo), guida in DM al secondo 15 con "Scrivimi LIBERA in DM" (niente link in bio). Da misurare: visione media (atteso piu' alta grazie ai ganci 2 e 3) e DM ricevuti (li conta Marco).
+13. Visite al profilo e nuovi follower: Buffer non li fornisce. Per valutare l'intermezzo Segui servono gli Insights di Instagram (Marco). Stato: dato mancante.
 
 10. Primo commento: Buffer lo rifiuta su questo piano (09/12): preparare il testo e passarlo a Marco. Stato: dato verificato.
 
-## Test in corso (dal 07/12 sera)
+## Test in corso
+- 10/12: UNA variabile rispetto al migliore (POV 03:12): protagonista con un NOME in un momento preciso, con una scelta (Sara 23:00, Marta e il nuovo profilo, Irene domenica 21:00). Attenzione: oggi cambiano anche le regole fisse di Marco (3 ganci, Segui, DM al 15), quindi il confronto e' sporco; lo leggo sulla visione media.
+
+## Test passati (dal 07/12 sera)
 - 09/12: motore 3 (stile vario) - E1 in lab.md; CTA privata (DM/invio) vs commento - E2.
 - Video lunghi con voce: primi dati (n=4) visione 3,7-5,9 s, ER 1,51% vs 1,60% senza voce: nessuna differenza chiara, test continua.
 - Thumbnail a 1200 ms (gancio) come base.
 
 ## Ritirate
-(nessuna)
+- Episodi "giorno X di 15" con A/B/C (ritirata 10/12): 3 su 3 sotto la mediana (ER 0,80-2,24%, visione 3,6-4,8 s). Regola di LEARNING: formato sotto la mediana 3 volte di fila = abbandonato.
+- Pulsante LINK IN BIO a meta' video (ritirato 10/12 da Marco): sostituito da "Scrivimi LIBERA in DM" al secondo 15.
