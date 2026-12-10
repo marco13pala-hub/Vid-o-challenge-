@@ -80,3 +80,6 @@ Riporta a Marco in 5 righe: cosa ha funzionato ieri, cosa hai cambiato, i 3 vide
 - OGNI reel deve avere il thumbnail scelto: assets [{video:{url, metadata:{thumbnailOffset:<millisecondi>}}}] (Buffer non accetta immagini caricate per i video: si sceglie un fotogramma).
 - Scegli il fotogramma in cui il gancio e' tutto leggibile e non tagliato (verifica con ffmpeg -ss). Valore di partenza: 2000 ms (prima scena).
 - Migliora ogni giorno in base alle analytics: annota in DIARIO.md l'offset usato per ogni video e confrontalo con views/reach/engagement (il thumbnail pesa sui click dal profilo e dal feed). Cambia UNA variabile alla volta (es. gancio a 2 s vs scena offerta vs chiusa) e tieni la scelta che rende di piu'. Con pochi dati e' solo un'ipotesi: dillo.
+
+## 0-TER. GANCIO 1 FISSO: "<IMPORTO> FACILI?" (Marco, 10/12 tardi)
+Ogni video si apre con l'importo dell'idea + "facili?" (es. "600 € facili?"), scritto gigante e detto dal primo fotogramma, ripetuto sulla copertina e nella prima riga della didascalia. Importo sempre vero e verificato (norma, bonus o rimborso ufficiale, tariffa o soglia ufficiale, risparmio documentato); subito dopo "fino a" e le condizioni. Se l'idea non ha un importo verificabile, si sceglie un altro metodo.

@@ -153,3 +153,4 @@ Marco: "DEVI CAMBIARE FOCUS. NON e' INTERESSANTE." Nuovo focus dal 11/12: nicchi
 ## 10/12 tardi - stile veloce + CTA nuove (Marco)
 Marco: "devi essere piu' veloce, dinamico, vedi automation Lumi. CTA: segui e salva, e commenta ANTEPRIMA nel mezzo per ricevere un'anteprima del sito web per l'azienda". Creato webora/fast.py e il video modello 000-modello-veloce-volo (rimborso per volo in ritardo, fonte https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_it.htm). Aggiornato il prompt della pianificata.
 - Marco: l'anteprima gratis e' fuori contesto. CTA nuove: SEGUIMI per risparmiare o fare soldi nel mezzo, in chiusura SALVA + SEGUIMI ogni giorno un nuovo metodo. Modello rigenerato (31,0 s, seguimi a 10,4 s).
+- Marco: gancio fisso "<importo> facili?" (es. 600 euro facili?) per ogni idea. Modello rigenerato (32,7 s; 600 € FACILI? a 0 s, seguimi a 12,2 s). Prompt della pianificata aggiornato.

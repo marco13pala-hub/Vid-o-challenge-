@@ -4,20 +4,23 @@
  "fonte": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_it.htm",
  "scenes": [
   {
-   "art": "plane",
-   "say": "Volo in ritardo di tre ore? Ti spettano fino a seicento euro.",
+   "art": "coins",
+   "say": "Seicento euro facili? Se il tuo volo arriva in ritardo, possono spettarti.",
    "words": [
+    "*600 €",
+    "*FACILI?",
     "VOLO IN",
     "*RITARDO?",
-    "TI SPETTANO",
-    "FINO A",
-    "*600 €"
+    "POSSONO",
+    "SPETTARTI"
    ]
   },
   {
-   "art": "coins",
-   "say": "E quasi nessuno li chiede.",
+   "art": "plane",
+   "say": "Fino a seicento euro. E quasi nessuno li chiede.",
    "words": [
+    "FINO A",
+    "*600 €",
     "E QUASI",
     "*NESSUNO",
     "LI CHIEDE"
