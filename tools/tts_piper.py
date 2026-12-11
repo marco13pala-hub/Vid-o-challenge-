@@ -16,9 +16,9 @@ def load():
         os.remove(tb)
     cfg=sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(vits=sherpa_onnx.OfflineTtsVitsModelConfig(model=glob.glob(m+'/*.onnx')[0],tokens=m+'/tokens.txt',data_dir=m+'/espeak-ng-data'),num_threads=2))
     _tts=sherpa_onnx.OfflineTts(cfg); return _tts
-def speak(text,room,maxspeed=1.05):  # Marco 10/12: voce pulita e scandita, niente accelerazioni oltre 1.05
-    """Ritorna (campioni float, sample_rate, durata). Accelera fino a maxspeed per stare in 'room' secondi."""
-    tts=load(); sp=1.0
+def speak(text,room,maxspeed=1.2,speed=1.15):  # Marco 11/12: voce veloce ma pulita e scandita (base 1.15, max 1.2)
+    """Ritorna (campioni float, sample_rate, durata). Parte da speed e accelera fino a maxspeed per stare in 'room' secondi."""
+    tts=load(); sp=speed
     for _ in range(4):
         a=tts.generate(text,sid=0,speed=sp); x=np.array(a.samples,dtype=np.float64); L=len(x)/a.sample_rate
         if L<=room or sp>=maxspeed: break

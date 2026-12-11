@@ -5,7 +5,7 @@ parole GIGANTI a gruppi di 1-3 che saltano a tempo con la voce (non titoli fermi
 parole forti; stacchi con scorrimento + flash + sdoppiamento colore; battito musicale marcato con whoosh e colpi sugli stacchi;
 barra di avanzamento in alto. Personaggi, oggetti e copertina della guida vengono dal motore 3.
 Uso: python3 tools/motore4.py spec.json out.mp4 [--frames 0,5,16]
-Spec: guida, palette, personaggio, speed (1.0), bpm, chiusa, scene:[{art,label,mood,look,reveal,say,words:[..],
+Spec: guida, palette, personaggio, speed (1.15), bpm, chiusa, scene:[{art,label,mood,look,reveal,say,words:[..],
       wy (y delle parole, default 1400), svolta, segui, dm, cta}]. Parole con * = colore accento, piu' grandi.
 art: choice, lastseen, face, girl, girl_phone, phone (con label = chat/nota), lockscreen, clock, lock, door, heart, cta, dm, segui."""
 import sys, os, json, math, subprocess, wave, functools
@@ -23,7 +23,7 @@ def ease(t): t = min(1, max(0, t)); return 1 - (1 - t) ** 3
 def load(spec_path):
     spec = json.load(open(spec_path)); g = m3.GUIDE[spec["guida"]]; pal = dict(g)
     for k, v in spec.get("palette", {}).items(): pal[k] = tuple(v)
-    who = m3.char_cfg(spec); sp = spec.get("speed", 1.0)  # Marco 10/12: parole ben scandite; tts = tts_piper.load()
+    who = m3.char_cfg(spec); sp = min(1.2, spec.get("speed", 1.15))  # Marco 11/12: veloce ma scandita; tts = tts_piper.load()
     voices = []
     items = spec["scene"] + [{"say": spec.get("say_chiusa", "Scrivimi Lìbera. Ti mando la guida."), "art": "chiusa", "words": []}]
     for s in items:

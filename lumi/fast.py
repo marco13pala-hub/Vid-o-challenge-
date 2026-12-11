@@ -23,7 +23,7 @@ SC = [
 SR=22050
 voices=[]
 for _,say,_w in SC:
-    a=tts_piper.load().generate(say,sid=0,speed=1.0)  # Marco 10/12: voce pulita e scandita; x=np.array(a.samples); assert a.sample_rate==SR
+    a=tts_piper.load().generate(say,sid=0,speed=1.15)  # Marco 11/12: veloce ma pulita e scandita; x=np.array(a.samples); assert a.sample_rate==SR
     nz=np.where(np.abs(x)>.012)[0]; voices.append(x[max(0,nz[0]-200):nz[-1]+900])
 durs=[len(v)/SR+.05 for v in voices]; starts=np.cumsum([0]+durs); TOTAL=float(starts[-1])+.5; durs[-1]+=.5
 # tempi delle parole: proporzionali alla lunghezza

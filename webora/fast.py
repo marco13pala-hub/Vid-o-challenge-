@@ -217,7 +217,7 @@ class Reel:
     def __init__(self, spec):
         self.SC = spec['scenes']; self.voices = []
         for s in self.SC:
-            x, r, L = tts.speak(s['say'], 99, voice='im_nicola', speed=1.05)  # Marco 10/12: voce pulita e scandita
+            x, r, L = tts.speak(s['say'], 99, voice='im_nicola', speed=1.2)  # Marco 11/12: veloce ma pulita e scandita
             if r != SR: x = np.interp(np.linspace(0, len(x) - 1, int(len(x) * SR / r)), np.arange(len(x)), x)
             self.voices.append(np.asarray(x, float))
         self.durs = [len(v) / SR + .06 for v in self.voices]; self.durs[-1] += .5
