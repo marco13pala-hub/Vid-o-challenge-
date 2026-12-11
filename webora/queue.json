@@ -404,7 +404,11 @@
    "motore": "webora/fast.py",
    "stato": "programmato",
    "didascalia": "2.000 € facili? Hai meno di 31 anni e paghi l'affitto.\nTra 20 e 31 anni, con reddito fino a 15.493,71 €, contratto registrato e casa diversa da quella dei genitori, puoi detrarre il 20% dell'affitto: minimo 991,60 €, fino a 2.000 € l'anno, per i primi 4 anni del contratto. Nel 730 è il rigo E71, codice 4.\nIl limite: vale solo per l'abitazione principale e con contratto registrato. Fonti: guide al 730/2026 di Money.it e Sky TG24; nel dubbio chiedi al tuo CAF.\n\nSeguimi per risparmiare e fare soldi: ogni giorno un nuovo metodo.\nSalvalo: ti serve al prossimo 730.\n\n#risparmio #affitto #educazionefinanziaria #soldiextra",
-   "variabile_testata": "filone (detrazione / lavoretto / bonus) a parita' di formato; rispetto a 010 cambia tutto il formato per scelta di Marco (money maker + fast.py)"
+   "variabile_testata": "filone (detrazione / lavoretto / bonus) a parita' di formato; rispetto a 010 cambia tutto il formato per scelta di Marco (money maker + fast.py)",
+   "post_buffer": "6b1b7c61661563a3c2833007",
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/11b7cff691ac3e94800128dbd86bfaa96d0ca08d/webora/videos/013-affitto-under-31-cop.mp4",
+   "isAiGenerated_verificato": true,
+   "thumbnailOffset_verificato": 100
   },
   {
    "file": "014-libretto-famiglia-cop.mp4",
@@ -447,7 +451,11 @@
    "motore": "webora/fast.py",
    "stato": "programmato",
    "didascalia": "5.000 € facili? Lavoretti per le famiglie, pagati in regola.\nBaby sitter, ripetizioni, pulizie, giardinaggio, assistenza agli anziani: con il Libretto Famiglia dell'INPS ogni buono da 10 € paga fino a un'ora, 8 € vanno a te e i compensi sono esenti da tasse (DL 50/2017, art. 54-bis).\nIl limite: fino a 5.000 € l'anno in tutto e massimo 2.500 € dalla stessa famiglia; vale solo con privati, non con aziende. Se sei in pensione, verifica prima con l'INPS. Fonte: scheda INPS \"Libretto Famiglia\".\n\nSeguimi per risparmiare e fare soldi: ogni giorno un nuovo metodo.\nSalvalo: ti serve per il primo lavoretto.\n\n#soldiextra #lavoretti #guadagnare #educazionefinanziaria",
-   "variabile_testata": "filone (detrazione / lavoretto / bonus) a parita' di formato; rispetto a 010 cambia tutto il formato per scelta di Marco (money maker + fast.py)"
+   "variabile_testata": "filone (detrazione / lavoretto / bonus) a parita' di formato; rispetto a 010 cambia tutto il formato per scelta di Marco (money maker + fast.py)",
+   "post_buffer": "6b1b7c6c8bef3245b356eff6",
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/11b7cff691ac3e94800128dbd86bfaa96d0ca08d/webora/videos/014-libretto-famiglia-cop.mp4",
+   "isAiGenerated_verificato": true,
+   "thumbnailOffset_verificato": 100
   },
   {
    "file": "015-bonus-nuovi-nati-cop.mp4",
@@ -490,7 +498,11 @@
    "motore": "webora/fast.py",
    "stato": "programmato",
    "didascalia": "1.000 € facili? Se tuo figlio è nato nel 2026.\nÈ il bonus nuovi nati dell'INPS: 1.000 € una tantum per ogni figlio nato o adottato nel 2026, se l'ISEE del bambino non supera 40.000 € (l'Assegno Unico non si conta). Domanda entro 120 giorni dalla nascita: sul sito INPS, con l'app o al patronato.\nIl limite: dopo 120 giorni la domanda decade, e con ISEE sopra 40.000 € non spetta. Fonte: scheda INPS \"Bonus nuovi nati\".\n\nSeguimi per risparmiare e fare soldi: ogni giorno un nuovo metodo.\nSalvalo: ti serve quando nasce.\n\n#bonus #famiglia #risparmio #educazionefinanziaria #soldiextra",
-   "variabile_testata": "filone (detrazione / lavoretto / bonus) a parita' di formato; rispetto a 010 cambia tutto il formato per scelta di Marco (money maker + fast.py)"
+   "variabile_testata": "filone (detrazione / lavoretto / bonus) a parita' di formato; rispetto a 010 cambia tutto il formato per scelta di Marco (money maker + fast.py)",
+   "post_buffer": "6b1b7c6d04d05f6a736d5708",
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/11b7cff691ac3e94800128dbd86bfaa96d0ca08d/webora/videos/015-bonus-nuovi-nati-cop.mp4",
+   "isAiGenerated_verificato": true,
+   "thumbnailOffset_verificato": 100
   }
  ]
 }
