@@ -445,7 +445,10 @@
    "variabile_testata": "seconda persona (tu) al posto della protagonista con un nome (test del 10/12); resto uguale",
    "voce": "Paola, speed 1.0, max 1.05",
    "primo_commento": "Alle 23 cosa ti viene più voglia di fare: rileggere o scrivergli?",
-   "stato": "programmato"
+   "stato": "programmato",
+   "buffer_id": "6b1b96fa8bef3245b35e4a88",
+   "isAiGenerated": true,
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/5304e7d838d477450c1be8df5084fb354dd6399c/videos/2026-12-11-da-lui-cop.mp4"
   },
   {
    "file": "2026-12-11-amare-cop.mp4",
@@ -501,7 +504,10 @@
    "variabile_testata": "seconda persona (tu) al posto della protagonista con un nome (test del 10/12); resto uguale",
    "voce": "Paola, speed 1.0, max 1.05",
    "primo_commento": "Sincera: tu di solito chiedi subito o tieni tutto dentro?",
-   "stato": "programmato"
+   "stato": "programmato",
+   "buffer_id": "6b1b96fa661563a3c289cb5d",
+   "isAiGenerated": true,
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/5304e7d838d477450c1be8df5084fb354dd6399c/videos/2026-12-11-amare-cop.mp4"
   },
   {
    "file": "2026-12-11-andare-cop.mp4",
@@ -557,7 +563,10 @@
    "variabile_testata": "seconda persona (tu) al posto della protagonista con un nome (test del 10/12); resto uguale",
    "voce": "Paola, speed 1.0, max 1.05",
    "primo_commento": "Qual è la prima delle tue tre cose per domenica sera?",
-   "stato": "programmato"
+   "stato": "programmato",
+   "buffer_id": "6b1b96fbf8a960ad80f05bbe",
+   "isAiGenerated": true,
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/5304e7d838d477450c1be8df5084fb354dd6399c/videos/2026-12-11-andare-cop.mp4"
   }
  ]
 }

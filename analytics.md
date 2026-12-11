@@ -145,3 +145,5 @@ Promesse nuove per il 12/12: da Lui "la frase da dirti quando ti manca, per non 
 - Correzioni prima del render finale: testo che copriva lo chignon (Andare, scena finale) accorciato; scena cta statica per 7 s -> ora la carta che la voce sta dicendo si illumina (cambio visivo ogni ~2,3 s); copertine: cerchio di tocco spostato sulla riga "Lui" (era su "Mamma") e tolto dalla bolla barrata (copriva il testo).
 - Punteggi interni: 1o giro 78/80/76 (cta piatta, testo sullo chignon, voce oltre i tempi) -> 2o giro da Lui 84, Amare 86, Andare 84.
 - Da migliorare: personaggio ancora senza braccia; carte cta con la riga del motivo piccola.
+### Programmazione
+Buffer (verificati nella risposta: video -cop con durata uguale, thumbnailOffset 100, etichetta IA true): 09:00 da Lui 6b1b96fa8bef3245b35e4a88 | 15:00 Amare 6b1b96fa661563a3c289cb5d | 20:00 Andare 6b1b96fbf8a960ad80f05bbe. Primo commento da incollare a mano (testi in queue.json).
