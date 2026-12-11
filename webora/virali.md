@@ -32,3 +32,11 @@ Nota onesta': nessuna delle fonti lette parla di "ri-ganci" a meta' video o di c
 - Didascalia educativa in 3 righe: tema con le parole del pubblico / angolo o beneficio / CTA corta - stessa fonte.
 - Contenuti educativi: voce fuori campo o audio originale (non audio di tendenza) - fonte: https://blog.hootsuite.com/instagram-reels/
 Cosa applico oggi: (1) gancio scritto e detto dal fotogramma 1, "micro-mistero" risolto entro ~8 s col gancio 2; (2) parola chiave "nei commenti o in DM" con risorsa nominata; (3) prima riga della didascalia = tema con parole del titolare, seconda = beneficio, poi CTA.
+
+## 2026-12-11 (money maker)
+Fonti = blog di vendor/tool (di parte; le loro statistiche NON le uso, solo gli schemi).
+- Gancio finanza: cifra precisa, ricevuta o errore con nome, non una promessa di risultato ("hooks must lead with specific math, verifiable receipts, or named mistakes - not outcomes") - https://creatorhouse.app/blog/instagram-reel-hooks-money-finance-2026
+- Cifre concrete a schermo in ogni reel ("Include specific dollar amounts in every Reel"), grafica pulita tipo infografica - https://flowshorts.app/instagram-reels-ideas/finance
+- Schema da salvataggio: lista numerata "Tre errori [nicchia] che ti costano [risultato]"; ultimo fotogramma "Salva questo" + CTA salva ripetuta in didascalia; "do not tease without delivering" - https://smmcompare.com/blog/instagram-reels-hooks-that-get-saves-2026
+- Le promesse di guadagno rendono i reel di finanza "borderline" (meno raccomandati ai non follower): affermazione del vendor, non verificata, ma coerente con la regola di onesta' - creatorhouse.app (sopra)
+Cosa applico oggi: importo vero e preciso nel gancio (gia' regola di Marco), condizioni e limite detti chiaramente, passi numerati 1-2-3, "Salvalo" con motivo anche in didascalia.

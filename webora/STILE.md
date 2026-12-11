@@ -22,3 +22,7 @@
 - Disegni: plane, coins, piggy, phone, box, receipt, clock, check, warn, comment (sito + barra che scrive ANTEPRIMA + GRATIS), follow (logo + "+ SEGUI"), save (segnalibro). Aggiungere nuovi art_<nome> nello stesso stile.
 - Modello: specs/000-modello-veloce-volo.json -> videos/000-modello-veloce-volo.mp4 (31,5 s; ganci a 0 / 5,0 / 7,9 s, ANTEPRIMA a 10,4 s, SALVA 24,9 s, SEGUI 26,6 s).
 - Aggiornato: CTA del mezzo = scena art "follow" (SEGUIMI per risparmiare o fare soldi); chiusura = "save" + "Seguimi: ogni giorno un nuovo metodo". La scena "comment" con ANTEPRIMA resta nel motore ma non si usa.
+
+## 11/12 (video 013-015, money maker)
+- fast.py: nuovi disegni art_house (casa con chiave e targhetta AFFITTO) e art_stroller (carrozzina che dondola con cuore); art "phone" accetta "msg": [titolo, testo] dallo spec; parole "*" con "cta": true limitate a 800 px (prima "RISPARMIARE" usciva dallo schermo).
+- tools/thumb.py: helper w_hook(importo, FACILI?) + copertine webora-013 (casa e chiave, indigo notte), webora-014 (buoni Libretto Famiglia, lavanda), webora-015 (carrozzina + calendario, viola).

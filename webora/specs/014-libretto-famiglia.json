@@ -1,0 +1,139 @@
+{
+ "id": "014-libretto-famiglia",
+ "metodo": "Lavoretti per famiglie pagati con il Libretto Famiglia INPS (DL 50/2017 art. 54-bis): max 5.000 euro/anno per prestatore, 2.500 dalla stessa famiglia, compensi esenti da imposizione fiscale",
+ "fonte": [
+  "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-aree-tematiche.prestazioni-di-lavoro-occasionale-libretto-famiglia-51098.prestazioni-di-lavoro-occasionale-libretto-famiglia.html",
+  "https://www.inps.it/content/dam/inps-site/pdf/allegati/DECRETO-LEGGE_50-2017.pdf"
+ ],
+ "scenes": [
+  {
+   "art": "coins",
+   "say": "Cinquemila euro facili? Con piccoli lavori per le famiglie, in regola.",
+   "words": [
+    "*5.000 €",
+    "*FACILI?",
+    "LAVORETTI",
+    "PER LE",
+    "*FAMIGLIE"
+   ]
+  },
+  {
+   "art": "piggy",
+   "say": "Fino a cinquemila euro l'anno. Ed esenti da tasse, per legge.",
+   "words": [
+    "FINO A",
+    "*5.000 €",
+    "L'ANNO",
+    "*ESENTI",
+    "DA TASSE"
+   ]
+  },
+  {
+   "art": "warn",
+   "say": "Ma da una sola famiglia? Massimo duemilacinquecento euro.",
+   "words": [
+    "MA DA UNA",
+    "SOLA FAMIGLIA?",
+    "*MAX 2.500 €"
+   ]
+  },
+  {
+   "art": "follow",
+   "say": "Vuoi risparmiare, o fare soldi? Seguimi.",
+   "words": [
+    "VUOI",
+    "*RISPARMIARE",
+    "O FARE",
+    "*SOLDI?",
+    "*SEGUIMI"
+   ],
+   "cta": true
+  },
+  {
+   "art": "check",
+   "say": "Uno. Bebisitter, ripetizioni, pulizie, o giardino.",
+   "words": [
+    "1.",
+    "*BABY SITTER",
+    "RIPETIZIONI",
+    "*PULIZIE",
+    "GIARDINO"
+   ]
+  },
+  {
+   "art": "phone",
+   "say": "Due. Tu e la famiglia vi registrate sul sito dell'Inps.",
+   "words": [
+    "2.",
+    "*REGISTRATEVI",
+    "SUL SITO",
+    "*INPS"
+   ],
+   "msg": [
+    "INPS",
+    "Libretto Famiglia"
+   ]
+  },
+  {
+   "art": "receipt",
+   "say": "Tre. Ogni ora vale dieci euro. Otto vanno a te.",
+   "words": [
+    "3.",
+    "1 ORA =",
+    "*10 €",
+    "*8 € A TE"
+   ]
+  },
+  {
+   "art": "clock",
+   "say": "Ti pagano entro il quindici del mese dopo.",
+   "words": [
+    "PAGATO",
+    "ENTRO IL",
+    "*15",
+    "DEL MESE DOPO"
+   ]
+  },
+  {
+   "art": "warn",
+   "say": "Il limite: solo per privati. E se sei in pensione, informati prima.",
+   "words": [
+    "LIMITE:",
+    "*SOLO PRIVATI",
+    "PENSIONATO?",
+    "*INFORMATI"
+   ]
+  },
+  {
+   "art": "save",
+   "say": "Salvalo, per il primo lavoretto.",
+   "words": [
+    "*SALVALO",
+    "PER IL PRIMO",
+    "*LAVORETTO"
+   ],
+   "cta": true
+  },
+  {
+   "art": "piggy",
+   "say": "Seguimi: ogni giorno un nuovo metodo.",
+   "words": [
+    "*SEGUIMI",
+    "OGNI GIORNO",
+    "*UN NUOVO",
+    "*METODO"
+   ],
+   "cta": true
+  },
+  {
+   "art": "check",
+   "say": "Cinquemila euro? Un'ora alla volta, in regola.",
+   "words": [
+    "*5.000 €?",
+    "UN'ORA",
+    "ALLA VOLTA",
+    "*IN REGOLA"
+   ]
+  }
+ ]
+}

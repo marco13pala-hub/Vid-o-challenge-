@@ -5,8 +5,8 @@ scorrimento + flash + sdoppiamento colore, colpo di zoom e scossa a ogni parola,
 Voce: Nicola (Kokoro im_nicola, tools/tts.py). Palette WEBORA (indigo/viola/lavanda + giallo/verde come accenti), logo ufficiale.
 
 Uso: python3 webora/fast.py webora/specs/NNN-nome.json webora/videos/NNN-nome.mp4 [--stills cartella]
-Spec: {"id":..., "scenes":[{"art":"plane","say":"testo parlato","words":["*PAROLA","ALTRE PAROLE"],"cta":false}, ...]}
-- art: plane | coins | phone | box | piggy | receipt | clock | comment | follow | save | check | warn
+Spec (art phone: campo opzionale "msg": [titolo, testo] della notifica): {"id":..., "scenes":[{"art":"plane","say":"testo parlato","words":["*PAROLA","ALTRE PAROLE"],"cta":false}, ...]}
+- art: house | stroller | plane | coins | phone | box | piggy | receipt | clock | comment | follow | save | check | warn
 - words: gruppi da 1-3 parole che compaiono a tempo con la voce; "*" = parola gigante gialla.
 - "cta": true colora le parole "*" in verde (scene COMMENTA ANTEPRIMA / SEGUI / SALVA).
 Stampa i secondi di inizio di ogni scena: servono per controllare i tre ganci (0-2, ~7, ~11 s) e ANTEPRIMA a meta'.
@@ -110,11 +110,13 @@ def art_phone(img, t, p, msg=('Notifica', 'Ti spetta un rimborso?')):
     d.text((x0 + 230, y0 + 120), '09:41', font=font('a', 110), fill=WH, anchor='mm')
     k = back(min(1, max(0, (t - .2) / .3)))
     if k > 0:
-        b = Image.new('RGBA', (400, 170), (0, 0, 0, 0)); bd = ImageDraw.Draw(b)
-        bd.rounded_rectangle((0, 0, 399, 169), 34, fill=WH)
-        bd.text((26, 24), msg[0], font=font('b', 28), fill=(98, 105, 117))
-        bd.text((26, 70), msg[1], font=font('b', 34), fill=INK)
-        b = b.resize((max(1, int(400 * k)), max(1, int(170 * k)))); img.paste(b, (x0 + 230 - b.width // 2, y0 + 300), b)
+        b = Image.new('RGBA', (420, 190), (0, 0, 0, 0)); bd = ImageDraw.Draw(b)
+        bd.rounded_rectangle((0, 0, 419, 189), 34, fill=WH)
+        bd.text((26, 22), msg[0], font=font('b', 32), fill=(98, 105, 117))
+        fs = 44
+        while bd.textlength(msg[1], font=font('b', fs)) > 370: fs -= 2
+        bd.text((26, 84), msg[1], font=font('b', fs), fill=INK)
+        b = b.resize((max(1, int(420 * k)), max(1, int(190 * k)))); img.paste(b, (x0 + 230 - b.width // 2, y0 + 300), b)
 def art_box(img, t, p):
     d = ImageDraw.Draw(img); bob = 14 * math.sin(t * 8); cx, cy = 540, 780 + bob
     card(d, (cx - 260, cy - 170, cx + 260, cy + 220), 20, (214, 160, 100))
@@ -179,7 +181,49 @@ def art_save(img, t, p):
     if s > 2:
         pts = [(cx - s * .7, cy - s), (cx + s * .7, cy - s), (cx + s * .7, cy + s), (cx, cy + s * .45), (cx - s * .7, cy + s)]
         d.polygon([(x + 16, y + 18) for x, y in pts], fill=INK); d.polygon(pts, fill=YEL, outline=INK, width=10)
-ARTS = {'plane': art_plane, 'coins': art_coins, 'piggy': art_piggy, 'phone': art_phone, 'box': art_box, 'receipt': art_receipt,
+def art_house(img, t, p):
+    """Casa in affitto con chiave che oscilla (11/12: detrazione affitto)."""
+    d = ImageDraw.Draw(img); cx, cy = 540, 820; k = back(min(1, t / .35))
+    if k < .05: return
+    s = k
+    body = (cx - 230 * s, cy - 120 * s, cx + 230 * s, cy + 230 * s)
+    d.rectangle((body[0] + 16, body[1] + 18, body[2] + 16, body[3] + 18), fill=INK)
+    d.rectangle(body, fill=WH, outline=INK, width=9)
+    roof = [(cx - 290 * s, cy - 110 * s), (cx, cy - 360 * s), (cx + 290 * s, cy - 110 * s)]
+    d.polygon([(x + 16, y + 18) for x, y in roof], fill=INK); d.polygon(roof, fill=V1, outline=INK, width=9)
+    d.rounded_rectangle((cx - 60 * s, cy + 60 * s, cx + 60 * s, cy + 230 * s), 14, fill=V2, outline=INK, width=8)
+    for wx in (-160, 100):
+        d.rectangle((cx + wx * s, cy - 60 * s, cx + (wx + 70) * s, cy + 10 * s), fill=LAV, outline=INK, width=7)
+    if k > .9:
+        a = math.sin(t * 7) * .35; kx, ky = cx + 250, cy - 330
+        ex, ey = kx + math.sin(a) * 170, ky + math.cos(a) * 170
+        d.line((kx, ky, ex, ey), fill=INK, width=8)
+        d.ellipse((ex - 46 + 8, ey - 46 + 10, ex + 46 + 8, ey + 46 + 10), fill=INK)
+        d.ellipse((ex - 46, ey - 46, ex + 46, ey + 46), fill=YEL, outline=INK, width=8)
+        d.ellipse((ex - 14, ey - 14, ex + 14, ey + 14), fill=INK)
+        d.rounded_rectangle((kx - 120, ky - 70, kx + 120, ky - 10), 26, fill=GRN, outline=INK, width=6)
+        d.text((kx, ky - 40), 'AFFITTO', font=font('a', 44), fill=WH, anchor='mm')
+def art_stroller(img, t, p):
+    """Carrozzina che dondola con cuoricino (11/12: bonus nuovi nati)."""
+    d = ImageDraw.Draw(img); k = back(min(1, t / .35))
+    if k < .05: return
+    cx, cy = 540, 800 + 12 * math.sin(t * 6)
+    hood = (cx - 240 * k, cy - 240 * k, cx + 240 * k, cy + 240 * k)
+    d.pieslice((hood[0] + 16, hood[1] + 18, hood[2] + 16, hood[3] + 18), 0, 180, fill=INK)
+    d.pieslice(hood, 0, 180, fill=(255, 150, 190), outline=INK, width=9)
+    d.pieslice((cx - 240 * k, cy - 240 * k, cx + 240 * k, cy + 240 * k), 180, 270, fill=V1, outline=INK, width=9)
+    d.line((cx + 240 * k, cy, cx + 330 * k, cy - 120 * k), fill=INK, width=12)
+    d.ellipse((cx + 310 * k, cy - 150 * k, cx + 360 * k, cy - 100 * k), fill=YEL, outline=INK, width=6)
+    for wx in (-150, 150):
+        r = 70 * k; ang = t * 8
+        d.ellipse((cx + wx * k - r, cy + 300 * k - r, cx + wx * k + r, cy + 300 * k + r), fill=WH, outline=INK, width=10)
+        d.line((cx + wx * k, cy + 300 * k, cx + wx * k + math.cos(ang) * r * .8, cy + 300 * k + math.sin(ang) * r * .8), fill=INK, width=7)
+    if k > .9:
+        hb = 1 + .15 * math.sin(t * 10); hx, hy, hs = cx, cy - 330, 60 * hb
+        d.ellipse((hx - hs, hy - hs * .6, hx, hy + hs * .3), fill=RED, outline=INK, width=6)
+        d.ellipse((hx, hy - hs * .6, hx + hs, hy + hs * .3), fill=RED, outline=INK, width=6)
+        d.polygon([(hx - hs * .95, hy), (hx + hs * .95, hy), (hx, hy + hs * 1.1)], fill=RED)
+ARTS = {'house': art_house, 'stroller': art_stroller, 'plane': art_plane, 'coins': art_coins, 'piggy': art_piggy, 'phone': art_phone, 'box': art_box, 'receipt': art_receipt,
         'clock': art_clock, 'check': art_check, 'warn': art_warn, 'comment': art_comment, 'follow': art_follow, 'save': art_save}
 
 _logo = {}
@@ -202,7 +246,8 @@ def big(img, word, age, idx, cta):
     gold = word.startswith('*'); txt = word.strip('*')
     size = 210 if gold else 130
     m = ImageDraw.Draw(img)
-    while m.textlength(txt, font=font('a', size)) > 960: size -= 6
+    lim = 800 if (cta and gold) else 940  # 11/12: la pillola verde inclinata non deve uscire dallo schermo
+    while m.textlength(txt, font=font('a', size)) > lim: size -= 6
     f = font('a', size); w = int(m.textlength(txt, font=f)) + 130; h = int(size * 1.35)
     lay = Image.new('RGBA', (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
     if cta and gold: d.rounded_rectangle((20, int(h * .06), w - 20, int(h * .94)), 50, fill=GRN + (255,))
@@ -233,7 +278,8 @@ class Reel:
         wi = max(k for k, w in enumerate(self.words) if w[0] <= T + 1e-6); wt, _, word = self.words[wi]; age = T - wt
         img = background(i)
         ImageDraw.Draw(img)
-        ARTS.get(sc.get('art', 'coins'), art_coins)(img, t, p)
+        if sc.get('art') == 'phone' and sc.get('msg'): art_phone(img, t, p, tuple(sc['msg']))
+        else: ARTS.get(sc.get('art', 'coins'), art_coins)(img, t, p)
         if i == 0 and T < .3: img = Image.blend(img, Image.new('RGB', (W, H), NIGHT), .6 if T < .1 or .18 < T < .24 else 0)
         punch = .13 * (1 - ease(age / .3)) if word.startswith('*') else .06 * (1 - ease(age / .25))
         z = 1 + punch + .05 * p + (.04 if wi % 2 else 0)

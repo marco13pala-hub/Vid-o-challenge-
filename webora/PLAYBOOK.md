@@ -41,3 +41,11 @@ Aggiornato ogni giorno dall'agente (vedi LEARNING.md nella radice del repo). Sta
 ## Cambio di focus (10/12 sera, Marco)
 - Le "curiosita' digitali per titolari" (video 004-012) vengono abbandonate per scelta di Marco ("non e' interessante"), non per i dati (0 interazioni ovunque, n troppo piccolo). Dal 11/12 nicchia MONEY MAKER (AGENTE.md sezione 0-BIS).
 - Le regole di struttura (tre ganci, risorsa al 15 s, salva+condividi+segui, copertina curata) restano; si misura il nuovo filone contro i vecchi sul tempo medio di visione e sulle interazioni. Stato: IPOTESI.
+
+## Aggiornamento 11/12 (dati: 12 video; 0 interazioni ovunque; nessun video money maker ancora uscito)
+- Regola 11 (sicurezza = unico filone con distribuzione): 010 ha reach 42 contro 3 di 011/012, dopo 007 a 102. n=2: resta IPOTESI, ma il filone e' abbandonato per scelta di Marco.
+- Regola 12 (tre ganci): 010 tempo medio 4,7 s contro 3,6 s di 007. Un solo confronto: IPOTESI, coerente.
+- Regola 13 (nuova, fissa di Marco): gancio 1 "<importo> € facili?" con importo verificato, "fino a" + condizioni nella scena 2. Stato: regola fissa; si misura su tempo medio di visione e reach.
+- Regola 14 (nuova, schema virale con fonte, virali.md 11/12): cifra precisa e passi numerati, niente promesse di risultato; CTA salva ripetuta in didascalia. Stato: IPOTESI.
+- Test di oggi: filone (detrazione 013 / lavoretto 014 / bonus 015) a parita' di formato fast.py, 33-34 s.
+- Processo: parole nella pillola verde max 800 px (fast.py); voce Nicola 1.2 da LEARNING 11/12; durata 33-34 s con 12 scene a 1.2.

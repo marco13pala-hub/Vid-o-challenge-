@@ -154,3 +154,27 @@ Marco: "DEVI CAMBIARE FOCUS. NON e' INTERESSANTE." Nuovo focus dal 11/12: nicchi
 Marco: "devi essere piu' veloce, dinamico, vedi automation Lumi. CTA: segui e salva, e commenta ANTEPRIMA nel mezzo per ricevere un'anteprima del sito web per l'azienda". Creato webora/fast.py e il video modello 000-modello-veloce-volo (rimborso per volo in ritardo, fonte https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_it.htm). Aggiornato il prompt della pianificata.
 - Marco: l'anteprima gratis e' fuori contesto. CTA nuove: SEGUIMI per risparmiare o fare soldi nel mezzo, in chiusura SALVA + SEGUIMI ogni giorno un nuovo metodo. Modello rigenerato (31,0 s, seguimi a 10,4 s).
 - Marco: gancio fisso "<importo> facili?" (es. 600 euro facili?) per ogni idea. Modello rigenerato (32,7 s; 600 € FACILI? a 0 s, seguimi a 12,2 s). Prompt della pianificata aggiornato.
+
+## 11/12/2026 - video 013-015 (primo giorno MONEY MAKER, motore fast.py)
+### Dati (Buffer, aggiornati 10/12 22:18 UTC)
+- 010 CHIAMATA (08:00 del 10/12): 46 visualizzazioni, reach 42, tempo medio 4,7 s su 41 s (meglio di 007: 3,6 s). 011: 3 visualizzazioni, 3,3 s. 012: 3 visualizzazioni, 3,1 s. 0 like/commenti/salvataggi/condivisioni su tutti i 12 video.
+- Lettura: il filone sicurezza (007, 010) e' ancora l'unico con distribuzione; la struttura a tre ganci ha alzato un po' la visione (4,7 contro 3,6 s) ma n=1: ipotesi. Nessun video money maker ancora uscito: il confronto vecchi/nuovi parte da domani. Buffer non da' visite al profilo ne' nuovi follower: non stimati.
+### Virali (virali.md 11/12)
+Gancio con una cifra precisa o un errore con nome, non una promessa di risultato; cifre concrete a schermo; CTA "salva" ripetuta in didascalia (creatorhouse.app, smmcompare.com, flowshorts.app: blog di vendor, schemi non dati).
+### Decisione e variabile testata
+- Formato fisso di Marco (gancio "<importo> € facili?", seguimi a 10-11 s, salva + seguimi in chiusura, fast.py). Oggi la variabile tra i tre video e' il FILONE: detrazione (013, risparmio), lavoretto in regola (014, guadagno), bonus ufficiale (015). Stessa struttura, durata 33-34 s, 12 scene.
+- Risultato atteso: tempo medio di visione sopra 4,7 s (il migliore, 010) su almeno uno dei tre; il filone con piu' reach/visione si replica entro 3 giorni.
+### Ganci 2 e 3 (5 alternative per video, voto 0-12 sui criteri di LEARNING.md; scelti i migliori come escalation)
+- 013: [rilancio] "Fino a 2.000 € l'anno, nel 730" 10 (scelto g2) | [trabocchetto] "Guadagni poco? Li recuperi lo stesso" 10 (scelto g3) | [scarsita'] "Solo i primi 4 anni" 8 | [errore] "Il 730 non lo fa da solo" 7 | [domanda] "Vivi ancora dai tuoi?" 6. Scartato "quasi nessuno li chiede": non verificabile.
+- 014: [rilancio] "Fino a 5.000 € l'anno, esenti da tasse" 11 (g2) | [trabocchetto] "Da una sola famiglia? Max 2.500 €" 10 (g3) | [numero] "Otto euro netti l'ora" 8 | [mito] "Serve la partita IVA? No" 7 (scartato: vero solo per questi lavori, rischio di malinteso) | [domanda] "Fai ripetizioni in nero?" 6.
+- 015: [condizione] "Mille euro dall'INPS, solo se la chiedi" 10 (g2) | [scadenza] "120 giorni, poi li perdi" 11 (g3) | [mito] "L'assegno unico non conta" 8 | [numero] "Uno per ogni figlio" 7 | [domanda] "Hai l'ISEE?" 5.
+### Fonti verificate oggi (lette)
+- Detrazione affitto giovani: https://www.money.it/detrazione-affitto-730-2026-istruzioni-importi-fino-2000-euro ("non puo' eccedere i 2.000 euro", "non puo' essere inferiore a 991,60 euro", rigo E71 cod. 4) e https://tg24.sky.it/economia/2026/02/07/bonus-affitto-2026-requisiti-come-richiederlo (20-31 anni, reddito fino a 15.493,71, "fino a 4 anni consecutivi", immobile diverso dalla residenza dei genitori). Incapienza: credito riconosciuto (money.it). Pagina Ipsoa non leggibile; Agenzia Entrate non letta oggi.
+- Libretto Famiglia: scheda INPS (titoli da 10 euro, 8 al prestatore; 5.000 per prestatore, 10.000 per utilizzatore, 2.500 stessa coppia) e DL 50/2017 art. 54-bis c. 4 ("esenti da imposizione fiscale, non incidono sullo stato di disoccupato"); pagamento entro il 15 del mese dopo; avviso INPS per pensionati.
+- Bonus nuovi nati: scheda INPS (1.000 euro una tantum, ISEE minorenni fino a 40.000 senza AUU, domanda "entro 120 giorni dalla data di nascita") e news INPS 28/04/2026 (nati 1/1-31/12/2026). Il prompt citava 60 giorni: la fonte dice 120, usato 120.
+### Controllo qualita'
+- Durate 34,0 / 33,4 / 33,0 s; 1080x1920 con audio; picco -1,3 / -1,4 / -1,5 dBFS; voce Nicola a 1.2 (fast.py, LEARNING 11/12), musica in ducking; durata scena = durata voce, nessuna parola tagliata.
+- Tempi: gancio 2 a 3,7-3,9 s, gancio 3 a 7,1-7,2 s, SEGUIMI a 10,2 / 10,4 / 11,0 s, SALVA a 27,0 / 26,5 / 26,9 s, SEGUIMI ogni giorno un nuovo metodo subito dopo, chiusa ad anello.
+- Corretto prima del render: la parola "RISPARMIARE" nella pillola verde usciva dallo schermo (anche nel modello 000): fast.py ora limita le parole in pillola a 800 px; notifica del telefono piu' grande e con testo dallo spec ("msg"). Nuovi disegni: house, stroller.
+- Copertine: casa + chiave (indigo notte), buoni Libretto Famiglia (lavanda chiara), carrozzina + calendario 120 GIORNI (viola); controllate a piena grandezza e a 270 px; spostati i bollini che toccavano casa e ruote.
+- Punteggi: 013 85, 014 84, 015 86. Onesta': importi dalle fonti, "fino a" e condizioni nella scena 2 e nei passi, limite detto in una frase.

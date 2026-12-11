@@ -1,0 +1,137 @@
+{
+ "id": "013-affitto-under-31",
+ "metodo": "Detrazione affitto giovani 20-31 anni (20% del canone, min 991,60 max 2.000 euro, reddito fino a 15.493,71 euro)",
+ "fonte": [
+  "https://www.money.it/detrazione-affitto-730-2026-istruzioni-importi-fino-2000-euro",
+  "https://tg24.sky.it/economia/2026/02/07/bonus-affitto-2026-requisiti-come-richiederlo"
+ ],
+ "scenes": [
+  {
+   "art": "coins",
+   "say": "Duemila euro facili? Se hai meno di trentuno anni, e paghi l'affitto.",
+   "words": [
+    "*2.000 €",
+    "*FACILI?",
+    "MENO DI",
+    "*31 ANNI?",
+    "PAGHI",
+    "L'AFFITTO?"
+   ]
+  },
+  {
+   "art": "house",
+   "say": "Fino a duemila euro l'anno. Li chiedi nel 730.",
+   "words": [
+    "FINO A",
+    "*2.000 €",
+    "L'ANNO",
+    "NEL",
+    "*730"
+   ]
+  },
+  {
+   "art": "warn",
+   "say": "Guadagni poco, e paghi poche tasse? Li recuperi lo stesso.",
+   "words": [
+    "POCHE TASSE?",
+    "*LI RECUPERI",
+    "*LO STESSO"
+   ]
+  },
+  {
+   "art": "follow",
+   "say": "Vuoi risparmiare, o fare soldi? Seguimi.",
+   "words": [
+    "VUOI",
+    "*RISPARMIARE",
+    "O FARE",
+    "*SOLDI?",
+    "*SEGUIMI"
+   ],
+   "cta": true
+  },
+  {
+   "art": "check",
+   "say": "Uno. Hai tra venti e trentuno anni.",
+   "words": [
+    "1.",
+    "*20-31",
+    "ANNI"
+   ]
+  },
+  {
+   "art": "receipt",
+   "say": "Due. Reddito fino a quindicimila e cinquecento, circa.",
+   "words": [
+    "2.",
+    "REDDITO FINO A",
+    "*15.493 €"
+   ]
+  },
+  {
+   "art": "house",
+   "say": "Tre. Contratto registrato, e non a casa dei genitori.",
+   "words": [
+    "3.",
+    "*CONTRATTO",
+    "REGISTRATO",
+    "NON DAI",
+    "*GENITORI"
+   ]
+  },
+  {
+   "art": "phone",
+   "say": "Nel 730: rigo E settantuno, codice quattro.",
+   "words": [
+    "730:",
+    "*RIGO E71",
+    "*CODICE 4"
+   ],
+   "msg": [
+    "Modello 730",
+    "Rigo E71, codice 4"
+   ]
+  },
+  {
+   "art": "clock",
+   "say": "Il limite: il venti per cento dell'affitto, solo i primi quattro anni.",
+   "words": [
+    "LIMITE:",
+    "*20%",
+    "DELL'AFFITTO",
+    "SOLO PRIMI",
+    "*4 ANNI"
+   ]
+  },
+  {
+   "art": "save",
+   "say": "Salvalo, per il prossimo 730.",
+   "words": [
+    "*SALVALO",
+    "PER IL PROSSIMO",
+    "*730"
+   ],
+   "cta": true
+  },
+  {
+   "art": "piggy",
+   "say": "Seguimi: ogni giorno un nuovo metodo.",
+   "words": [
+    "*SEGUIMI",
+    "OGNI GIORNO",
+    "*UN NUOVO",
+    "*METODO"
+   ],
+   "cta": true
+  },
+  {
+   "art": "house",
+   "say": "Paghi l'affitto? Una parte torna a te.",
+   "words": [
+    "PAGHI L'AFFITTO?",
+    "UNA PARTE",
+    "*TORNA A TE"
+   ]
+  }
+ ]
+}

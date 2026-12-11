@@ -362,6 +362,135 @@
    "post_buffer": "6b1a2adceaf8fcd7aca48192",
    "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/097644401140dbedf2684ae7d5e3533008936175/webora/videos/012-link-uozzap-cop.mp4",
    "isAiGenerated_verificato": true
+  },
+  {
+   "file": "013-affitto-under-31-cop.mp4",
+   "durata_s": 34.0,
+   "scene": 12,
+   "metodo": "Detrazione affitto giovani 20-31 anni",
+   "importo": "2.000 € (20% del canone, min 991,60, max 2.000; reddito fino a 15.493,71)",
+   "fonte_importo": "https://www.money.it/detrazione-affitto-730-2026-istruzioni-importi-fino-2000-euro",
+   "fonti": [
+    "https://www.money.it/detrazione-affitto-730-2026-istruzioni-importi-fino-2000-euro",
+    "https://tg24.sky.it/economia/2026/02/07/bonus-affitto-2026-requisiti-come-richiederlo"
+   ],
+   "filone": "detrazioni dimenticate (risparmio)",
+   "ganci": [
+    {
+     "s": 0.0,
+     "testo": "2.000 € facili? Meno di 31 anni e paghi l'affitto?"
+    },
+    {
+     "s": 3.7,
+     "testo": "Fino a 2.000 € l'anno, nel 730"
+    },
+    {
+     "s": 7.1,
+     "testo": "Poche tasse? Li recuperi lo stesso"
+    }
+   ],
+   "hook_type": "importo facili + domanda",
+   "seguimi_s": 10.2,
+   "salva_s": 27.0,
+   "copertina": "webora/videos/013-copertina.png",
+   "thumb_type": "copertina curata: casa con chiave + RECUPERI DAL 730 (indigo notte)",
+   "slot": "2026-12-11 08:00",
+   "score": "85 (gancio 18, ritmo 21, storia 13, visivo 13, emozione 7, condivisione 8, chiarezza 5)",
+   "primo_commento": "Paghi l'affitto e hai meno di 31 anni? Lo conoscevi il rigo E71?",
+   "cta": "mezzo: 'Vuoi risparmiare, o fare soldi? Seguimi.' (art follow) | chiusura: SALVA + 'Seguimi: ogni giorno un nuovo metodo.' | chiusa ad anello",
+   "thumb_offset_ms": 100,
+   "voce_tts": "Kokoro im_nicola via tools/tts.py, velocita' 1.2 (webora/fast.py, Marco 11/12)",
+   "isAiGenerated": true,
+   "motore": "webora/fast.py",
+   "stato": "programmato",
+   "didascalia": "2.000 € facili? Hai meno di 31 anni e paghi l'affitto.\nTra 20 e 31 anni, con reddito fino a 15.493,71 €, contratto registrato e casa diversa da quella dei genitori, puoi detrarre il 20% dell'affitto: minimo 991,60 €, fino a 2.000 € l'anno, per i primi 4 anni del contratto. Nel 730 è il rigo E71, codice 4.\nIl limite: vale solo per l'abitazione principale e con contratto registrato. Fonti: guide al 730/2026 di Money.it e Sky TG24; nel dubbio chiedi al tuo CAF.\n\nSeguimi per risparmiare e fare soldi: ogni giorno un nuovo metodo.\nSalvalo: ti serve al prossimo 730.\n\n#risparmio #affitto #educazionefinanziaria #soldiextra",
+   "variabile_testata": "filone (detrazione / lavoretto / bonus) a parita' di formato; rispetto a 010 cambia tutto il formato per scelta di Marco (money maker + fast.py)"
+  },
+  {
+   "file": "014-libretto-famiglia-cop.mp4",
+   "durata_s": 33.4,
+   "scene": 12,
+   "metodo": "Lavoretti per famiglie con il Libretto Famiglia INPS",
+   "importo": "5.000 € l'anno per prestatore (max 2.500 dalla stessa famiglia), compensi esenti da imposizione fiscale",
+   "fonte_importo": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-aree-tematiche.prestazioni-di-lavoro-occasionale-libretto-famiglia-51098.prestazioni-di-lavoro-occasionale-libretto-famiglia.html",
+   "fonti": [
+    "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-aree-tematiche.prestazioni-di-lavoro-occasionale-libretto-famiglia-51098.prestazioni-di-lavoro-occasionale-libretto-famiglia.html",
+    "https://www.inps.it/content/dam/inps-site/pdf/allegati/DECRETO-LEGGE_50-2017.pdf"
+   ],
+   "filone": "lavoretti con domanda vera (guadagno)",
+   "ganci": [
+    {
+     "s": 0.0,
+     "testo": "5.000 € facili? Lavoretti per le famiglie"
+    },
+    {
+     "s": 3.8,
+     "testo": "Fino a 5.000 € l'anno, esenti da tasse"
+    },
+    {
+     "s": 7.2,
+     "testo": "Da una sola famiglia? Max 2.500 €"
+    }
+   ],
+   "hook_type": "importo facili + trabocchetto",
+   "seguimi_s": 10.4,
+   "salva_s": 26.5,
+   "copertina": "webora/videos/014-copertina.png",
+   "thumb_type": "copertina curata: buoni Libretto Famiglia da 10 € + ESENTI DA TASSE (lavanda chiara)",
+   "slot": "2026-12-11 13:00",
+   "score": "84 (gancio 18, ritmo 21, storia 13, visivo 12, emozione 7, condivisione 8, chiarezza 5)",
+   "primo_commento": "Che lavoretto sapresti fare: ripetizioni, baby sitter o giardino?",
+   "cta": "mezzo: 'Vuoi risparmiare, o fare soldi? Seguimi.' (art follow) | chiusura: SALVA + 'Seguimi: ogni giorno un nuovo metodo.' | chiusa ad anello",
+   "thumb_offset_ms": 100,
+   "voce_tts": "Kokoro im_nicola via tools/tts.py, velocita' 1.2 (webora/fast.py, Marco 11/12)",
+   "isAiGenerated": true,
+   "motore": "webora/fast.py",
+   "stato": "programmato",
+   "didascalia": "5.000 € facili? Lavoretti per le famiglie, pagati in regola.\nBaby sitter, ripetizioni, pulizie, giardinaggio, assistenza agli anziani: con il Libretto Famiglia dell'INPS ogni buono da 10 € paga fino a un'ora, 8 € vanno a te e i compensi sono esenti da tasse (DL 50/2017, art. 54-bis).\nIl limite: fino a 5.000 € l'anno in tutto e massimo 2.500 € dalla stessa famiglia; vale solo con privati, non con aziende. Se sei in pensione, verifica prima con l'INPS. Fonte: scheda INPS \"Libretto Famiglia\".\n\nSeguimi per risparmiare e fare soldi: ogni giorno un nuovo metodo.\nSalvalo: ti serve per il primo lavoretto.\n\n#soldiextra #lavoretti #guadagnare #educazionefinanziaria",
+   "variabile_testata": "filone (detrazione / lavoretto / bonus) a parita' di formato; rispetto a 010 cambia tutto il formato per scelta di Marco (money maker + fast.py)"
+  },
+  {
+   "file": "015-bonus-nuovi-nati-cop.mp4",
+   "durata_s": 33.0,
+   "scene": 12,
+   "metodo": "Bonus nuovi nati INPS",
+   "importo": "1.000 € una tantum per figlio nato/adottato nel 2026, ISEE fino a 40.000 €, domanda entro 120 giorni",
+   "fonte_importo": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.bonus-nuovi-nati.html",
+   "fonti": [
+    "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.bonus-nuovi-nati.html",
+    "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.04.bonus-nuovi-nati-2026-al-via-le-domande.html"
+   ],
+   "filone": "bonus ufficiali / soldi che ti spettano",
+   "ganci": [
+    {
+     "s": 0.0,
+     "testo": "1.000 € facili? Figlio nato nel 2026?"
+    },
+    {
+     "s": 3.9,
+     "testo": "Mille euro dall'INPS, solo se la chiedi"
+    },
+    {
+     "s": 7.2,
+     "testo": "Scadenza: 120 giorni, poi li perdi"
+    }
+   ],
+   "hook_type": "importo facili + scadenza",
+   "seguimi_s": 11.0,
+   "salva_s": 26.9,
+   "copertina": "webora/videos/015-copertina.png",
+   "thumb_type": "copertina curata: carrozzina + calendario 120 GIORNI (viola)",
+   "slot": "2026-12-11 19:00",
+   "score": "86 (gancio 18, ritmo 21, storia 14, visivo 13, emozione 8, condivisione 7, chiarezza 5)",
+   "primo_commento": "Lo sapevi della scadenza dei 120 giorni?",
+   "cta": "mezzo: 'Vuoi risparmiare, o fare soldi? Seguimi.' (art follow) | chiusura: SALVA + 'Seguimi: ogni giorno un nuovo metodo.' | chiusa ad anello",
+   "thumb_offset_ms": 100,
+   "voce_tts": "Kokoro im_nicola via tools/tts.py, velocita' 1.2 (webora/fast.py, Marco 11/12)",
+   "isAiGenerated": true,
+   "motore": "webora/fast.py",
+   "stato": "programmato",
+   "didascalia": "1.000 € facili? Se tuo figlio è nato nel 2026.\nÈ il bonus nuovi nati dell'INPS: 1.000 € una tantum per ogni figlio nato o adottato nel 2026, se l'ISEE del bambino non supera 40.000 € (l'Assegno Unico non si conta). Domanda entro 120 giorni dalla nascita: sul sito INPS, con l'app o al patronato.\nIl limite: dopo 120 giorni la domanda decade, e con ISEE sopra 40.000 € non spetta. Fonte: scheda INPS \"Bonus nuovi nati\".\n\nSeguimi per risparmiare e fare soldi: ogni giorno un nuovo metodo.\nSalvalo: ti serve quando nasce.\n\n#bonus #famiglia #risparmio #educazionefinanziaria #soldiextra",
+   "variabile_testata": "filone (detrazione / lavoretto / bonus) a parita' di formato; rispetto a 010 cambia tutto il formato per scelta di Marco (money maker + fast.py)"
   }
  ]
 }

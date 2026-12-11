@@ -1,0 +1,133 @@
+{
+ "id": "015-bonus-nuovi-nati",
+ "metodo": "Bonus nuovi nati INPS: 1.000 euro una tantum per figlio nato/adottato nel 2026, ISEE minore fino a 40.000 euro (AUU escluso), domanda entro 120 giorni",
+ "fonte": [
+  "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.bonus-nuovi-nati.html",
+  "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.04.bonus-nuovi-nati-2026-al-via-le-domande.html"
+ ],
+ "scenes": [
+  {
+   "art": "coins",
+   "say": "Mille euro facili? Se tuo figlio è nato quest'anno, possono spettarti.",
+   "words": [
+    "*1.000 €",
+    "*FACILI?",
+    "FIGLIO",
+    "NATO NEL",
+    "*2026?"
+   ]
+  },
+  {
+   "art": "stroller",
+   "say": "Mille euro dall'Inps, una volta sola. Ma solo se fai domanda.",
+   "words": [
+    "*1.000 €",
+    "DALL'INPS",
+    "SOLO SE",
+    "*LA CHIEDI"
+   ]
+  },
+  {
+   "art": "clock",
+   "say": "E c'è una scadenza: centoventi giorni dalla nascita. Poi li perdi.",
+   "words": [
+    "SCADENZA:",
+    "*120 GIORNI",
+    "POI",
+    "*LI PERDI"
+   ]
+  },
+  {
+   "art": "follow",
+   "say": "Vuoi risparmiare, o fare soldi? Seguimi.",
+   "words": [
+    "VUOI",
+    "*RISPARMIARE",
+    "O FARE",
+    "*SOLDI?",
+    "*SEGUIMI"
+   ],
+   "cta": true
+  },
+  {
+   "art": "check",
+   "say": "Uno. Isee del bambino, fino a quarantamila euro.",
+   "words": [
+    "1.",
+    "ISEE FINO A",
+    "*40.000 €"
+   ]
+  },
+  {
+   "art": "receipt",
+   "say": "Due. L'assegno unico non conta, nel calcolo dell'Isee.",
+   "words": [
+    "2.",
+    "ASSEGNO UNICO?",
+    "*NON CONTA"
+   ]
+  },
+  {
+   "art": "phone",
+   "say": "Tre. Domanda sul sito, sull'app dell'Inps, o al patronato.",
+   "words": [
+    "3.",
+    "*SITO",
+    "*APP",
+    "O PATRONATO"
+   ],
+   "msg": [
+    "INPS",
+    "Bonus nuovi nati"
+   ]
+  },
+  {
+   "art": "stroller",
+   "say": "Una domanda per ogni figlio. Basta un genitore.",
+   "words": [
+    "*1 DOMANDA",
+    "PER OGNI",
+    "*FIGLIO"
+   ]
+  },
+  {
+   "art": "warn",
+   "say": "Il limite: se l'Isee supera quarantamila euro, non ti spetta.",
+   "words": [
+    "ISEE SOPRA",
+    "*40.000 €?",
+    "*NON SPETTA"
+   ]
+  },
+  {
+   "art": "save",
+   "say": "Salvalo, per quando nasce.",
+   "words": [
+    "*SALVALO",
+    "PER QUANDO",
+    "*NASCE"
+   ],
+   "cta": true
+  },
+  {
+   "art": "piggy",
+   "say": "Seguimi: ogni giorno un nuovo metodo.",
+   "words": [
+    "*SEGUIMI",
+    "OGNI GIORNO",
+    "*UN NUOVO",
+    "*METODO"
+   ],
+   "cta": true
+  },
+  {
+   "art": "stroller",
+   "say": "Mille euro? Fai domanda, prima che scada.",
+   "words": [
+    "*1.000 €?",
+    "FAI DOMANDA",
+    "*IN TEMPO"
+   ]
+  }
+ ]
+}
