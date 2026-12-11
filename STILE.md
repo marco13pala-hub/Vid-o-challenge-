@@ -23,3 +23,9 @@ Provata Kokoro "if_sara" (skill universal-production-studio); Marco preferisce l
 - lockscreen con il giorno come terzo campo; bubbles con "step" (velocita' dei messaggi, 0,3 s nel gancio cosi' lo schermo non resta vuoto); spec "maxspeed" (1,08 = lettura quasi normale; i testi si accorciano invece di accelerare).
 - Copertine 10/12 (tools/thumb.py dalui_chat, amare_nuova, andare_domenica): helper tface/torso/tphone/two_lines riusabili per volto cartoon con busto, telefono e titolo in corsivo.
 - Pronuncia: nel solo testo parlato "Lìbera" con l'accento grafico; "DM" detto "di emme".
+
+## 2026-12-11 - voce a lettura normale, cta animata, copertine nuove
+- tools/motore3.py: nuovo campo spec "speed" (velocita' di partenza di Paola). I reel Libera di Amare usano "speed": 1.0 e "maxspeed": 1.05 (regola del prompt di Marco del 10/12 sera: voce al massimo 1,05). Nota: il commit 067236d dell'11/12 notte aveva portato il default a 1,15; il default resta 1,15 per chi non passa "speed", ma i reel di Libera di Amare passano 1,0 / 1,05 finche' Marco non conferma quale delle due regole vale.
+- Le durate delle scene si calcolano sulla voce misurata a velocita' 1,0 (script di prova prima del render): cosi' nessuna parola tagliata e nessun "ATTENZIONE voce" senza accelerare.
+- art "cta": la carta della CTA che la voce sta dicendo si illumina con un bordo nel colore accento (Salva, poi Condividi, poi Segui), cosi' la scena di ~7 s non e' piatta.
+- tools/thumb.py: dalui_23 (LE 23. + lista chat con tocco su "Lui"), amare_cancella (CHI E' QUELLA? + bolla barrata + Elimina), andare_faccia (A FACCIA IN SU. + telefono sul cuscino con cerchi d'attesa); helper touch() per i cerchi di tocco (al posto di dita o mani).

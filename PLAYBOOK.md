@@ -13,14 +13,19 @@ Aggiornato ogni giorno dall'agente (vedi LEARNING.md). Stato: IPOTESI = pochi da
 7. Struttura gesto nascosto -> paura sotto -> svolta -> gesto pratico -> anello, 34-40 s. Evidenza: schema di nicchia, nessun dato proprio. Stato: IPOTESI (09/12), test E1.
 9. Max 5 hashtag, keyword naturali in testo, voce e didascalia (limite riportato da fonti terze). Stato: IPOTESI.
 
-11. Motore 3 + gancio-specchio (gesto nascosto / POV) + 40 s: i 2 reel del 09/12 con dati hanno ER 4,04-4,07% (interazioni/visualizzazioni) e visione media 6,8-9,4 s, contro motore 1 (07-08/12) ER mediano 1,24% e 4,6 s (n=2 vs 6). Il POV 03:12 e' il migliore dal 01/12. Correlazione, non causa. Stato: IPOTESI forte (10/12); serve il dato del 09/12 sera (Andare) per arrivare a n=3.
+11. Motore 3 + gancio-specchio (gesto nascosto / POV) + 40 s (aggiornata 11/12: n=3, ER 4,2-6,9%, visione 5,1-11,7 s; il POV 03:12 ha 1.132 views). I primi 2 reel del 09/12 con dati hanno ER 4,04-4,07% (interazioni/visualizzazioni) e visione media 6,8-9,4 s, contro motore 1 (07-08/12) ER mediano 1,24% e 4,6 s (n=2 vs 6). Il POV 03:12 e' il migliore dal 01/12. Correlazione, non causa. Stato: INDICATIVA (11/12, n=3).
 12. REGOLE DI MARCO dal 10/12 (fisse): tre ganci (0-2 s, 7-8 s, 11-12 s), intermezzo SEGUI con freccia (5-7 s, musica bassa, promessa mantenuta il giorno dopo), guida in DM al secondo 15 con "Scrivimi LIBERA in DM" (niente link in bio). Da misurare: visione media (atteso piu' alta grazie ai ganci 2 e 3) e DM ricevuti (li conta Marco).
+14. Seconda persona ("tu" + gesto/momento preciso) batte la protagonista con un nome in terza persona. Evidenza: 09/12 "tu" (n=3) ER 4,2-6,9%, visione 5,1-11,7 s; 10/12 con nome (n=2, dati di poche ore) ER 0,9-3,1%, visione 3,7-4,9 s. Confondente: dal 10/12 anche intermezzo Segui e voce piu' lenta. Stato: IPOTESI (11/12), in verifica oggi.
+15. Schema di nicchia (venditori, nessun dato): gancio di riconoscimento "Se fai [gesto preciso]..." e "Non e' X. E' Y."; un rilancio a meta' ("ma la parte che nessuno ti dice..."); un'azione o un taglio per ogni battuta. Stato: IPOTESI (11/12), gia' coerente con le regole 6, 7 e 12.
 13. Visite al profilo e nuovi follower: Buffer non li fornisce. Per valutare l'intermezzo Segui servono gli Insights di Instagram (Marco). Stato: dato mancante.
 
 10. Primo commento: Buffer lo rifiuta su questo piano (09/12): preparare il testo e passarlo a Marco. Stato: dato verificato.
 
 ## Test in corso
-- 10/12: UNA variabile rispetto al migliore (POV 03:12): protagonista con un NOME in un momento preciso, con una scelta (Sara 23:00, Marta e il nuovo profilo, Irene domenica 21:00). Attenzione: oggi cambiano anche le regole fisse di Marco (3 ganci, Segui, DM al 15), quindi il confronto e' sporco; lo leggo sulla visione media.
+- 11/12: UNA variabile rispetto al 10/12: si torna alla seconda persona (tu) con gesto/momento preciso; resto uguale. Atteso: visione media >= 6 s su 2 dei 3.
+
+## Test passati (dal 07/12 sera)
+- 10/12 (prime ore: peggiore, visione 3,7-4,9 s; da chiudere con i dati maturi): UNA variabile rispetto al migliore (POV 03:12): protagonista con un NOME in un momento preciso, con una scelta (Sara 23:00, Marta e il nuovo profilo, Irene domenica 21:00). Attenzione: oggi cambiano anche le regole fisse di Marco (3 ganci, Segui, DM al 15), quindi il confronto e' sporco; lo leggo sulla visione media.
 
 ## Test passati (dal 07/12 sera)
 - 09/12: motore 3 (stile vario) - E1 in lab.md; CTA privata (DM/invio) vs commento - E2.

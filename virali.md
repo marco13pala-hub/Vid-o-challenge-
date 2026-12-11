@@ -33,3 +33,10 @@ Ricerca: 2 query extended + lettura di 4 pagine (blog di strumenti per reel e DM
 - Durata: 30-60 s con la portata piu' alta nel dataset di Socialinsider 2026, riportato da Inro (dato di terzi, non Instagram) - https://www.inro.social/blog/instagram-reels-3-second-hook-leads
 - Segnali watch time, like e invii citati dalla pagina di trasparenza di Meta (riportati da Inro, stessa pagina).
 Cosa applico oggi: un cambio visivo ogni ~2 s nei primi 15 s (7 scene), LIBERA in maiuscolo come parola unica detta e scritta, anello aperto (il nome e la domanda del gancio) chiuso nell'ultima scena prima delle CTA, durata 40-41 s.
+
+## 2026-12-11
+Ricerca: 1 query extended + lettura di 3 pagine (tutte di venditori di strumenti per reel, nessun dato primario: schemi, non prove).
+- Struttura in 4 parti per 20-40 s: gancio (0-3 s), promessa (3-6 s), battute di valore con "New visual or cut on every beat", anello finale; un rilancio a meta' ("But here's the part most people miss") - https://getreelyze.com/guides/reel-script-structure
+- Ganci di riconoscimento per coach e terapeuti: "If you [very specific behavior], here's what's happening" e "That's not [etichetta]. That's [meccanismo]."; partire subito sulla frase, niente preambolo - https://blitzcutai.com/blog/reel-hooks-coaches-therapists-2026
+- Una sola richiesta finale nelle ultime 3-5 s, formulata come motivo concreto ("Save this for your next shoot", "Follow so you do not miss it" per le serie) - https://www.octupie.com/blog/30-authentic-reel-scripts-prompts
+Cosa applico oggi: gancio in seconda persona su un gesto preciso (pollice sulla chat, messaggio scritto e cancellato, telefono a faccia in su); "Non e' chiedere. E' come." e "Non sei debole: e' un'abitudine" come rilancio prima della guida; nella scena cta la carta della CTA detta dalla voce si illumina (un cambio ogni ~2 s anche nel finale).

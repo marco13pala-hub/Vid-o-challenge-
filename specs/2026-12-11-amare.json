@@ -1,0 +1,179 @@
+{
+ "guida": "Libera di Amare",
+ "sottotitolo": "Come smettere di essere gelosi",
+ "chiusa": "e ti mando la guida Libera di Amare",
+ "palette": {
+  "top": [
+   52,
+   12,
+   24
+  ],
+  "bot": [
+   122,
+   36,
+   54
+  ],
+  "accent": [
+   255,
+   206,
+   96
+  ],
+  "light": [
+   255,
+   228,
+   214
+  ]
+ },
+ "personaggio": {
+  "hair": [
+   20,
+   16,
+   18
+  ],
+  "style": "long",
+  "skin": [
+   246,
+   214,
+   190
+  ],
+  "sweater": [
+   120,
+   170,
+   230
+  ]
+ },
+ "musica": {
+  "bpm": 96,
+  "root": 233.08,
+  "heartbeat": true
+ },
+ "speed": 1.0,
+ "maxspeed": 1.05,
+ "say_chiusa": "Scrivimi Lìbera. Ti mando la guida.",
+ "dur_chiusa": 3.6,
+ "scene": [
+  {
+   "l1": "Hai scritto: *chi è quella?*",
+   "l2": "Poi l'hai cancellato.",
+   "say": "Hai scritto: chi è quella? Poi cancelli.",
+   "dur": 2.45,
+   "art": "phone",
+   "label": "~Lui|> Chi è quella che segui?|# Elimina messaggio",
+   "step": 0.3,
+   "bg": "night",
+   "tr": "punch"
+  },
+  {
+   "l1": "Lui segue una *nuova*.",
+   "l2": "E ci pensi da ore.",
+   "say": "Lui segue una nuova. E ci pensi da ore.",
+   "dur": 2.35,
+   "art": "lastseen",
+   "label": "Lui|ha iniziato a seguire una persona",
+   "bg": "night"
+  },
+  {
+   "l1": "Ti è *successo*?",
+   "say": "Premi Segui: domani ti dico cosa fare se risponde male.",
+   "dur": 3.0,
+   "art": "segui",
+   "label": "domani: cosa fare se lui risponde male",
+   "bg": "spot"
+  },
+  {
+   "l1": "Sai come *finisce*.",
+   "l2": "Tu accusi. Lui si *chiude*.",
+   "say": "Sai come finisce: tu accusi, lui si chiude.",
+   "dur": 2.5,
+   "art": "face",
+   "mood": "worried",
+   "look": "down",
+   "bg": "night",
+   "tr": "flash"
+  },
+  {
+   "l1": "Litigio o *silenzio*?",
+   "say": "Litigio, o silenzio.",
+   "dur": 1.5,
+   "art": "choice",
+   "label": "A: Chi è quella?!|B: Niente, lascia stare",
+   "bg": "night"
+  },
+  {
+   "l1": "E la domanda ti resta in *gola*.",
+   "l2": "Tutta la notte.",
+   "say": "E la domanda ti resta in gola.",
+   "dur": 1.65,
+   "art": "girl",
+   "mood": "sad",
+   "bg": "night",
+   "tr": "punch"
+  },
+  {
+   "l1": "Non è *chiedere*.",
+   "say": "Non è chiedere. È come.",
+   "dur": 1.55,
+   "art": "bigword",
+   "label": "È COME.",
+   "bg": "spot"
+  },
+  {
+   "l1": "Ti aiuto a *calmare* l'ansia.",
+   "say": "Scrivimi Lìbera in di emme e ti mando la guida.",
+   "dur": 3.2,
+   "art": "dm",
+   "label": "e ti mando la guida Libera di Amare",
+   "bg": "spot"
+  },
+  {
+   "l1": "Ecco la frase *esatta*.",
+   "say": "Ecco la frase esatta.",
+   "dur": 1.7,
+   "art": "lock",
+   "svolta": true,
+   "bg": "grad"
+  },
+  {
+   "l1": "Dillo *così*:",
+   "say": "Ho visto che segui una persona nuova. Mi è salita un po' d'ansia. Me ne parli?",
+   "dur": 4.3,
+   "art": "bubbles",
+   "label": "> Ho visto che segui una persona nuova.|> Mi è salita un po' di ansia.|> Me ne parli?",
+   "step": 1.0
+  },
+  {
+   "l1": "Cosa *vedi*. Cosa *senti*.",
+   "l2": "E una domanda aperta.",
+   "say": "Cosa vedi, cosa senti, e una domanda aperta. Nessuna accusa.",
+   "dur": 3.9,
+   "art": "choice",
+   "label": "A: Chi è quella?|B: Vedo, sento, chiedo",
+   "reveal": "B"
+  },
+  {
+   "l1": "Dilla di *giorno*.",
+   "l2": "A voce, non in chat.",
+   "say": "Dilla di giorno. A voce, non in chat.",
+   "dur": 2.4,
+   "art": "girl",
+   "mood": "calm",
+   "look": "cam"
+  },
+  {
+   "l1": "Quel messaggio *cancellato*?",
+   "l2": "Ora hai le parole *giuste*.",
+   "say": "Quel messaggio cancellato? Ora hai le parole giuste.",
+   "dur": 3.0,
+   "art": "face",
+   "mood": "calm",
+   "mood2": "happy"
+  },
+  {
+   "l1": "Prima di andare:",
+   "say": "Salvalo, così la frase ce l'hai pronta. Condividilo con l'amica che scrive e cancella. Seguimi: domani cosa fare se lui risponde male.",
+   "dur": 7.1,
+   "art": "cta",
+   "label": "Salva|per avere la frase pronta quando serve|Condividi|con l'amica che scrive e poi cancella|Segui|domani: cosa fare se lui risponde male"
+  }
+ ]
+}

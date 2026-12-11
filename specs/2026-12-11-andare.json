@@ -1,0 +1,176 @@
+{
+ "guida": "Libera di Andare",
+ "sottotitolo": "Come smettere di dipendere",
+ "chiusa": "e ti mando la guida Libera di Andare",
+ "palette": {
+  "top": [
+   14,
+   32,
+   22
+  ],
+  "bot": [
+   46,
+   92,
+   60
+  ],
+  "accent": [
+   255,
+   150,
+   170
+  ],
+  "light": [
+   255,
+   226,
+   232
+  ]
+ },
+ "personaggio": {
+  "hair": [
+   140,
+   58,
+   36
+  ],
+  "style": "bun",
+  "skin": [
+   238,
+   200,
+   170
+  ],
+  "sweater": [
+   230,
+   180,
+   70
+  ]
+ },
+ "musica": {
+  "bpm": 88,
+  "root": 220.0,
+  "heartbeat": true
+ },
+ "speed": 1.0,
+ "maxspeed": 1.05,
+ "say_chiusa": "Scrivimi Lìbera. Ti mando la guida.",
+ "dur_chiusa": 3.6,
+ "scene": [
+  {
+   "l1": "Confessa: il telefono",
+   "l2": "è *a faccia in su*.",
+   "say": "Confessa: il telefono è a faccia in su.",
+   "dur": 2.35,
+   "art": "lockscreen",
+   "label": "21:04|Nessuna notifica|domenica",
+   "bg": "night",
+   "tr": "punch"
+  },
+  {
+   "l1": "È domenica *sera*.",
+   "l2": "E aspetti un suo messaggio.",
+   "say": "È domenica. Aspetti lui.",
+   "dur": 1.95,
+   "art": "girl_phone",
+   "mood": "worried",
+   "bg": "night"
+  },
+  {
+   "l1": "Anche *tu*?",
+   "say": "Premi Segui: domani ti do la frase per dirgli no, senza sensi di colpa.",
+   "dur": 3.75,
+   "art": "segui",
+   "label": "domani: la frase per dire no senza sensi di colpa",
+   "bg": "spot"
+  },
+  {
+   "l1": "Vibra. Il cuore *salta*.",
+   "l2": "Non è lui.",
+   "say": "Vibra. Non è lui.",
+   "dur": 1.6,
+   "art": "face",
+   "mood": "surprised",
+   "mood2": "sad",
+   "bg": "night",
+   "tr": "flash"
+  },
+  {
+   "l1": "Lo controlli. *Ancora*.",
+   "say": "Lo controlli. Ancora.",
+   "dur": 1.6,
+   "art": "counter",
+   "label": "9|controlli",
+   "bg": "night"
+  },
+  {
+   "l1": "La serata *passa*.",
+   "l2": "E tu sei ancora in attesa.",
+   "say": "La serata passa. E tu aspetti.",
+   "dur": 2.0,
+   "art": "face",
+   "mood": "sad",
+   "look": "down",
+   "bg": "night",
+   "tr": "punch"
+  },
+  {
+   "l1": "Ma la tua domenica è *tua*.",
+   "say": "Ma la tua domenica è tua.",
+   "dur": 1.75,
+   "art": "face",
+   "mood": "firm",
+   "bg": "spot"
+  },
+  {
+   "l1": "Ti aiuto a *non aspettare*.",
+   "say": "Scrivimi Lìbera in di emme e ti mando la guida.",
+   "dur": 3.2,
+   "art": "dm",
+   "label": "e ti mando la guida Libera di Andare",
+   "bg": "spot"
+  },
+  {
+   "l1": "L'esercizio: *tre prima*.",
+   "say": "L'esercizio si chiama: tre prima.",
+   "dur": 1.9,
+   "art": "door",
+   "svolta": true,
+   "bg": "grad"
+  },
+  {
+   "l1": "Scrivi *tre cose* da fare",
+   "l2": "prima di guardare il telefono.",
+   "say": "Scrivi tre cose da fare, prima di guardare il telefono.",
+   "dur": 2.8,
+   "art": "phone",
+   "label": "~Prima del telefono|# Una per il corpo|# Una per una persona|# Una per me",
+   "step": 0.5
+  },
+  {
+   "l1": "Una per il *corpo*.",
+   "l2": "Una per una persona. Una per *te*.",
+   "say": "Una per il corpo. Una per una persona. Una solo per te.",
+   "dur": 3.5,
+   "art": "heart"
+  },
+  {
+   "l1": "Il telefono va nel *cassetto*.",
+   "l2": "Finché non le hai fatte.",
+   "say": "Il telefono va nel cassetto, finché non le hai fatte.",
+   "dur": 2.9,
+   "art": "lock"
+  },
+  {
+   "l1": "Forse c'è un *messaggio*.",
+   "l2": "Ma la serata è *tua*.",
+   "say": "Forse c'è un suo messaggio. Forse no. Ma la serata è stata tua.",
+   "dur": 3.8,
+   "art": "face",
+   "mood": "calm",
+   "mood2": "happy"
+  },
+  {
+   "l1": "Prima di andare:",
+   "say": "Salvalo per domenica sera. Condividilo con l'amica col telefono in mano. Seguimi: domani la frase per dire no, senza sensi di colpa.",
+   "dur": 7.4,
+   "art": "cta",
+   "label": "Salva|per domenica sera, prima delle 21|Condividi|con l'amica che ha sempre il telefono in mano|Segui|domani: la frase per dire no senza sensi di colpa"
+  }
+ ]
+}

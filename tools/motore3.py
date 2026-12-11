@@ -20,6 +20,7 @@ Novita' rispetto a make_video.py (che resta per rigenerare i vecchi video):
 - art "dm" (10/12): copertina della guida + pillola "Scrivimi LIBERA in DM" (al secondo 15); label = riga piccola. La chiusa usa la
   stessa pillola (spec "chiusa" = riga piccola). Niente piu' LINK IN BIO.
 - lockscreen: label "ora|notifica|giorno"; spec "maxspeed" (default e tetto 1.2, base 1.15 dall'11/12: voce veloce ma scandita; se non entra, accorcia il say): massima accelerazione della voce (1.0 = lettura normale)
+- spec "speed" (11/12): velocita' di partenza di Paola (default 1.15); con "speed":1.0 e "maxspeed":1.05 la voce resta a lettura normale (regola del prompt Libera di Amare: max 1.05)
 - aree sicure: testi chiave tra y 190 e 1560, x 90-930 (a destra e in basso restano liberi i controlli di Instagram)
 Campi scena: l1, l2, say, art, mood, mood2, look, shake, label, kind, dur, pos, bg, cam, tr, svolta, reveal, bio.
 Spec: guida, palette, personaggio, musica {"bpm":..,"root":Hz,"heartbeat":bool}, bio, sottotitolo, chiusa, say_chiusa, dur_chiusa."""
@@ -277,6 +278,9 @@ def art_cta(d,cx,cy,t,u,dur,pal,label):
         if a<=0: continue
         y=top+i*gap+(1-a)*120; x0,x1=110,930
         RR(d,(x0+10,y+14,x1+10,y+hh+14),56,fill=mix(pal["top"],(0,0,0),.5))
+        act=(n==3 and dur>4 and min(2,int(max(0,u-.3)/max(.1,(dur-.3)/3)))==i and a>=.99)  # 11/12: evidenzia la CTA che la voce sta dicendo
+        if act:
+            g=6+4*math.sin(t*8); RR(d,(x0-14-g,y-14-g,x1+14+g,y+hh+14+g),64,fill=pal["accent"])
         RR(d,(x0,y,x1,y+hh),56,fill=CREAM)
         ix,iy=x0+115,y+hh/2; c=pal["accent"] if sum(pal["accent"])<600 else mix(pal["accent"],INK,.45); k=hh/300
         if i==0:  # segnalibro
@@ -574,7 +578,7 @@ def voice(spec,dur,starts,durs):
     items.append((spec.get("say_chiusa") or spec.get("chiusa","Segui per il prossimo"),starts[n]+0.1,dur-0.25))
     for k,(txt,t0,tend) in enumerate(items):
         st=max(t0+(0.0 if k==0 else 0.08),prev+0.08); vo=spec.get("voce","paola")
-        x,r,L=(tts_piper.speak(txt,max(0.5,tend-st),maxspeed=min(1.2,spec.get("maxspeed",1.2))) if vo=="paola" else tts.speak(txt,max(0.5,tend-st),maxspeed=1.25,voice=vo))
+        x,r,L=(tts_piper.speak(txt,max(0.5,tend-st),maxspeed=min(1.2,spec.get("maxspeed",1.2)),speed=min(spec.get("speed",1.15),spec.get("maxspeed",1.2))) if vo=="paola" else tts.speak(txt,max(0.5,tend-st),maxspeed=1.25,voice=vo))
         if L>tend-st+0.01: warn.append(f"ATTENZIONE voce piu lunga del tempo disponibile: {L:.2f} > {tend-st:.2f} | {txt}")
         m=int(len(x)*SR/r); x=np.interp(np.linspace(0,len(x)-1,m),np.arange(len(x)),x)
         i=int(st*SR); j=min(len(v),i+m); v[i:j]+=x[:j-i]; prev=st+L

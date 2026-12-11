@@ -573,8 +573,76 @@ def webora015():  # bonus nuovi nati: carrozzina + calendario 120 GIORNI (viola,
     w_chip(im,1655,"SOLO SE LO CHIEDI",YEL,INK,54,cx=730,rot=-4)
     w_logo(im); vignette(im,.3); return im
 
+# ===================== 11/12/2026: Libera di Amare (promesse del 10/12 mantenute) =====================
+def touch(im,x,y,col,r=46):
+    d=ImageDraw.Draw(im)
+    for k,a in ((2.2,60),(1.6,110),(1.0,230)): d.ellipse(P(x-r*k,y-r*k,x+r*k,y+r*k),outline=col+(a,),width=int(6*S))
+    d.ellipse(P(x-r*.55,y-r*.55,x+r*.55,y+r*.55),fill=col+(230,))
+def dalui_23():  # Le 23: il pollice va sulla sua chat (lista chat con "Lui" toccato) + volto ricci che guarda il telefono
+    AM=(255,196,92); im=grad((8,20,26),(30,74,86)); stars(im,31,(255,240,210))
+    im.alpha_composite(radial(620,1150,660,AM,105,1.5))
+    glow_text(im,(540,420),"LE 23.",font("Anton-Regular.ttf",270),(255,246,226),(255,170,60),blur=26,strength=2)
+    two_lines(im,["e il pollice va","sulla sua chat."],620,64,78)
+    lay=canvas(); px,py,pw,ph=640,1180,440,780; p=tphone(lay,px,py,pw,ph,(248,244,238)); top=py-ph/2+70
+    p.rectangle(P(px-pw/2+10,top,px+pw/2-10,top+90),fill=(24,56,64)); p.text(P(px-pw/2+40,top+22),"Chat",font=font("Poppins-Bold.ttf",40),fill=(255,255,255))
+    rows=[("Mamma",0),("Lui",1),("Giulia",0),("Lavoro",0)]
+    for i,(n,hl) in enumerate(rows):
+        y=top+120+i*130
+        if hl: p.rounded_rectangle(P(px-pw/2+20,y-8,px+pw/2-20,y+112),30,fill=(255,226,170))
+        p.ellipse(P(px-pw/2+40,y+10,px-pw/2+124,y+94),fill=AM if hl else (200,210,214))
+        p.text(P(px-pw/2+146,y+14),n,font=font("Poppins-Bold.ttf",38),fill=(30,24,20))
+        p.rounded_rectangle(P(px-pw/2+146,y+66,px-pw/2+146+(220 if hl else 170),y+84),9,fill=(190,180,170) if hl else (220,224,226))
+    lay=rot_layer(lay,4,px,py)
+    def phs(dd,c,o): dd.rounded_rectangle(P(px-pw/2+20+o[0],py-ph/2+o[1],px+pw/2+20+o[0],py+ph/2+o[1]),70,fill=c)
+    shadow(im,phs,(12,40),34,200); im.alpha_composite(lay)
+    touch(im,770,1168,(255,140,60),40)
+    d=ImageDraw.Draw(im); d.rounded_rectangle(P(700,1500,960,1580),40,fill=(20,40,46)); d.text(P(830,1540),"23:00",font=font("Poppins-Bold.ttf",46),fill=AM,anchor="mm")
+    torso(im,270,1500,460,(150,190,160)); fc=canvas()
+    h=ImageDraw.Draw(fc)
+    for a in range(14):  # ricci
+        ang=math.pi*(1.05+a/13*0.9); h.ellipse(P(270+math.cos(ang)*180-62,1350+math.sin(ang)*175-62,270+math.cos(ang)*180+62,1350+math.sin(ang)*175+62),fill=(40,26,22))
+    tface(fc,270,1350,165,(40,26,22),(206,152,118),"bob","sad",(1,-.4)); im.alpha_composite(fc)
+    vignette(im,.45); return im
+def amare_cancella():  # "Chi e' quella?" scritto e cancellato: bolla barrata + pulsante Elimina + volto preoccupato
+    GO=(255,206,96); im=grad((44,8,20),(126,38,56)); im.alpha_composite(radial(540,1080,700,(255,120,110),90,1.6))
+    d=ImageDraw.Draw(im); d.rounded_rectangle(P(260,236,820,312),38,fill=(255,228,214)); d.text(P(540,274),"hai scritto:",font=font("Poppins-Bold.ttf",42),fill=(40,14,22),anchor="mm")
+    glow_text(im,(540,470),"CHI È QUELLA?",font("Anton-Regular.ttf",170),(255,244,232),GO,blur=22,strength=2)
+    two_lines(im,["...e poi l'hai cancellato."],640,62)
+    lay=canvas(); px,py,pw,ph=600,1150,480,700; p=tphone(lay,px,py,pw,ph,(252,246,244)); top=py-ph/2+70
+    p.rectangle(P(px-pw/2+10,top,px+pw/2-10,top+100),fill=(90,24,40)); p.ellipse(P(px-pw/2+34,top+18,px-pw/2+98,top+82),fill=(255,214,190)); p.text(P(px-pw/2+118,top+26),"Lui",font=font("Poppins-Bold.ttf",40),fill=(255,255,255))
+    by=top+170; p.rounded_rectangle(P(px-pw/2+60,by,px+pw/2-30,by+110),46,fill=(255,226,170))
+    p.text(P(px+20,by+55),"Chi è quella?",font=font("Poppins-Bold.ttf",44),fill=(40,14,22),anchor="mm")
+    p.line(P(px-pw/2+80,by+58,px+pw/2-50,by+50),fill=(200,40,60),width=int(10*S))
+    p.rounded_rectangle(P(px-pw/2+50,by+170,px+pw/2-50,by+270),40,fill=(200,40,60)); p.text(P(px,by+220),"Elimina messaggio",font=font("Poppins-Bold.ttf",36),fill=(255,255,255),anchor="mm")
+    p.rounded_rectangle(P(px-pw/2+40,py+ph/2-150,px+pw/2-40,py+ph/2-70),36,fill=(236,230,232))
+    lay=rot_layer(lay,-4,px,py)
+    def phs(dd,c,o): dd.rounded_rectangle(P(px-pw/2+20+o[0],py-ph/2+o[1],px+pw/2+20+o[0],py+ph/2+o[1]),70,fill=c)
+    shadow(im,phs,(12,40),34,200); im.alpha_composite(lay)
+    torso(im,830,1640,380,(120,170,230)); fc=canvas(); tface(fc,830,1500,145,(20,16,18),(246,214,190),"long","worried",(-1,-.6)); im.alpha_composite(fc)
+    vignette(im,.45); return im
+def andare_faccia():  # telefono a faccia in su sul cuscino, cerchi d'attesa + volto con lo chignon che aspetta
+    PK=(255,150,170); im=grad((10,28,18),(46,92,60)); stars(im,41,(255,230,236))
+    im.alpha_composite(radial(540,1180,640,PK,95,1.5))
+    d=ImageDraw.Draw(im); d.rounded_rectangle(P(290,236,790,310),37,outline=PK+(255,),width=int(4*S)); d.text(P(540,273),"CONFESSA:",font=font("Poppins-Bold.ttf",40),fill=PK,anchor="mm")
+    glow_text(im,(540,440),"A FACCIA IN SU.",font("Anton-Regular.ttf",165),(255,244,246),(230,90,120),blur=22,strength=2)
+    two_lines(im,["per sentirlo subito."],620,66)
+    # cuscino
+    d=ImageDraw.Draw(im); d.rounded_rectangle(P(150,1000,930,1380),120,fill=(214,150,96)); d.rounded_rectangle(P(170,1010,910,1340),110,fill=(236,176,116))
+    lay=canvas(); px,py,pw,ph=560,1150,300,520; p=tphone(lay,px,py,pw,ph,(20,24,22)); top=py-ph/2+50
+    p.text(P(px,top+50),"domenica",font=font("Poppins-Medium.ttf",24),fill=(255,226,232),anchor="mm")
+    p.text(P(px,top+130),"21:04",font=font("Poppins-Bold.ttf",84),fill=(255,255,255),anchor="mm")
+    p.rounded_rectangle(P(px-120,top+220,px+120,top+290),24,fill=(60,56,58)); p.text(P(px,top+255),"Nessuna notifica",font=font("Poppins-Bold.ttf",22),fill=(255,226,232),anchor="mm")
+    lay=rot_layer(lay,72,px,py)
+    def phs(dd,c,o): dd.ellipse(P(px-300+o[0],py-150+o[1],px+300+o[0],py+150+o[1]),fill=c)
+    shadow(im,phs,(0,30),30,170); im.alpha_composite(lay)
+    d=ImageDraw.Draw(im)
+    for k,a in ((1.0,200),(1.3,130),(1.6,70)): d.ellipse(P(560-330*k,1150-190*k,560+330*k,1150+190*k),outline=PK+(a,),width=int(5*S))
+    torso(im,800,1640,380,(230,180,70)); fc=canvas(); h=ImageDraw.Draw(fc); h.ellipse(P(800-80,1300-80,800+80,1300+70),fill=(140,58,36))
+    tface(fc,800,1500,150,(140,58,36),(238,200,170),"bob","worried",(-1,-.5)); im.alpha_composite(fc)
+    vignette(im,.45); return im
+
 if __name__=="__main__":
     which,out=sys.argv[1],sys.argv[2]
-    im={"amare-0312":amare,"webora-009":webora,"andare-7":andare,"webora-010":webora010,"webora-011":webora011,"webora-012":webora012,"dalui-chat":dalui_chat,"amare-nuova":amare_nuova,"andare-domenica":andare_domenica,"webora-013":webora013,"webora-014":webora014,"webora-015":webora015}[which]()
+    im={"amare-0312":amare,"webora-009":webora,"andare-7":andare,"webora-010":webora010,"webora-011":webora011,"webora-012":webora012,"dalui-chat":dalui_chat,"amare-nuova":amare_nuova,"andare-domenica":andare_domenica,"webora-013":webora013,"webora-014":webora014,"webora-015":webora015,"dalui-23":dalui_23,"amare-cancella":amare_cancella,"andare-faccia":andare_faccia}[which]()
     grain(im.resize((W,H),Image.LANCZOS) if False else im,0).resize((W,H),Image.LANCZOS).save(out)
     g=grain(Image.open(out),5); g.save(out); print("ok",out)

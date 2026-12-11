@@ -1,0 +1,179 @@
+{
+ "guida": "Libera da Lui",
+ "sottotitolo": "Come dimenticare l'ex",
+ "chiusa": "e ti mando la guida Libera da Lui",
+ "palette": {
+  "top": [
+   10,
+   24,
+   30
+  ],
+  "bot": [
+   30,
+   74,
+   86
+  ],
+  "accent": [
+   255,
+   196,
+   92
+  ],
+  "light": [
+   255,
+   236,
+   200
+  ]
+ },
+ "personaggio": {
+  "hair": [
+   40,
+   26,
+   22
+  ],
+  "style": "curly",
+  "skin": [
+   206,
+   152,
+   118
+  ],
+  "sweater": [
+   150,
+   190,
+   160
+  ]
+ },
+ "musica": {
+  "bpm": 80,
+  "root": 196.0,
+  "heartbeat": true
+ },
+ "speed": 1.0,
+ "maxspeed": 1.05,
+ "say_chiusa": "Scrivimi Lìbera. Ti mando la guida.",
+ "dur_chiusa": 3.6,
+ "scene": [
+  {
+   "l1": "Le *23*. Il pollice va",
+   "l2": "sulla sua chat.",
+   "say": "Le undici. Il pollice va sulla sua chat.",
+   "dur": 2.45,
+   "art": "lockscreen",
+   "label": "23:00|Lui · Ci vediamo stasera?|giovedì",
+   "bg": "night",
+   "tr": "punch"
+  },
+  {
+   "l1": "Scorri fino all'*inizio*.",
+   "l2": "Lo fai anche tu?",
+   "say": "Scorri fino all'inizio. Anche tu?",
+   "dur": 2.1,
+   "art": "phone",
+   "label": "~Lui · 14 marzo|Ci vediamo stasera?|> Sì!!|Non vedo l'ora",
+   "step": 0.25,
+   "bg": "night"
+  },
+  {
+   "l1": "Premi *Segui*.",
+   "say": "Premi Segui: domani ti do la frase da dirti quando ti manca.",
+   "dur": 3.2,
+   "art": "segui",
+   "label": "domani: la frase da dirti quando ti manca",
+   "bg": "spot"
+  },
+  {
+   "l1": "Ti fermi sul primo *ti amo*.",
+   "l2": "E lo rileggi. Tre volte.",
+   "say": "Ti fermi sul primo ti amo. E lo rileggi.",
+   "dur": 2.6,
+   "art": "face",
+   "mood": "cry",
+   "look": "down",
+   "bg": "night",
+   "tr": "flash"
+  },
+  {
+   "l1": "L'una. Le *due*.",
+   "say": "L'una. Le due.",
+   "dur": 1.3,
+   "art": "clock",
+   "bg": "night"
+  },
+  {
+   "l1": "Domani sei *stanca*.",
+   "l2": "E fa di nuovo *male*.",
+   "say": "Domani sei stanca. E fa male.",
+   "dur": 2.0,
+   "art": "girl",
+   "mood": "sad",
+   "bg": "night",
+   "tr": "punch"
+  },
+  {
+   "l1": "Non sei *debole*.",
+   "l2": "È un'abitudine. E si cambia.",
+   "say": "Non sei debole.",
+   "dur": 1.35,
+   "art": "face",
+   "mood": "worried",
+   "bg": "spot"
+  },
+  {
+   "l1": "Ti aiuto a *chiudere* quella chat.",
+   "say": "Scrivimi Lìbera in di emme e ti mando la guida.",
+   "dur": 3.2,
+   "art": "dm",
+   "label": "e ti mando la guida Libera da Lui",
+   "bg": "spot"
+  },
+  {
+   "l1": "Cosa fare *alle 23*:",
+   "say": "Ecco cosa fare alle undici.",
+   "dur": 1.9,
+   "art": "lock",
+   "svolta": true,
+   "bg": "grad",
+   "mood": "calm"
+  },
+  {
+   "l1": "*Uno*: il telefono in carica,",
+   "l2": "fuori dalla camera.",
+   "say": "Uno. Il telefono in carica, fuori dalla camera.",
+   "dur": 2.8,
+   "art": "phone",
+   "label": "~Alle 23|# Telefono in cucina|# Quaderno sul letto",
+   "step": 0.5
+  },
+  {
+   "l1": "*Due*: scrivi a te",
+   "l2": "quello che volevi dire a lui.",
+   "say": "Due. Scrivi a te quello che volevi dire a lui.",
+   "dur": 2.3,
+   "art": "girl",
+   "mood": "calm",
+   "look": "down"
+  },
+  {
+   "l1": "*Tre*: una cosa per il corpo.",
+   "l2": "Una tisana. Una doccia calda.",
+   "say": "Tre. Una cosa per il corpo: una tisana, una doccia calda.",
+   "dur": 3.3,
+   "art": "heart"
+  },
+  {
+   "l1": "Domani alle 23 il pollice *esita*.",
+   "l2": "E scrivi a *te*.",
+   "say": "Domani alle undici il pollice esita. E scrivi a te.",
+   "dur": 3.3,
+   "art": "face",
+   "mood": "calm",
+   "mood2": "happy"
+  },
+  {
+   "l1": "Prima di andare:",
+   "say": "Salvalo per stasera alle undici. Condividilo con l'amica che rilegge di notte. Seguimi: domani la frase da dirti quando ti manca.",
+   "dur": 7.0,
+   "art": "cta",
+   "label": "Salva|per stasera alle 23, prima di aprire la chat|Condividi|con l'amica che rilegge la chat di notte|Segui|domani: la frase da dirti quando ti manca"
+  }
+ ]
+}

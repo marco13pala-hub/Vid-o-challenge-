@@ -120,3 +120,28 @@ Ganci 2 e 3 (escalation della stessa storia): da Lui 7,4 s "Ma non cerca lui. Ce
 - Ancora da migliorare: personaggio senza braccia ne' ambiente (stanza), scene "lock"/"door" generiche.
 ### Programmazione
 Buffer (etichetta IA verificata true su tutti e 3, copertina con thumbnailOffset 100): 09:00 da Lui 6b1a4588eaf8fcd7acaafc9e | 15:00 Amare 6b1a4589c0e3979f17cccd02 | 20:00 Andare 6b1a4589ea9a707d3949bfac. Primo commento da incollare a mano (testi in queue.json). Promesse dell'intermezzo Segui da mantenere entro l'11/12: cosa fare alle 23 al posto di rileggere la chat (da Lui), la frase per chiedere di una persona nuova con calma (Amare), un esercizio per la domenica sera (Andare).
+
+## 2026-12-11 (giro 07:10) - promesse Segui del 10/12 mantenute, ritorno alla seconda persona
+### Dati (Buffer, metriche aggiornate al 10/12 alle 15:57 UTC; ER = interazioni / visualizzazioni)
+- 09/12 15:00 Amare (POV 03:12, post delle 14:26): 1.132 views, 61 like, 1 salvataggio, 1 condivisione, ER 5,57%, visione media 11,7 s. Miglior reel dal 01/12.
+- 09/12 09:00 da Lui (numero a memoria, gesto nascosto): 524 views, 31 like, 2 salvataggi, 3 condivisioni, ER 6,87%, visione 8,1 s.
+- 09/12 20:00 Andare (sette volte): 144 views, ER 4,17%, visione 5,1 s.
+- 10/12 09:00 da Lui (Sara): 129 views dopo circa 8 ore, ER 3,10%, visione 4,9 s. 10/12 15:00 Amare (Marta): 110 views dopo 2 ore, ER 0,91%, visione 3,7 s. 10/12 20:00 Andare: metriche non ancora disponibili.
+- Lettura: i dati del 10/12 sono immaturi (poche ore), ma la visione media e' gia' piu' bassa (3,7-4,9 s contro 8,1-11,7 s dei due migliori del 09/12). Ipotesi: la protagonista con un nome in terza persona fa riconoscere meno della seconda persona. Confondente: dal 10/12 ci sono anche l'intermezzo Segui al secondo 5 e la voce piu' lenta. n piccolo: IPOTESI.
+- Non disponibili da Buffer: visite al profilo, nuovi follower, DM ricevuti. Non li stimo.
+### Variabile testata oggi (UNA, rispetto al 10/12)
+Si torna alla seconda persona ("tu", gesto o momento preciso) come nei due migliori del 09/12; restano uguali le regole fisse (tre ganci, Segui a 4,3-4,8 s, DM a 15,0 s). Risultato atteso: visione media >= 6 s su almeno 2 dei 3. Se resta sotto 5 s anche con il "tu", il sospetto passa all'intermezzo Segui al secondo 5 (da segnalare a Marco, non da togliere: e' una regola sua).
+### Ganci (5 per video, voto 0-2 sui 6 criteri; max 12)
+da Lui: "Le 23. Il pollice va sulla sua chat." (POV) 11 SCELTO | "Confessa: sai ancora a memoria il primo ti amo" 9 | "Rileggere la chat aiuta? No." (mito) 7 | "Rileggi o dormi? A o B" 8 | "Perche' alle 23 ti manca di piu'?" 8.
+Amare: "Hai scritto: chi e' quella? Poi l'hai cancellato." (gesto nascosto) 12 SCELTO | "Chiedere di lei ti fa sembrare gelosa?" 8 | "POV: lui segue una nuova e tu sorridi" 9 | "Accusi o taci? A o B" 9 | "La gelosia si calma tacendo? No." 6.
+Andare: "Confessa: il telefono e' a faccia in su." (confessione) 11 SCELTO | "Domenica sera. Aspetti o vivi?" (A/B) 9 | "Ogni vibrazione e' un salto" 9 | "Perche' la domenica fa piu' paura?" 8 | "Mito: se mi scrive, sto bene" 7.
+Ganci 2 e 3: da Lui 7,75 s "Ti fermi sul primo ti amo. E lo rileggi." / 11,65 s "Domani sei stanca. E fa di nuovo male." | Amare 7,8 s "Sai come finisce: tu accusi, lui si chiude." / 11,8 s "E la domanda ti resta in gola. Tutta la notte." | Andare 8,05 s "Vibra. Il cuore salta. Non e' lui." / 11,25 s "La serata passa. E tu aspetti."
+### Promesse mantenute oggi (dal 10/12)
+da Lui: cosa fare alle 23 al posto di rileggere (telefono fuori dalla camera, scrivi a te, una cosa per il corpo). Amare: la frase esatta ("Ho visto che segui una persona nuova. Mi e' salita un po' di ansia. Me ne parli?"). Andare: l'esercizio "tre prima" per la domenica sera.
+Promesse nuove per il 12/12: da Lui "la frase da dirti quando ti manca, per non scrivergli"; Amare "cosa fare se lui risponde male"; Andare "la frase per dire di no senza sensi di colpa".
+### Controllo
+- 1080x1920 h264+aac, 42,4 / 44,2 / 44,1 s. Voce Paola a velocita' 1,0 (tetto 1,05): nessun "ATTENZIONE voce" (testi accorciati e durate delle scene calcolate sulla voce prima del render). Picco audio -1,5 / -1,3 / -1,3 dBFS (Amare abbassato di 0,9 dB dopo il primo render che era a -0,5).
+- Fotogramma ogni secondo guardato per tutti e 3: gancio leggibile al fotogramma 0 (copertina) e a 1 s; Segui con freccia verso la fine del nome profilo; DM con copertina e "Scrivimi LIBERA in DM" a 15,0 s; scena cta con SALVA, CONDIVIDI e SEGUI; nessun "link in bio".
+- Correzioni prima del render finale: testo che copriva lo chignon (Andare, scena finale) accorciato; scena cta statica per 7 s -> ora la carta che la voce sta dicendo si illumina (cambio visivo ogni ~2,3 s); copertine: cerchio di tocco spostato sulla riga "Lui" (era su "Mamma") e tolto dalla bolla barrata (copriva il testo).
+- Punteggi interni: 1o giro 78/80/76 (cta piatta, testo sullo chignon, voce oltre i tempi) -> 2o giro da Lui 84, Amare 86, Andare 84.
+- Da migliorare: personaggio ancora senza braccia; carte cta con la riga del motivo piccola.

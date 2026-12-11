@@ -245,8 +245,9 @@
     "a_schermo": "SEGUI - domani: cosa fare alle 23 al posto di rileggerla",
     "promessa": "domani: cosa fare alle undici di sera invece di rileggere la chat con lui",
     "entro": "2026-12-11",
-    "stato_promessa": "da realizzare",
-    "nota": "frase detta nel video troppo vaga (Marco 10/12 sera): dal 11/12 promessa sempre chiara"
+    "stato_promessa": "mantenuta",
+    "nota": "frase detta nel video troppo vaga (Marco 10/12 sera): dal 11/12 promessa sempre chiara",
+    "mantenuta_in": "2026-12-11-da-lui-cop.mp4"
    },
    "copertina": "thumbs/2026-12-10-da-lui-copertina.png",
    "thumb_type": "copertina curata: OGNI SERA + telefono con la chat che scorre al primo buongiorno + volto in lacrime",
@@ -304,8 +305,9 @@
     "a_schermo": "SEGUI - domani: la frase per chiederlo con calma",
     "promessa": "domani: la frase esatta per chiedergli di una persona nuova, senza litigare",
     "entro": "2026-12-11",
-    "stato_promessa": "da realizzare",
-    "nota": "frase detta nel video troppo vaga (Marco 10/12 sera): dal 11/12 promessa sempre chiara"
+    "stato_promessa": "mantenuta",
+    "nota": "frase detta nel video troppo vaga (Marco 10/12 sera): dal 11/12 promessa sempre chiara",
+    "mantenuta_in": "2026-12-11-amare-cop.mp4"
    },
    "copertina": "thumbs/2026-12-10-amare-copertina.png",
    "thumb_type": "copertina curata: UNA NUOVA + profilo 'Seguito' con lente + A CHIEDI / B TACI + volto preoccupato",
@@ -363,8 +365,9 @@
     "a_schermo": "SEGUI - domani: un esercizio per la domenica sera",
     "promessa": "domani: un esercizio per non passare la domenica sera ad aspettare un suo messaggio",
     "entro": "2026-12-11",
-    "stato_promessa": "da realizzare",
-    "nota": "frase detta nel video troppo vaga (Marco 10/12 sera): dal 11/12 promessa sempre chiara"
+    "stato_promessa": "mantenuta",
+    "nota": "frase detta nel video troppo vaga (Marco 10/12 sera): dal 11/12 promessa sempre chiara",
+    "mantenuta_in": "2026-12-11-andare-cop.mp4"
    },
    "copertina": "thumbs/2026-12-10-andare-copertina.png",
    "thumb_type": "copertina curata: DOMENICA 21:00 + telefono 'Nessuna notifica' + orologio + volto che aspetta",
@@ -387,6 +390,174 @@
    "buffer_id": "6b1a4589ea9a707d3949bfac",
    "isAiGenerated": true,
    "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/7e4cb44fba2233c4f7293048a0c49f61d234db7e/videos/2026-12-10-andare-cop.mp4"
+  },
+  {
+   "file": "2026-12-11-da-lui-cop.mp4",
+   "guida": "Libera da Lui",
+   "ora": "09:00",
+   "didascalia": "Le 23. Il pollice va sulla sua chat.\n\nScorri fino all'inizio, ti fermi sul primo «ti amo» e lo rileggi. Poi l'una, le due. E il giorno dopo fa di nuovo male. Non sei debole: è un'abitudine, e le abitudini si cambiano.\n\nEcco cosa fare alle 23, al posto di rileggerla:\n1. il telefono in carica, fuori dalla camera;\n2. scrivi a te quello che volevi dire a lui;\n3. una cosa per il corpo: una tisana, una doccia calda.\n\nScrivimi LIBERA in DM e ti mando la guida Libera da Lui.\n\nSalvalo per stasera alle 23, prima di aprire la chat.\nCondividilo con l'amica che rilegge la chat di notte.\nSeguimi: domani ti do la frase da dirti quando ti manca, per non scrivergli.\n\n#dimenticarelex #liberadalui #rottura #nocontact",
+   "angolo": "alle 23 il pollice va sulla sua chat: cosa fare alle 23 al posto di rileggerla (promessa del 10/12 mantenuta)",
+   "ganci": [
+    {
+     "s": 0,
+     "testo": "Le 23. Il pollice va sulla sua chat."
+    },
+    {
+     "s": 7.75,
+     "testo": "Ti fermi sul primo ti amo. E lo rileggi."
+    },
+    {
+     "s": 11.65,
+     "testo": "Domani sei stanca. E fa di nuovo male."
+    }
+   ],
+   "gancio": "Le 23. Il pollice va sulla sua chat.",
+   "hook_type": "POV (momento preciso, in seconda persona)",
+   "cta": {
+    "salva": "Salvalo per stasera alle 23, prima di aprire la chat.",
+    "condividi": "Condividilo con l'amica che rilegge la chat di notte.",
+    "segui": "Seguimi: domani ti do la frase da dirti quando ti manca, per non scrivergli.",
+    "dm": "Scrivimi LIBERA in DM e ti mando la guida Libera da Lui (15,0 s)"
+   },
+   "intermezzo_segui": {
+    "s": 4.55,
+    "frase": "(scena prima: Anche tu?) Premi Segui: domani ti do la frase da dirti quando ti manca.",
+    "a_schermo": "SEGUI - domani: la frase da dirti quando ti manca",
+    "promessa": "domani: la frase da dirti quando ti manca, per non scrivergli",
+    "entro": "2026-12-12",
+    "stato_promessa": "da realizzare"
+   },
+   "copertina": "thumbs/2026-12-11-da-lui-copertina.png",
+   "thumb_type": "copertina curata: LE 23. + lista chat con 'Lui' toccato + volto ricci in lacrime (verde-acqua scuro, ambra)",
+   "thumbnailOffset": 100,
+   "durata_s": 42.4,
+   "score": {
+    "totale": 84,
+    "hook": 17,
+    "ritmo": 21,
+    "storia": 13,
+    "visivo": 12,
+    "emozione": 8,
+    "condivisione": 8,
+    "chiarezza": 5,
+    "giri": 2
+   },
+   "variabile_testata": "seconda persona (tu) al posto della protagonista con un nome (test del 10/12); resto uguale",
+   "voce": "Paola, speed 1.0, max 1.05",
+   "primo_commento": "Alle 23 cosa ti viene più voglia di fare: rileggere o scrivergli?",
+   "stato": "programmato"
+  },
+  {
+   "file": "2026-12-11-amare-cop.mp4",
+   "guida": "Libera di Amare",
+   "ora": "15:00",
+   "didascalia": "Hai scritto «chi è quella?». Poi l'hai cancellato.\n\nLui segue una persona nuova e ci pensi da ore. Non chiedi, perché sai come finisce: tu accusi, lui si chiude. E la domanda ti resta in gola tutta la notte.\n\nIl problema non è chiedere. È come. Prova con questa frase, di giorno e a voce:\n«Ho visto che segui una persona nuova. Mi è salita un po' di ansia. Me ne parli?»\nCosa vedi, cosa senti e una domanda aperta. Nessuna accusa.\n\nScrivimi LIBERA in DM e ti mando la guida Libera di Amare.\n\nSalvalo, così la frase ce l'hai pronta quando serve.\nCondividilo con l'amica che scrive e poi cancella.\nSeguimi: domani ti dico cosa fare se lui risponde male, senza chiuderti.\n\n#gelosia #liberadiamare #insicurezza #ansiainamore",
+   "angolo": "hai scritto 'chi è quella?' e l'hai cancellato: la frase esatta per chiedergli di una persona nuova senza litigare (promessa del 10/12 mantenuta)",
+   "ganci": [
+    {
+     "s": 0,
+     "testo": "Hai scritto: chi è quella? Poi l'hai cancellato."
+    },
+    {
+     "s": 7.8,
+     "testo": "Sai come finisce: tu accusi, lui si chiude."
+    },
+    {
+     "s": 11.8,
+     "testo": "E la domanda ti resta in gola. Tutta la notte."
+    }
+   ],
+   "gancio": "Hai scritto: chi è quella? Poi l'hai cancellato.",
+   "hook_type": "gesto nascosto",
+   "cta": {
+    "salva": "Salvalo, così la frase ce l'hai pronta quando serve.",
+    "condividi": "Condividilo con l'amica che scrive e poi cancella.",
+    "segui": "Seguimi: domani ti dico cosa fare se lui risponde male, senza chiuderti.",
+    "dm": "Scrivimi LIBERA in DM e ti mando la guida Libera di Amare (15,0 s)"
+   },
+   "intermezzo_segui": {
+    "s": 4.8,
+    "frase": "Premi Segui: domani ti dico cosa fare se risponde male. (a schermo: Ti è successo?)",
+    "a_schermo": "SEGUI - domani: cosa fare se lui risponde male",
+    "promessa": "domani: cosa fare se lui risponde male quando gli chiedi di una persona nuova",
+    "entro": "2026-12-12",
+    "stato_promessa": "da realizzare"
+   },
+   "copertina": "thumbs/2026-12-11-amare-copertina.png",
+   "thumb_type": "copertina curata: CHI È QUELLA? + bolla barrata e 'Elimina messaggio' + volto preoccupato (vino, oro)",
+   "thumbnailOffset": 100,
+   "durata_s": 44.2,
+   "score": {
+    "totale": 86,
+    "hook": 18,
+    "ritmo": 21,
+    "storia": 14,
+    "visivo": 12,
+    "emozione": 8,
+    "condivisione": 9,
+    "chiarezza": 4,
+    "giri": 2
+   },
+   "variabile_testata": "seconda persona (tu) al posto della protagonista con un nome (test del 10/12); resto uguale",
+   "voce": "Paola, speed 1.0, max 1.05",
+   "primo_commento": "Sincera: tu di solito chiedi subito o tieni tutto dentro?",
+   "stato": "programmato"
+  },
+  {
+   "file": "2026-12-11-andare-cop.mp4",
+   "guida": "Libera di Andare",
+   "ora": "20:00",
+   "didascalia": "Confessa: il telefono è a faccia in su.\n\nÈ domenica sera e aspetti un suo messaggio. Vibra, il cuore salta: non è lui. Lo controlli ancora, e la serata passa in attesa.\n\nL'esercizio si chiama «tre prima». Scrivi tre cose da fare prima di guardare il telefono: una per il corpo, una per una persona, una solo per te. Il telefono va nel cassetto finché non le hai fatte. Forse poi c'è un suo messaggio, forse no. Ma la serata è stata tua.\n\nScrivimi LIBERA in DM e ti mando la guida Libera di Andare.\n\nSalvalo per domenica sera, prima delle 21.\nCondividilo con l'amica che ha sempre il telefono in mano.\nSeguimi: domani ti do la frase per dire di no, senza sensi di colpa.\n\n#dipendenzaaffettiva #liberadiandare #amorproprio #restaresola",
+   "angolo": "telefono a faccia in su la domenica sera: l'esercizio 'tre prima' (promessa del 10/12 mantenuta)",
+   "ganci": [
+    {
+     "s": 0,
+     "testo": "Confessa: il telefono è a faccia in su."
+    },
+    {
+     "s": 8.05,
+     "testo": "Vibra. Il cuore salta. Non è lui."
+    },
+    {
+     "s": 11.25,
+     "testo": "La serata passa. E tu aspetti."
+    }
+   ],
+   "gancio": "Confessa: il telefono è a faccia in su.",
+   "hook_type": "confessione",
+   "cta": {
+    "salva": "Salvalo per domenica sera, prima delle 21.",
+    "condividi": "Condividilo con l'amica che ha sempre il telefono in mano.",
+    "segui": "Seguimi: domani ti do la frase per dire di no, senza sensi di colpa.",
+    "dm": "Scrivimi LIBERA in DM e ti mando la guida Libera di Andare (15,0 s)"
+   },
+   "intermezzo_segui": {
+    "s": 4.3,
+    "frase": "Premi Segui: domani ti do la frase per dirgli no, senza sensi di colpa. (a schermo: Anche tu?)",
+    "a_schermo": "SEGUI - domani: la frase per dire no senza sensi di colpa",
+    "promessa": "domani: la frase per dire di no senza sensi di colpa",
+    "entro": "2026-12-12",
+    "stato_promessa": "da realizzare"
+   },
+   "copertina": "thumbs/2026-12-11-andare-copertina.png",
+   "thumb_type": "copertina curata: A FACCIA IN SU. + telefono sul cuscino con cerchi d'attesa + volto con chignon (verde bosco, rosa)",
+   "thumbnailOffset": 100,
+   "durata_s": 44.1,
+   "score": {
+    "totale": 84,
+    "hook": 17,
+    "ritmo": 21,
+    "storia": 13,
+    "visivo": 12,
+    "emozione": 8,
+    "condivisione": 8,
+    "chiarezza": 5,
+    "giri": 2
+   },
+   "variabile_testata": "seconda persona (tu) al posto della protagonista con un nome (test del 10/12); resto uguale",
+   "voce": "Paola, speed 1.0, max 1.05",
+   "primo_commento": "Qual è la prima delle tue tre cose per domenica sera?",
+   "stato": "programmato"
   }
  ]
 }
