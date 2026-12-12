@@ -29,3 +29,8 @@ Provata Kokoro "if_sara" (skill universal-production-studio); Marco preferisce l
 - Le durate delle scene si calcolano sulla voce misurata a velocita' 1,0 (script di prova prima del render): cosi' nessuna parola tagliata e nessun "ATTENZIONE voce" senza accelerare.
 - art "cta": la carta della CTA che la voce sta dicendo si illumina con un bordo nel colore accento (Salva, poi Condividi, poi Segui), cosi' la scena di ~7 s non e' piatta.
 - tools/thumb.py: dalui_23 (LE 23. + lista chat con tocco su "Lui"), amare_cancella (CHI E' QUELLA? + bolla barrata + Elimina), andare_faccia (A FACCIA IN SU. + telefono sul cuscino con cerchi d'attesa); helper touch() per i cerchi di tocco (al posto di dita o mani).
+
+## 2026-12-12 - contrasto della parola LIBERA, copertine nuove
+- tools/motore3.py: sulla pillola crema "Scrivimi LIBERA in DM" e sulle icone della scena cta l'accento si scurisce quando e' chiaro (soglia somma RGB 450 invece di 600): con menta o giallo LIBERA ora si legge.
+- tools/thumb.py: dalui_invia (MI MANCHI. + bozza e pulsante Invia con cerchio di tocco), amare_ancora (INSISTI O TI CHIUDI? + chat "Ancora con questa storia?" + pillole A/B), andare_passi (PASSI DA ME? + chat "Si', arrivo!" + biglietto dei piani barrati); helper phone_shadow.
+- Durate delle scene calcolate sulla voce a velocita' 1,0 con margine 0,18 s (la voce Piper varia di qualche decimo a ogni generazione).

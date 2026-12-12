@@ -1,0 +1,183 @@
+{
+ "guida": "Libera di Andare",
+ "sottotitolo": "Come smettere di dipendere",
+ "chiusa": "e ti mando la guida Libera di Andare",
+ "palette": {
+  "top": [
+   58,
+   18,
+   48
+  ],
+  "bot": [
+   186,
+   86,
+   66
+  ],
+  "accent": [
+   255,
+   214,
+   90
+  ],
+  "light": [
+   255,
+   236,
+   200
+  ]
+ },
+ "personaggio": {
+  "hair": [
+   92,
+   52,
+   30
+  ],
+  "style": "pony",
+  "skin": [
+   236,
+   196,
+   160
+  ],
+  "sweater": [
+   70,
+   170,
+   170
+  ]
+ },
+ "musica": {
+  "bpm": 90,
+  "root": 261.63,
+  "heartbeat": true
+ },
+ "speed": 1.0,
+ "maxspeed": 1.05,
+ "say_chiusa": "Scrivimi Lìbera. Ti mando la guida.",
+ "dur_chiusa": 3.4,
+ "scene": [
+  {
+   "l1": "POV: lui scrive *passi da me?*",
+   "l2": "E hai già detto *sì*.",
+   "say": "Lui: passi da me? E hai già detto sì.",
+   "art": "phone",
+   "label": "~Lui|Passi da me?|> Sì, arrivo!",
+   "step": 0.3,
+   "bg": "night",
+   "tr": "punch",
+   "dur": 2.49
+  },
+  {
+   "l1": "Avevi altri *piani*.",
+   "l2": "Ma c'è una frase per il *no*.",
+   "say": "Avevi altri piani. C'è una frase per il no.",
+   "art": "girl_phone",
+   "mood": "worried",
+   "bg": "night",
+   "dur": 2.36
+  },
+  {
+   "l1": "Lo fai anche *tu*?",
+   "say": "Premi Segui: domani ti dico cosa fare col senso di colpa, dopo il no.",
+   "art": "segui",
+   "label": "domani: cosa fare col senso di colpa dopo il no",
+   "bg": "spot",
+   "dur": 3.86
+  },
+  {
+   "l1": "Se dici no, hai paura",
+   "l2": "che se ne *vada*.",
+   "say": "Se dici no, hai paura che se ne vada.",
+   "art": "face",
+   "mood": "worried",
+   "look": "down",
+   "bg": "night",
+   "tr": "flash",
+   "dur": 2.1
+  },
+  {
+   "l1": "Così *cancelli*.",
+   "l2": "Cena. Amica. Riposo.",
+   "say": "Così cancelli tutto.",
+   "art": "phone",
+   "label": "~Venerdì sera|Cena con Giulia|Palestra|# Annulla tutto",
+   "step": 0.25,
+   "bg": "night",
+   "dur": 1.55
+  },
+  {
+   "l1": "Dici *sì*.",
+   "l2": "E la tua sera diventa *sua*.",
+   "say": "Dici sì. E la tua sera diventa sua.",
+   "art": "lockscreen",
+   "label": "21:30|Giulia: allora stasera ci sei?|venerdì",
+   "bg": "night",
+   "tr": "punch",
+   "dur": 3.0
+  },
+  {
+   "l1": "Ti aiuto a *scegliere te*.",
+   "say": "Scrivimi Lìbera in di emme e ti mando la guida.",
+   "art": "dm",
+   "label": "e ti mando la guida Libera di Andare",
+   "bg": "spot",
+   "dur": 2.8
+  },
+  {
+   "l1": "Ecco la *frase*.",
+   "l2": "Senza *scuse*.",
+   "say": "Ecco la frase. Senza scuse.",
+   "art": "lock",
+   "svolta": true,
+   "bg": "grad",
+   "dur": 2.25
+  },
+  {
+   "l1": "Scrivi *così*:",
+   "say": "Stasera no, ho un impegno con me. Ci sentiamo domani.",
+   "art": "bubbles",
+   "label": "> Stasera no, ho un impegno con me.|> Ci sentiamo domani.",
+   "step": 1.3,
+   "dur": 3.2
+  },
+  {
+   "l1": "Una *frase*. Un saluto.",
+   "l2": "Niente *scuse*.",
+   "say": "Una frase, un saluto. Niente scuse.",
+   "art": "choice",
+   "label": "A: Scusa, è che...|B: Stasera no.",
+   "reveal": "B",
+   "dur": 2.71
+  },
+  {
+   "l1": "Il senso di colpa *arriva*.",
+   "l2": "Non vuol dire che hai sbagliato.",
+   "say": "Il senso di colpa arriva. Non vuol dire che hai sbagliato.",
+   "art": "girl",
+   "mood": "firm",
+   "look": "cam",
+   "dur": 3.08
+  },
+  {
+   "l1": "Scrivila ora nelle *note*.",
+   "l2": "Così è pronta.",
+   "say": "Scrivila ora nelle note. Così è pronta.",
+   "art": "phone",
+   "label": "~Note|Stasera no, ho un impegno con me.|# Pronta",
+   "step": 0.5,
+   "dur": 2.59
+  },
+  {
+   "l1": "Passi da me? Prima *respiri*.",
+   "l2": "Poi *scegli tu*.",
+   "say": "Passi da me? Prima respiri. Poi scegli tu.",
+   "art": "face",
+   "mood": "calm",
+   "mood2": "happy",
+   "dur": 2.85
+  },
+  {
+   "l1": "Prima di andare:",
+   "say": "Salvalo: la frase è pronta. Condividilo con l'amica che dice sempre sì. Seguimi: domani ti dico cosa fare col senso di colpa.",
+   "art": "cta",
+   "label": "Salva|così la frase è pronta quando scrive|Condividi|con l'amica che dice sempre sì|Segui|domani: cosa fare col senso di colpa dopo il no",
+   "dur": 7.03
+  }
+ ]
+}

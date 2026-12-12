@@ -1,0 +1,184 @@
+{
+ "guida": "Libera da Lui",
+ "sottotitolo": "Come dimenticare l'ex",
+ "chiusa": "e ti mando la guida Libera da Lui",
+ "palette": {
+  "top": [
+   16,
+   14,
+   46
+  ],
+  "bot": [
+   58,
+   46,
+   118
+  ],
+  "accent": [
+   120,
+   236,
+   196
+  ],
+  "light": [
+   214,
+   250,
+   236
+  ]
+ },
+ "personaggio": {
+  "hair": [
+   150,
+   62,
+   36
+  ],
+  "style": "long",
+  "skin": [
+   244,
+   210,
+   186
+  ],
+  "sweater": [
+   230,
+   184,
+   70
+  ]
+ },
+ "musica": {
+  "bpm": 84,
+  "root": 207.65,
+  "heartbeat": true
+ },
+ "speed": 1.0,
+ "maxspeed": 1.05,
+ "say_chiusa": "Scrivimi Lìbera. Ti mando la guida.",
+ "dur_chiusa": 3.4,
+ "scene": [
+  {
+   "l1": "Hai scritto: *mi manchi*.",
+   "l2": "Il pollice è su Invia.",
+   "say": "Mi manchi. Il pollice è su Invia.",
+   "art": "phone",
+   "label": "~Lui|> Mi manchi|# Invia",
+   "step": 0.3,
+   "bg": "night",
+   "tr": "punch",
+   "dur": 2.3
+  },
+  {
+   "l1": "Ogni sera, lo stesso *messaggio*.",
+   "l2": "Ma una frase ti *ferma*.",
+   "say": "Ogni sera. Ma una frase ti ferma.",
+   "art": "face",
+   "mood": "sad",
+   "look": "down",
+   "bg": "night",
+   "dur": 2.39
+  },
+  {
+   "l1": "Ti *succede*?",
+   "say": "Premi Segui: domani ti dico cosa rispondergli, se ti scrive lui.",
+   "art": "segui",
+   "label": "domani: cosa rispondergli se ti scrive lui",
+   "bg": "spot",
+   "dur": 3.51
+  },
+  {
+   "l1": "Se lo mandi, *aspetti*.",
+   "l2": "Ogni minuto.",
+   "say": "Se lo mandi, aspetti.",
+   "art": "lastseen",
+   "label": "Lui|online adesso",
+   "bg": "night",
+   "tr": "flash",
+   "dur": 1.6
+  },
+  {
+   "l1": "Lui *visualizza*.",
+   "l2": "E niente.",
+   "say": "Visualizza. E niente.",
+   "art": "face",
+   "mood": "cry",
+   "look": "down",
+   "bg": "night",
+   "dur": 1.86
+  },
+  {
+   "l1": "Oppure risponde: *ok*.",
+   "l2": "E fa più *male*.",
+   "say": "Oppure risponde: ok. E fa più male.",
+   "art": "bubbles",
+   "label": "> Mi manchi|ok.",
+   "step": 0.7,
+   "bg": "night",
+   "tr": "punch",
+   "dur": 2.65
+  },
+  {
+   "l1": "E domani, da *capo*.",
+   "say": "E domani, da capo.",
+   "art": "girl",
+   "mood": "sad",
+   "look": "down",
+   "bg": "night",
+   "dur": 1.33
+  },
+  {
+   "l1": "Ti aiuto a *non scrivergli*.",
+   "say": "Scrivimi Lìbera in di emme e ti mando la guida.",
+   "art": "dm",
+   "label": "e ti mando la guida Libera da Lui",
+   "bg": "spot",
+   "dur": 2.8
+  },
+  {
+   "l1": "Ecco la *frase*.",
+   "l2": "Dilla a te, non a lui.",
+   "say": "Ecco la frase. Dilla a te, non a lui.",
+   "art": "lock",
+   "svolta": true,
+   "bg": "grad",
+   "dur": 2.66
+  },
+  {
+   "l1": "Dillo *così*:",
+   "say": "Mi manca, ed è normale. Stasera non devo fare niente.",
+   "art": "bubbles",
+   "label": "> Mi manca, ed è normale.|> Stasera non devo fare niente.",
+   "step": 1.3,
+   "dur": 4.0
+  },
+  {
+   "l1": "Poi copia il messaggio",
+   "l2": "nelle *note*. Non nella sua chat.",
+   "say": "Poi copia il messaggio nelle note. Non nella sua chat.",
+   "art": "phone",
+   "label": "~Note|Mi manchi|# Rileggi domattina",
+   "step": 0.5,
+   "dur": 2.8
+  },
+  {
+   "l1": "Domattina lo *rileggi*.",
+   "l2": "E scegli tu, con calma.",
+   "say": "Domattina lo rileggi. E scegli tu, con calma.",
+   "art": "girl",
+   "mood": "calm",
+   "look": "cam",
+   "dur": 3.07
+  },
+  {
+   "l1": "Il pollice è su *Invia*?",
+   "l2": "Stavolta *decidi tu*.",
+   "say": "Il pollice è su Invia? Stavolta decidi tu.",
+   "art": "face",
+   "mood": "calm",
+   "mood2": "happy",
+   "dur": 2.6
+  },
+  {
+   "l1": "Prima di andare:",
+   "say": "Salvalo per stasera, prima di Invia. Condividilo con l'amica che ha un messaggio pronto. Seguimi: domani ti dico cosa rispondergli, se ti scrive lui.",
+   "art": "cta",
+   "label": "Salva|per stasera, prima di premere Invia|Condividi|con l'amica che ha un messaggio pronto|Segui|domani: cosa rispondergli se ti scrive lui",
+   "dur": 7.87
+  }
+ ]
+}

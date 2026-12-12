@@ -713,8 +713,68 @@ def webora018():  # studenti fuori sede: tocco di laurea su libri + casetta AFFI
     w_chip(im,1615,"19% DELL'AFFITTO TORNA",YEL,INK,48,cx=560,rot=-3)
     w_logo(im,1690); vignette(im,.35); return im
 
+# ===================== 12/12/2026: 3 copertine Libera =====================
+def phone_shadow(im,px,py,pw,ph):
+    def phs(dd,c,o): dd.rounded_rectangle(P(px-pw/2+20+o[0],py-ph/2+o[1],px+pw/2+20+o[0],py+ph/2+o[1]),70,fill=c)
+    shadow(im,phs,(12,40),34,200)
+def dalui_invia():  # "Mi manchi" scritto, pollice sospeso su Invia: telefono con bozza + pulsante Invia + cerchio di tocco + volto esitante
+    MI=(120,236,196); im=grad((14,12,40),(58,46,118)); stars(im,52,(220,250,240))
+    im.alpha_composite(radial(560,1120,680,MI,80,1.6))
+    d=ImageDraw.Draw(im); d.rounded_rectangle(P(300,236,780,310),37,fill=(214,250,236)); d.text(P(540,273),"hai scritto:",font=font("Poppins-Bold.ttf",42),fill=(20,16,46),anchor="mm")
+    glow_text(im,(540,450),"MI MANCHI.",font("Anton-Regular.ttf",220),(240,255,250),MI,blur=24,strength=2)
+    two_lines(im,["Il pollice è su Invia."],640,64)
+    lay=canvas(); px,py,pw,ph=600,1160,480,720; p=tphone(lay,px,py,pw,ph,(250,248,252)); top=py-ph/2+70
+    p.rectangle(P(px-pw/2+10,top,px+pw/2-10,top+100),fill=(40,32,90)); p.ellipse(P(px-pw/2+34,top+18,px-pw/2+98,top+82),fill=(214,250,236)); p.text(P(px-pw/2+118,top+26),"Lui",font=font("Poppins-Bold.ttf",40),fill=(255,255,255))
+    p.text(P(px,top+150),"visualizzato 3 settimane fa",font=font("Poppins-Medium.ttf",24),fill=(140,130,150),anchor="mm")
+    by=py+90; p.rounded_rectangle(P(px-pw/2+36,by,px+pw/2-36,by+100),48,fill=(236,232,240))
+    p.text(P(px-pw/2+70,by+50),"Mi manchi",font=font("Poppins-Bold.ttf",44),fill=(30,22,40),anchor="lm")
+    p.rounded_rectangle(P(px-pw/2+60,by+140,px+pw/2-60,by+240),46,fill=MI); p.text(P(px,by+190),"Invia",font=font("Poppins-Bold.ttf",50),fill=(16,30,40),anchor="mm")
+    lay=rot_layer(lay,-4,px,py); phone_shadow(im,px,py,pw,ph); im.alpha_composite(lay)
+    touch(im,735,1452,(255,255,255),34)
+    torso(im,250,1600,400,(230,184,70)); fc=canvas(); h=ImageDraw.Draw(fc)
+    tface(fc,250,1450,150,(150,62,36),(244,210,186),"long","worried",(1,.2)); im.alpha_composite(fc)
+    vignette(im,.45); return im
+def amare_ancora():  # lui risponde male: bolla "Ancora con questa storia?" + bivio INSISTI / MI CHIUDO + volto preoccupato
+    CO=(255,132,104); im=grad((14,22,36),(52,80,112)); im.alpha_composite(radial(540,1100,700,CO,85,1.6))
+    glow_text(im,(540,330),"INSISTI",font("Anton-Regular.ttf",190),(255,244,238),CO,blur=22,strength=2)
+    glow_text(im,(540,520),"O TI CHIUDI?",font("Anton-Regular.ttf",150),(255,244,238),CO,blur=22,strength=2)
+    two_lines(im,["quando lui risponde male."],690,60)
+    lay=canvas(); px,py,pw,ph=560,1130,500,600; p=tphone(lay,px,py,pw,ph,(250,246,246)); top=py-ph/2+70
+    p.rectangle(P(px-pw/2+10,top,px+pw/2-10,top+100),fill=(30,44,64)); p.ellipse(P(px-pw/2+34,top+18,px-pw/2+98,top+82),fill=(255,222,208)); p.text(P(px-pw/2+118,top+26),"Lui",font=font("Poppins-Bold.ttf",40),fill=(255,255,255))
+    p.rounded_rectangle(P(px-20,top+140,px+pw/2-36,top+230),44,fill=(255,222,208)); p.text(P(px+(pw/2-56)/2-8,top+185),"Me ne parli?",font=font("Poppins-Bold.ttf",34),fill=(30,20,26),anchor="mm")
+    p.rounded_rectangle(P(px-pw/2+30,top+260,px+pw/2-30,top+390),50,fill=(232,228,232))
+    p.text(P(px,top+325),"Ancora con questa storia?",font=font("Poppins-Bold.ttf",34),fill=(30,20,26),anchor="mm")
+    lay=rot_layer(lay,3,px,py); phone_shadow(im,px,py,pw,ph); im.alpha_composite(lay)
+    d=ImageDraw.Draw(im)
+    for x,txt,col in ((260,"A  insisto",(255,222,208)),(820,"B  mi chiudo",CO)):
+        d.rounded_rectangle(P(x-175,1460,x+175,1545),42,fill=col); d.text(P(x,1502),txt,font=font("Poppins-Bold.ttf",40),fill=(30,20,26),anchor="mm")
+    torso(im,540,1700,300,(232,146,166)); fc=canvas(); tface(fc,540,1590,105,(22,18,20),(204,152,116),"bob","worried",(0,-.5)); im.alpha_composite(fc)
+    vignette(im,.45); return im
+def andare_passi():  # "Passi da me?" e hai gia' detto si': chat con risposta immediata + biglietto "Cena con Giulia" barrato + volto con coda
+    YE=(255,214,90); im=grad((50,14,42),(190,88,66)); stars(im,63,(255,236,200),40,700)
+    im.alpha_composite(radial(520,1150,660,YE,80,1.6))
+    d=ImageDraw.Draw(im); d.rounded_rectangle(P(330,236,750,310),37,outline=YE+(255,),width=int(4*S)); d.text(P(540,273),"lui scrive:",font=font("Poppins-Bold.ttf",40),fill=YE,anchor="mm")
+    glow_text(im,(540,450),"PASSI DA ME?",font("Anton-Regular.ttf",180),(255,248,236),(255,170,60),blur=22,strength=2)
+    two_lines(im,["...e hai già detto sì."],630,66)
+    # biglietto dei piani annullati
+    note=canvas(); n=ImageDraw.Draw(note); nx,ny=290,1010
+    n.rounded_rectangle(P(nx-190,ny-120,nx+190,ny+150),24,fill=(255,236,200))
+    n.text(P(nx,ny-70),"venerdì sera",font=font("Poppins-Bold.ttf",34),fill=(120,60,40),anchor="mm")
+    for i,t in enumerate(["Cena con Giulia","Palestra"]):
+        y=ny-5+i*75; n.text(P(nx,y),t,font=font("Poppins-Bold.ttf",36),fill=(60,30,30),anchor="mm"); n.line(P(nx-150,y+4,nx+150,y-2),fill=(210,50,60),width=int(7*S))
+    note=rot_layer(note,-8,nx,ny); im.alpha_composite(note)
+    lay=canvas(); px,py,pw,ph=700,1170,420,640; p=tphone(lay,px,py,pw,ph,(252,246,244)); top=py-ph/2+70
+    p.rectangle(P(px-pw/2+10,top,px+pw/2-10,top+100),fill=(80,30,60)); p.ellipse(P(px-pw/2+30,top+18,px-pw/2+94,top+82),fill=(255,214,170)); p.text(P(px-pw/2+112,top+26),"Lui",font=font("Poppins-Bold.ttf",40),fill=(255,255,255))
+    p.rounded_rectangle(P(px-pw/2+30,top+140,px+pw/2-60,top+235),44,fill=(232,228,230)); p.text(P(px-pw/2+60,top+188),"Passi da me?",font=font("Poppins-Bold.ttf",36),fill=(30,20,26),anchor="lm")
+    p.rounded_rectangle(P(px-40,top+270,px+pw/2-30,top+365),44,fill=YE); p.text(P(px+(pw/2-70)/2-15,top+318),"Sì, arrivo!",font=font("Poppins-Bold.ttf",34),fill=(30,20,26),anchor="mm")
+    p.text(P(px+pw/2-50,top+395),"subito",font=font("Poppins-Medium.ttf",24),fill=(150,130,130),anchor="rm")
+    lay=rot_layer(lay,5,px,py); phone_shadow(im,px,py,pw,ph); im.alpha_composite(lay)
+    torso(im,300,1640,380,(70,170,170)); fc=canvas(); h=ImageDraw.Draw(fc); h.ellipse(P(300+110,1440,300+210,1600),fill=(92,52,30))
+    tface(fc,300,1490,150,(92,52,30),(236,196,160),"bob","worried",(1,-.3)); im.alpha_composite(fc)
+    vignette(im,.45); return im
+
 if __name__=="__main__":
     which,out=sys.argv[1],sys.argv[2]
-    im={"amare-0312":amare,"webora-009":webora,"andare-7":andare,"webora-010":webora010,"webora-011":webora011,"webora-012":webora012,"dalui-chat":dalui_chat,"amare-nuova":amare_nuova,"andare-domenica":andare_domenica,"webora-013":webora013,"webora-014":webora014,"webora-015":webora015,"webora-016":webora016,"webora-017":webora017,"webora-018":webora018,"dalui-23":dalui_23,"amare-cancella":amare_cancella,"andare-faccia":andare_faccia}[which]()
+    im={"amare-0312":amare,"webora-009":webora,"andare-7":andare,"webora-010":webora010,"webora-011":webora011,"webora-012":webora012,"dalui-chat":dalui_chat,"amare-nuova":amare_nuova,"andare-domenica":andare_domenica,"webora-013":webora013,"webora-014":webora014,"webora-015":webora015,"webora-016":webora016,"webora-017":webora017,"webora-018":webora018,"dalui-23":dalui_23,"amare-cancella":amare_cancella,"andare-faccia":andare_faccia,"dalui-invia":dalui_invia,"amare-ancora":amare_ancora,"andare-passi":andare_passi}[which]()
     grain(im.resize((W,H),Image.LANCZOS) if False else im,0).resize((W,H),Image.LANCZOS).save(out)
     g=grain(Image.open(out),5); g.save(out); print("ok",out)

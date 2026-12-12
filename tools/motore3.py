@@ -282,7 +282,7 @@ def art_cta(d,cx,cy,t,u,dur,pal,label):
         if act:
             g=6+4*math.sin(t*8); RR(d,(x0-14-g,y-14-g,x1+14+g,y+hh+14+g),64,fill=pal["accent"])
         RR(d,(x0,y,x1,y+hh),56,fill=CREAM)
-        ix,iy=x0+115,y+hh/2; c=pal["accent"] if sum(pal["accent"])<600 else mix(pal["accent"],INK,.45); k=hh/300
+        ix,iy=x0+115,y+hh/2; c=pal["accent"] if sum(pal["accent"])<450 else mix(pal["accent"],INK,.45); k=hh/300
         if i==0:  # segnalibro
             pts=[(ix-50*k,iy-75*k),(ix+50*k,iy-75*k),(ix+50*k,iy+80*k),(ix,iy+40*k),(ix-50*k,iy+80*k)]
             d.polygon([(x*S,y_*S) for x,y_ in pts],fill=c)
@@ -331,7 +331,7 @@ def dm_pill(d,small,big,y,pa,pal,t):
     yy=y+(1-pa)*140; pul=1+.03*math.sin(t*6); x0,x1=90-10*pul,950+10*pul
     RR(d,(x0+8,yy+14,x1+8,yy+214),70,fill=mix(pal["top"],(0,0,0),.5))
     RR(d,(x0,yy,x1,yy+200),70,fill=CREAM)
-    ac=pal["accent"] if sum(pal["accent"])<600 else mix(pal["accent"],INK,.45)
+    ac=pal["accent"] if sum(pal["accent"])<450 else mix(pal["accent"],INK,.45)  # 12/12: accenti chiari (giallo, menta) scuriti sulla pillola crema
     ctext(d,small,yy+18,F(PM,fitF(d,small,PM,40,780)),mix(INK,(120,100,110),.3),520,False)
     # "Scrivimi LIBERA in DM" con LIBERA in colore accento
     parts=big.split("LIBERA") if "LIBERA" in big else [big]

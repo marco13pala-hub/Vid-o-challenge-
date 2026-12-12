@@ -147,3 +147,26 @@ Promesse nuove per il 12/12: da Lui "la frase da dirti quando ti manca, per non 
 - Da migliorare: personaggio ancora senza braccia; carte cta con la riga del motivo piccola.
 ### Programmazione
 Buffer (verificati nella risposta: video -cop con durata uguale, thumbnailOffset 100, etichetta IA true): 09:00 da Lui 6b1b96fa8bef3245b35e4a88 | 15:00 Amare 6b1b96fa661563a3c289cb5d | 20:00 Andare 6b1b96fbf8a960ad80f05bbe. Primo commento da incollare a mano (testi in queue.json).
+
+## 2026-12-12 (giro 07:10) - promesse Segui dell'11/12 mantenute, test del "ponte" prima del Segui
+### Dati (Buffer, metriche aggiornate all'11/12 alle 15:58 UTC; ER = interazioni / visualizzazioni)
+- 09/12 (prima delle regole del 10/12): da Lui 524 views, ER 6,87%, visione 8,0 s | Amare POV 03:12 1.134 views, ER 5,56%, visione 11,6 s | Andare 156 views, ER 4,49%, visione 5,6 s.
+- 10/12 (dati maturi): da Lui 132 views, ER 3,03%, 5,0 s | Amare 114 views, ER 0,88%, 3,8 s | Andare 116 views, ER 0%, 5,3 s.
+- 11/12 (dati di 2-8 ore): da Lui 113 views, 0 interazioni, 3,8 s | Amare 65 views, 0, 4,5 s | Andare: metriche non ancora disponibili.
+- Lettura: il ritorno al "tu" non ha alzato la visione. Dal 10/12 tutti i reel stanno a 3,8-5,3 s. Il cambio comune e' il pacchetto del 10/12 (intermezzo Segui al secondo 4-5, voce a lettura normale, guida in DM): non posso separare le tre cose. n piccolo, dati immaturi: IPOTESI.
+- Non disponibili da Buffer: visite al profilo, nuovi follower, DM ricevuti. Non li stimo.
+### Variabile testata oggi (UNA)
+"Ponte" tra gancio e Segui: una riga che anticipa la risposta promessa (schema "hook-to-payoff gap"). Restano uguali tu, tre ganci, Segui, DM al 15. Atteso: visione media >= 5,5 s su almeno 2 dei 3. Se resta sotto 5 s, il prossimo passo e' segnalare a Marco i numeri sull'intermezzo Segui (regola sua, non la tocco).
+### Ganci (5 per video, voto 0-2 sui 6 criteri; max 12)
+da Lui: "Hai scritto: mi manchi. Il pollice e' su Invia." (gesto nascosto) 11 SCELTO | "Confessa: hai un messaggio pronto per lui" 9 | "Scrivergli aiuta a chiudere? No." (mito) 7 | "Invii o cancelli? A o B" 9 | "Perche' la sera ti manca di piu'?" 8.
+Amare: "Lui risponde male. Insisti o ti chiudi?" (scelta A/B) 11 SCELTO | "POV: gli chiedi con calma e lui sbuffa" 9 | "Confessa: dopo una risposta brutta sparisci" 9 | "Chiedere e' da gelose? No." (mito) 7 | "Perche' ti blocchi quando risponde male?" 8.
+Andare: "POV: lui scrive passi da me? E hai gia' detto si'." (POV) 11 SCELTO | "Confessa: hai cancellato la cena per lui" 10 | "Dire no fa perdere chi ti ama? No." (mito) 7 | "Si' subito o ci penso? A o B" 9 | "Perche' dici si' prima di pensare?" 9.
+Ganci 2 e 3: da Lui 8,2 s "Se lo mandi, aspetti." / 11,7 s "Oppure risponde: ok. E fa piu' male." | Amare 8,3 s "Insisti? Litigio. E la gelosa sei tu." / 11,2 s "Ti chiudi? Torna alle tre di notte." | Andare 8,7 s "Se dici no, hai paura che se ne vada." / 12,4 s "Dici si'. E la tua sera diventa sua."
+### Promesse mantenute oggi (dall'11/12)
+da Lui: la frase da dirti quando ti manca ("Mi manca, ed e' normale. Stasera non devo fare niente."). Amare: cosa fare se lui risponde male (una frase, poi una pausa di dieci respiri). Andare: la frase per dire di no ("Stasera no, ho un impegno con me. Ci sentiamo domani.").
+Promesse nuove per il 13/12: da Lui "cosa rispondergli se ti scrive lui, per non ricascarci"; Amare "un esercizio per arrivare calma prima di parlargli"; Andare "cosa fare col senso di colpa dopo il no".
+### Controllo
+- 1080x1920 h264+aac, 44,8 / 44,6 / 45,0 s (Andare accorciato di 0,3 s sulla chiusa). Voce Paola 1,0 (tetto 1,05), nessun "ATTENZIONE voce"; picco -1,3 / -1,3 / -1,2 dBFS.
+- Fotogramma ogni secondo guardato: gancio leggibile al primo fotogramma, ponte prima del Segui, Segui con promessa e freccia verso la fine del nome (4,7-5,1 s), ganci 2 e 3 ai tempi sopra, guida in DM a 15,6 / 15,0 / 15,4 s, scena cta con SALVA, CONDIVIDI e SEGUI, nessun "link in bio".
+- Correzioni prima del render: G3 di da Lui su bolle grandi (prima telefono mezzo vuoto), scena "contatti" sbagliata in Andare sostituita da un telefono con i piani annullati, notifica della lockscreen resa sensata ("Giulia: allora stasera ci sei?"), LIBERA poco leggibile su menta e giallo (motore corretto), copertine: cerchio di tocco spostato su Invia, volto non piu' sopra le pillole A/B.
+- Punteggi interni: da Lui 85, Amare 84, Andare 83 (un giro: correzioni fatte sulle anteprime prima del render).

@@ -1,0 +1,171 @@
+{
+ "guida": "Libera di Amare",
+ "sottotitolo": "Come smettere di essere gelosi",
+ "chiusa": "e ti mando la guida Libera di Amare",
+ "palette": {
+  "top": [
+   18,
+   26,
+   40
+  ],
+  "bot": [
+   52,
+   80,
+   112
+  ],
+  "accent": [
+   255,
+   132,
+   104
+  ],
+  "light": [
+   255,
+   222,
+   208
+  ]
+ },
+ "personaggio": {
+  "hair": [
+   22,
+   18,
+   20
+  ],
+  "style": "bob",
+  "skin": [
+   204,
+   152,
+   116
+  ],
+  "sweater": [
+   232,
+   146,
+   166
+  ]
+ },
+ "musica": {
+  "bpm": 92,
+  "root": 246.94,
+  "heartbeat": true
+ },
+ "speed": 1.0,
+ "maxspeed": 1.05,
+ "say_chiusa": "Scrivimi Lìbera. Ti mando la guida.",
+ "dur_chiusa": 3.4,
+ "scene": [
+  {
+   "l1": "Lui risponde *male*.",
+   "l2": "Insisti o ti *chiudi*?",
+   "say": "Lui risponde male. Insisti, o ti chiudi?",
+   "art": "choice",
+   "label": "A: Insisto|B: Mi chiudo",
+   "bg": "night",
+   "tr": "punch",
+   "dur": 2.59
+  },
+  {
+   "l1": "Chiedi con *calma*.",
+   "l2": "E lui: ancora con questa storia?",
+   "say": "Chiedi con calma. E lui: ancora?",
+   "art": "phone",
+   "label": "~Lui|> Me ne parli?|Ancora con questa storia?",
+   "step": 0.35,
+   "bg": "night",
+   "dur": 2.41
+  },
+  {
+   "l1": "Ti *blocchi* anche tu?",
+   "say": "Premi Segui: domani ti do un esercizio per parlargli calma.",
+   "art": "segui",
+   "label": "domani: un esercizio per parlargli calma",
+   "bg": "spot",
+   "dur": 3.34
+  },
+  {
+   "l1": "Insisti? *Litigio*.",
+   "l2": "E la gelosa sei tu.",
+   "say": "Insisti? Litigio. E la gelosa sei tu.",
+   "art": "face",
+   "mood": "worried",
+   "look": "left",
+   "bg": "night",
+   "tr": "flash",
+   "dur": 2.86
+  },
+  {
+   "l1": "Ti chiudi? La domanda *torna*.",
+   "l2": "Alle tre di notte.",
+   "say": "Ti chiudi? Torna alle tre di notte.",
+   "art": "lockscreen",
+   "label": "03:00|Ancora con questa storia?|di notte",
+   "bg": "night",
+   "tr": "punch",
+   "dur": 2.0
+  },
+  {
+   "l1": "C'è una *terza* strada.",
+   "say": "C'è una terza strada.",
+   "art": "bigword",
+   "label": "C?",
+   "bg": "spot",
+   "dur": 1.8
+  },
+  {
+   "l1": "Ti aiuto a *calmare* l'ansia.",
+   "say": "Scrivimi Lìbera in di emme e ti mando la guida.",
+   "art": "dm",
+   "label": "e ti mando la guida Libera di Amare",
+   "bg": "spot",
+   "dur": 2.8
+  },
+  {
+   "l1": "La terza strada:",
+   "l2": "una frase. Poi ti *fermi*.",
+   "say": "La terza strada: una frase. Poi ti fermi.",
+   "art": "lock",
+   "svolta": true,
+   "bg": "grad",
+   "dur": 2.77
+  },
+  {
+   "l1": "Dillo *così*:",
+   "say": "Per me era importante. Ne parliamo quando sei più tranquillo.",
+   "art": "bubbles",
+   "label": "> Per me era importante.|> Ne parliamo quando sei più tranquillo.",
+   "step": 1.3,
+   "dur": 3.6
+  },
+  {
+   "l1": "Esci dalla stanza.",
+   "l2": "Dieci *respiri*. È una pausa.",
+   "say": "Esci dalla stanza. Dieci respiri. Non è una fuga: è una pausa.",
+   "art": "counter",
+   "label": "10|respiri",
+   "dur": 4.12
+  },
+  {
+   "l1": "Se risponde *sempre* male,",
+   "l2": "non è colpa della tua domanda.",
+   "say": "Se risponde sempre male, non è colpa della tua domanda.",
+   "art": "girl",
+   "mood": "firm",
+   "look": "cam",
+   "dur": 3.0
+  },
+  {
+   "l1": "Non insisti. Non ti chiudi.",
+   "l2": "*Resti tu*.",
+   "say": "Non insisti. Non ti chiudi. Resti tu.",
+   "art": "face",
+   "mood": "calm",
+   "mood2": "happy",
+   "dur": 2.76
+  },
+  {
+   "l1": "Prima di andare:",
+   "say": "Salvalo per la prossima risposta brutta. Condividilo con l'amica che sparisce. Seguimi: domani ti do un esercizio per parlargli calma.",
+   "art": "cta",
+   "label": "Salva|per la prossima volta che risponde male|Condividi|con l'amica che poi sparisce per giorni|Segui|domani: un esercizio per parlargli calma",
+   "dur": 7.18
+  }
+ ]
+}

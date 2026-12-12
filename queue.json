@@ -425,7 +425,8 @@
     "a_schermo": "SEGUI - domani: la frase da dirti quando ti manca",
     "promessa": "domani: la frase da dirti quando ti manca, per non scrivergli",
     "entro": "2026-12-12",
-    "stato_promessa": "da realizzare"
+    "stato_promessa": "mantenuta",
+    "mantenuta_in": "2026-12-12-da-lui-cop.mp4"
    },
    "copertina": "thumbs/2026-12-11-da-lui-copertina.png",
    "thumb_type": "copertina curata: LE 23. + lista chat con 'Lui' toccato + volto ricci in lacrime (verde-acqua scuro, ambra)",
@@ -484,7 +485,8 @@
     "a_schermo": "SEGUI - domani: cosa fare se lui risponde male",
     "promessa": "domani: cosa fare se lui risponde male quando gli chiedi di una persona nuova",
     "entro": "2026-12-12",
-    "stato_promessa": "da realizzare"
+    "stato_promessa": "mantenuta",
+    "mantenuta_in": "2026-12-12-amare-cop.mp4"
    },
    "copertina": "thumbs/2026-12-11-amare-copertina.png",
    "thumb_type": "copertina curata: CHI È QUELLA? + bolla barrata e 'Elimina messaggio' + volto preoccupato (vino, oro)",
@@ -543,7 +545,8 @@
     "a_schermo": "SEGUI - domani: la frase per dire no senza sensi di colpa",
     "promessa": "domani: la frase per dire di no senza sensi di colpa",
     "entro": "2026-12-12",
-    "stato_promessa": "da realizzare"
+    "stato_promessa": "mantenuta",
+    "mantenuta_in": "2026-12-12-andare-cop.mp4"
    },
    "copertina": "thumbs/2026-12-11-andare-copertina.png",
    "thumb_type": "copertina curata: A FACCIA IN SU. + telefono sul cuscino con cerchi d'attesa + volto con chignon (verde bosco, rosa)",
@@ -567,6 +570,174 @@
    "buffer_id": "6b1b96fbf8a960ad80f05bbe",
    "isAiGenerated": true,
    "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/5304e7d838d477450c1be8df5084fb354dd6399c/videos/2026-12-11-andare-cop.mp4"
+  },
+  {
+   "file": "2026-12-12-da-lui-cop.mp4",
+   "guida": "Libera da Lui",
+   "ora": "09:00",
+   "didascalia": "Hai scritto «mi manchi». Il pollice è su Invia.\n\nOgni sera lo stesso messaggio. Se lo mandi, aspetti: visualizza e niente. Oppure risponde «ok», e fa più male. E il giorno dopo si ricomincia.\n\nQuando ti manca, dilla a te, non a lui:\n«Mi manca, ed è normale. Stasera non devo fare niente.»\nPoi copia il messaggio nelle note, non nella sua chat. Domattina lo rileggi e scegli tu, con calma.\n\nScrivimi LIBERA in DM e ti mando la guida Libera da Lui.\n\nSalvalo per stasera, prima di premere Invia.\nCondividilo con l'amica che ha un messaggio pronto per lui.\nSeguimi: domani ti dico cosa rispondergli se ti scrive lui, per non ricascarci.\n\n#dimenticarelex #liberadalui #nocontact #mimanchi",
+   "angolo": "'mi manchi' scritto, pollice su Invia: la frase da dirti quando ti manca, per non scrivergli (promessa dell'11/12 mantenuta)",
+   "ganci": [
+    {
+     "s": 0,
+     "testo": "Hai scritto: mi manchi. Il pollice è su Invia."
+    },
+    {
+     "s": 8.2,
+     "testo": "Se lo mandi, aspetti. Ogni minuto."
+    },
+    {
+     "s": 11.7,
+     "testo": "Oppure risponde: ok. E fa più male."
+    }
+   ],
+   "gancio": "Hai scritto: mi manchi. Il pollice è su Invia.",
+   "hook_type": "gesto nascosto",
+   "cta": {
+    "salva": "Salvalo per stasera, prima di premere Invia.",
+    "condividi": "Condividilo con l'amica che ha un messaggio pronto per lui.",
+    "segui": "Seguimi: domani ti dico cosa rispondergli se ti scrive lui, per non ricascarci.",
+    "dm": "Scrivimi LIBERA in DM e ti mando la guida Libera da Lui (15,6 s)"
+   },
+   "intermezzo_segui": {
+    "s": 4.7,
+    "frase": "(a schermo: Ti succede?) Premi Segui: domani ti dico cosa rispondergli, se ti scrive lui.",
+    "a_schermo": "SEGUI - domani: cosa rispondergli se ti scrive lui",
+    "promessa": "domani: cosa rispondergli se ti scrive lui, per non ricascarci",
+    "entro": "2026-12-13",
+    "stato_promessa": "da realizzare"
+   },
+   "copertina": "thumbs/2026-12-12-da-lui-copertina.png",
+   "thumb_type": "copertina curata: MI MANCHI. + bozza con pulsante Invia e cerchio di tocco + volto esitante (indaco, menta)",
+   "thumbnailOffset": 100,
+   "durata_s": 44.8,
+   "score": {
+    "totale": 85,
+    "hook": 18,
+    "ritmo": 21,
+    "storia": 13,
+    "visivo": 12,
+    "emozione": 8,
+    "condivisione": 8,
+    "chiarezza": 5,
+    "giri": 1
+   },
+   "variabile_testata": "ponte gancio-Segui: una riga che anticipa la risposta prima dell'intermezzo Segui",
+   "voce": "Paola, speed 1.0, max 1.05",
+   "primo_commento": "Sincera: quante volte hai scritto «mi manchi» senza mandarlo?",
+   "stato": "programmato"
+  },
+  {
+   "file": "2026-12-12-amare-cop.mp4",
+   "guida": "Libera di Amare",
+   "ora": "15:00",
+   "didascalia": "Lui risponde male. Insisti o ti chiudi?\n\nGli chiedi con calma e lui: «Ancora con questa storia?». Se insisti diventa un litigio, e la gelosa sei tu. Se ti chiudi, la domanda torna alle tre di notte.\n\nC'è una terza strada: una frase, poi ti fermi.\n«Per me era importante. Ne parliamo quando sei più tranquillo.»\nPoi esci dalla stanza e fai dieci respiri lenti. Non è una fuga, è una pausa. E se risponde sempre male, non è colpa della tua domanda.\n\nScrivimi LIBERA in DM e ti mando la guida Libera di Amare.\n\nSalvalo per la prossima volta che ti risponde male.\nCondividilo con l'amica che dopo una risposta brutta sparisce per giorni.\nSeguimi: domani ti do un esercizio per arrivare calma prima di parlargli.\n\n#gelosia #liberadiamare #ansiainamore #relazioni",
+   "angolo": "lui risponde male quando chiedi con calma: la terza strada, una frase e poi una pausa (promessa dell'11/12 mantenuta)",
+   "ganci": [
+    {
+     "s": 0,
+     "testo": "Lui risponde male. Insisti o ti chiudi?"
+    },
+    {
+     "s": 8.3,
+     "testo": "Insisti? Litigio. E la gelosa sei tu."
+    },
+    {
+     "s": 11.2,
+     "testo": "Ti chiudi? La domanda torna. Alle tre di notte."
+    }
+   ],
+   "gancio": "Lui risponde male. Insisti o ti chiudi?",
+   "hook_type": "scelta A/B",
+   "cta": {
+    "salva": "Salvalo per la prossima volta che ti risponde male.",
+    "condividi": "Condividilo con l'amica che dopo una risposta brutta sparisce per giorni.",
+    "segui": "Seguimi: domani ti do un esercizio per arrivare calma prima di parlargli.",
+    "dm": "Scrivimi LIBERA in DM e ti mando la guida Libera di Amare (15,0 s)"
+   },
+   "intermezzo_segui": {
+    "s": 5.0,
+    "frase": "(a schermo: Ti blocchi anche tu?) Premi Segui: domani ti do un esercizio per parlargli calma.",
+    "a_schermo": "SEGUI - domani: un esercizio per parlargli calma",
+    "promessa": "domani: un esercizio per arrivare calma prima di parlargli",
+    "entro": "2026-12-13",
+    "stato_promessa": "da realizzare"
+   },
+   "copertina": "thumbs/2026-12-12-amare-copertina.png",
+   "thumb_type": "copertina curata: INSISTI O TI CHIUDI? + chat 'Ancora con questa storia?' + pillole A/B + volto preoccupato (blu ardesia, corallo)",
+   "thumbnailOffset": 100,
+   "durata_s": 44.6,
+   "score": {
+    "totale": 84,
+    "hook": 17,
+    "ritmo": 21,
+    "storia": 14,
+    "visivo": 11,
+    "emozione": 8,
+    "condivisione": 8,
+    "chiarezza": 5,
+    "giri": 1
+   },
+   "variabile_testata": "ponte gancio-Segui: una riga che anticipa la risposta prima dell'intermezzo Segui",
+   "voce": "Paola, speed 1.0, max 1.05",
+   "primo_commento": "Tu, quando lui risponde male, di solito insisti o ti chiudi?",
+   "stato": "programmato"
+  },
+  {
+   "file": "2026-12-12-andare-cop.mp4",
+   "guida": "Libera di Andare",
+   "ora": "20:00",
+   "didascalia": "Lui scrive «passi da me?». E hai già detto sì.\n\nAvevi altri piani: la cena con un'amica, la palestra, una sera per te. Li cancelli, di nuovo. Perché se dici no hai paura che se ne vada, e così la tua sera diventa sua.\n\nEcco la frase, senza scuse lunghe:\n«Stasera no, ho un impegno con me. Ci sentiamo domani.»\nUna frase e un saluto. Il senso di colpa può arrivare: non vuol dire che hai sbagliato. Scrivila ora nelle note, così è pronta.\n\nScrivimi LIBERA in DM e ti mando la guida Libera di Andare.\n\nSalvalo, così la frase è pronta quando ti scrive.\nCondividilo con l'amica che dice sempre sì.\nSeguimi: domani ti dico cosa fare col senso di colpa dopo il no.\n\n#dipendenzaaffettiva #liberadiandare #amorproprio #direno",
+   "angolo": "'passi da me?' e hai già detto sì: la frase per dire di no senza sensi di colpa (promessa dell'11/12 mantenuta)",
+   "ganci": [
+    {
+     "s": 0,
+     "testo": "POV: lui scrive passi da me? E hai già detto sì."
+    },
+    {
+     "s": 8.7,
+     "testo": "Se dici no, hai paura che se ne vada."
+    },
+    {
+     "s": 12.4,
+     "testo": "Dici sì. E la tua sera diventa sua."
+    }
+   ],
+   "gancio": "POV: lui scrive passi da me? E hai già detto sì.",
+   "hook_type": "POV",
+   "cta": {
+    "salva": "Salvalo, così la frase è pronta quando ti scrive.",
+    "condividi": "Condividilo con l'amica che dice sempre sì.",
+    "segui": "Seguimi: domani ti dico cosa fare col senso di colpa dopo il no.",
+    "dm": "Scrivimi LIBERA in DM e ti mando la guida Libera di Andare (15,4 s)"
+   },
+   "intermezzo_segui": {
+    "s": 4.85,
+    "frase": "(a schermo: Lo fai anche tu?) Premi Segui: domani ti dico cosa fare col senso di colpa, dopo il no.",
+    "a_schermo": "SEGUI - domani: cosa fare col senso di colpa dopo il no",
+    "promessa": "domani: cosa fare col senso di colpa dopo aver detto no",
+    "entro": "2026-12-13",
+    "stato_promessa": "da realizzare"
+   },
+   "copertina": "thumbs/2026-12-12-andare-copertina.png",
+   "thumb_type": "copertina curata: PASSI DA ME? + chat 'Sì, arrivo!' + biglietto con i piani barrati + volto con la coda (prugna, arancio, giallo)",
+   "thumbnailOffset": 100,
+   "durata_s": 44.97,
+   "score": {
+    "totale": 83,
+    "hook": 17,
+    "ritmo": 20,
+    "storia": 14,
+    "visivo": 11,
+    "emozione": 8,
+    "condivisione": 8,
+    "chiarezza": 5,
+    "giri": 1
+   },
+   "variabile_testata": "ponte gancio-Segui: una riga che anticipa la risposta prima dell'intermezzo Segui",
+   "voce": "Paola, speed 1.0, max 1.05",
+   "primo_commento": "Qual è il piano che hai cancellato più spesso per lui?",
+   "stato": "programmato"
   }
  ]
 }
