@@ -6,7 +6,7 @@ Voce: Nicola (Kokoro im_nicola, tools/tts.py). Palette WEBORA (indigo/viola/lava
 
 Uso: python3 webora/fast.py webora/specs/NNN-nome.json webora/videos/NNN-nome.mp4 [--stills cartella]
 Spec (art phone: campo opzionale "msg": [titolo, testo] della notifica): {"id":..., "scenes":[{"art":"plane","say":"testo parlato","words":["*PAROLA","ALTRE PAROLE"],"cta":false}, ...]}
-- art: house | stroller | plane | coins | phone | box | piggy | receipt | clock | comment | follow | save | check | warn
+- art: calendar | bill | mail | cap | house | stroller | plane | coins | phone | box | piggy | receipt | clock | comment | follow | save | check | warn
 - words: gruppi da 1-3 parole che compaiono a tempo con la voce; "*" = parola gigante gialla.
 - "cta": true colora le parole "*" in verde (scene COMMENTA ANTEPRIMA / SEGUI / SALVA).
 Stampa i secondi di inizio di ogni scena: servono per controllare i tre ganci (0-2, ~7, ~11 s) e ANTEPRIMA a meta'.
@@ -223,7 +223,67 @@ def art_stroller(img, t, p):
         d.ellipse((hx - hs, hy - hs * .6, hx, hy + hs * .3), fill=RED, outline=INK, width=6)
         d.ellipse((hx, hy - hs * .6, hx + hs, hy + hs * .3), fill=RED, outline=INK, width=6)
         d.polygon([(hx - hs * .95, hy), (hx + hs * .95, hy), (hx, hy + hs * 1.1)], fill=RED)
-ARTS = {'house': art_house, 'stroller': art_stroller, 'plane': art_plane, 'coins': art_coins, 'piggy': art_piggy, 'phone': art_phone, 'box': art_box, 'receipt': art_receipt,
+def art_bill(img, t, p):
+    """Bolletta luce e gas con lampadina e fiamma + timbro che entra (12/12: indennizzo ARERA)."""
+    d = ImageDraw.Draw(img); k = back(min(1, t / .35))
+    if k < .05: return
+    x0, y0, w, h = 540 - 280 * k, 400, 560 * k, 720 * k
+    card(d, (x0, y0, x0 + w, y0 + h), 22, WH)
+    if k > .9:
+        d.rectangle((x0, y0, x0 + w, y0 + 90), fill=V2, outline=INK, width=8)
+        d.text((x0 + w / 2, y0 + 46), 'BOLLETTA', font=font('a', 60), fill=WH, anchor='mm')
+        for j in range(4): d.rounded_rectangle((x0 + 40, y0 + 140 + j * 70, x0 + 300, y0 + 166 + j * 70), 10, fill=LAV)
+        d.text((x0 + 500, y0 + 470), '€', font=font('a', 90), fill=INK, anchor='rm')
+        bx, by = x0 + 110, y0 + 540; glow = 8 * math.sin(t * 9)
+        d.ellipse((bx - 50 - glow, by - 60 - glow, bx + 50 + glow, by + 40 + glow), fill=YEL, outline=INK, width=6)
+        d.rectangle((bx - 22, by + 36, bx + 22, by + 70), fill=LAV, outline=INK, width=5)
+        fx, fy = x0 + 280, by; fl = 1 + .1 * math.sin(t * 13)
+        d.polygon([(fx - 40, fy + 50), (fx, fy - 70 * fl), (fx + 40, fy + 50)], fill=(80, 140, 255), outline=INK, width=5)
+        ks = back(min(1, max(0, (t - .35) / .3)))
+        if ks > 0:
+            st = Image.new('RGBA', (360, 120), (0, 0, 0, 0)); sd = ImageDraw.Draw(st)
+            sd.rounded_rectangle((4, 4, 356, 116), 24, outline=RED, width=10); sd.text((180, 62), 'RECLAMO', font=font('a', 72), fill=RED, anchor='mm')
+            st = st.rotate(14, Image.BICUBIC, expand=True); sc = 1 + 1.2 * (1 - ks)
+            st = st.resize((int(st.width * sc), int(st.height * sc))); img.paste(st, (int(x0 + w / 2 - st.width / 2 + 40), int(y0 + 300 - st.height / 2)), st)
+def art_mail(img, t, p):
+    """Busta del reclamo che vola con la data in evidenza (12/12)."""
+    d = ImageDraw.Draw(img); k = ease(min(1, t / .4)); cx = 540 - 500 * (1 - k); cy = 760 + 20 * math.sin(t * 6)
+    box = (cx - 300, cy - 190, cx + 300, cy + 190)
+    card(d, box, 20, WH)
+    d.line((box[0], box[1], cx, cy + 40, box[2], box[1]), fill=INK, width=9)
+    d.rounded_rectangle((cx + 120, cy + 80, cx + 280, cy + 160), 14, fill=YEL, outline=INK, width=6)
+    d.text((cx + 200, cy + 121), 'DATA', font=font('a', 46), fill=INK, anchor='mm')
+    for j in range(3): d.line((box[0] - 60 - j * 50, cy - 60 + j * 60, box[0] - 160 - j * 50, cy - 60 + j * 60), fill=LAV, width=10)
+def art_cap(img, t, p):
+    """Tocco di laurea con nappa che dondola sopra un libro (12/12: studenti fuori sede)."""
+    d = ImageDraw.Draw(img); k = back(min(1, t / .35))
+    if k < .05: return
+    cx, cy = 540, 760 + 10 * math.sin(t * 5)
+    bk = (cx - 280 * k, cy + 120 * k, cx + 280 * k, cy + 260 * k)
+    d.rectangle((bk[0] + 16, bk[1] + 18, bk[2] + 16, bk[3] + 18), fill=INK); d.rectangle(bk, fill=V1, outline=INK, width=9)
+    d.rectangle((bk[0] + 30 * k, bk[1] + 30 * k, bk[2] - 20 * k, bk[3] - 40 * k), fill=WH, outline=INK, width=5)
+    d.polygon([(cx - 170 * k, cy - 40 * k), (cx + 170 * k, cy - 40 * k), (cx + 150 * k, cy + 110 * k), (cx - 150 * k, cy + 110 * k)], fill=INK, outline=WH, width=6)
+    top = [(cx, cy - 230 * k), (cx + 330 * k, cy - 100 * k), (cx, cy + 20 * k), (cx - 330 * k, cy - 100 * k)]
+    d.polygon([(x + 14, y + 16) for x, y in top], fill=(8, 5, 30)); d.polygon(top, fill=INK, outline=WH, width=8)
+    if k > .9:
+        a = math.sin(t * 6) * .3; ex, ey = cx + 250 + math.sin(a) * 160, cy - 100 + math.cos(a) * 160
+        d.line((cx, cy - 100, cx + 250, cy - 100, ex, ey), fill=YEL, width=9)
+        d.rounded_rectangle((ex - 20, ey, ex + 20, ey + 70), 8, fill=YEL, outline=INK, width=5)
+        d.ellipse((cx - 22, cy - 122, cx + 22, cy - 78), fill=YEL, outline=INK, width=5)
+def art_calendar(img, t, p, day='31', month='DICEMBRE'):
+    """Calendario con il giorno cerchiato in rosso che si disegna (12/12: scadenze)."""
+    d = ImageDraw.Draw(img); k = back(min(1, t / .35))
+    if k < .05: return
+    cx, cy = 540, 780; w2, h2 = 300 * k, 330 * k
+    card(d, (cx - w2, cy - h2, cx + w2, cy + h2), 30, WH)
+    if k > .9:
+        d.rounded_rectangle((cx - w2, cy - h2, cx + w2, cy - h2 + 140), 30, fill=RED, outline=INK, width=8)
+        d.text((cx, cy - h2 + 72), month, font=font('a', 70), fill=WH, anchor='mm')
+        for ring in (-150, 150): d.rounded_rectangle((cx + ring - 18, cy - h2 - 40, cx + ring + 18, cy - h2 + 40), 12, fill=LAV, outline=INK, width=6)
+        d.text((cx, cy + 90), day, font=font('a', 300), fill=INK, anchor='mm')
+        e = min(1, max(0, (t - .3) / .5))
+        if e > 0: d.arc((cx - 210, cy - 110, cx + 210, cy + 290), -90, -90 + 360 * e, fill=RED, width=16)
+ARTS = {'calendar': art_calendar, 'bill': art_bill, 'mail': art_mail, 'cap': art_cap, 'house': art_house, 'stroller': art_stroller, 'plane': art_plane, 'coins': art_coins, 'piggy': art_piggy, 'phone': art_phone, 'box': art_box, 'receipt': art_receipt,
         'clock': art_clock, 'check': art_check, 'warn': art_warn, 'comment': art_comment, 'follow': art_follow, 'save': art_save}
 
 _logo = {}

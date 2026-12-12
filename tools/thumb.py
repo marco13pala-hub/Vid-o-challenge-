@@ -641,8 +641,80 @@ def andare_faccia():  # telefono a faccia in su sul cuscino, cerchi d'attesa + v
     tface(fc,800,1500,150,(140,58,36),(238,200,170),"bob","worried",(-1,-.5)); im.alpha_composite(fc)
     vignette(im,.45); return im
 
+# ===================== 12/12/2026: WEBORA money maker 016-018 =====================
+def w_coin(l,cx,cy,r):
+    l.ellipse(P(cx-r+8,cy-r+10,cx+r+8,cy+r+10),fill=INK); l.ellipse(P(cx-r,cy-r,cx+r,cy+r),fill=YEL,outline=INK,width=int(7*S))
+    l.ellipse(P(cx-r*.72,cy-r*.72,cx+r*.72,cy+r*.72),outline=(230,170,30),width=int(5*S))
+    l.text(P(cx,cy+4),"€",font=font("Anton-Regular.ttf",int(r*1.15)),fill=INK,anchor="mm")
+
+def webora016():  # bonus mamme: calendario 31 DICEMBRE cerchiato + pila di monete 60 € (indigo notte, rosso/giallo)
+    im=grad((10,6,44),(60,40,200)); im.alpha_composite(radial(540,1150,700,(255,120,140),90,1.5)); w_confetti(im,16)
+    w_hook(im,"720 €",YEL,WH,(255,120,150))
+    w_chip(im,750,"Mamma che lavora?",WH,INK,60)
+    cl=canvas(); c=ImageDraw.Draw(cl); kx,ky=390,1180; w2,h2=260,300
+    def cal(dd,col,o): dd.rounded_rectangle(P(kx-w2+o[0],ky-h2+o[1],kx+w2+o[0],ky+h2+o[1]),36,fill=col)
+    shadow(im,cal,(18,26),26,200)
+    c.rounded_rectangle(P(kx-w2,ky-h2,kx+w2,ky+h2),36,fill=WH,outline=INK,width=int(9*S))
+    c.rounded_rectangle(P(kx-w2,ky-h2,kx+w2,ky-h2+130),36,fill=RED,outline=INK,width=int(9*S)); c.rectangle(P(kx-w2+6,ky-h2+90,kx+w2-6,ky-h2+126),fill=RED)
+    c.text(P(kx,ky-h2+68),"DICEMBRE",font=font("Anton-Regular.ttf",76),fill=WH,anchor="mm")
+    for rx in (-140,140): c.rounded_rectangle(P(kx+rx-18,ky-h2-40,kx+rx+18,ky-h2+40),12,fill=LAV,outline=INK,width=int(6*S))
+    c.text(P(kx,ky+80),"31",font=font("Anton-Regular.ttf",260),fill=INK,anchor="mm")
+    c.ellipse(P(kx-190,ky-100,kx+190,ky+250),outline=RED,width=int(16*S))
+    im.alpha_composite(rot_layer(cl,-5,kx,ky))
+    ml=canvas(); m=ImageDraw.Draw(ml)
+    for j in range(5): w_coin(m,860,1400-j*62,95)
+    im.alpha_composite(ml)
+    w_chip(im,1020,"60 € AL MESE",GRN,WH,46,cx=850,rot=6)
+    w_chip(im,1560,"DOMANDA ENTRO IL 31",YEL,INK,52,cx=600,rot=-3)
+    w_logo(im,1680); vignette(im,.35); return im
+
+def webora017():  # reclamo bolletta: bolletta con timbro RECLAMO + monete che rientrano (viola acceso, rosso)
+    im=grad((88,64,240),(30,18,120)); im.alpha_composite(radial(540,1150,650,(214,208,255),130,1.4)); w_confetti(im,17)
+    w_hook(im,"90 €",YEL,WH,(40,20,140))
+    w_chip(im,750,"Reclamo senza risposta?",WH,INK,56)
+    bl=canvas(); b=ImageDraw.Draw(bl); x0,y0,w,h=230,900,520,640
+    def bill(dd,col,o): dd.rounded_rectangle(P(x0+o[0],y0+o[1],x0+w+o[0],y0+h+o[1]),26,fill=col)
+    shadow(im,bill,(18,26),26,200)
+    b.rounded_rectangle(P(x0,y0,x0+w,y0+h),26,fill=WH,outline=INK,width=int(9*S))
+    b.rounded_rectangle(P(x0,y0,x0+w,y0+100),26,fill=V2,outline=INK,width=int(9*S)); b.rectangle(P(x0+6,y0+60,x0+w-6,y0+96),fill=V2)
+    b.text(P(x0+w/2,y0+52),"BOLLETTA",font=font("Anton-Regular.ttf",64),fill=WH,anchor="mm")
+    for j in range(4): b.rounded_rectangle(P(x0+40,y0+150+j*66,x0+320,y0+176+j*66),10,fill=LAV)
+    b.text(P(x0+w-40,y0+560),"LUCE E GAS",font=font("Poppins-Bold.ttf",34),fill=INK,anchor="rm")
+    im.alpha_composite(rot_layer(bl,-4,x0+w/2,y0+h/2))
+    st=canvas(); t=ImageDraw.Draw(st); sx,sy=500,1270
+    t.rounded_rectangle(P(sx-230,sy-70,sx+230,sy+70),26,outline=RED,width=int(11*S)); t.text(P(sx,sy+4),"RECLAMO",font=font("Anton-Regular.ttf",96),fill=RED,anchor="mm")
+    im.alpha_composite(rot_layer(st,14,sx,sy))
+    ml=canvas(); m=ImageDraw.Draw(ml)
+    for (cx,cy,r) in ((850,1000,80),(905,1180,70),(830,1330,90)): w_coin(m,cx,cy,r)
+    im.alpha_composite(ml)
+    w_chip(im,1590,"NON DEVI CHIEDERLI",GRN,WH,52,cx=620,rot=-3)
+    w_logo(im,1690); vignette(im,.3); return im
+
+def webora018():  # studenti fuori sede: tocco di laurea su libri + casetta AFFITTO + 19% (indigo notte, verde)
+    im=grad((6,4,32),(40,26,150)); im.alpha_composite(radial(540,1180,680,(120,220,170),80,1.5)); w_confetti(im,18)
+    w_hook(im,"500 €",YEL,WH,(90,200,150))
+    w_chip(im,750,"Studi fuori sede?",WH,INK,60)
+    lay=canvas(); l=ImageDraw.Draw(lay); cx,cy=430,1200
+    for j,(col,wd) in enumerate(((V1,560),(GRN,520),(RED,580))):
+        y=cy+110+j*85; l.rounded_rectangle(P(cx-wd/2+12,y+14,cx+wd/2+12,y+80+14),14,fill=INK)
+        l.rounded_rectangle(P(cx-wd/2,y,cx+wd/2,y+80),14,fill=col,outline=INK,width=int(8*S)); l.rectangle(P(cx+wd/2-80,y+14,cx+wd/2-14,y+66),fill=WH,outline=INK,width=int(5*S))
+    l.polygon([tuple(P(cx-170,cy-20)),tuple(P(cx+170,cy-20)),tuple(P(cx+150,cy+110)),tuple(P(cx-150,cy+110))],fill=INK,outline=WH)
+    top=[(cx,cy-230),(cx+340,cy-90),(cx,cy+40),(cx-340,cy-90)]
+    l.polygon([tuple(P(x+14,y+16)) for x,y in top],fill=(4,2,20)); l.polygon([tuple(P(x,y)) for x,y in top],fill=INK,outline=WH,width=int(8*S))
+    l.line(P(cx,cy-90,cx+260,cy-90,cx+290,cy+120),fill=YEL,width=int(10*S)); l.rounded_rectangle(P(cx+270,cy+110,cx+310,cy+190),8,fill=YEL,outline=INK,width=int(5*S))
+    l.ellipse(P(cx-24,cy-114,cx+24,cy-66),fill=YEL,outline=INK,width=int(5*S))
+    im.alpha_composite(lay)
+    hl=canvas(); h=ImageDraw.Draw(hl); hx,hy=880,960
+    h.rectangle(P(hx-110+10,hy-40+12,hx+110+10,hy+140+12),fill=INK); h.rectangle(P(hx-110,hy-40,hx+110,hy+140),fill=WH,outline=INK,width=int(7*S))
+    h.polygon([tuple(P(hx-140,hy-30)),tuple(P(hx,hy-160)),tuple(P(hx+140,hy-30))],fill=V1,outline=INK,width=int(7*S))
+    h.rounded_rectangle(P(hx-30,hy+50,hx+30,hy+140),8,fill=V2,outline=INK,width=int(5*S))
+    h.text(P(hx,hy+15),"AFFITTO",font=font("Poppins-Bold.ttf",34),fill=GRN,anchor="mm")
+    im.alpha_composite(hl)
+    w_chip(im,1615,"19% DELL'AFFITTO TORNA",YEL,INK,48,cx=560,rot=-3)
+    w_logo(im,1690); vignette(im,.35); return im
+
 if __name__=="__main__":
     which,out=sys.argv[1],sys.argv[2]
-    im={"amare-0312":amare,"webora-009":webora,"andare-7":andare,"webora-010":webora010,"webora-011":webora011,"webora-012":webora012,"dalui-chat":dalui_chat,"amare-nuova":amare_nuova,"andare-domenica":andare_domenica,"webora-013":webora013,"webora-014":webora014,"webora-015":webora015,"dalui-23":dalui_23,"amare-cancella":amare_cancella,"andare-faccia":andare_faccia}[which]()
+    im={"amare-0312":amare,"webora-009":webora,"andare-7":andare,"webora-010":webora010,"webora-011":webora011,"webora-012":webora012,"dalui-chat":dalui_chat,"amare-nuova":amare_nuova,"andare-domenica":andare_domenica,"webora-013":webora013,"webora-014":webora014,"webora-015":webora015,"webora-016":webora016,"webora-017":webora017,"webora-018":webora018,"dalui-23":dalui_23,"amare-cancella":amare_cancella,"andare-faccia":andare_faccia}[which]()
     grain(im.resize((W,H),Image.LANCZOS) if False else im,0).resize((W,H),Image.LANCZOS).save(out)
     g=grain(Image.open(out),5); g.save(out); print("ok",out)

@@ -40,3 +40,10 @@ Fonti = blog di vendor/tool (di parte; le loro statistiche NON le uso, solo gli 
 - Schema da salvataggio: lista numerata "Tre errori [nicchia] che ti costano [risultato]"; ultimo fotogramma "Salva questo" + CTA salva ripetuta in didascalia; "do not tease without delivering" - https://smmcompare.com/blog/instagram-reels-hooks-that-get-saves-2026
 - Le promesse di guadagno rendono i reel di finanza "borderline" (meno raccomandati ai non follower): affermazione del vendor, non verificata, ma coerente con la regola di onesta' - creatorhouse.app (sopra)
 Cosa applico oggi: importo vero e preciso nel gancio (gia' regola di Marco), condizioni e limite detti chiaramente, passi numerati 1-2-3, "Salvalo" con motivo anche in didascalia.
+
+## 12/12/2026 (ricerca: money/finance reels, formati che crescono)
+- Gancio che apre con un conto, una ricevuta o un errore, "never a promise"; niente rendimenti promessi (creatorhouse.app/blog/instagram-reel-hooks-money-finance-2026). Applicato: "<importo> € facili?" seguito subito dalla condizione e dal limite.
+- Lista numerata vuota a schermo dal secondo zero che si riempie mentre si parla, senza introduzione (tryvolume.app/working/money, dati di vendor). Applicato: passi 1-2-3 con parola gigante.
+- Classifica in ordine crescente con il migliore alla fine "watch till the end" (tryvolume.app/working/money). Da provare: "3 rimborsi che ti spettano, il terzo e' il piu' grosso".
+- Obiettivo grande tagliato in importi piccoli a settimana o mese, con tabella per fasce (tryvolume.app/working/money/big-money-goal-cut-into-weekly-amounts). Applicato in 016: "60 € al mese, fino a 720".
+- Cosa applico oggi: g2 sempre come conto ("60 € al mese, fino a 720"; "19% dell'affitto, fino a 500"), nessuna promessa.

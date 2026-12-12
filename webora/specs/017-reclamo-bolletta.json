@@ -1,0 +1,133 @@
+{
+ "id": "017-reclamo-bolletta",
+ "metodo": "Indennizzo automatico ARERA (TIQV, delibera 399/2025/R/com, in vigore dal 1/1/2026): se il venditore di luce o gas risponde al reclamo scritto oltre 30 giorni, 30 euro (oltre il doppio: 60, oltre il triplo: 90), scalati nella prima bolletta utile",
+ "fonte": [
+  "https://www.arera.it/fileadmin/allegati/docs/25/399-2025-R-com-ALLEGATO_A.pdf",
+  "https://quifinanza.it/info-utili/bollette-luce-gas-reclami-indennizzi-arera/952559/amp/",
+  "https://brocardi.it/notizie-giuridiche/bollette-oggi-puoi-fare-reclamo-facilmente-spetta-anche-rimborso/6482.html"
+ ],
+ "scenes": [
+  {
+   "art": "bill",
+   "say": "Novanta euro facili? Reclamo sulla bolletta, e nessuno ti risponde?",
+   "words": [
+    "*90 €",
+    "*FACILI?",
+    "RECLAMO",
+    "*SENZA RISPOSTA?"
+   ]
+  },
+  {
+   "art": "clock",
+   "say": "Luce e gas: il venditore ha trenta giorni. Se tarda, fino a novanta euro.",
+   "words": [
+    "LUCE E GAS:",
+    "*30 GIORNI",
+    "SE TARDA",
+    "FINO A",
+    "*90 €"
+   ]
+  },
+  {
+   "art": "coins",
+   "say": "E il bello? Non devi chiederli: arrivano da soli.",
+   "words": [
+    "E IL BELLO?",
+    "*NON DEVI",
+    "*CHIEDERLI",
+    "ARRIVANO",
+    "*DA SOLI"
+   ]
+  },
+  {
+   "art": "follow",
+   "say": "Vuoi risparmiare, o fare soldi? Seguimi: qui trovi soldi veri.",
+   "words": [
+    "VUOI",
+    "*RISPARMIARE",
+    "O FARE",
+    "*SOLDI?",
+    "*SEGUIMI"
+   ],
+   "cta": true
+  },
+  {
+   "art": "mail",
+   "say": "Uno. Fai il reclamo per iscritto, e tieni la data.",
+   "words": [
+    "1.",
+    "*PER ISCRITTO",
+    "E TIENI",
+    "*LA DATA"
+   ]
+  },
+  {
+   "art": "clock",
+   "say": "Due. Oltre trenta giorni senza risposta: trenta euro.",
+   "words": [
+    "2.",
+    "OLTRE 30 GIORNI?",
+    "*30 €"
+   ]
+  },
+  {
+   "art": "coins",
+   "say": "Tre. Oltre sessanta giorni, sessanta. Oltre novanta, novanta.",
+   "words": [
+    "3.",
+    "OLTRE 60?",
+    "*60 €",
+    "OLTRE 90?",
+    "*90 €"
+   ]
+  },
+  {
+   "art": "receipt",
+   "say": "Li trovi scalati nella prima bolletta utile.",
+   "words": [
+    "SCALATI",
+    "NELLA PRIMA",
+    "*BOLLETTA"
+   ]
+  },
+  {
+   "art": "warn",
+   "say": "Il limite: niente, per forza maggiore o colpa tua.",
+   "words": [
+    "FORZA MAGGIORE?",
+    "COLPA TUA?",
+    "*NIENTE"
+   ]
+  },
+  {
+   "art": "save",
+   "say": "Salvalo, per il prossimo reclamo.",
+   "words": [
+    "*SALVALO",
+    "PER IL PROSSIMO",
+    "*RECLAMO"
+   ],
+   "cta": true
+  },
+  {
+   "art": "piggy",
+   "say": "Seguimi: ogni giorno un nuovo metodo.",
+   "words": [
+    "*SEGUIMI",
+    "OGNI GIORNO",
+    "*UN NUOVO",
+    "*METODO"
+   ],
+   "cta": true
+  },
+  {
+   "art": "bill",
+   "say": "Novanta euro? Prima, fai il reclamo per iscritto.",
+   "words": [
+    "*90 €?",
+    "FAI IL RECLAMO",
+    "*PER ISCRITTO"
+   ]
+  }
+ ]
+}

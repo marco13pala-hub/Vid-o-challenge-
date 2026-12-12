@@ -1,0 +1,135 @@
+{
+ "id": "016-bonus-mamme",
+ "metodo": "Nuovo bonus mamme 2026 INPS: 60 euro al mese, fino a 720 euro, madri lavoratrici con 2 figli (il piu' piccolo sotto i 10 anni) o 3+ (sotto i 18), redditi da lavoro fino a 40.000 euro, domanda entro il 31/12/2026",
+ "fonte": [
+  "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.nuovo-bonus-mamme-2026.html",
+  "https://www.cecchinatohr.it/bonus-mamme-2026-60-euro-al-mese-domanda-allinps-entro-il-31-dicembre/",
+  "https://centrofiscale.com/bonus-mamme/"
+ ],
+ "scenes": [
+  {
+   "art": "coins",
+   "say": "Settecentoventi euro facili? Se sei una mamma che lavora, possono spettarti.",
+   "words": [
+    "*720 €",
+    "*FACILI?",
+    "MAMMA",
+    "*CHE LAVORA?"
+   ]
+  },
+  {
+   "art": "piggy",
+   "say": "Sessanta euro al mese, fino a settecentoventi. Ma solo se fai domanda.",
+   "words": [
+    "*60 €",
+    "AL MESE",
+    "FINO A",
+    "*720 €",
+    "SOLO SE",
+    "*LA CHIEDI"
+   ]
+  },
+  {
+   "art": "calendar",
+   "say": "E la scadenza è vicina: il trentuno dicembre.",
+   "words": [
+    "SCADENZA:",
+    "*31",
+    "*DICEMBRE"
+   ]
+  },
+  {
+   "art": "follow",
+   "say": "Vuoi risparmiare, o fare soldi? Seguimi, e non perderti il prossimo.",
+   "words": [
+    "VUOI",
+    "*RISPARMIARE",
+    "O FARE",
+    "*SOLDI?",
+    "*SEGUIMI"
+   ],
+   "cta": true
+  },
+  {
+   "art": "check",
+   "say": "Uno. Almeno due figli, il più piccolo sotto i dieci anni.",
+   "words": [
+    "1.",
+    "*2 FIGLI",
+    "IL PIÙ PICCOLO",
+    "*SOTTO I 10"
+   ]
+  },
+  {
+   "art": "receipt",
+   "say": "Due. Reddito da lavoro fino a quarantamila euro.",
+   "words": [
+    "2.",
+    "REDDITO",
+    "FINO A",
+    "*40.000 €"
+   ]
+  },
+  {
+   "art": "phone",
+   "say": "Tre. Fai domanda sul sito dell'Inps, o al patronato.",
+   "words": [
+    "3.",
+    "*SITO INPS",
+    "O PATRONATO"
+   ],
+   "msg": [
+    "INPS",
+    "Nuovo bonus mamme 2026"
+   ]
+  },
+  {
+   "art": "coins",
+   "say": "Niente tasse, e non conta per l'Isee.",
+   "words": [
+    "*ZERO TASSE",
+    "NON CONTA",
+    "PER L'ISEE"
+   ]
+  },
+  {
+   "art": "warn",
+   "say": "Il limite: con tre figli e il posto fisso, questo bonus non spetta.",
+   "words": [
+    "3 FIGLI",
+    "E POSTO FISSO?",
+    "*NON SPETTA"
+   ]
+  },
+  {
+   "art": "save",
+   "say": "Salvalo, prima del trentuno.",
+   "words": [
+    "*SALVALO",
+    "PRIMA DEL",
+    "*31"
+   ],
+   "cta": true
+  },
+  {
+   "art": "piggy",
+   "say": "Seguimi: ogni giorno un nuovo metodo.",
+   "words": [
+    "*SEGUIMI",
+    "OGNI GIORNO",
+    "*UN NUOVO",
+    "*METODO"
+   ],
+   "cta": true
+  },
+  {
+   "art": "calendar",
+   "say": "Settecentoventi euro? Fai domanda, prima di Capodanno.",
+   "words": [
+    "*720 €?",
+    "FAI DOMANDA",
+    "*ENTRO IL 31"
+   ]
+  }
+ ]
+}

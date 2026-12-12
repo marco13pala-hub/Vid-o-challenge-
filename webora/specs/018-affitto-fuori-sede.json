@@ -1,0 +1,131 @@
+{
+ "id": "018-affitto-fuori-sede",
+ "metodo": "Detrazione 19% affitto studenti universitari fuori sede (art. 15 c.1 lett. i-sexies TUIR): spesa max 2.633 euro, fino a 500,27 euro l'anno; almeno 100 km e provincia diversa, contratto registrato, pagamento tracciabile; la puo' usare il genitore se lo studente e' a carico; 730 righi E8-E10 codice 18",
+ "fonte": [
+  "https://www.money.it/modello-730-2026-detrazione-affitto-studenti-fuori-sede-guida",
+  "https://www.orizzontescuola.it/affitto-studenti-fuori-sede-come-recuperare-fino-a-500-euro-con-la-detrazione-nel-730/",
+  "https://quifinanza.it/fisco-tasse/bonus-fiscali/bonus-affitto-studenti-fuori-sede-2026/1013465/"
+ ],
+ "scenes": [
+  {
+   "art": "cap",
+   "say": "Cinquecento euro facili? Studi lontano da casa, e paghi l'affitto?",
+   "words": [
+    "*500 €",
+    "*FACILI?",
+    "STUDI",
+    "*FUORI SEDE?"
+   ]
+  },
+  {
+   "art": "house",
+   "say": "Il diciannove per cento dell'affitto torna a te. Fino a cinquecento euro l'anno.",
+   "words": [
+    "*19%",
+    "DELL'AFFITTO",
+    "FINO A",
+    "*500 €"
+   ]
+  },
+  {
+   "art": "phone",
+   "say": "Niente redditi? Lo scaricano i tuoi, se sei a carico.",
+   "words": [
+    "NIENTE REDDITI?",
+    "*LO SCARICANO",
+    "*I TUOI"
+   ],
+   "msg": [
+    "Mamma",
+    "Lo mettiamo nel 730?"
+   ]
+  },
+  {
+   "art": "follow",
+   "say": "Vuoi risparmiare, o fare soldi? Seguimi.",
+   "words": [
+    "VUOI",
+    "*RISPARMIARE",
+    "O FARE",
+    "*SOLDI?",
+    "*SEGUIMI"
+   ],
+   "cta": true
+  },
+  {
+   "art": "check",
+   "say": "Uno. Almeno cento chilometri da casa, e un'altra provincia.",
+   "words": [
+    "1.",
+    "*100 KM",
+    "E UN'ALTRA",
+    "PROVINCIA"
+   ]
+  },
+  {
+   "art": "receipt",
+   "say": "Due. Contratto registrato, anche per una stanza sola.",
+   "words": [
+    "2.",
+    "CONTRATTO",
+    "*REGISTRATO"
+   ]
+  },
+  {
+   "art": "coins",
+   "say": "Tre. Paga con il bonifico, non in contanti.",
+   "words": [
+    "3.",
+    "*BONIFICO",
+    "NO CONTANTI"
+   ]
+  },
+  {
+   "art": "cap",
+   "say": "Poi va nel settecentotrenta, codice diciotto.",
+   "words": [
+    "NEL",
+    "*730",
+    "CODICE 18"
+   ]
+  },
+  {
+   "art": "warn",
+   "say": "Il limite: le università telematiche non valgono.",
+   "words": [
+    "TELEMATICA?",
+    "*NON VALE"
+   ]
+  },
+  {
+   "art": "save",
+   "say": "Salvalo, per il prossimo settecentotrenta.",
+   "words": [
+    "*SALVALO",
+    "PER IL PROSSIMO",
+    "*730"
+   ],
+   "cta": true
+  },
+  {
+   "art": "piggy",
+   "say": "Seguimi: ogni giorno un nuovo metodo.",
+   "words": [
+    "*SEGUIMI",
+    "OGNI GIORNO",
+    "*UN NUOVO",
+    "*METODO"
+   ],
+   "cta": true
+  },
+  {
+   "art": "house",
+   "say": "Cinquecento euro? Tieni il contratto, e i bonifici.",
+   "words": [
+    "*500 €?",
+    "CONTRATTO",
+    "*E BONIFICI"
+   ]
+  }
+ ]
+}

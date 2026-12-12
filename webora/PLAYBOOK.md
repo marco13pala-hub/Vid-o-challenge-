@@ -49,3 +49,10 @@ Aggiornato ogni giorno dall'agente (vedi LEARNING.md nella radice del repo). Sta
 - Regola 14 (nuova, schema virale con fonte, virali.md 11/12): cifra precisa e passi numerati, niente promesse di risultato; CTA salva ripetuta in didascalia. Stato: IPOTESI.
 - Test di oggi: filone (detrazione 013 / lavoretto 014 / bonus 015) a parita' di formato fast.py, 33-34 s.
 - Processo: parole nella pillola verde max 800 px (fast.py); voce Nicola 1.2 da LEARNING 11/12; durata 33-34 s con 12 scene a 1.2.
+
+## Aggiornamento 12/12 (dati: 15 video; primi 3 money maker usciti)
+- Regola 15 (nuova): il filone MONEY MAKER distribuisce meglio delle curiosita' per titolari: reach media 64 contro 18, visione 5,3 contro 3,7 s (n=3 contro 3). Stato: IPOTESI coerente.
+- Regola 16 (nuova): "detrazione nel 730 + affitto" (013) e' il miglior video di sempre (reach 117, ER 2,56%, 3 like, 5,95 s). Serie vincente aperta: 018 (fuori sede) oggi, poi variante (b) stesso tema con gancio diverso entro il 14/12. Stato: IPOTESI (n=1).
+- Regola 13 (gancio "<importo> € facili?"): 3 su 3 video money maker sopra la reach dei 3 precedenti. Stato: regola fissa, effetto positivo coerente.
+- Regola 17 (nuova, schema virale con fonte, virali.md 12/12): aprire con un conto o un errore, mai con una promessa; numeri che si riempiono a schermo. Gia' in linea col formato. Stato: IPOTESI.
+- Osservazione da non usare ancora: le 08:00 sono state lo slot migliore in 4 giorni su 5, ma coincidono col primo post del giorno.

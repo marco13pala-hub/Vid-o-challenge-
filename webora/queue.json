@@ -503,6 +503,138 @@
    "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/11b7cff691ac3e94800128dbd86bfaa96d0ca08d/webora/videos/015-bonus-nuovi-nati-cop.mp4",
    "isAiGenerated_verificato": true,
    "thumbnailOffset_verificato": 100
+  },
+  {
+   "scene": 12,
+   "hook_type": "importo facili + scadenza",
+   "thumb_offset_ms": 100,
+   "isAiGenerated": true,
+   "motore": "webora/fast.py",
+   "voce_tts": "Kokoro im_nicola via tools/tts.py, velocita' 1.2 (webora/fast.py, Marco 11/12)",
+   "cta": "mezzo: SEGUIMI per risparmiare o fare soldi (art follow) | chiusura: SALVA + 'Seguimi: ogni giorno un nuovo metodo.' | chiusa ad anello",
+   "variabile_testata": "filone/argomento (oggi: scadenza vicina, rimborso automatico, variante di 013) a parita' di formato fast.py; 018 = variante 'serie vincente' di 013 (stesso tema affitto, pubblico nuovo)",
+   "stato": "da programmare",
+   "file": "016-bonus-mamme-cop.mp4",
+   "durata_s": 35.3,
+   "metodo": "Nuovo bonus mamme 2026 INPS",
+   "importo": "720 € (60 € al mese per max 12 mesi), redditi da lavoro fino a 40.000 €, 2 figli (piu' piccolo <10) o 3+ (<18), domanda entro 31/12/2026",
+   "fonte_importo": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.nuovo-bonus-mamme-2026.html",
+   "fonti": [
+    "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.nuovo-bonus-mamme-2026.html",
+    "https://www.cecchinatohr.it/bonus-mamme-2026-60-euro-al-mese-domanda-allinps-entro-il-31-dicembre/",
+    "https://centrofiscale.com/bonus-mamme/"
+   ],
+   "filone": "bonus ufficiali con scadenza (entrata)",
+   "ganci": [
+    {
+     "s": 0.0,
+     "testo": "720 € facili? Mamma che lavora?"
+    },
+    {
+     "s": 4.3,
+     "testo": "60 € al mese, fino a 720 €, solo se la chiedi"
+    },
+    {
+     "s": 8.3,
+     "testo": "Scadenza: 31 dicembre"
+    }
+   ],
+   "seguimi_s": 10.9,
+   "salva_s": 28.0,
+   "copertina": "webora/videos/016-copertina.png",
+   "thumb_type": "copertina curata: calendario 31 DICEMBRE cerchiato + pila di monete + 60 € AL MESE (indigo notte)",
+   "slot": "2026-12-12 08:00",
+   "score": "87 (gancio 18, ritmo 22, storia 13, visivo 13, emozione 8, condivisione 8, chiarezza 5)",
+   "primo_commento": "Lo sapevi che il bonus mamme va chiesto entro il 31 dicembre?",
+   "didascalia": "720 € facili? Se sei una mamma che lavora.\nÈ il nuovo bonus mamme 2026 dell'INPS: 60 € al mese, fino a 720 €, per lavoratrici con almeno 2 figli (il più piccolo sotto i 10 anni; con 3 o più figli, sotto i 18) e redditi da lavoro fino a 40.000 €. Esente da tasse, non conta per l'ISEE.\nIl limite: va chiesto entro il 31 dicembre 2026 sul sito INPS o al patronato (entro il 31 gennaio 2027 solo se i requisiti arrivano a dicembre). Con 3 o più figli e contratto a tempo indeterminato non spetta, e le lavoratrici domestiche sono escluse. Fonte: scheda INPS \"Nuovo bonus mamme 2026\".\n\nSeguimi per risparmiare e fare soldi: ogni giorno un nuovo metodo.\nSalvalo: hai tempo fino al 31 dicembre.\n\n#bonus #mamme #risparmio #soldiextra #educazionefinanziaria"
+  },
+  {
+   "scene": 12,
+   "hook_type": "importo facili + trabocchetto",
+   "thumb_offset_ms": 100,
+   "isAiGenerated": true,
+   "motore": "webora/fast.py",
+   "voce_tts": "Kokoro im_nicola via tools/tts.py, velocita' 1.2 (webora/fast.py, Marco 11/12)",
+   "cta": "mezzo: SEGUIMI per risparmiare o fare soldi (art follow) | chiusura: SALVA + 'Seguimi: ogni giorno un nuovo metodo.' | chiusa ad anello",
+   "variabile_testata": "filone/argomento (oggi: scadenza vicina, rimborso automatico, variante di 013) a parita' di formato fast.py; 018 = variante 'serie vincente' di 013 (stesso tema affitto, pubblico nuovo)",
+   "stato": "da programmare",
+   "file": "017-reclamo-bolletta-cop.mp4",
+   "durata_s": 34.7,
+   "metodo": "Indennizzo automatico ARERA per reclamo luce/gas senza risposta in 30 giorni",
+   "importo": "90 € (30 base oltre 30 gg, 60 oltre il doppio, 90 oltre il triplo dello standard), scalati in bolletta",
+   "fonte_importo": "https://www.arera.it/fileadmin/allegati/docs/25/399-2025-R-com-ALLEGATO_A.pdf (TIQV in vigore dal 1/1/2026, art. 15.1, 19.1-19.2, 20, 21.1)",
+   "fonti": [
+    "https://www.arera.it/fileadmin/allegati/docs/25/399-2025-R-com-ALLEGATO_A.pdf",
+    "https://quifinanza.it/info-utili/bollette-luce-gas-reclami-indennizzi-arera/952559/amp/",
+    "https://brocardi.it/notizie-giuridiche/bollette-oggi-puoi-fare-reclamo-facilmente-spetta-anche-rimborso/6482.html"
+   ],
+   "filone": "rimborsi per legge / bollette (entrata)",
+   "ganci": [
+    {
+     "s": 0.0,
+     "testo": "90 € facili? Reclamo senza risposta?"
+    },
+    {
+     "s": 3.9,
+     "testo": "Luce e gas: 30 giorni, se tarda fino a 90 €"
+    },
+    {
+     "s": 7.9,
+     "testo": "E il bello? Non devi chiederli"
+    }
+   ],
+   "seguimi_s": 10.4,
+   "salva_s": 27.8,
+   "copertina": "webora/videos/017-copertina.png",
+   "thumb_type": "copertina curata: bolletta con timbro RECLAMO + monete + NON DEVI CHIEDERLI (viola acceso)",
+   "slot": "2026-12-12 13:00",
+   "score": "84 (gancio 17, ritmo 22, storia 13, visivo 13, emozione 7, condivisione 7, chiarezza 5)",
+   "primo_commento": "Hai mai fatto un reclamo per la bolletta? Ti hanno risposto in tempo?",
+   "didascalia": "90 € facili? Se il venditore di luce o gas non risponde al tuo reclamo.\nCon le regole ARERA in vigore dal 2026, il venditore deve rispondere al reclamo scritto entro 30 giorni. Se tarda, ti spetta un indennizzo automatico: 30 €, che diventano 60 € oltre i 60 giorni e fino a 90 € oltre i 90. Lo scala dalla prima bolletta utile, senza che tu lo chieda.\nIl limite: vale per luce e gas e per i reclami scritti; non spetta per forza maggiore o se il ritardo dipende da te o da terzi. Fonte: ARERA, Testo integrato qualità della vendita (delibera 399/2025/R/com).\n\nSeguimi per risparmiare e fare soldi: ogni giorno un nuovo metodo.\nSalvalo: ti serve al prossimo reclamo.\n\n#bollette #luceegas #risparmio #soldiextra #risparmiare"
+  },
+  {
+   "scene": 12,
+   "hook_type": "importo facili + trabocchetto",
+   "thumb_offset_ms": 100,
+   "isAiGenerated": true,
+   "motore": "webora/fast.py",
+   "voce_tts": "Kokoro im_nicola via tools/tts.py, velocita' 1.2 (webora/fast.py, Marco 11/12)",
+   "cta": "mezzo: SEGUIMI per risparmiare o fare soldi (art follow) | chiusura: SALVA + 'Seguimi: ogni giorno un nuovo metodo.' | chiusa ad anello",
+   "variabile_testata": "filone/argomento (oggi: scadenza vicina, rimborso automatico, variante di 013) a parita' di formato fast.py; 018 = variante 'serie vincente' di 013 (stesso tema affitto, pubblico nuovo)",
+   "stato": "da programmare",
+   "file": "018-affitto-fuori-sede-cop.mp4",
+   "durata_s": 34.2,
+   "metodo": "Detrazione 19% affitto universitari fuori sede",
+   "importo": "500 € (19% di max 2.633 € = 500,27 €), 100 km e provincia diversa, contratto registrato, pagamento tracciabile",
+   "fonte_importo": "https://www.orizzontescuola.it/affitto-studenti-fuori-sede-come-recuperare-fino-a-500-euro-con-la-detrazione-nel-730/",
+   "fonti": [
+    "https://www.money.it/modello-730-2026-detrazione-affitto-studenti-fuori-sede-guida",
+    "https://www.orizzontescuola.it/affitto-studenti-fuori-sede-come-recuperare-fino-a-500-euro-con-la-detrazione-nel-730/",
+    "https://quifinanza.it/fisco-tasse/bonus-fiscali/bonus-affitto-studenti-fuori-sede-2026/1013465/"
+   ],
+   "filone": "detrazioni dimenticate (risparmio) - variante serie vincente di 013",
+   "ganci": [
+    {
+     "s": 0.0,
+     "testo": "500 € facili? Studi fuori sede?"
+    },
+    {
+     "s": 3.7,
+     "testo": "19% dell'affitto, fino a 500 € l'anno"
+    },
+    {
+     "s": 8.1,
+     "testo": "Niente redditi? Lo scaricano i tuoi"
+    }
+   ],
+   "seguimi_s": 10.8,
+   "salva_s": 26.5,
+   "copertina": "webora/videos/018-copertina.png",
+   "thumb_type": "copertina curata: tocco di laurea su libri + casetta AFFITTO + 19% (indigo notte, verde)",
+   "slot": "2026-12-12 19:00",
+   "score": "85 (gancio 18, ritmo 22, storia 13, visivo 13, emozione 7, condivisione 7, chiarezza 5)",
+   "primo_commento": "Studi fuori sede? Quanti chilometri sei da casa?",
+   "didascalia": "500 € facili? Se studi all'università lontano da casa e paghi l'affitto.\nÈ la detrazione del 19% sull'affitto degli universitari fuori sede: su un massimo di 2.633 € di canone l'anno, fino a 500,27 € nel 730 (righi E8-E10, codice 18). Se lo studente è a carico, la usa il genitore che paga.\nIl limite: servono almeno 100 km e una provincia diversa, contratto registrato e pagamento tracciabile; le università telematiche non valgono, e la detrazione scala solo le tasse che paghi. Fonti: Money.it, Orizzonte Scuola, QuiFinanza (guide 2026).\n\nSeguimi per risparmiare e fare soldi: ogni giorno un nuovo metodo.\nSalvalo: ti serve al prossimo 730.\n\n#studenti #universita #affitto #risparmio #educazionefinanziaria"
   }
  ]
 }

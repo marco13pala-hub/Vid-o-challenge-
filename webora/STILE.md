@@ -26,3 +26,7 @@
 ## 11/12 (video 013-015, money maker)
 - fast.py: nuovi disegni art_house (casa con chiave e targhetta AFFITTO) e art_stroller (carrozzina che dondola con cuore); art "phone" accetta "msg": [titolo, testo] dallo spec; parole "*" con "cta": true limitate a 800 px (prima "RISPARMIARE" usciva dallo schermo).
 - tools/thumb.py: helper w_hook(importo, FACILI?) + copertine webora-013 (casa e chiave, indigo notte), webora-014 (buoni Libretto Famiglia, lavanda), webora-015 (carrozzina + calendario, viola).
+
+## 12/12 (video 016-018, money maker)
+- fast.py: nuovi disegni art_calendar (calendario con il giorno cerchiato in rosso che si disegna; default 31 DICEMBRE), art_bill (bolletta luce e gas con lampadina, fiamma e timbro RECLAMO), art_mail (busta che vola con etichetta DATA), art_cap (tocco di laurea con nappa su libro, bordo bianco per staccarsi dallo sfondo scuro).
+- tools/thumb.py: helper w_coin + copertine webora-016 (calendario 31 + pila di monete, indigo notte), webora-017 (bolletta con timbro RECLAMO + monete, viola acceso), webora-018 (tocco di laurea su libri + casetta AFFITTO, indigo notte con alone verde).

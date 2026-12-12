@@ -179,3 +179,31 @@ Gancio con una cifra precisa o un errore con nome, non una promessa di risultato
 - Copertine: casa + chiave (indigo notte), buoni Libretto Famiglia (lavanda chiara), carrozzina + calendario 120 GIORNI (viola); controllate a piena grandezza e a 270 px; spostati i bollini che toccavano casa e ruote.
 - Punteggi: 013 85, 014 84, 015 86. Onesta': importi dalle fonti, "fino a" e condizioni nella scena 2 e nei passi, limite detto in una frase.
 - Buffer: 013 -> 6b1b7c61661563a3c2833007 (08:00), 014 -> 6b1b7c6c8bef3245b356eff6 (13:00), 015 -> 6b1b7c6d04d05f6a736d5708 (19:00); source -cop.mp4, thumbnailOffset 100 e isAiGenerated true verificati nella risposta. Primo commento da incollare a mano (piano gratuito).
+
+## 12/12/2026 - video 016-018 (secondo giorno MONEY MAKER, fast.py)
+### Dati (Buffer, aggiornati 11/12 21:18 UTC; i video del 11/12 hanno meno di 24 h)
+- 013 AFFITTO UNDER 31 (08:00): 124 visualizzazioni, reach 117, 3 like (i primi in assoluto su WEBORA), ER 2,56%, tempo medio 5,95 s su 34 s: miglior video di sempre su reach, ER e visione.
+- 015 BONUS NUOVI NATI (19:00): 60 visualizzazioni, reach 56, 3,97 s. 014 LIBRETTO FAMIGLIA (13:00): 20 visualizzazioni, 5,86 s. 0 commenti, salvataggi, condivisioni su tutti.
+- Confronto (n=3 per gruppo, solo ipotesi): money maker reach media 64, visione 5,3 s; ultimi 3 vecchi (010-012) reach media 18, visione 3,7 s. Lo slot delle 08:00 e' stato il migliore in 4 giorni su 5 (007, 010, 013), ma e' sempre anche il primo del giorno: non separabile dal tema.
+- Buffer non da' visite al profilo ne' nuovi follower: non stimati.
+### Virali (virali.md 12/12)
+Gancio che apre con un conto o un errore, mai una promessa; lista o tabella che si riempie a schermo; obiettivo grande tagliato in importi piccoli (tryvolume.app, creatorhouse.app: dati di vendor su piccoli campioni).
+### Decisione e variabile testata
+- 013 supera di oltre 1,5 volte l'ER mediano (0%): SERIE VINCENTE. 018 = variante (a) di 013: stesso formato, stesso tema (affitto + detrazione nel 730), pubblico nuovo (universitari fuori sede).
+- Variabile del giorno (una sola, formato fisso): l'ARGOMENTO. 016 = bonus con scadenza tra 19 giorni (urgenza vera), 017 = rimborso automatico per legge (bollette), 018 = controllo vicino al vincitore.
+- Risultato atteso: 018 con reach e visione vicine a 013 (oltre 100 e oltre 5 s) se il tema affitto/730 e' cio' che ha funzionato; 016 sopra 015 sulla visione se l'urgenza della scadenza trattiene.
+- Scartati: canone Rai senza TV (90 €, scadenza 31/1/2027, ottimo per un prossimo giorno, ma stesso importo di 017); bonus Natale 100 € (non esiste nel 2026: misura solo 2024, studiopiro.it, stranieriditalia.com); servizio civile (bando chiuso il 6/11).
+### Ganci 2 e 3 (5 alternative, voto 0-12 sui criteri di LEARNING.md)
+- 016: [rilancio] "60 € al mese, fino a 720 €, solo se la chiedi" 11 (g2) | [scadenza] "Scadenza: 31 dicembre" 11 (g3) | [trabocchetto] "In busta paga non arriva nulla" 9 | [numero] "Esente da tasse" 7 | [domanda] "Hai due figli?" 6.
+- 017: [rilancio] "Luce e gas: 30 giorni, se tarda fino a 90 €" 10 (g2) | [trabocchetto] "E il bello? Non devi chiederli" 11 (g3) | [errore] "Reclamo al telefono? Non conta" 8 (scartato: il TIQV ammette anche moduli web; non verificato) | [numero] "Trenta, sessanta, novanta" 8 | [domanda] "Ti hanno risposto?" 6.
+- 018: [rilancio] "19% dell'affitto, fino a 500 € l'anno" 11 (g2) | [trabocchetto] "Niente redditi? Lo scaricano i tuoi" 10 (g3) | [condizione] "100 km da casa? Ti spetta" 9 | [numero] "Codice 18 nel 730" 7 | [domanda] "Paghi in contanti?" 7.
+### Fonti verificate oggi (lette)
+- Bonus mamme 2026: scheda INPS (60 € mensili per max 12 mensilita') + cecchinatohr.it e centrofiscale.com (720 €, 2 figli col piu' piccolo sotto i 10 o 3+ sotto i 18, redditi da lavoro fino a 40.000 €, non imponibile e fuori ISEE, domanda entro 31/12/2026, 31/1/2027 se requisiti maturati a dicembre; esclusi mesi a tempo indeterminato con 3+ figli e lavoratrici domestiche).
+- ARERA: TIQV allegato A delibera 399/2025/R/com "In vigore dal 1 gennaio 2026": art. 15.1 risposta motivata ai reclami scritti 30 giorni solari; art. 19.1 indennizzo automatico base 30 €; art. 19.2 doppio oltre il doppio dello standard, triplo oltre il triplo; art. 20 esclusioni (forza maggiore, cliente o terzi); art. 21.1 detrazione nella prima bolletta utile. Conferme: quifinanza.it, brocardi.it (gennaio 2026).
+- Studenti fuori sede: money.it (19% su max 2.633 €, 100 km, contratti ammessi, genitore se a carico, UE, telematiche escluse, righi E8-E10 cod. 18), orizzontescuola.it e quifinanza.it (500,27 €, provincia diversa, pagamento tracciabile). Non usata l'eccezione dei 50 km (solo money.it).
+### Controllo qualita'
+- Durate 35,3 / 34,7 / 34,2 s; 1080x1920 con audio; picco -1,4 / -1,4 / -1,3 dBFS; voce Nicola a 1.2 (fast.py, LEARNING 11/12; il prompt della pianificata dice ancora 1.05: segnalato a Marco), musica in ducking; durata scena = durata voce, nessuna parola tagliata.
+- Tempi: gancio 2 a 4,3 / 3,9 / 3,7 s; gancio 3 a 8,3 / 7,9 / 8,1 s; SEGUIMI a 10,9 / 10,4 / 10,8 s; SALVA a 28,0 / 27,8 / 26,5 s; poi SEGUIMI ogni giorno un nuovo metodo e chiusa ad anello.
+- Corretto prima del render: 017 era 38,3 s e il seguimi cadeva a 9,6 s -> parlato accorciato e gancio 3 allungato; 018 da 37,2 a 34,2 s; parola isolata "O" nella scena 7 di 016 unita a "O PATRONATO"; bolletta ingrandita, tocco di laurea con bordo bianco (spariva sullo sfondo), scritta DICEMBRE ridotta.
+- Nuovi disegni in fast.py: calendar, bill, mail, cap. Copertine (tools/thumb.py webora-016/017/018) controllate a piena grandezza e a 270 px; spostate monete e chip che si sovrapponevano al calendario (016) e ai libri (018).
+- Punteggi: 016 87, 017 84, 018 85. Onesta': importi dalle fonti, "fino a" e condizioni nella scena 2 e nei passi, limite in una frase.
