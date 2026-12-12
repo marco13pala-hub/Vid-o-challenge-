@@ -625,7 +625,10 @@
    "variabile_testata": "ponte gancio-Segui: una riga che anticipa la risposta prima dell'intermezzo Segui",
    "voce": "Paola, speed 1.0, max 1.05",
    "primo_commento": "Sincera: quante volte hai scritto «mi manchi» senza mandarlo?",
-   "stato": "programmato"
+   "stato": "programmato",
+   "buffer_id": "6b1ce8b9669944ad5fba1c56",
+   "isAiGenerated": true,
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/734e3cc931f95437417df5136c08580ad105a780/videos/2026-12-12-da-lui-cop.mp4"
   },
   {
    "file": "2026-12-12-amare-cop.mp4",
@@ -681,7 +684,10 @@
    "variabile_testata": "ponte gancio-Segui: una riga che anticipa la risposta prima dell'intermezzo Segui",
    "voce": "Paola, speed 1.0, max 1.05",
    "primo_commento": "Tu, quando lui risponde male, di solito insisti o ti chiudi?",
-   "stato": "programmato"
+   "stato": "programmato",
+   "buffer_id": "6b1ce8b9f30f22d706ad3940",
+   "isAiGenerated": true,
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/734e3cc931f95437417df5136c08580ad105a780/videos/2026-12-12-amare-cop.mp4"
   },
   {
    "file": "2026-12-12-andare-cop.mp4",
@@ -737,7 +743,10 @@
    "variabile_testata": "ponte gancio-Segui: una riga che anticipa la risposta prima dell'intermezzo Segui",
    "voce": "Paola, speed 1.0, max 1.05",
    "primo_commento": "Qual è il piano che hai cancellato più spesso per lui?",
-   "stato": "programmato"
+   "stato": "programmato",
+   "buffer_id": "6b1ce8ba669944ad5fba1c58",
+   "isAiGenerated": true,
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/734e3cc931f95437417df5136c08580ad105a780/videos/2026-12-12-andare-cop.mp4"
   }
  ]
 }
