@@ -513,7 +513,7 @@
    "voce_tts": "Kokoro im_nicola via tools/tts.py, velocita' 1.2 (webora/fast.py, Marco 11/12)",
    "cta": "mezzo: SEGUIMI per risparmiare o fare soldi (art follow) | chiusura: SALVA + 'Seguimi: ogni giorno un nuovo metodo.' | chiusa ad anello",
    "variabile_testata": "filone/argomento (oggi: scadenza vicina, rimborso automatico, variante di 013) a parita' di formato fast.py; 018 = variante 'serie vincente' di 013 (stesso tema affitto, pubblico nuovo)",
-   "stato": "da programmare",
+   "stato": "programmato (source -cop.mp4, thumbnailOffset 100, isAiGenerated true verificati)",
    "file": "016-bonus-mamme-cop.mp4",
    "durata_s": 35.3,
    "metodo": "Nuovo bonus mamme 2026 INPS",
@@ -546,7 +546,9 @@
    "slot": "2026-12-12 08:00",
    "score": "87 (gancio 18, ritmo 22, storia 13, visivo 13, emozione 8, condivisione 8, chiarezza 5)",
    "primo_commento": "Lo sapevi che il bonus mamme va chiesto entro il 31 dicembre?",
-   "didascalia": "720 € facili? Se sei una mamma che lavora.\nÈ il nuovo bonus mamme 2026 dell'INPS: 60 € al mese, fino a 720 €, per lavoratrici con almeno 2 figli (il più piccolo sotto i 10 anni; con 3 o più figli, sotto i 18) e redditi da lavoro fino a 40.000 €. Esente da tasse, non conta per l'ISEE.\nIl limite: va chiesto entro il 31 dicembre 2026 sul sito INPS o al patronato (entro il 31 gennaio 2027 solo se i requisiti arrivano a dicembre). Con 3 o più figli e contratto a tempo indeterminato non spetta, e le lavoratrici domestiche sono escluse. Fonte: scheda INPS \"Nuovo bonus mamme 2026\".\n\nSeguimi per risparmiare e fare soldi: ogni giorno un nuovo metodo.\nSalvalo: hai tempo fino al 31 dicembre.\n\n#bonus #mamme #risparmio #soldiextra #educazionefinanziaria"
+   "didascalia": "720 € facili? Se sei una mamma che lavora.\nÈ il nuovo bonus mamme 2026 dell'INPS: 60 € al mese, fino a 720 €, per lavoratrici con almeno 2 figli (il più piccolo sotto i 10 anni; con 3 o più figli, sotto i 18) e redditi da lavoro fino a 40.000 €. Esente da tasse, non conta per l'ISEE.\nIl limite: va chiesto entro il 31 dicembre 2026 sul sito INPS o al patronato (entro il 31 gennaio 2027 solo se i requisiti arrivano a dicembre). Con 3 o più figli e contratto a tempo indeterminato non spetta, e le lavoratrici domestiche sono escluse. Fonte: scheda INPS \"Nuovo bonus mamme 2026\".\n\nSeguimi per risparmiare e fare soldi: ogni giorno un nuovo metodo.\nSalvalo: hai tempo fino al 31 dicembre.\n\n#bonus #mamme #risparmio #soldiextra #educazionefinanziaria",
+   "buffer_id": "6b1ccf8af30f22d706a7522e",
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/90121b71c92ea628f2ddfe4a59447fa4c0115b8b/webora/videos/016-bonus-mamme-cop.mp4"
   },
   {
    "scene": 12,
@@ -557,7 +559,7 @@
    "voce_tts": "Kokoro im_nicola via tools/tts.py, velocita' 1.2 (webora/fast.py, Marco 11/12)",
    "cta": "mezzo: SEGUIMI per risparmiare o fare soldi (art follow) | chiusura: SALVA + 'Seguimi: ogni giorno un nuovo metodo.' | chiusa ad anello",
    "variabile_testata": "filone/argomento (oggi: scadenza vicina, rimborso automatico, variante di 013) a parita' di formato fast.py; 018 = variante 'serie vincente' di 013 (stesso tema affitto, pubblico nuovo)",
-   "stato": "da programmare",
+   "stato": "programmato (source -cop.mp4, thumbnailOffset 100, isAiGenerated true verificati)",
    "file": "017-reclamo-bolletta-cop.mp4",
    "durata_s": 34.7,
    "metodo": "Indennizzo automatico ARERA per reclamo luce/gas senza risposta in 30 giorni",
@@ -590,7 +592,9 @@
    "slot": "2026-12-12 13:00",
    "score": "84 (gancio 17, ritmo 22, storia 13, visivo 13, emozione 7, condivisione 7, chiarezza 5)",
    "primo_commento": "Hai mai fatto un reclamo per la bolletta? Ti hanno risposto in tempo?",
-   "didascalia": "90 € facili? Se il venditore di luce o gas non risponde al tuo reclamo.\nCon le regole ARERA in vigore dal 2026, il venditore deve rispondere al reclamo scritto entro 30 giorni. Se tarda, ti spetta un indennizzo automatico: 30 €, che diventano 60 € oltre i 60 giorni e fino a 90 € oltre i 90. Lo scala dalla prima bolletta utile, senza che tu lo chieda.\nIl limite: vale per luce e gas e per i reclami scritti; non spetta per forza maggiore o se il ritardo dipende da te o da terzi. Fonte: ARERA, Testo integrato qualità della vendita (delibera 399/2025/R/com).\n\nSeguimi per risparmiare e fare soldi: ogni giorno un nuovo metodo.\nSalvalo: ti serve al prossimo reclamo.\n\n#bollette #luceegas #risparmio #soldiextra #risparmiare"
+   "didascalia": "90 € facili? Se il venditore di luce o gas non risponde al tuo reclamo.\nCon le regole ARERA in vigore dal 2026, il venditore deve rispondere al reclamo scritto entro 30 giorni. Se tarda, ti spetta un indennizzo automatico: 30 €, che diventano 60 € oltre i 60 giorni e fino a 90 € oltre i 90. Lo scala dalla prima bolletta utile, senza che tu lo chieda.\nIl limite: vale per luce e gas e per i reclami scritti; non spetta per forza maggiore o se il ritardo dipende da te o da terzi. Fonte: ARERA, Testo integrato qualità della vendita (delibera 399/2025/R/com).\n\nSeguimi per risparmiare e fare soldi: ogni giorno un nuovo metodo.\nSalvalo: ti serve al prossimo reclamo.\n\n#bollette #luceegas #risparmio #soldiextra #risparmiare",
+   "buffer_id": "6b1ccf8b669944ad5fb3b09b",
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/90121b71c92ea628f2ddfe4a59447fa4c0115b8b/webora/videos/017-reclamo-bolletta-cop.mp4"
   },
   {
    "scene": 12,
@@ -601,7 +605,7 @@
    "voce_tts": "Kokoro im_nicola via tools/tts.py, velocita' 1.2 (webora/fast.py, Marco 11/12)",
    "cta": "mezzo: SEGUIMI per risparmiare o fare soldi (art follow) | chiusura: SALVA + 'Seguimi: ogni giorno un nuovo metodo.' | chiusa ad anello",
    "variabile_testata": "filone/argomento (oggi: scadenza vicina, rimborso automatico, variante di 013) a parita' di formato fast.py; 018 = variante 'serie vincente' di 013 (stesso tema affitto, pubblico nuovo)",
-   "stato": "da programmare",
+   "stato": "programmato (source -cop.mp4, thumbnailOffset 100, isAiGenerated true verificati)",
    "file": "018-affitto-fuori-sede-cop.mp4",
    "durata_s": 34.2,
    "metodo": "Detrazione 19% affitto universitari fuori sede",
@@ -634,7 +638,9 @@
    "slot": "2026-12-12 19:00",
    "score": "85 (gancio 18, ritmo 22, storia 13, visivo 13, emozione 7, condivisione 7, chiarezza 5)",
    "primo_commento": "Studi fuori sede? Quanti chilometri sei da casa?",
-   "didascalia": "500 € facili? Se studi all'università lontano da casa e paghi l'affitto.\nÈ la detrazione del 19% sull'affitto degli universitari fuori sede: su un massimo di 2.633 € di canone l'anno, fino a 500,27 € nel 730 (righi E8-E10, codice 18). Se lo studente è a carico, la usa il genitore che paga.\nIl limite: servono almeno 100 km e una provincia diversa, contratto registrato e pagamento tracciabile; le università telematiche non valgono, e la detrazione scala solo le tasse che paghi. Fonti: Money.it, Orizzonte Scuola, QuiFinanza (guide 2026).\n\nSeguimi per risparmiare e fare soldi: ogni giorno un nuovo metodo.\nSalvalo: ti serve al prossimo 730.\n\n#studenti #universita #affitto #risparmio #educazionefinanziaria"
+   "didascalia": "500 € facili? Se studi all'università lontano da casa e paghi l'affitto.\nÈ la detrazione del 19% sull'affitto degli universitari fuori sede: su un massimo di 2.633 € di canone l'anno, fino a 500,27 € nel 730 (righi E8-E10, codice 18). Se lo studente è a carico, la usa il genitore che paga.\nIl limite: servono almeno 100 km e una provincia diversa, contratto registrato e pagamento tracciabile; le università telematiche non valgono, e la detrazione scala solo le tasse che paghi. Fonti: Money.it, Orizzonte Scuola, QuiFinanza (guide 2026).\n\nSeguimi per risparmiare e fare soldi: ogni giorno un nuovo metodo.\nSalvalo: ti serve al prossimo 730.\n\n#studenti #universita #affitto #risparmio #educazionefinanziaria",
+   "buffer_id": "6b1ccf8b6424bceeb2f90e8b",
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/90121b71c92ea628f2ddfe4a59447fa4c0115b8b/webora/videos/018-affitto-fuori-sede-cop.mp4"
   }
  ]
 }
