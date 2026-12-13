@@ -1,0 +1,129 @@
+{
+ "id": "020-spese-veterinarie",
+ "metodo": "Detrazione 19% spese veterinarie nel 730: spese oltre la franchigia di 129,11 euro fino a 550 euro, detrazione massima 79,97 euro; visite pagate con mezzi tracciabili, farmaci con scontrino parlante; animali da compagnia o sportivi (cane con microchip)",
+ "fonte": [
+  "https://quifinanza.it/fisco-tasse/modello-730-2026-spese-veterinarie-limite-massimo/975901/",
+  "https://www.money.it/detrazione-spese-veterinarie-730-2026-limiti-istruzioni",
+  "https://brocardi.it/notizie-giuridiche/detrazioni-fiscali-2026-rischi-perdere-sconto-delle-spese-veterinarie/7505.html"
+ ],
+ "scenes": [
+  {
+   "art": "dog",
+   "say": "Ottanta euro facili? Se hai un cane, o un gatto.",
+   "words": [
+    "*80 €",
+    "*FACILI?",
+    "CANE",
+    "*O GATTO?"
+   ]
+  },
+  {
+   "art": "receipt",
+   "say": "Il diciannove per cento delle spese dal veterinario. Fino a ottanta euro, nel settecentotrenta.",
+   "words": [
+    "*19%",
+    "DAL VETERINARIO",
+    "FINO A",
+    "*80 €",
+    "NEL 730"
+   ]
+  },
+  {
+   "art": "warn",
+   "say": "Ma attenzione: i primi centoventinove euro non contano.",
+   "words": [
+    "ATTENZIONE:",
+    "I PRIMI",
+    "*129 €",
+    "*NON CONTANO"
+   ]
+  },
+  {
+   "art": "follow",
+   "say": "Vuoi risparmiare, o fare soldi? Seguimi, così non te li perdi.",
+   "words": [
+    "VUOI",
+    "*RISPARMIARE",
+    "O FARE",
+    "*SOLDI?",
+    "*SEGUIMI"
+   ],
+   "cta": true
+  },
+  {
+   "art": "check",
+   "say": "Uno. Le visite, pagale con carta o bancomat.",
+   "words": [
+    "1.",
+    "VISITE:",
+    "*CARTA",
+    "O BANCOMAT"
+   ]
+  },
+  {
+   "art": "phone",
+   "say": "Due. In farmacia, scontrino col codice fiscale.",
+   "words": [
+    "2.",
+    "FARMACIA:",
+    "SCONTRINO CON",
+    "*CODICE FISCALE"
+   ],
+   "msg": [
+    "Farmacia",
+    "Scontrino con codice fiscale"
+   ]
+  },
+  {
+   "art": "coins",
+   "say": "Tre. Nel settecentotrenta, codice ventinove.",
+   "words": [
+    "3.",
+    "NEL 730",
+    "*CODICE 29"
+   ]
+  },
+  {
+   "art": "warn",
+   "say": "Il limite: massimo cinquecentocinquanta euro di spese, e cane col microcip.",
+   "words": [
+    "MASSIMO",
+    "*550 €",
+    "DI SPESE",
+    "CANE CON",
+    "*MICROCHIP"
+   ]
+  },
+  {
+   "art": "save",
+   "say": "Salvalo, per la prossima visita.",
+   "words": [
+    "*SALVALO",
+    "PER LA",
+    "PROSSIMA",
+    "*VISITA"
+   ],
+   "cta": true
+  },
+  {
+   "art": "piggy",
+   "say": "Seguimi: ogni giorno un nuovo metodo.",
+   "words": [
+    "*SEGUIMI",
+    "OGNI GIORNO",
+    "*UN NUOVO",
+    "*METODO"
+   ],
+   "cta": true
+  },
+  {
+   "art": "dog",
+   "say": "Ottanta euro? Conserva lo scontrino.",
+   "words": [
+    "*80 €?",
+    "CONSERVA",
+    "*LO SCONTRINO"
+   ]
+  }
+ ]
+}

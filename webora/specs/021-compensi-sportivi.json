@@ -1,0 +1,127 @@
+{
+ "id": "021-compensi-sportivi",
+ "metodo": "Lavoratori sportivi dilettanti (D.Lgs. 36/2021, art. 36 c.6 e art. 35): compensi esenti IRPEF fino a 15.000 euro l'anno, contributi INPS solo sopra 5.000 euro (co.co.co., base ridotta del 50% fino al 31/12/2027); allenatori, istruttori, direttori di gara, preparatori atletici, per enti iscritti al RASD; autodichiarazione dei compensi gia' ricevuti",
+ "fonte": [
+  "https://quifinanza.it/fisco-tasse/lavoro-sportivo-novita-fiscali-tassazione/1014372/",
+  "https://www.fiscoetasse.com/domande-e-risposte/12734-quali-compensi-sono-esenti-da-inps-eo-da-tassazione-per-i-lavoratori-sportivi-dilettanti.html",
+  "https://www.businessonline.it/news/come-si-calcolano-compensi-sportivi-dilettantistici-dopo-riforma-sport-esenzioni-tasse-ritenute-e-regole-per-i-premi_n80105.html"
+ ],
+ "scenes": [
+  {
+   "art": "whistle",
+   "say": "Quindicimila euro facili? Se sai allenare, o arbitrare.",
+   "words": [
+    "*15.000 €",
+    "*FACILI?",
+    "ALLENI",
+    "*O ARBITRI?"
+   ]
+  },
+  {
+   "art": "coins",
+   "say": "Sport dilettantistico: fino a quindicimila euro l'anno, senza tasse sul reddito.",
+   "words": [
+    "SPORT",
+    "DILETTANTI:",
+    "FINO A",
+    "*15.000 €",
+    "*SENZA TASSE"
+   ]
+  },
+  {
+   "art": "warn",
+   "say": "Ma attenzione: non vale per tutte le palestre.",
+   "words": [
+    "ATTENZIONE:",
+    "NON VALE",
+    "*OVUNQUE"
+   ]
+  },
+  {
+   "art": "follow",
+   "say": "Vuoi risparmiare, o fare soldi? Seguimi, così non te li perdi.",
+   "words": [
+    "VUOI",
+    "*RISPARMIARE",
+    "O FARE",
+    "*SOLDI?",
+    "*SEGUIMI"
+   ],
+   "cta": true
+  },
+  {
+   "art": "check",
+   "say": "Uno. Allenatore, istruttore, arbitro, o preparatore atletico.",
+   "words": [
+    "1.",
+    "ALLENATORE",
+    "ISTRUTTORE",
+    "*ARBITRO"
+   ]
+  },
+  {
+   "art": "receipt",
+   "say": "Due. La società deve essere iscritta al registro nazionale.",
+   "words": [
+    "2.",
+    "SOCIETÀ",
+    "*ISCRITTA",
+    "AL REGISTRO"
+   ]
+  },
+  {
+   "art": "phone",
+   "say": "Tre. A ogni pagamento, dichiari quanto hai già preso.",
+   "words": [
+    "3.",
+    "DICHIARI",
+    "*QUANTO HAI",
+    "*GIÀ PRESO"
+   ],
+   "msg": [
+    "Autodichiarazione",
+    "Compensi già ricevuti"
+   ]
+  },
+  {
+   "art": "warn",
+   "say": "Il limite: sopra cinquemila, paghi i contributi. Sopra quindicimila, le tasse.",
+   "words": [
+    "SOPRA 5.000 €",
+    "*CONTRIBUTI",
+    "SOPRA 15.000 €",
+    "*TASSE"
+   ]
+  },
+  {
+   "art": "save",
+   "say": "Salvalo, se fai sport da anni.",
+   "words": [
+    "*SALVALO",
+    "SE FAI SPORT",
+    "*DA ANNI"
+   ],
+   "cta": true
+  },
+  {
+   "art": "piggy",
+   "say": "Seguimi: ogni giorno un nuovo metodo.",
+   "words": [
+    "*SEGUIMI",
+    "OGNI GIORNO",
+    "*UN NUOVO",
+    "*METODO"
+   ],
+   "cta": true
+  },
+  {
+   "art": "whistle",
+   "say": "Quindicimila euro? La tua passione, in regola.",
+   "words": [
+    "*15.000 €?",
+    "LA TUA PASSIONE",
+    "*IN REGOLA"
+   ]
+  }
+ ]
+}

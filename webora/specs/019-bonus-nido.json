@@ -1,0 +1,126 @@
+{
+ "id": "019-bonus-nido",
+ "metodo": "Bonus asilo nido INPS 2026: fino a 3.600 euro l'anno (ISEE fino a 25.000; 2.500 tra 25.001 e 40.000; 1.500 oltre o senza ISEE), rimborso delle rette di nidi autorizzati per figli sotto i 3 anni, domanda per il 2026 entro il 31/12/2026",
+ "fonte": [
+  "https://inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.03.bonus-asilo-nido-2026-attivo-il-servizio-per-la-domanda.html",
+  "https://www.investireoggi.it/bonus-asilo-nido-2026-apertura-domande-inps-una-sola-richiesta-fino-a-3-anni-del-figlio/",
+  "https://www.partitaiva.it/bonus-asilo-nido-2026-domande/"
+ ],
+ "scenes": [
+  {
+   "art": "blocks",
+   "say": "Tremilaseicento euro facili? Se tuo figlio va al nido, possono spettarti.",
+   "words": [
+    "*3.600 €",
+    "*FACILI?",
+    "FIGLIO",
+    "*AL NIDO?"
+   ]
+  },
+  {
+   "art": "piggy",
+   "say": "Fino a tremilaseicento euro l'anno, con Isee fino a venticinquemila.",
+   "words": [
+    "FINO A",
+    "*3.600 €",
+    "L'ANNO",
+    "ISEE FINO A",
+    "*25.000 €"
+   ]
+  },
+  {
+   "art": "calendar",
+   "say": "Ma la domanda per quest'anno scade il trentuno dicembre.",
+   "words": [
+    "MA SCADE",
+    "IL",
+    "*31",
+    "*DICEMBRE"
+   ]
+  },
+  {
+   "art": "follow",
+   "say": "Vuoi risparmiare, o fare soldi? Seguimi, così non te li perdi.",
+   "words": [
+    "VUOI",
+    "*RISPARMIARE",
+    "O FARE",
+    "*SOLDI?",
+    "*SEGUIMI"
+   ],
+   "cta": true
+  },
+  {
+   "art": "check",
+   "say": "Uno. Bimbo sotto i tre anni, nido autorizzato.",
+   "words": [
+    "1.",
+    "*SOTTO I 3 ANNI",
+    "NIDO",
+    "*AUTORIZZATO"
+   ]
+  },
+  {
+   "art": "phone",
+   "say": "Due. Fai domanda sul sito dell'Inps, o al patronato.",
+   "words": [
+    "2.",
+    "*SITO INPS",
+    "O PATRONATO"
+   ],
+   "msg": [
+    "INPS",
+    "Bonus asilo nido 2026"
+   ]
+  },
+  {
+   "art": "receipt",
+   "say": "Tre. Carichi le ricevute delle rette.",
+   "words": [
+    "3.",
+    "CARICHI",
+    "*LE RICEVUTE"
+   ]
+  },
+  {
+   "art": "warn",
+   "say": "Il limite: rimborsa le rette pagate. Con Isee più alto, meno soldi.",
+   "words": [
+    "*RIMBORSO",
+    "DELLE RETTE",
+    "ISEE ALTO?",
+    "*MENO SOLDI"
+   ]
+  },
+  {
+   "art": "save",
+   "say": "Salvalo, ti serve prima di Capodanno.",
+   "words": [
+    "*SALVALO",
+    "TI SERVE",
+    "*ENTRO IL 31"
+   ],
+   "cta": true
+  },
+  {
+   "art": "coins",
+   "say": "Seguimi: ogni giorno un nuovo metodo.",
+   "words": [
+    "*SEGUIMI",
+    "OGNI GIORNO",
+    "*UN NUOVO",
+    "*METODO"
+   ],
+   "cta": true
+  },
+  {
+   "art": "blocks",
+   "say": "Tremilaseicento euro? Chiedili entro il trentuno.",
+   "words": [
+    "*3.600 €?",
+    "CHIEDILI",
+    "*ENTRO IL 31"
+   ]
+  }
+ ]
+}

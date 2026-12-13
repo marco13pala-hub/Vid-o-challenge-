@@ -56,3 +56,10 @@ Aggiornato ogni giorno dall'agente (vedi LEARNING.md nella radice del repo). Sta
 - Regola 13 (gancio "<importo> € facili?"): 3 su 3 video money maker sopra la reach dei 3 precedenti. Stato: regola fissa, effetto positivo coerente.
 - Regola 17 (nuova, schema virale con fonte, virali.md 12/12): aprire con un conto o un errore, mai con una promessa; numeri che si riempiono a schermo. Gia' in linea col formato. Stato: IPOTESI.
 - Osservazione da non usare ancora: le 08:00 sono state lo slot migliore in 4 giorni su 5, ma coincidono col primo post del giorno.
+
+## Aggiornamento 13/12 (dati: 18 video; 6 money maker)
+- Regola 15 (money maker > curiosita'): reach media 70 contro 19, visione 4,8 contro 3,6 s (n=6 contro 3). Stato: INDICATIVA (coerente su 6 video).
+- Regola 18 (nuova): bonus e detrazioni PERSONALI (affitto, figli, mamme) distribuiscono di piu' dei rimborsi da reclamo (013/015/016 oltre 100 di reach, 017 a 25). Stato: IPOTESI (n=1 per il reclamo).
+- Regola 16 (serie vincente 013): la variante 018 (fuori sede) e' partita debole (17 di reach alle 19:00, dati di poche ore). Si rilegge domani prima di chiudere la serie.
+- Test di oggi: durata 32-33,5 s (11 scene) contro 34-35 s; metrica: completamento % e visione media.
+- Commenti, salvataggi e condivisioni ancora a 0 su tutti: nessuna regola sulle CTA puo' essere valutata.

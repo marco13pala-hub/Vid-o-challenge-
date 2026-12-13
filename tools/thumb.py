@@ -713,6 +713,71 @@ def webora018():  # studenti fuori sede: tocco di laurea su libri + casetta AFFI
     w_chip(im,1615,"19% DELL'AFFITTO TORNA",YEL,INK,48,cx=560,rot=-3)
     w_logo(im,1690); vignette(im,.35); return im
 
+# ===================== 13/12/2026: WEBORA money maker 019-021 =====================
+def w_block(l,cx,cy,s,col,ch,rot=0):
+    l.rounded_rectangle(P(cx-s+14,cy-s+18,cx+s+14,cy+s+18),30,fill=INK)
+    l.rounded_rectangle(P(cx-s,cy-s,cx+s,cy+s),30,fill=col,outline=INK,width=int(9*S))
+    l.rounded_rectangle(P(cx-s+28,cy-s+28,cx+s-28,cy+s-28),20,fill=WH,outline=INK,width=int(6*S))
+    l.text(P(cx,cy+8),ch,font=font("Anton-Regular.ttf",int(s*1.25)),fill=INK,anchor="mm")
+def webora019():  # bonus asilo nido: torre di cubi A-B-C + monete + RETTE RIMBORSATE (viola caldo, alone rosa)
+    im=grad((70,30,190),(20,12,90)); im.alpha_composite(radial(540,1180,700,(255,150,190),110,1.5)); w_confetti(im,19)
+    w_hook(im,"3.600 €",YEL,WH,(255,120,170))
+    w_chip(im,750,"Tuo figlio va al nido?",WH,INK,58)
+    bl=canvas(); b=ImageDraw.Draw(bl)
+    w_block(b,330,1390,140,RED,"A"); w_block(b,630,1390,140,GRN,"B")
+    im.alpha_composite(bl); cl=canvas(); c=ImageDraw.Draw(cl); w_block(c,480,1110,140,YEL,"C"); im.alpha_composite(rot_layer(cl,-8,480,1110))
+    ml=canvas(); m=ImageDraw.Draw(ml)
+    for (cx,cy,r) in ((890,1020,78),(930,1190,66),(890,1340,82)): w_coin(m,cx,cy,r)
+    im.alpha_composite(ml)
+    w_chip(im,1600,"RETTE RIMBORSATE",GRN,WH,54,cx=560,rot=-3)
+    w_logo(im,1700); vignette(im,.32); return im
+def webora020():  # spese veterinarie: musetto di cane con croce verde + scontrino 19% (indigo notte, alone ambra)
+    im=grad((8,6,40),(48,30,170)); im.alpha_composite(radial(540,1180,680,(255,190,90),95,1.5)); w_confetti(im,20)
+    w_hook(im,"80 €",YEL,WH,(255,170,70))
+    w_chip(im,750,"Hai un cane o un gatto?",WH,INK,58)
+    rl=canvas(); r=ImageDraw.Draw(rl); x0,y0,w,h=720,980,280,460
+    r.rectangle(P(x0+12,y0+16,x0+w+12,y0+h+16),fill=INK); r.rectangle(P(x0,y0,x0+w,y0+h),fill=WH,outline=INK,width=int(8*S))
+    for j in range(5): r.rounded_rectangle(P(x0+30,y0+40+j*50,x0+w-90,y0+60+j*50),8,fill=LAV)
+    r.text(P(x0+w/2+10,y0+h-90),"19%",font=font("Anton-Regular.ttf",110),fill=GRN,anchor="mm")
+    im.alpha_composite(rot_layer(rl,8,x0+w/2,y0+h/2))
+    dl=canvas(); d=ImageDraw.Draw(dl); cx,cy,s=390,1250,1.12
+    BR,FA,MU=(150,95,55),(230,180,120),(250,230,200)
+    for sx in (-1,1):
+        ear=[(cx+sx*150*s,cy-170*s),(cx+sx*300*s,cy-120*s),(cx+sx*250*s,cy+110*s),(cx+sx*150*s,cy+10*s)]
+        d.polygon([tuple(P(x+14,y+16)) for x,y in ear],fill=INK); d.polygon([tuple(P(x,y)) for x,y in ear],fill=BR,outline=INK,width=int(9*S))
+    d.ellipse(P(cx-210*s+16,cy-230*s+18,cx+210*s+16,cy+200*s+18),fill=INK); d.ellipse(P(cx-210*s,cy-230*s,cx+210*s,cy+200*s),fill=FA,outline=INK,width=int(9*S))
+    d.ellipse(P(cx-120*s,cy+10*s,cx+120*s,cy+190*s),fill=MU,outline=INK,width=int(7*S))
+    for ex in (-80,80): d.ellipse(P(cx+ex*s-26,cy-80*s-26,cx+ex*s+26,cy-80*s+26),fill=INK)
+    d.ellipse(P(cx-46*s,cy+30*s,cx+46*s,cy+90*s),fill=INK)
+    d.arc(P(cx-60*s,cy+60*s,cx,cy+140*s),20,160,fill=INK,width=int(7*S)); d.arc(P(cx,cy+60*s,cx+60*s,cy+140*s),20,160,fill=INK,width=int(7*S))
+    px,py,rr=610,960,78
+    d.ellipse(P(px-rr+10,py-rr+12,px+rr+10,py+rr+12),fill=INK); d.ellipse(P(px-rr,py-rr,px+rr,py+rr),fill=WH,outline=INK,width=int(8*S))
+    d.rectangle(P(px-18,py-55,px+18,py+55),fill=GRN); d.rectangle(P(px-55,py-18,px+55,py+18),fill=GRN)
+    im.alpha_composite(dl)
+    w_chip(im,1610,"DAL VETERINARIO, NEL 730",YEL,INK,48,cx=560,rot=-3)
+    w_logo(im,1700); vignette(im,.35); return im
+def webora021():  # compensi sportivi: pallone + fischietto giallo + SENZA TASSE (indigo con alone azzurro)
+    im=grad((10,8,60),(40,60,200)); im.alpha_composite(radial(540,1180,700,(100,200,255),100,1.5)); w_confetti(im,21)
+    w_hook(im,"15.000 €",YEL,WH,(90,170,255),size=210)
+    w_chip(im,750,"Alleni o arbitri?",WH,INK,60)
+    bl=canvas(); b=ImageDraw.Draw(bl); bx,by,r=380,1240,230
+    b.ellipse(P(bx-r+16,by-r+20,bx+r+16,by+r+20),fill=INK); b.ellipse(P(bx-r,by-r,bx+r,by+r),fill=WH,outline=INK,width=int(10*S))
+    import math as _m
+    pts=[(bx+r*.38*_m.cos(_m.radians(90+72*j)),by-r*.38*_m.sin(_m.radians(90+72*j))) for j in range(5)]
+    b.polygon([tuple(P(x,y)) for x,y in pts],fill=INK)
+    for x,y in pts: b.line(P(x,y,bx+(x-bx)*2.4,by+(y-by)*2.4),fill=INK,width=int(7*S))
+    im.alpha_composite(bl)
+    wl=canvas(); w=ImageDraw.Draw(wl); wx,wy=760,1000
+    w.ellipse(P(wx-110+12,wy-40+14,wx+40+12,wy+110+14),fill=INK); w.rounded_rectangle(P(wx-40+12,wy-30+14,wx+180+12,wy+40+14),20,fill=INK)
+    w.ellipse(P(wx-110,wy-40,wx+40,wy+110),fill=YEL,outline=INK,width=int(8*S)); w.rounded_rectangle(P(wx-40,wy-30,wx+180,wy+40),20,fill=YEL,outline=INK,width=int(8*S))
+    w.ellipse(P(wx-55,wy+15,wx-5,wy+65),fill=INK)
+    for j in range(3):
+        rr=50+j*45; w.arc(P(wx+200-rr,wy-rr,wx+200+rr,wy+rr),-50,50,fill=WH,width=int(8*S))
+    im.alpha_composite(rot_layer(wl,-10,wx,wy))
+    w_chip(im,1330,"SENZA TASSE",GRN,WH,56,cx=840,rot=5)
+    w_chip(im,1610,"SPORT DILETTANTISTICO",YEL,INK,50,cx=560,rot=-3)
+    w_logo(im,1700); vignette(im,.35); return im
+
 # ===================== 12/12/2026: 3 copertine Libera =====================
 def phone_shadow(im,px,py,pw,ph):
     def phs(dd,c,o): dd.rounded_rectangle(P(px-pw/2+20+o[0],py-ph/2+o[1],px+pw/2+20+o[0],py+ph/2+o[1]),70,fill=c)
@@ -775,6 +840,6 @@ def andare_passi():  # "Passi da me?" e hai gia' detto si': chat con risposta im
 
 if __name__=="__main__":
     which,out=sys.argv[1],sys.argv[2]
-    im={"amare-0312":amare,"webora-009":webora,"andare-7":andare,"webora-010":webora010,"webora-011":webora011,"webora-012":webora012,"dalui-chat":dalui_chat,"amare-nuova":amare_nuova,"andare-domenica":andare_domenica,"webora-013":webora013,"webora-014":webora014,"webora-015":webora015,"webora-016":webora016,"webora-017":webora017,"webora-018":webora018,"dalui-23":dalui_23,"amare-cancella":amare_cancella,"andare-faccia":andare_faccia,"dalui-invia":dalui_invia,"amare-ancora":amare_ancora,"andare-passi":andare_passi}[which]()
+    im={"amare-0312":amare,"webora-009":webora,"andare-7":andare,"webora-010":webora010,"webora-011":webora011,"webora-012":webora012,"dalui-chat":dalui_chat,"amare-nuova":amare_nuova,"andare-domenica":andare_domenica,"webora-013":webora013,"webora-014":webora014,"webora-015":webora015,"webora-016":webora016,"webora-017":webora017,"webora-018":webora018,"webora-019":webora019,"webora-020":webora020,"webora-021":webora021,"dalui-23":dalui_23,"amare-cancella":amare_cancella,"andare-faccia":andare_faccia,"dalui-invia":dalui_invia,"amare-ancora":amare_ancora,"andare-passi":andare_passi}[which]()
     grain(im.resize((W,H),Image.LANCZOS) if False else im,0).resize((W,H),Image.LANCZOS).save(out)
     g=grain(Image.open(out),5); g.save(out); print("ok",out)

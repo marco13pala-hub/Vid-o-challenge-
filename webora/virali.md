@@ -47,3 +47,11 @@ Cosa applico oggi: importo vero e preciso nel gancio (gia' regola di Marco), con
 - Classifica in ordine crescente con il migliore alla fine "watch till the end" (tryvolume.app/working/money). Da provare: "3 rimborsi che ti spettano, il terzo e' il piu' grosso".
 - Obiettivo grande tagliato in importi piccoli a settimana o mese, con tabella per fasce (tryvolume.app/working/money/big-money-goal-cut-into-weekly-amounts). Applicato in 016: "60 € al mese, fino a 720".
 - Cosa applico oggi: g2 sempre come conto ("60 € al mese, fino a 720"; "19% dell'affitto, fino a 500"), nessuna promessa.
+
+## 13/12/2026 (ricerca: viral finance reels, formati)
+Fonti = blog di vendor (di parte; statistiche NON usate, solo schemi).
+- Clip corta (6-9 s) che si ripete mentre chi guarda legge la lista numerata in didascalia; gancio "[Numero] [cose] che [risultato], lista in didascalia" - https://tryvolume.app/working/money/short-loop-video-real-list-in-caption
+- Gancio "curiosity gap": cifra precisa + un pezzo mancante che si scopre solo guardando - https://www.retiplex.com/blog/viral-hook-ideas
+- Testo grande e in grassetto perche' molti guardano senza audio; CTA "salvalo / fai uno screenshot" - retiplex.com (sopra), https://www.viralfinder.ai/blog/instagram-reels-ideas-for-finance-creators
+- Problema finanziario comune + soluzione promessa (noi: solo soluzioni con fonte, mai risultati promessi) - viralfinder.ai (sopra)
+Cosa applico oggi: video piu' corto (32-33 s), passi numerati anche in didascalia, "Salvalo" con motivo. Da provare un giorno: reel da 8-10 s in loop con la lista dei passi tutta in didascalia (cambierebbe il formato fisso di Marco: prima chiedergli).

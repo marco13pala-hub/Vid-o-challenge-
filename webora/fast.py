@@ -6,7 +6,7 @@ Voce: Nicola (Kokoro im_nicola, tools/tts.py). Palette WEBORA (indigo/viola/lava
 
 Uso: python3 webora/fast.py webora/specs/NNN-nome.json webora/videos/NNN-nome.mp4 [--stills cartella]
 Spec (art phone: campo opzionale "msg": [titolo, testo] della notifica): {"id":..., "scenes":[{"art":"plane","say":"testo parlato","words":["*PAROLA","ALTRE PAROLE"],"cta":false}, ...]}
-- art: calendar | bill | mail | cap | house | stroller | plane | coins | phone | box | piggy | receipt | clock | comment | follow | save | check | warn
+- art: blocks | dog | whistle | calendar | bill | mail | cap | house | stroller | plane | coins | phone | box | piggy | receipt | clock | comment | follow | save | check | warn
 - words: gruppi da 1-3 parole che compaiono a tempo con la voce; "*" = parola gigante gialla.
 - "cta": true colora le parole "*" in verde (scene COMMENTA ANTEPRIMA / SEGUI / SALVA).
 Stampa i secondi di inizio di ogni scena: servono per controllare i tre ganci (0-2, ~7, ~11 s) e ANTEPRIMA a meta'.
@@ -283,7 +283,64 @@ def art_calendar(img, t, p, day='31', month='DICEMBRE'):
         d.text((cx, cy + 90), day, font=font('a', 300), fill=INK, anchor='mm')
         e = min(1, max(0, (t - .3) / .5))
         if e > 0: d.arc((cx - 210, cy - 110, cx + 210, cy + 290), -90, -90 + 360 * e, fill=RED, width=16)
-ARTS = {'calendar': art_calendar, 'bill': art_bill, 'mail': art_mail, 'cap': art_cap, 'house': art_house, 'stroller': art_stroller, 'plane': art_plane, 'coins': art_coins, 'piggy': art_piggy, 'phone': art_phone, 'box': art_box, 'receipt': art_receipt,
+def art_blocks(img, t, p):
+    """Cubi giocattolo A-B-C che cadono e si impilano (13/12: bonus asilo nido)."""
+    d = ImageDraw.Draw(img)
+    spec = [(-170, 900, RED, 'A', 0), (170, 900, GRN, 'B', .12), (0, 640, YEL, 'C', .24)]
+    for dx, ty, col, ch, dl in spec:
+        f = back(min(1, max(0, (t - dl) / .4)))
+        if f <= 0: continue
+        cx, cy = 540 + dx, -200 + (ty + 200) * f; s = 120
+        d.rounded_rectangle((cx - s + 16, cy - s + 18, cx + s + 16, cy + s + 18), 26, fill=INK)
+        d.rounded_rectangle((cx - s, cy - s, cx + s, cy + s), 26, fill=col, outline=INK, width=9)
+        d.rounded_rectangle((cx - s + 26, cy - s + 26, cx + s - 26, cy + s - 26), 18, fill=WH, outline=INK, width=6)
+        d.text((cx, cy + 6), ch, font=font('a', 150), fill=INK, anchor='mm')
+    if t > .7:
+        for j, (sx, sy) in enumerate([(250, 520), (830, 560), (300, 1080), (800, 1100)]):
+            r = 16 + 8 * math.sin(t * 8 + j)
+            d.ellipse((sx - r, sy - r, sx + r, sy + r), fill=LAV, outline=INK, width=4)
+def art_dog(img, t, p):
+    """Musetto di cane che scodinzola le orecchie + croce verde del veterinario (13/12: spese veterinarie)."""
+    d = ImageDraw.Draw(img); k = back(min(1, t / .35))
+    if k < .05: return
+    cx, cy = 540, 800; s = k; a = math.sin(t * 8) * 10
+    for sx in (-1, 1):
+        ear = [(cx + sx * 150 * s, cy - 170 * s), (cx + sx * (300 * s), cy - 120 * s + a * sx), (cx + sx * 250 * s, cy + 110 * s + a), (cx + sx * 150 * s, cy + 10 * s)]
+        d.polygon([(x + 14, y + 16) for x, y in ear], fill=INK); d.polygon(ear, fill=(150, 95, 55), outline=INK, width=9)
+    hd = (cx - 210 * s, cy - 230 * s, cx + 210 * s, cy + 200 * s)
+    d.ellipse((hd[0] + 16, hd[1] + 18, hd[2] + 16, hd[3] + 18), fill=INK)
+    d.ellipse(hd, fill=(230, 180, 120), outline=INK, width=9)
+    d.ellipse((cx - 120 * s, cy + 10 * s, cx + 120 * s, cy + 190 * s), fill=(250, 230, 200), outline=INK, width=7)
+    for ex in (-80, 80): d.ellipse((cx + ex * s - 24, cy - 80 * s - 24, cx + ex * s + 24, cy - 80 * s + 24), fill=INK)
+    d.ellipse((cx - 46 * s, cy + 30 * s, cx + 46 * s, cy + 90 * s), fill=INK)
+    d.arc((cx - 60 * s, cy + 60 * s, cx, cy + 140 * s), 20, 160, fill=INK, width=7); d.arc((cx, cy + 60 * s, cx + 60 * s, cy + 140 * s), 20, 160, fill=INK, width=7)
+    if k > .9:
+        pb = 1 + .08 * math.sin(t * 9); px, py, r = cx + 280, cy - 300, 80 * pb
+        d.ellipse((px - r + 10, py - r + 12, px + r + 10, py + r + 12), fill=INK)
+        d.ellipse((px - r, py - r, px + r, py + r), fill=WH, outline=INK, width=8)
+        d.rectangle((px - 18 * pb, py - 55 * pb, px + 18 * pb, py + 55 * pb), fill=GRN); d.rectangle((px - 55 * pb, py - 18 * pb, px + 55 * pb, py + 18 * pb), fill=GRN)
+def art_whistle(img, t, p):
+    """Pallone che rimbalza + fischietto con onde sonore (13/12: compensi sportivi)."""
+    d = ImageDraw.Draw(img); k = back(min(1, t / .35))
+    if k < .05: return
+    by = 900 - abs(math.sin(t * 5)) * 220; bx, r = 400, 170 * k
+    d.ellipse((bx - r + 16, by - r + 18, bx + r + 16, by + r + 18), fill=INK)
+    d.ellipse((bx - r, by - r, bx + r, by + r), fill=WH, outline=INK, width=9)
+    pts = [(bx + r * .38 * math.cos(math.radians(90 + 72 * j)), by - r * .38 * math.sin(math.radians(90 + 72 * j))) for j in range(5)]
+    d.polygon(pts, fill=INK)
+    for x, y in pts:
+        d.line((x, y, bx + (x - bx) * 2.3, by + (y - by) * 2.3), fill=INK, width=6)
+    if k > .9:
+        wx, wy = 720, 660; wb = 1 + .05 * math.sin(t * 14)
+        d.rounded_rectangle((wx - 40 + 12, wy - 30 + 14, wx + 170 + 12, wy + 40 + 14), 20, fill=INK)
+        d.ellipse((wx - 110 + 12, wy - 40 + 14, wx + 40 + 12, wy + 110 + 14), fill=INK)
+        d.ellipse((wx - 110, wy - 40, wx + 40, wy + 110), fill=YEL, outline=INK, width=8)
+        d.rounded_rectangle((wx - 40, wy - 30, wx + 170, wy + 40), 20, fill=YEL, outline=INK, width=8)
+        d.ellipse((wx - 50, wy + 20, wx - 10, wy + 60), fill=INK)
+        for j in range(3):
+            rr = 40 + j * 45 + 15 * ((t * 3) % 1)
+            d.arc((wx + 190 - rr, wy - rr, wx + 190 + rr, wy + rr), -50, 50, fill=WH, width=8)
+ARTS = {'blocks': art_blocks, 'dog': art_dog, 'whistle': art_whistle, 'calendar': art_calendar, 'bill': art_bill, 'mail': art_mail, 'cap': art_cap, 'house': art_house, 'stroller': art_stroller, 'plane': art_plane, 'coins': art_coins, 'piggy': art_piggy, 'phone': art_phone, 'box': art_box, 'receipt': art_receipt,
         'clock': art_clock, 'check': art_check, 'warn': art_warn, 'comment': art_comment, 'follow': art_follow, 'save': art_save}
 
 _logo = {}

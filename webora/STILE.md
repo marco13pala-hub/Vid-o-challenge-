@@ -30,3 +30,8 @@
 ## 12/12 (video 016-018, money maker)
 - fast.py: nuovi disegni art_calendar (calendario con il giorno cerchiato in rosso che si disegna; default 31 DICEMBRE), art_bill (bolletta luce e gas con lampadina, fiamma e timbro RECLAMO), art_mail (busta che vola con etichetta DATA), art_cap (tocco di laurea con nappa su libro, bordo bianco per staccarsi dallo sfondo scuro).
 - tools/thumb.py: helper w_coin + copertine webora-016 (calendario 31 + pila di monete, indigo notte), webora-017 (bolletta con timbro RECLAMO + monete, viola acceso), webora-018 (tocco di laurea su libri + casetta AFFITTO, indigo notte con alone verde).
+
+## 13/12 (video 019-021, money maker)
+- fast.py: nuovi disegni art_blocks (cubi A-B-C che cadono e si impilano), art_dog (musetto di cane con orecchie che oscillano + croce verde del veterinario), art_whistle (pallone che rimbalza + fischietto con onde sonore).
+- tools/thumb.py: helper w_block + copertine webora-019 (torre di cubi + monete, viola caldo con alone rosa), webora-020 (musetto di cane + scontrino 19%, indigo notte con alone ambra), webora-021 (pallone + fischietto, indigo con alone azzurro).
+- Pillola verde: max ~12 lettere per gruppo ("PROSSIMA VISITA" usciva dallo schermo nel colpo di zoom).
