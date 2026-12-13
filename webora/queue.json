@@ -651,7 +651,7 @@
    "voce_tts": "Kokoro im_nicola via tools/tts.py, velocita' 1.2 (webora/fast.py, LEARNING 11/12; il prompt della pianificata dice 1.05: segnalato a Marco)",
    "cta": "mezzo: SEGUIMI per risparmiare o fare soldi ('Vuoi risparmiare, o fare soldi? Seguimi, così non te li perdi.', art follow) | chiusura: SALVA + 'Seguimi: ogni giorno un nuovo metodo.' | chiusa ad anello",
    "variabile_testata": "durata piu' corta (32-33,5 s contro 34-35 s dei giorni prima, 11 scene invece di 12) a parita' di formato",
-   "stato": "da programmare",
+   "stato": "programmato (source -cop.mp4, thumbnailOffset 100, isAiGenerated true verificati)",
    "durata_s": 32.2,
    "metodo": "Bonus asilo nido INPS 2026 (rimborso rette)",
    "importo": "3.600 € l'anno con ISEE fino a 25.000 € (2.500 € tra 25.001 e 40.000; 1.500 € oltre o senza ISEE), bimbi sotto i 3 anni, nidi autorizzati, domanda 2026 entro il 31/12/2026",
@@ -685,7 +685,9 @@
    ],
    "copertina": "webora/videos/019-copertina.png",
    "didascalia": "3.600 € facili? Se tuo figlio va al nido.\nÈ il bonus asilo nido dell'INPS: rimborsa le rette dei nidi autorizzati per i bimbi sotto i 3 anni, fino a 3.600 € l'anno con ISEE fino a 25.000 € (2.500 € tra 25.001 e 40.000 €, 1.500 € oltre o senza ISEE; l'Assegno Unico non si conta). Domanda sul sito INPS o al patronato, poi carichi le ricevute.\nIl limite: è un rimborso delle rette che paghi, non soldi in più, e la domanda per il 2026 va fatta entro il 31 dicembre 2026. Fonti: INPS (bonus asilo nido 2026), InvestireOggi, PartitaIVA.it.\n\nSeguimi per risparmiare e fare soldi: ogni giorno un nuovo metodo.\nSalvalo: la domanda scade il 31 dicembre.\n\n#bonus #asilonido #famiglia #risparmio #soldiextra",
-   "spec": "webora/specs/019-bonus-nido.json"
+   "spec": "webora/specs/019-bonus-nido.json",
+   "buffer_id": "6b1e1fffcc218f1d97832dca",
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/b1f34451f402f021e82c110d0d122d02974d5dc3/webora/videos/019-bonus-nido-cop.mp4"
   },
   {
    "scene": 11,
@@ -696,7 +698,7 @@
    "voce_tts": "Kokoro im_nicola via tools/tts.py, velocita' 1.2 (webora/fast.py, LEARNING 11/12; il prompt della pianificata dice 1.05: segnalato a Marco)",
    "cta": "mezzo: SEGUIMI per risparmiare o fare soldi ('Vuoi risparmiare, o fare soldi? Seguimi, così non te li perdi.', art follow) | chiusura: SALVA + 'Seguimi: ogni giorno un nuovo metodo.' | chiusa ad anello",
    "variabile_testata": "durata piu' corta (32-33,5 s contro 34-35 s dei giorni prima, 11 scene invece di 12) a parita' di formato",
-   "stato": "da programmare",
+   "stato": "programmato (source -cop.mp4, thumbnailOffset 100, isAiGenerated true verificati)",
    "durata_s": 32.5,
    "metodo": "Detrazione 19% spese veterinarie nel 730",
    "importo": "80 € (19% delle spese tra 129,11 e 550 € = max 79,97 €), visite tracciabili, farmaci con scontrino parlante, cane con microchip",
@@ -730,7 +732,9 @@
    ],
    "copertina": "webora/videos/020-copertina.png",
    "didascalia": "80 € facili? Se hai un cane o un gatto.\nNel 730 detrai il 19% delle spese veterinarie oltre 129,11 €, fino a 550 € di spesa l'anno: al massimo 79,97 € (righi E8-E10, codice 29). Valgono visite, analisi, interventi e farmaci veterinari.\nIl limite: le visite vanno pagate con carta, bancomat o bonifico, per i farmaci serve lo scontrino con il tuo codice fiscale; vale per animali da compagnia o sportivi, il cane deve avere il microchip, e con redditi alti la detrazione si riduce. Fonti: QuiFinanza, Money.it, Brocardi (guide al 730/2026).\n\nSeguimi per risparmiare e fare soldi: ogni giorno un nuovo metodo.\nSalvalo: ti serve alla prossima visita.\n\n#animalidomestici #cane #gatto #risparmio #educazionefinanziaria",
-   "spec": "webora/specs/020-spese-veterinarie.json"
+   "spec": "webora/specs/020-spese-veterinarie.json",
+   "buffer_id": "6b1e200a74fb1334092faf38",
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/b1f34451f402f021e82c110d0d122d02974d5dc3/webora/videos/020-spese-veterinarie-cop.mp4"
   },
   {
    "scene": 11,
@@ -741,7 +745,7 @@
    "voce_tts": "Kokoro im_nicola via tools/tts.py, velocita' 1.2 (webora/fast.py, LEARNING 11/12; il prompt della pianificata dice 1.05: segnalato a Marco)",
    "cta": "mezzo: SEGUIMI per risparmiare o fare soldi ('Vuoi risparmiare, o fare soldi? Seguimi, così non te li perdi.', art follow) | chiusura: SALVA + 'Seguimi: ogni giorno un nuovo metodo.' | chiusa ad anello",
    "variabile_testata": "durata piu' corta (32-33,5 s contro 34-35 s dei giorni prima, 11 scene invece di 12) a parita' di formato",
-   "stato": "da programmare",
+   "stato": "programmato (source -cop.mp4, thumbnailOffset 100, isAiGenerated true verificati)",
    "durata_s": 33.5,
    "metodo": "Compensi sportivi dilettantistici esenti IRPEF (D.Lgs. 36/2021)",
    "importo": "15.000 € l'anno esenti IRPEF (art. 36 c.6); contributi INPS solo sopra 5.000 € per le co.co.co.; ente iscritto al RASD; autodichiarazione",
@@ -775,7 +779,9 @@
    ],
    "copertina": "webora/videos/021-copertina.png",
    "didascalia": "15.000 € facili? Se alleni, insegni sport o arbitri.\nCon la riforma dello sport (D.Lgs. 36/2021) i compensi dei lavoratori sportivi dilettanti sono esenti da IRPEF fino a 15.000 € l'anno, e per le collaborazioni sotto i 5.000 € non si pagano contributi INPS. Vale per allenatori, istruttori, direttori di gara e preparatori atletici di società iscritte al Registro nazionale delle attività sportive (RASD).\nIl limite: il compenso lo decide la società, non è garantito; sopra 5.000 € paghi i contributi, sopra 15.000 € le tasse, e a ogni pagamento dichiari quanto hai già preso nell'anno. Fonti: QuiFinanza, FiscoeTasse, BusinessOnline.\n\nSeguimi per risparmiare e fare soldi: ogni giorno un nuovo metodo.\nSalvalo: ti serve se fai sport da anni.\n\n#soldiextra #sport #lavoretti #guadagnare #educazionefinanziaria",
-   "spec": "webora/specs/021-compensi-sportivi.json"
+   "spec": "webora/specs/021-compensi-sportivi.json",
+   "buffer_id": "6b1e200abee0e9daaebc3ded",
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/b1f34451f402f021e82c110d0d122d02974d5dc3/webora/videos/021-compensi-sportivi-cop.mp4"
   }
  ]
 }
