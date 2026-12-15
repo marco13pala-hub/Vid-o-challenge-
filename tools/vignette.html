@@ -1,6 +1,6 @@
 <!doctype html><meta charset="utf-8"><style>body{margin:0}</style><canvas id="c" width="1080" height="1920"></canvas><script>
 const cv=document.getElementById('c'),X0=cv.getContext('2d'),of=new OffscreenCanvas(1080,1920),OX=of.getContext('2d');let X=X0;const INK='#1d1526',LW=9;let D,IMG={},T=0,ACC='#c2263f',TH={};
-const PAL={amare:{bg:'#fdeee6',acc:'#c2263f'},'da-lui':{bg:'#e8f1fa',acc:'#1f62b5'},andare:{bg:'#fff0d9',acc:'#c4560f'}};
+const PAL={amare:{bg:'#f5d8dc',acc:'#a81c38'},'da-lui':{bg:'#d5e3f4',acc:'#1f4f9a'},andare:{bg:'#f8ddc0',acc:'#a9470a'}};
 const cl=(a,b=0,c=1)=>Math.max(b,Math.min(c,a)),lerp=(a,b,u)=>a+(b-a)*u,eo=u=>1-Math.pow(1-cl(u),3),back=u=>{u=cl(u);const c=1.9;return 1+(c+1)*Math.pow(u-1,3)+c*Math.pow(u-1,2)};
 // ---------- helper di disegno
 function P(f,fill,lw=LW,st=INK){X.beginPath();f();if(fill){X.fillStyle=fill;X.fill()}if(lw){X.lineWidth=lw;X.strokeStyle=st;X.lineJoin='round';X.lineCap='round';X.stroke()}}

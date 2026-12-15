@@ -11,6 +11,9 @@ Sostituisce motore3/motore4 per i reel nuovi.
 - Ordine: gancio col paradosso -> nome del meccanismo -> Esempio -> domanda/trabocchetto -> Come funziona -> Funziona davvero? (limite onesto) -> Il consiglio -> Segui.
 Mai copiare personaggi, frasi o temi di quel profilo: il nostro cast e' originale.
 
+## Sfondo e copertina (Marco, 16/12/2026)
+Lo sfondo riprende in modo tenue il colore della guida: amare = rosa bordeaux #f5d8dc, da-lui = azzurro blu #d5e3f4, andare = arancio chiaro #f8ddc0 (automatico dal campo guida, non usare "theme"). La copertina (thumbnail) e' obbligatoria in ogni reel e ha lo stesso sfondo.
+
 ## Cast fisso (sempre gli stessi: devono diventare riconoscibili)
 lei (caschetto viola scuro, maglione lilla, ciondolo a cuore) = chi guarda; lui (barba, felpa azzurra); altra (capelli rame, vestito verde acqua); amica (ricci, fascia corallo, maglia gialla a righe).
 
