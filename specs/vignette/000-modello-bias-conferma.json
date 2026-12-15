@@ -1,0 +1,711 @@
+{
+ "guida": "amare",
+ "speed": 1.1,
+ "cover": {
+  "title": "Più lo *controlli*\npiù stai *male*",
+  "sub": "bias di conferma",
+  "z": 158,
+  "y": 380,
+  "t": 1.3,
+  "scene": [
+   {
+    "who": "lui",
+    "x": 770,
+    "s": 1.02,
+    "face": "tired",
+    "pose": "cross",
+    "look": -0.6
+   },
+   {
+    "who": "lei",
+    "x": 320,
+    "s": 1.28,
+    "face": "suspect",
+    "pose": "search",
+    "hold": "lens",
+    "look": 0.8
+   }
+  ]
+ },
+ "battute": [
+  {
+   "title": "Più lo *controlli*\npiù stai *male*",
+   "sub": "bias di conferma",
+   "tz": 100,
+   "say": "Tu lo controlli ogni sera. Eppure, sei sempre più gelosa.",
+   "cap": "Tu lo controlli ogni sera. Eppure sei sempre *più gelosa.*",
+   "scene": [
+    {
+     "who": "lui",
+     "x": 770,
+     "s": 0.95,
+     "face": "tired",
+     "pose": "idle",
+     "look": -0.6
+    },
+    {
+     "who": "lei",
+     "x": 330,
+     "s": 1.05,
+     "face": "suspect",
+     "pose": "search",
+     "hold": "lens",
+     "look": 0.8,
+     "then": [
+      {
+       "w": 4,
+       "face": "panic",
+       "shake": 1
+      }
+     ]
+    },
+    {
+     "k": "anger",
+     "x": 200,
+     "y": 560,
+     "s": 0.9,
+     "w": 7
+    }
+   ]
+  },
+  {
+   "title": "",
+   "say": "È un trucco del cervello: il bàias di conferma.",
+   "cap": "È un trucco del cervello: il *bias di conferma.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 400,
+     "s": 1.1,
+     "face": "think",
+     "pose": "think",
+     "look": 0.7
+    },
+    {
+     "k": "brain",
+     "x": 740,
+     "y": 620,
+     "s": 1.15,
+     "w": 3
+    }
+   ]
+  },
+  {
+   "title": "Esempio:",
+   "say": "Guarda. Lui mette un laic a una foto.",
+   "cap": "Guarda. Lui mette un *like* a una foto.",
+   "scene": [
+    {
+     "who": "lui",
+     "x": 330,
+     "s": 1,
+     "face": "smile",
+     "pose": "phone",
+     "look": 0.5
+    },
+    {
+     "k": "post",
+     "id": "post",
+     "x": 735,
+     "y": 900,
+     "s": 1.15,
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "E tu pensi subito: gli piace lei.",
+   "cap": "E tu pensi subito: *gli piace lei.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 330,
+     "s": 1.05,
+     "face": "shock",
+     "pose": "cheeks",
+     "look": 0.4,
+     "then": [
+      {
+       "w": 4,
+       "face": "sad"
+      }
+     ]
+    },
+    {
+     "k": "cloud",
+     "x": 700,
+     "y": 620,
+     "text": "Gli piace *lei.*",
+     "z": 70,
+     "w": 4
+    },
+    {
+     "who": "altra",
+     "x": 800,
+     "s": 0.72,
+     "face": "smirk",
+     "pose": "hip",
+     "grey": true,
+     "w": 4
+    }
+   ]
+  },
+  {
+   "say": "Da quel momento, non guardi più lui. Cerchi le prove.",
+   "cap": "Da quel momento non guardi più lui. *Cerchi le prove.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 330,
+     "s": 1.05,
+     "face": "suspect",
+     "pose": "search",
+     "hold": "lens",
+     "look": 0.9
+    },
+    {
+     "who": "lui",
+     "x": 780,
+     "s": 0.9,
+     "face": "neutral",
+     "pose": "idle",
+     "look": -0.5,
+     "then": [
+      {
+       "w": 7,
+       "face": "worry",
+       "pose": "shrug"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Risponde tardi? È con lei.",
+   "cap": "Risponde tardi? *È con lei.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 270,
+     "s": 0.95,
+     "face": "worry",
+     "pose": "phone",
+     "look": 0.5,
+     "then": [
+      {
+       "w": 2,
+       "face": "panic"
+      }
+     ]
+    },
+    {
+     "k": "phone",
+     "x": 690,
+     "y": 980,
+     "s": 1.1,
+     "head": "Lui",
+     "msgs": [
+      [
+       "me",
+       "Ci sei?"
+      ]
+     ],
+     "note": "non letto"
+    },
+    {
+     "k": "clock",
+     "x": 690,
+     "y": 600,
+     "s": 0.95,
+     "v": 9
+    }
+   ]
+  },
+  {
+   "say": "È stanco? Nasconde qualcosa.",
+   "cap": "È stanco? *Nasconde qualcosa.*",
+   "scene": [
+    {
+     "who": "lui",
+     "x": 720,
+     "s": 1,
+     "face": "tired",
+     "pose": "idle",
+     "tilt": 0.12,
+     "look": -0.4
+    },
+    {
+     "k": "bubble",
+     "x": 690,
+     "y": 545,
+     "text": "Che giornata…",
+     "dir": 1
+    },
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1,
+     "face": "smirk",
+     "pose": "cross",
+     "look": 0.9,
+     "then": [
+      {
+       "w": 2,
+       "face": "suspect",
+       "pose": "search",
+       "hold": "lens"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Ti porta i fiori? Allora si sente in colpa!",
+   "cap": "Ti porta i fiori? Allora *si sente in colpa!*",
+   "hold": 0.15,
+   "scene": [
+    {
+     "who": "lui",
+     "x": 320,
+     "s": 1,
+     "face": "happy",
+     "pose": "give",
+     "hold": "flowers",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 4,
+       "face": "shock"
+      }
+     ]
+    },
+    {
+     "who": "lei",
+     "x": 780,
+     "s": 1,
+     "face": "smile",
+     "pose": "heart",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 4,
+       "face": "angry",
+       "pose": "cross"
+      }
+     ]
+    },
+    {
+     "k": "anger",
+     "x": 900,
+     "y": 660,
+     "s": 0.9,
+     "w": 5
+    }
+   ]
+  },
+  {
+   "title": "Vedi il *trabocchetto?*",
+   "say": "Vedi il trabocchetto? Qualunque cosa faccia, diventa una prova.",
+   "cap": "Vedi il trabocchetto? Qualunque cosa faccia diventa *una prova.*",
+   "scene": [
+    {
+     "k": "board",
+     "x": 540,
+     "y": 700,
+     "s": 1.2,
+     "items": [
+      "Like a una foto",
+      "Risponde tardi",
+      "È stanco",
+      "Mi porta i fiori"
+     ],
+     "mw": [
+      0,
+      1,
+      3,
+      5
+     ]
+    },
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 0.62,
+     "face": "crazy",
+     "pose": "shrug",
+     "z": 2
+    }
+   ]
+  },
+  {
+   "title": "Come funziona:",
+   "sub": "bias di conferma",
+   "say": "Quando hai paura, il cervello cerca solo ciò che la conferma.",
+   "cap": "Quando hai *paura,* il cervello cerca solo *ciò che la conferma.*",
+   "scene": [
+    {
+     "k": "brain",
+     "id": "br",
+     "x": 540,
+     "y": 800,
+     "s": 1.7,
+     "face": 1
+    },
+    {
+     "k": "siren",
+     "x": 230,
+     "y": 800,
+     "s": 0.85,
+     "w": 2
+    },
+    {
+     "k": "lens",
+     "x": 800,
+     "y": 850,
+     "s": 1.2,
+     "w": 5
+    },
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 0.5,
+     "face": "worry",
+     "pose": "cheeks"
+    }
+   ]
+  },
+  {
+   "say": "Ti ha chiamata a pranzo? Ti ha abbracciata? Non conta: lo butta via.",
+   "cap": "Ti ha chiamata a pranzo? Ti ha abbracciata? Non conta: *lo butta via.*",
+   "scene": [
+    {
+     "k": "brain",
+     "id": "br",
+     "x": 280,
+     "y": 760,
+     "s": 1.15,
+     "face": 1
+    },
+    {
+     "k": "paper",
+     "x": 640,
+     "y": 600,
+     "z": 50,
+     "text": "Mi ha chiamata a pranzo",
+     "w": 0,
+     "fallw": 10,
+     "dx": 90,
+     "dy": 560,
+     "bg": "#d5f0e4"
+    },
+    {
+     "k": "paper",
+     "x": 640,
+     "y": 800,
+     "z": 50,
+     "text": "Mi ha abbracciata",
+     "w": 5,
+     "fallw": 11,
+     "dx": 90,
+     "dy": 360,
+     "bg": "#dbe6fb"
+    },
+    {
+     "k": "bin",
+     "x": 730,
+     "y": 1200,
+     "s": 1.1,
+     "open": 1
+    },
+    {
+     "who": "lei",
+     "x": 280,
+     "s": 0.6,
+     "face": "think",
+     "pose": "think",
+     "look": 0.7
+    }
+   ]
+  },
+  {
+   "title": "E se *controlli?*",
+   "say": "Controllare ti calma, ma per poco. Poi la paura torna, e vuole un'altra prova.",
+   "cap": "Controllare ti calma, ma *per poco.* Poi la paura torna, e vuole *un'altra prova.*",
+   "scene": [
+    {
+     "k": "meter",
+     "x": 780,
+     "y": 920,
+     "s": 1.15,
+     "label": "paura",
+     "keys": [
+      [
+       0,
+       0.8
+      ],
+      [
+       0.9,
+       0.2
+      ],
+      [
+       2.0,
+       0.22
+      ],
+      [
+       3.4,
+       0.97
+      ]
+     ]
+    },
+    {
+     "who": "lei",
+     "x": 380,
+     "s": 1.12,
+     "face": "worry",
+     "pose": "phone",
+     "look": 0.3,
+     "then": [
+      {
+       "w": 2,
+       "face": "calm"
+      },
+      {
+       "w": 6,
+       "face": "side"
+      },
+      {
+       "w": 10,
+       "face": "panic",
+       "shake": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Il consiglio:",
+   "say": "Stasera, prima di parlargli, dividi un foglio in due.",
+   "cap": "Stasera, prima di parlargli, *dividi un foglio in due.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 225,
+     "s": 1.05,
+     "face": "smile",
+     "pose": "write",
+     "hold": "pen",
+     "look": 0.6
+    },
+    {
+     "k": "notebook",
+     "id": "nb",
+     "x": 720,
+     "y": 760,
+     "s": 0.9,
+     "w": 4,
+     "cols": [
+      [
+       "Lo so"
+      ],
+      [
+       "Lo immagino"
+      ]
+     ],
+     "hz": 56
+    }
+   ]
+  },
+  {
+   "say": "Di qua, quello che sai. Di là, quello che immagini.",
+   "cap": "Di qua, *quello che sai.* Di là, *quello che immagini.*",
+   "scene": [
+    {
+     "k": "notebook",
+     "id": "nb",
+     "x": 540,
+     "y": 700,
+     "s": 1.3,
+     "cols": [
+      [
+       "Lo so",
+       "Ha messo un like"
+      ],
+      [
+       "Lo immagino",
+       "Gli piace lei"
+      ]
+     ],
+     "hz": 56,
+     "mw": [
+      2,
+      7
+     ]
+    },
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 0.62,
+     "face": "think",
+     "pose": "write",
+     "hold": "pen",
+     "then": [
+      {
+       "w": 7,
+       "face": "shock"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Poi parlagli solo della prima colonna. Arrivi calma, e parlare è più facile.",
+   "cap": "Poi parlagli *solo della prima colonna.* Arrivi calma, e parlare è *più facile.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 310,
+     "s": 1.02,
+     "face": "calm",
+     "pose": "heart",
+     "look": 0.5,
+     "then": [
+      {
+       "w": 6,
+       "face": "smile",
+       "talk": 1
+      }
+     ]
+    },
+    {
+     "who": "lui",
+     "x": 770,
+     "s": 1,
+     "face": "neutral",
+     "pose": "idle",
+     "look": -0.5,
+     "then": [
+      {
+       "w": 8,
+       "face": "smile"
+      }
+     ]
+    },
+    {
+     "k": "bubble",
+     "x": 420,
+     "y": 545,
+     "text": "Ho visto quel like. Me ne parli?",
+     "w": 2,
+     "dir": -1
+    }
+   ]
+  },
+  {
+   "title": "Attenzione:",
+   "say": "E se le prove ci sono davvero, il problema non è la tua gelosia.",
+   "cap": "E se le prove *ci sono davvero,* il problema *non è la tua gelosia.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 400,
+     "s": 1.12,
+     "face": "proud",
+     "pose": "hips",
+     "look": 0.3
+    },
+    {
+     "k": "lock",
+     "x": 770,
+     "y": 800,
+     "s": 1.25,
+     "open": 1,
+     "w": 6
+    },
+    {
+     "k": "stars",
+     "x": 770,
+     "y": 800,
+     "s": 1.3,
+     "w": 6
+    }
+   ]
+  },
+  {
+   "title": "",
+   "say": "Salvalo, per la prossima volta che prendi il suo telefono.",
+   "cap": "*Salvalo,* per la prossima volta che prendi *il suo telefono.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 340,
+     "s": 1.05,
+     "face": "shy",
+     "pose": "phone",
+     "look": 0.4
+    },
+    {
+     "k": "save",
+     "x": 740,
+     "y": 830,
+     "s": 1.7
+    }
+   ]
+  },
+  {
+   "say": "Vuoi la guida? Scrivimi Lìbera, in messaggio privato.",
+   "cap": "Vuoi la guida? Scrivimi *LIBERA* in messaggio privato.",
+   "scene": [
+    {
+     "k": "guide",
+     "x": 720,
+     "y": 860,
+     "s": 1.25
+    },
+    {
+     "who": "lei",
+     "x": 270,
+     "s": 0.95,
+     "face": "happy",
+     "pose": "point",
+     "look": 0.7
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 420,
+     "text": "Scrivimi *LIBERA* in DM",
+     "z": 78,
+     "w": 3
+    }
+   ]
+  },
+  {
+   "say": "E segui, per capire cosa succede davvero nella tua testa, quando ami.",
+   "cap": "E *segui,* per capire cosa succede davvero nella tua testa, *quando ami.*",
+   "hold": 0.5,
+   "scene": [
+    {
+     "k": "profile",
+     "x": 540,
+     "y": 720,
+     "s": 1.15
+    },
+    {
+     "who": "lei",
+     "x": 190,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "wave",
+     "z": 2
+    },
+    {
+     "who": "amica",
+     "x": 890,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "yay",
+     "z": 2
+    }
+   ]
+  }
+ ]
+}

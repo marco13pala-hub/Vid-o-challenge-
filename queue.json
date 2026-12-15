@@ -747,6 +747,25 @@
    "buffer_id": "6b1ce8ba669944ad5fba1c58",
    "isAiGenerated": true,
    "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/734e3cc931f95437417df5136c08580ad105a780/videos/2026-12-12-andare-cop.mp4"
+  },
+  {
+   "file": "2026-12-16-amare-cop.mp4",
+   "guida": "Libera di Amare",
+   "ora": "15:00",
+   "data": "2026-12-16",
+   "stato": "pronto, da programmare",
+   "spec": "specs/vignette/000-modello-bias-conferma.json",
+   "stile": "vignette",
+   "angolo": "bias di conferma: più lo controlli, più trovi prove; foglio in due (lo so / lo immagino) prima di parlargli (mantiene la promessa del 12/12: esercizio per arrivare calma)",
+   "gancio": "Più lo controlli, più stai male",
+   "hook_type": "paradosso",
+   "copertina": "thumbs/2026-12-16-amare-copertina.png",
+   "thumbnailOffset": 100,
+   "durata_s": 56.4,
+   "variabile_testata": "stile vignette intero contro motore 3",
+   "didascalia": "Più lo controlli, più stai male.\n\nSi chiama bias di conferma: quando hai paura, il cervello nota solo ciò che la conferma. Un like, una risposta in ritardo, perfino un mazzo di fiori: tutto diventa una prova.\n\nStasera, prima di parlargli, dividi un foglio in due: «lo so» e «lo immagino». Poi parlagli solo della prima colonna.\nE se le prove ci sono davvero, il problema non è la tua gelosia.\n\nScrivimi LIBERA in DM e ti mando la guida Libera di Amare.\n\nSalvalo per la prossima volta che prendi il suo telefono.\nCondividilo con l'amica che fa l'investigatrice.\nSeguimi per capire cosa succede davvero nella tua testa, quando ami.\n\n#gelosia #liberadiamare #psicologia #relazioni",
+   "primo_commento": "Cosa scriveresti nella colonna «lo immagino»?",
+   "voce": "Paola, speed 1.1"
   }
  ]
 }

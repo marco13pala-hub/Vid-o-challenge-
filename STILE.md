@@ -1,6 +1,9 @@
 # STILE e motore (Libera di Amare) - direttiva O
 Cosa e' cambiato nello stile e nel motore, e perche'. I video vecchi si rigenerano con tools/make_video.py (motore 1, invariato).
 
+## 2026-12-15 - STILE VIGNETTE (tools/vignette.py)
+Richiesto da Marco con un reel di riferimento. Regole, cast e spec in VIGNETTE.md.
+
 ## 2026-12-09 - MOTORE 3 (tools/motore3.py)
 Perche': dal 07/12 i reel erano tutti uguali (stesso sfondo per guida, stessa ragazza, stesso primo fotogramma) e sono scesi a 85-137 views contro 850-2.100 di fine novembre (correlazione, non causa: nel frattempo e' cambiato anche il formato e c'e' stato un buco di pubblicazione 02-05/12). Marco li vede "piatti".
 Cosa cambia:
