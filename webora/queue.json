@@ -818,7 +818,7 @@
    "voce_tts": "Kokoro im_nicola, velocita' 1.05 (campo speed dello spec, come chiede la pianificata)",
    "cta": "mezzo: 'Vuoi risparmiare, o fare soldi? Seguimi, e non perderti il prossimo.' (art follow) | chiusura: 'Salvalo, per la prossima gita.' + 'Seguimi: ogni giorno un nuovo metodo.' | chiusa ad anello",
    "variabile_testata": "velocità della voce 1.05 (video 013-021: 1.2) a parità di formato, 11 scene e durata 34-35 s",
-   "stato": "pronto, da programmare",
+   "stato": "programmato (asset caricato dal -cop.mp4, thumbnailOffset 100, isAiGenerated true verificati)",
    "fonti": [
     "https://quifinanza.it/fisco-tasse/modello-730-2026-spese-scolastiche/971810/",
     "https://www.caafemiliaromagna.it/730-2026-scuola-sport-e-universita-le-detrazioni-per-famiglie-con-figli/",
@@ -827,7 +827,10 @@
    ],
    "copertina": "webora/videos/022-copertina.png",
    "didascalia": "190 € facili? Se hai figli a scuola.\nNel 730 detrai il 19% delle spese scolastiche, fino a 1.000 € l'anno per ogni figlio a carico: al massimo 190 € a figlio. Valgono mensa, gite, pre e post scuola, assicurazione e corsi deliberati dalla scuola, dall'infanzia alle superiori.\nIl limite: paga con carta, bonifico o PagoPA (per la mensa in contanti serve un'attestazione), libri e cancelleria sono esclusi, e recuperi solo se hai abbastanza tasse da pagare; con redditi alti può ridursi. Fonti: QuiFinanza, CAAF CGIL Emilia-Romagna, Orizzonte Scuola.\n\nSeguimi per risparmiare e fare soldi: ogni giorno un nuovo metodo.\nSalvalo: ti serve alla prossima gita.\n\n#scuola #genitori #risparmio #730 #educazionefinanziaria",
-   "spec": "webora/specs/022-spese-scolastiche.json"
+   "spec": "webora/specs/022-spese-scolastiche.json",
+   "buffer_id": "6b22176d5737ad864467d934",
+   "buffer_asset_id": "6b22175a3d35672089498c4c",
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/068222cd9421eabb0f6d9581b5013051e9a81fad/webora/videos/022-spese-scolastiche-cop.mp4"
   },
   {
    "metodo": "Compensazione volo in ritardo (Reg. CE 261/2004)",
@@ -864,7 +867,7 @@
    "voce_tts": "Kokoro im_nicola, velocita' 1.05 (campo speed dello spec, come chiede la pianificata)",
    "cta": "mezzo: 'Vuoi risparmiare, o fare soldi? Seguimi: qui trovi come.' (art follow) | chiusura: 'Salvalo, per il volo di Natale.' + 'Seguimi: ogni giorno un nuovo metodo.' | chiusa ad anello",
    "variabile_testata": "velocità della voce 1.05 (video 013-021: 1.2) a parità di formato, 11 scene e durata 34-35 s",
-   "stato": "pronto, da programmare",
+   "stato": "programmato (asset caricato dal -cop.mp4, thumbnailOffset 100, isAiGenerated true verificati)",
    "fonti": [
     "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_it.htm",
     "https://eurofocus.adnkronos.com/fatti/riforma-diritti-passeggeri-voli-ue-compensazioni-ritardi-meno-ostacoli-rimborsi/",
@@ -872,7 +875,10 @@
    ],
    "copertina": "webora/videos/023-copertina.png",
    "didascalia": "600 € facili? Se il tuo volo arriva in ritardo.\nCon la regola europea (Reg. CE 261/2004), se arrivi con almeno 3 ore di ritardo possono spettarti 250 € (fino a 1.500 km), 400 € (tratte medie) o 600 € (oltre 3.500 km) a testa. Li chiedi alla compagnia con il suo modulo.\nIl limite: niente soldi in caso di circostanze eccezionali, come il maltempo; sulle tratte più lunghe, tra 3 e 4 ore di ritardo, può scendere a 300 €. Vale se parti dall'UE, o se arrivi nell'UE con una compagnia europea. Fonte: Your Europe (Unione europea).\n\nSeguimi per risparmiare e fare soldi: ogni giorno un nuovo metodo.\nSalvalo: ti serve per i voli di Natale.\n\n#viaggi #voli #rimborso #risparmiare #soldiextra",
-   "spec": "webora/specs/023-volo-in-ritardo.json"
+   "spec": "webora/specs/023-volo-in-ritardo.json",
+   "buffer_id": "6b22176d3bd148c2c9ab559a",
+   "buffer_asset_id": "6b22175c3d35672089498c4e",
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/068222cd9421eabb0f6d9581b5013051e9a81fad/webora/videos/023-volo-in-ritardo-cop.mp4"
   },
   {
    "metodo": "Raccolta occasionale di tartufi con imposta fissa di 100 €",
@@ -909,7 +915,7 @@
    "voce_tts": "Kokoro im_nicola, velocita' 1.05 (campo speed dello spec, come chiede la pianificata)",
    "cta": "mezzo: 'Vuoi risparmiare, o fare soldi? Seguimi, e non perderti il prossimo.' (art follow) | chiusura: 'Salvalo, se hai un cane curioso.' + 'Seguimi: ogni giorno un nuovo metodo.' | chiusa ad anello",
    "variabile_testata": "velocità della voce 1.05 (video 013-021: 1.2) a parità di formato, 11 scene e durata 34-35 s",
-   "stato": "pronto, da programmare",
+   "stato": "programmato (asset caricato dal -cop.mp4, thumbnailOffset 100, isAiGenerated true verificati)",
    "fonti": [
     "https://regione.lazio.it/sites/default/files/documentazione/AGC_Risoluzione_10E_13_02_2019_Agenzia_Entrate.pdf",
     "https://www.fiscoetasse.com/approfondimenti/17020-raccolta-di-tartufi-nuovo-obbligo-documentale.html",
@@ -919,7 +925,10 @@
    ],
    "copertina": "webora/videos/024-copertina.png",
    "didascalia": "7.000 € facili? Nel bosco, cercando tartufi.\nChi raccoglie tartufi in modo occasionale può venderne fino a 7.000 € l'anno pagando un'imposta fissa di 100 €, entro il 16 febbraio, al posto dell'IRPEF (L. 145/2018). Servono il tesserino, che si ottiene con un esame, e un cane addestrato.\nIl limite: 7.000 € è il tetto di vendite, non un guadagno garantito. Trovarli dipende da zona, stagione e cane; rispetta i periodi della tua Regione e le tartufaie riservate. Sopra 7.000 € cambiano le tasse. Fonti: Agenzia delle Entrate (Ris. 10/E 2019), FiscoeTasse, L. 752/1985.\n\nSeguimi per risparmiare e fare soldi: ogni giorno un nuovo metodo.\nSalvalo: ti serve se hai un cane curioso.\n\n#tartufi #bosco #soldiextra #lavoretti #guadagnare",
-   "spec": "webora/specs/024-tartufi.json"
+   "spec": "webora/specs/024-tartufi.json",
+   "buffer_id": "6b22176e3bd148c2c9ab559b",
+   "buffer_asset_id": "6b22175dcf7ca8bfdadb5e63",
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/068222cd9421eabb0f6d9581b5013051e9a81fad/webora/videos/024-tartufi-cop.mp4"
   }
  ]
 }
