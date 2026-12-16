@@ -605,7 +605,7 @@
     "a_schermo": "SEGUI - domani: cosa rispondergli se ti scrive lui",
     "promessa": "domani: cosa rispondergli se ti scrive lui, per non ricascarci",
     "entro": "2026-12-13",
-    "stato_promessa": "da realizzare"
+    "stato_promessa": "realizzata il 16/12"
    },
    "copertina": "thumbs/2026-12-12-da-lui-copertina.png",
    "thumb_type": "copertina curata: MI MANCHI. + bozza con pulsante Invia e cerchio di tocco + volto esitante (indaco, menta)",
@@ -664,7 +664,7 @@
     "a_schermo": "SEGUI - domani: un esercizio per parlargli calma",
     "promessa": "domani: un esercizio per arrivare calma prima di parlargli",
     "entro": "2026-12-13",
-    "stato_promessa": "da realizzare"
+    "stato_promessa": "realizzata il 16/12"
    },
    "copertina": "thumbs/2026-12-12-amare-copertina.png",
    "thumb_type": "copertina curata: INSISTI O TI CHIUDI? + chat 'Ancora con questa storia?' + pillole A/B + volto preoccupato (blu ardesia, corallo)",
@@ -723,7 +723,7 @@
     "a_schermo": "SEGUI - domani: cosa fare col senso di colpa dopo il no",
     "promessa": "domani: cosa fare col senso di colpa dopo aver detto no",
     "entro": "2026-12-13",
-    "stato_promessa": "da realizzare"
+    "stato_promessa": "realizzata il 16/12"
    },
    "copertina": "thumbs/2026-12-12-andare-copertina.png",
    "thumb_type": "copertina curata: PASSI DA ME? + chat 'Sì, arrivo!' + biglietto con i piani barrati + volto con la coda (prugna, arancio, giallo)",
@@ -765,6 +765,74 @@
    "variabile_testata": "stile vignette intero contro motore 3",
    "didascalia": "Più lo controlli, più stai male.\n\nSi chiama bias di conferma: quando hai paura, il cervello nota solo ciò che la conferma. Un like, una risposta in ritardo, perfino un mazzo di fiori: tutto diventa una prova.\n\nStasera, prima di parlargli, dividi un foglio in due: «lo so» e «lo immagino». Poi parlagli solo della prima colonna.\nE se le prove ci sono davvero, il problema non è la tua gelosia.\n\nScrivimi LIBERA in DM e ti mando la guida Libera di Amare.\n\nSalvalo per la prossima volta che prendi il suo telefono.\nCondividilo con l'amica che fa l'investigatrice.\nSeguimi per capire cosa succede davvero nella tua testa, quando ami.\n\n#gelosia #liberadiamare #psicologia #relazioni",
    "primo_commento": "Cosa scriveresti nella colonna «lo immagino»?",
+   "voce": "Paola, speed 1.1",
+   "meccanismo": "bias di conferma",
+   "fonte": "https://www.simplypsychology.org/confirmation-bias.html"
+  },
+  {
+   "file": "2026-12-16-da-lui-cop.mp4",
+   "guida": "Libera da Lui",
+   "ora": "09:00",
+   "data": "2026-12-16",
+   "stato": "pronto, da programmare",
+   "spec": "specs/vignette/2026-12-16-da-lui.json",
+   "stile": "vignette",
+   "meccanismo": "rinforzo intermittente",
+   "fonte": "https://www.psychologytoday.com/au/blog/think-act-be/202308/why-its-hard-to-break-up-with-a-bad-boyfriend-or-girlfriend",
+   "angolo": "lui riscrive 'ehi' dopo tre settimane; distributore che ogni tanto da' la merendina; cosa rispondergli (promessa del 12/12 mantenuta)",
+   "gancio": "Meno ti scrive, più ci pensi",
+   "hook_type": "paradosso",
+   "copertina": "thumbs/2026-12-16-da-lui-copertina.png",
+   "thumb_type": "lei con gli occhi a spirale + telefono con 'Ehi' dopo 3 settimane",
+   "thumbnailOffset": 100,
+   "durata_s": 55.5,
+   "score": {
+    "totale": 86,
+    "hook": 18,
+    "ritmo": 21,
+    "storia": 14,
+    "visivo": 13,
+    "emozione": 8,
+    "condivisione": 8,
+    "chiarezza": 4,
+    "giri": 2
+   },
+   "variabile_testata": "stile vignette intero contro motore 3",
+   "didascalia": "Meno ti scrive, più ci pensi.\n\nSi chiama rinforzo intermittente: un premio che arriva ogni tanto, a sorpresa, ci tiene agganciati più di uno sicuro. Come un distributore che ogni tanto fa cadere una merendina: continui a premere.\n\nSe ti scrive «ehi» dopo settimane, aspetta domani. Poi una frase sola: «Sto bene, ma preferisco non sentirci.» Anche non rispondere va bene.\nSe insiste dopo il tuo no, o ti fa paura, chiama il 1522: è gratuito, a ogni ora.\n\nScrivimi LIBERA in DM e ti mando la guida Libera da Lui.\n\nSalvalo per la prossima volta che ti scrive «ehi».\nCondividilo con l'amica che risponde in quattro secondi.\nSeguimi: ogni giorno ti spiego facile un trucco del cervello in amore.\n\n#dimenticarelex #liberadalui #nocontact #psicologia",
+   "primo_commento": "Il suo ultimo «ehi»: dopo quanto tempo è arrivato?",
+   "voce": "Paola, speed 1.1"
+  },
+  {
+   "file": "2026-12-16-andare-cop.mp4",
+   "guida": "Libera di Andare",
+   "ora": "20:00",
+   "data": "2026-12-16",
+   "stato": "pronto, da programmare",
+   "spec": "specs/vignette/2026-12-16-andare.json",
+   "stile": "vignette",
+   "meccanismo": "ragionamento emotivo",
+   "fonte": "https://www.psychologytools.com/articles/emotional-reasoning-when-feelings-become-facts",
+   "angolo": "dici no a 'passi da me?' per la pizza con un'amica e ti senti in colpa: cosa fare (promessa del 12/12 mantenuta)",
+   "gancio": "Dici no e ti senti un mostro",
+   "hook_type": "paradosso",
+   "copertina": "thumbs/2026-12-16-andare-copertina.png",
+   "thumb_type": "lei nel panico + lui che dice 'Vabbè...' a braccia conserte",
+   "thumbnailOffset": 100,
+   "durata_s": 53.3,
+   "score": {
+    "totale": 87,
+    "hook": 17,
+    "ritmo": 21,
+    "storia": 14,
+    "visivo": 13,
+    "emozione": 9,
+    "condivisione": 8,
+    "chiarezza": 5,
+    "giri": 2
+   },
+   "variabile_testata": "stile vignette intero contro motore 3",
+   "didascalia": "Dici no e ti senti un mostro.\n\nSi chiama ragionamento emotivo: lo sento, quindi è vero. «Mi sento in colpa, quindi ho sbagliato.» Ma il senso di colpa è un allarme: a volte suona anche per un no gentile.\n\nChiediti: ho fatto del male, o ho solo detto no? Se hai solo detto no, aspetta venti minuti senza riscrivergli. Se hai ferito qualcuno, chiedi scusa. E se lui ti punisce a ogni no, il problema non è il tuo no.\n\nScrivimi LIBERA in DM e ti mando la guida Libera di Andare.\n\nSalvalo per il prossimo no che ti fa tremare.\nCondividilo con l'amica che scrive «scusa» tre volte.\nSeguimi per dire i tuoi no senza chiedere scusa.\n\n#dipendenzaaffettiva #liberadiandare #sensodicolpa #psicologia",
+   "primo_commento": "L'ultimo no che ti ha fatta sentire in colpa: per cosa era?",
    "voce": "Paola, speed 1.1"
   }
  ]

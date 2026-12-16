@@ -172,3 +172,21 @@ Promesse nuove per il 13/12: da Lui "cosa rispondergli se ti scrive lui, per non
 - Punteggi interni: da Lui 85, Amare 84, Andare 83 (un giro: correzioni fatte sulle anteprime prima del render).
 ### Programmazione
 Buffer (verificati nella risposta: video -cop con durata uguale, thumbnailOffset 100, etichetta IA true): 09:00 da Lui 6b1ce8b9669944ad5fba1c56 | 15:00 Amare 6b1ce8b9f30f22d706ad3940 | 20:00 Andare 6b1ce8ba669944ad5fba1c58. Primo commento da incollare a mano (testi in queue.json).
+
+## 2026-12-16 (giro 07:10) - primo giorno dello stile vignette
+### Dati (Buffer, metriche aggiornate al 16/12 alle 05:58 UTC; ER = interazioni / visualizzazioni)
+- 12/12 (maturi): da Lui 200 views, ER 2,50%, visione 5,9 s | Amare 119 views, 0,84%, 3,0 s | Andare 153 views, 0,65%, 5,2 s. Il "ponte" prima del Segui ha superato i 5,5 s in 1 reel su 3: test non riuscito.
+- Pacchetto 10-12/12 (9 reel, Segui al secondo 5 e DM al 15): ER mediano 0,84%, visione media 4,5 s. I 3 reel del 09/12 (motore 3 senza quel pacchetto): ER 4,49-6,87%, visione 5,5-11,6 s. Correlazione, non causa.
+- Nessun reel pubblicato dal 13 al 15/12. Stile vignette: 0 video con dati, confronto possibile dal 17/12 e solo indicativo con almeno 3 video.
+- Non disponibili da Buffer: visite al profilo, nuovi follower, DM ricevuti.
+### Variabile del giorno
+Lo stile vignette intero (richieste solo in chiusura, un meccanismo con nome, un esempio) contro il motore 3. Da battere: visione media 4,5 s ed ER mediano 0,84% del pacchetto 10-12/12. Dal 17/12 si cambia UNA sola variabile rispetto al migliore dei tre.
+### Ganci (5 per video)
+da Lui: "Meno ti scrive, piu' ci pensi" SCELTO | "Un ehi vale tre settimane di silenzio" | "Ti manca perche' sparisce" | "Il suo silenzio ti tiene legata" | "Risponde una volta su dieci. E tu aspetti".
+Andare: "Dici no e ti senti un mostro" SCELTO | "Hai ragione, ma chiedi scusa" | "Piu' gli dici si', piu' ti senti in colpa" | "Colpevole di una pizza" | "Un no, tre scuse".
+Amare: spec gia' approvato (bias di conferma).
+### Controllo
+- Da Lui 55,5 s, Amare 56,4 s, Andare 53,3 s; 1080x1920 h264+aac; picco -1,5 / -1,7 / -1,7 dBFS. Un fotogramma al secondo guardato sui due nuovi. Voce non ascoltata: controllati testo, velocita' e livelli.
+- Corretti prima del render: nuvola sopra il calendario, croci che nascondevano gli oggetti, mano lontana dal pulsante del distributore, schede sul viso, braccio fuori campo, cuori sul nome in copertina.
+- Oggetti nuovi nel motore: vending, pizza, smoke (tostapane). Punteggi interni: da Lui 86, Andare 87.
+- Fonti: rinforzo a rapporto variabile (Psychology Today, S. Gillihan PhD; la pagina non usa il nome "intermittente"); ragionamento emotivo (Psychology Tools: la definizione c'e', l'esempio del senso di colpa e' nostro).

@@ -47,3 +47,9 @@ Ricerca: 1 query extended (cali di visione dopo il gancio, CTA presto nel reel) 
 - Dati di un solo account (49 reel): visione media mediana 5,1 s; i reel che perdono meno gente nei primi 3 s sono guardati circa il doppio (7,6 s contro 3,75 s); la gente esce quando il reel "segnala la fine" (saluto, "follow for more") - https://www.mentorshipboss.com/blog/instagram-reels-retention-graph-explained
 - Nessun benchmark ufficiale di Instagram; calo forte all'inizio = gancio debole (opinione) - https://metricool.com/instagram-reel-analytics/
 Cosa applico oggi: tra il gancio e l'intermezzo Segui una riga che anticipa la risposta ("Ma una frase ti ferma", "C'e' una frase per il no", "Chiedi con calma. E lui: ancora?") cosi' il Segui arriva come parte della promessa, non come pausa.
+
+## 2026-12-16
+Ricerca: 1 query extended + 2 pagine lette, entrambe di venditori di strumenti: schemi, non prove. Nessun reel specifico con numeri verificabili.
+- Sei tipi di gancio per la nicchia attaccamento/psicologia: scena precisa, "tu" diretto, fatto controcorrente, numero, anticipo con rivelazione, elenco. Dati su 22 account, definiti dall'autore "directional" - https://creatorhouse.app/blog/reels-hooks-psychology-attachment-niches-2026
+- Affermazione forte in seconda persona e un solo concetto per video, con dimostrazione visiva (opinione) - https://flowshorts.app/instagram-reels-ideas/psychology
+Cosa applico oggi: gancio controcorrente in seconda persona, scena precisa subito dopo il nome del meccanismo, un oggetto che dimostra il concetto (distributore, allarme).

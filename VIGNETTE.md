@@ -27,7 +27,7 @@ Elemento di scena: personaggio {"who","x","s","face","pose","look" -1..1,"hold" 
 - Piedi a y 1330, s 0.95-1.1 con due personaggi (x 300-330 e 770), s 0.6 sotto un oggetto grande. Oggetti tra y 420 e 1250, x tra 130 e 950.
 face: neutral happy smile smirk worry sad cry shock angry suspect love crazy calm side tired proud think panic shy
 pose: idle hips hip up point pointl pointup think cross phone shrug give givel wave cheeks yay heart hug hugl search write
-k: hearts heart brain(face:1) phone(head,msgs[[me|lui,testo]],mw,typing,note) post bubble(text,dir) cloud(text) clock sign(text) check cross lens question bulb board(items,mw) bin paper(text,fallw,dx,dy) notebook(cols,mw) balance(l,r,tilt) meter(keys[[s,v]],label) flowers calendar(n,label) siren eye door(open) moon lock(open) raincloud sun cup mirror suitcase hourglass slot arrow(rot) steps(items,mw) guide pill(text) profile save send text stars anger
+k: hearts heart brain(face:1) phone(head,msgs[[me|lui,testo]],mw,typing,note) post bubble(text,dir) cloud(text) clock sign(text) check cross lens question bulb board(items,mw) bin paper(text,fallw,dx,dy) notebook(cols,mw) balance(l,r,tilt) meter(keys[[s,v]],label) flowers calendar(n,label) siren eye door(open) moon lock(open) raincloud sun cup mirror suitcase hourglass slot arrow(rot) steps(items,mw) guide pill(text) profile save send text stars anger vending(press,empty,drop:secondi) pizza smoke(tostapane che fuma)
 "mw" = parole su cui compaiono i singoli pezzi; "wd" = larghezza. Oggetto nuovo: aggiungi una funzione in PR (origine al centro, bordo 9 px) e scrivilo qui.
 
 ## Controllo
