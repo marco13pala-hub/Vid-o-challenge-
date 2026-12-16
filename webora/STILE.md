@@ -35,3 +35,8 @@
 - fast.py: nuovi disegni art_blocks (cubi A-B-C che cadono e si impilano), art_dog (musetto di cane con orecchie che oscillano + croce verde del veterinario), art_whistle (pallone che rimbalza + fischietto con onde sonore).
 - tools/thumb.py: helper w_block + copertine webora-019 (torre di cubi + monete, viola caldo con alone rosa), webora-020 (musetto di cane + scontrino 19%, indigo notte con alone ambra), webora-021 (pallone + fischietto, indigo con alone azzurro).
 - Pillola verde: max ~12 lettere per gruppo ("PROSSIMA VISITA" usciva dallo schermo nel colpo di zoom).
+
+## 16/12 (video 022-024, money maker)
+- fast.py: nuovi disegni art_backpack (zaino con scontrino che esce), art_card (carta con spunta verde), art_truffle (tartufo che spunta dal bosco). Campi nuovi dello spec: "speed" (velocita' voce per tutto il video, default 1.2), "day"/"month" per art calendar, "cross": false per art dog (senza croce del veterinario).
+- tools/thumb.py: copertine webora-022 (zaino + scontrino 19%, viola acceso), webora-023 (aereo + tabellone RITARDO +3h, notte), webora-024 (tartufo + bosco, terra viola scuro). Logo a y 1550 per restare dentro la zona 240-1680.
+- Titolo della notifica in art phone: massimo ~18 lettere ("Reclamo alla compagnia" usciva dal riquadro).

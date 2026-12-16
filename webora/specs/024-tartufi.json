@@ -1,0 +1,132 @@
+{
+ "id": "024-tartufi",
+ "speed": 1.05,
+ "metodo": "Raccolta occasionale di tartufi: vendite fino a 7.000 euro l'anno con imposta fissa di 100 euro (L. 145/2018 art. 1 c. 692-699)",
+ "fonte": [
+  "https://regione.lazio.it/sites/default/files/documentazione/AGC_Risoluzione_10E_13_02_2019_Agenzia_Entrate.pdf",
+  "https://www.fiscoetasse.com/approfondimenti/17020-raccolta-di-tartufi-nuovo-obbligo-documentale.html",
+  "https://quifinanza.it/fisco-tasse/raccogliere-tartufi-partita-iva-tasse/925236/",
+  "https://regione.lazio.it/cittadini/agricoltura/tartufi",
+  "https://www.regione.marche.it/Portals/0/Agricoltura/Tartuficoltura/L_752_85.pdf"
+ ],
+ "scenes": [
+  {
+   "art": "truffle",
+   "say": "Settemila euro facili? Nel bosco, sotto terra.",
+   "words": [
+    "*7.000 €",
+    "*FACILI?",
+    "NEL BOSCO",
+    "*SOTTO TERRA"
+   ]
+  },
+  {
+   "art": "coins",
+   "say": "Vendi tartufi fino a settemila euro l'anno: di tasse, ne paghi cento.",
+   "words": [
+    "TARTUFI:",
+    "FINO A",
+    "*7.000 €",
+    "DI TASSE",
+    "*SOLO 100 €"
+   ]
+  },
+  {
+   "art": "warn",
+   "say": "Ma senza un documento, è vietato. E rischi la multa.",
+   "words": [
+    "SENZA UN",
+    "*DOCUMENTO",
+    "È VIETATO:",
+    "*MULTA"
+   ]
+  },
+  {
+   "art": "follow",
+   "say": "Vuoi risparmiare, o fare soldi? Seguimi, e non perderti il prossimo.",
+   "words": [
+    "VUOI",
+    "*RISPARMIARE",
+    "O FARE",
+    "*SOLDI?",
+    "*SEGUIMI"
+   ],
+   "cta": true
+  },
+  {
+   "art": "check",
+   "say": "Uno. Il tesserino: lo prendi con un esame, in Regione.",
+   "words": [
+    "1. SERVE",
+    "*IL TESSERINO",
+    "CON UN ESAME",
+    "*IN REGIONE"
+   ]
+  },
+  {
+   "art": "dog",
+   "say": "Due. Cerchi con un cane addestrato, nei periodi permessi.",
+   "words": [
+    "2. CON UN",
+    "*CANE",
+    "ADDESTRATO",
+    "NEI PERIODI",
+    "*PERMESSI"
+   ],
+   "cross": false
+  },
+  {
+   "art": "calendar",
+   "say": "Tre. Versi cento euro, entro il sedici febbraio.",
+   "words": [
+    "3. VERSI",
+    "*100 €",
+    "ENTRO IL",
+    "*16 FEBBRAIO"
+   ],
+   "day": "16",
+   "month": "FEBBRAIO"
+  },
+  {
+   "art": "warn",
+   "say": "Il limite: trovarli, non è garantito. E il cane va addestrato.",
+   "words": [
+    "IL LIMITE:",
+    "TROVARLI",
+    "*NON È",
+    "*GARANTITO"
+   ]
+  },
+  {
+   "art": "save",
+   "say": "Salvalo, se hai un cane curioso.",
+   "words": [
+    "*SALVALO",
+    "SE HAI",
+    "*UN CANE",
+    "CURIOSO"
+   ],
+   "cta": true
+  },
+  {
+   "art": "coins",
+   "say": "Seguimi: ogni giorno un nuovo metodo.",
+   "words": [
+    "*SEGUIMI",
+    "OGNI GIORNO",
+    "*UN NUOVO",
+    "*METODO"
+   ],
+   "cta": true
+  },
+  {
+   "art": "truffle",
+   "say": "Settemila euro? Si comincia dal tesserino.",
+   "words": [
+    "*7.000 €?",
+    "SI COMINCIA",
+    "*DAL TESSERINO"
+   ]
+  }
+ ]
+}

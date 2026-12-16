@@ -55,3 +55,10 @@ Fonti = blog di vendor (di parte; statistiche NON usate, solo schemi).
 - Testo grande e in grassetto perche' molti guardano senza audio; CTA "salvalo / fai uno screenshot" - retiplex.com (sopra), https://www.viralfinder.ai/blog/instagram-reels-ideas-for-finance-creators
 - Problema finanziario comune + soluzione promessa (noi: solo soluzioni con fonte, mai risultati promessi) - viralfinder.ai (sopra)
 Cosa applico oggi: video piu' corto (32-33 s), passi numerati anche in didascalia, "Salvalo" con motivo. Da provare un giorno: reel da 8-10 s in loop con la lista dei passi tutta in didascalia (cambierebbe il formato fisso di Marco: prima chiedergli).
+
+## 16/12/2026 (ricerca: reel su risparmio e side hustle)
+Fonte = blog di vendor (di parte; nessuna statistica usata). marketeze.ai non leggibile, reelry.app senza contenuto utile.
+- Numero o affermazione piu' interessante nei primi due secondi ("Put the most interesting number or claim in the first two seconds"), poi lista o passi da salvare - https://viryze.com/blog/tiktok-finance-trends-2026
+- Spesa reale mostrata voce per voce ("Show what you actually spend in a day, a week, or on a specific event") - stessa fonte. Da provare: "quanto torna di una retta di mensa (esempio)".
+- Errore raccontato + lezione, con domanda finale sull'esperienza di chi guarda - stessa fonte.
+Cosa applico oggi: importo al fotogramma 1; "c'e' un errore che te li fa perdere" come gancio 3 (022), risolto al passo 2; domanda sull'esperienza nel primo commento.

@@ -63,3 +63,12 @@ Aggiornato ogni giorno dall'agente (vedi LEARNING.md nella radice del repo). Sta
 - Regola 16 (serie vincente 013): la variante 018 (fuori sede) e' partita debole (17 di reach alle 19:00, dati di poche ore). Si rilegge domani prima di chiudere la serie.
 - Test di oggi: durata 32-33,5 s (11 scene) contro 34-35 s; metrica: completamento % e visione media.
 - Commenti, salvataggi e condivisioni ancora a 0 su tutti: nessuna regola sulle CTA puo' essere valutata.
+
+## Aggiornamento 16/12 (dati: 21 video; 9 money maker; nessun post il 14 e 15/12)
+- Regola 15 (money maker > curiosita'): reach media 86 contro 19, visione 4,9 contro 3,6 s (n=9 contro 3). Stato: INDICATIVA.
+- Regola 18 (personali > reclami): 017 e' salito a 48 di reach ma resta sotto 013/015/016/018/019/021 (100-120). Stato: IPOTESI.
+- Regola 16 (serie affitto): 018 e' arrivato a 100 di reach ma con visione 4,0 s e ER 0: non ripete 013. Serie chiusa.
+- Regola 19 (nuova): una passione o attivita' concreta (021, sport) tiene quanto la detrazione migliore: visione 6,4 s, 1 like, prima condivisione in assoluto. Oggi 024 (tartufi) la mette alla prova. Stato: IPOTESI (n=1).
+- Test durata del 13/12 (32-33,5 s): completamento 9,3 / 19,8 / 19,0% contro 11-19% prima: nessuna conclusione (020 ha solo 11 di reach).
+- Slot 13:00: sempre il piu' debole tra i money maker (44, 48, 11 di reach). n=3. Stato: INDICATIVA, l'orario resta fisso per scelta di Marco.
+- Test di oggi: voce 1.05 contro 1.2; metrica: visione media e completamento.

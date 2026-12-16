@@ -1,0 +1,133 @@
+{
+ "id": "023-volo-in-ritardo",
+ "speed": 1.05,
+ "metodo": "Compensazione per volo in ritardo: 250, 400 o 600 euro (Regolamento CE 261/2004)",
+ "fonte": [
+  "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_it.htm",
+  "https://eurofocus.adnkronos.com/fatti/riforma-diritti-passeggeri-voli-ue-compensazioni-ritardi-meno-ostacoli-rimborsi/",
+  "https://www.aecifirenze.it/riforma-regolamento-261-2004-diritti-passeggeri-aerei/"
+ ],
+ "scenes": [
+  {
+   "art": "plane",
+   "say": "Seicento euro facili? Se il tuo volo arriva in ritardo.",
+   "words": [
+    "*600 €",
+    "*FACILI?",
+    "IL TUO VOLO",
+    "*È IN RITARDO?"
+   ]
+  },
+  {
+   "art": "coins",
+   "say": "Fino a seicento euro a testa, per legge europea.",
+   "words": [
+    "FINO A",
+    "*600 €",
+    "*A TESTA",
+    "PER LEGGE",
+    "EUROPEA"
+   ]
+  },
+  {
+   "art": "warn",
+   "say": "Ma attenzione: partire in ritardo, non basta. Serve un'altra cosa.",
+   "words": [
+    "ATTENZIONE:",
+    "PARTIRE TARDI",
+    "*NON BASTA",
+    "SERVE",
+    "*ALTRO"
+   ]
+  },
+  {
+   "art": "follow",
+   "say": "Vuoi risparmiare, o fare soldi? Seguimi: qui trovi come.",
+   "words": [
+    "VUOI",
+    "*RISPARMIARE",
+    "O FARE",
+    "*SOLDI?",
+    "*SEGUIMI"
+   ],
+   "cta": true
+  },
+  {
+   "art": "clock",
+   "say": "Uno. Conta l'arrivo: almeno tre ore dopo.",
+   "words": [
+    "1. CONTA",
+    "*L'ARRIVO",
+    "ALMENO",
+    "*3 ORE DOPO"
+   ]
+  },
+  {
+   "art": "plane",
+   "say": "Due. Duecentocinquanta, quattrocento, o seicento: decide la distanza.",
+   "words": [
+    "2.",
+    "250 €",
+    "400 €",
+    "*600 €",
+    "DECIDE",
+    "*LA DISTANZA"
+   ]
+  },
+  {
+   "art": "phone",
+   "say": "Tre. Chiedili alla compagnia, con il suo modulo.",
+   "words": [
+    "3. CHIEDILI",
+    "*ALLA",
+    "*COMPAGNIA"
+   ],
+   "msg": [
+    "Reclamo volo",
+    "Arrivato +3 ore"
+   ]
+  },
+  {
+   "art": "warn",
+   "say": "Il limite: con maltempo, o altre cause eccezionali, non spettano.",
+   "words": [
+    "IL LIMITE:",
+    "*MALTEMPO",
+    "CAUSE",
+    "ECCEZIONALI:",
+    "*NIENTE"
+   ]
+  },
+  {
+   "art": "save",
+   "say": "Salvalo, per il volo di Natale.",
+   "words": [
+    "*SALVALO",
+    "PER IL VOLO",
+    "*DI NATALE"
+   ],
+   "cta": true
+  },
+  {
+   "art": "coins",
+   "say": "Seguimi: ogni giorno un nuovo metodo.",
+   "words": [
+    "*SEGUIMI",
+    "OGNI GIORNO",
+    "*UN NUOVO",
+    "*METODO"
+   ],
+   "cta": true
+  },
+  {
+   "art": "plane",
+   "say": "Seicento euro? Guarda l'ora di arrivo.",
+   "words": [
+    "*600 €?",
+    "GUARDA",
+    "*L'ORA",
+    "*DI ARRIVO"
+   ]
+  }
+ ]
+}

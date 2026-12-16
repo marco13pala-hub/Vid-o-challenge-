@@ -6,9 +6,10 @@ Voce: Nicola (Kokoro im_nicola, tools/tts.py). Palette WEBORA (indigo/viola/lava
 
 Uso: python3 webora/fast.py webora/specs/NNN-nome.json webora/videos/NNN-nome.mp4 [--stills cartella]
 Spec (art phone: campo opzionale "msg": [titolo, testo] della notifica): {"id":..., "scenes":[{"art":"plane","say":"testo parlato","words":["*PAROLA","ALTRE PAROLE"],"cta":false}, ...]}
-- art: blocks | dog | whistle | calendar | bill | mail | cap | house | stroller | plane | coins | phone | box | piggy | receipt | clock | comment | follow | save | check | warn
+- art: backpack | card | truffle | blocks | dog | whistle | calendar | bill | mail | cap | house | stroller | plane | coins | phone | box | piggy | receipt | clock | comment | follow | save | check | warn
 - words: gruppi da 1-3 parole che compaiono a tempo con la voce; "*" = parola gigante gialla.
 - "cta": true colora le parole "*" in verde (scene COMMENTA ANTEPRIMA / SEGUI / SALVA).
+- "speed": velocita' della voce per tutto il video (facoltativo); art calendar: campi facoltativi "day" e "month"; art dog: "cross": false toglie la croce del veterinario.
 Stampa i secondi di inizio di ogni scena: servono per controllare i tre ganci (0-2, ~7, ~11 s) e ANTEPRIMA a meta'.
 """
 import sys, os, math, json, subprocess, wave
@@ -299,7 +300,7 @@ def art_blocks(img, t, p):
         for j, (sx, sy) in enumerate([(250, 520), (830, 560), (300, 1080), (800, 1100)]):
             r = 16 + 8 * math.sin(t * 8 + j)
             d.ellipse((sx - r, sy - r, sx + r, sy + r), fill=LAV, outline=INK, width=4)
-def art_dog(img, t, p):
+def art_dog(img, t, p, cross=True):
     """Musetto di cane che scodinzola le orecchie + croce verde del veterinario (13/12: spese veterinarie)."""
     d = ImageDraw.Draw(img); k = back(min(1, t / .35))
     if k < .05: return
@@ -314,7 +315,7 @@ def art_dog(img, t, p):
     for ex in (-80, 80): d.ellipse((cx + ex * s - 24, cy - 80 * s - 24, cx + ex * s + 24, cy - 80 * s + 24), fill=INK)
     d.ellipse((cx - 46 * s, cy + 30 * s, cx + 46 * s, cy + 90 * s), fill=INK)
     d.arc((cx - 60 * s, cy + 60 * s, cx, cy + 140 * s), 20, 160, fill=INK, width=7); d.arc((cx, cy + 60 * s, cx + 60 * s, cy + 140 * s), 20, 160, fill=INK, width=7)
-    if k > .9:
+    if k > .9 and cross:
         pb = 1 + .08 * math.sin(t * 9); px, py, r = cx + 280, cy - 300, 80 * pb
         d.ellipse((px - r + 10, py - r + 12, px + r + 10, py + r + 12), fill=INK)
         d.ellipse((px - r, py - r, px + r, py + r), fill=WH, outline=INK, width=8)
@@ -340,7 +341,57 @@ def art_whistle(img, t, p):
         for j in range(3):
             rr = 40 + j * 45 + 15 * ((t * 3) % 1)
             d.arc((wx + 190 - rr, wy - rr, wx + 190 + rr, wy + rr), -50, 50, fill=WH, width=8)
-ARTS = {'blocks': art_blocks, 'dog': art_dog, 'whistle': art_whistle, 'calendar': art_calendar, 'bill': art_bill, 'mail': art_mail, 'cap': art_cap, 'house': art_house, 'stroller': art_stroller, 'plane': art_plane, 'coins': art_coins, 'piggy': art_piggy, 'phone': art_phone, 'box': art_box, 'receipt': art_receipt,
+def art_backpack(img, t, p):
+    """Zaino di scuola che salta con scontrino che esce (16/12: spese scolastiche)."""
+    d = ImageDraw.Draw(img); k = back(min(1, t / .35))
+    if k < .05: return
+    cx, cy = 540, 820 - 18 * abs(math.sin(t * 6)); s = k
+    if k > .9:
+        up = 150 * ease(min(1, max(0, (t - .35) / .35)))
+        d.rectangle((cx - 90, cy - 250 - up, cx + 90, cy - 100), fill=WH, outline=INK, width=7)
+        for j in range(3):
+            y = cy - 215 - up + j * 42
+            if y < cy - 130: d.rounded_rectangle((cx - 60, y, cx + 60, y + 18), 8, fill=V1)
+    d.arc((cx - 80 * s, cy - 330 * s, cx + 80 * s, cy - 150 * s), 180, 360, fill=INK, width=24)
+    for sx in (-1, 1):
+        x0, x1 = sorted((cx + sx * 215 * s, cx + sx * 285 * s)); d.rounded_rectangle((x0, cy - 10 * s, x1, cy + 210 * s), 26, fill=V1, outline=INK, width=8)
+    card(d, (cx - 235 * s, cy - 220 * s, cx + 235 * s, cy + 270 * s), int(110 * s), (255, 150, 70), w=9)
+    d.rounded_rectangle((cx - 165 * s, cy + 40 * s, cx + 165 * s, cy + 220 * s), int(34 * s), fill=YEL, outline=INK, width=8)
+    d.line((cx - 165 * s, cy + 95 * s, cx + 165 * s, cy + 95 * s), fill=INK, width=8)
+    d.rounded_rectangle((cx - 16, cy + 85 * s, cx + 16, cy + 140 * s), 8, fill=WH, outline=INK, width=5)
+    d.line((cx - 150 * s, cy - 70 * s, cx + 150 * s, cy - 70 * s), fill=INK, width=9)
+    d.ellipse((cx - 17, cy - 87 * s, cx + 17, cy - 53 * s), fill=YEL, outline=INK, width=5)
+def art_card(img, t, p):
+    """Carta che entra e viene accettata, banconota barrata (16/12: pagamenti tracciabili)."""
+    k = ease(min(1, t / .35)); lay = Image.new('RGBA', (640, 420), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    d.rounded_rectangle((26, 28, 626, 408), 44, fill=INK); d.rounded_rectangle((10, 10, 610, 390), 44, fill=V1, outline=INK, width=9)
+    d.rectangle((14, 70, 606, 140), fill=INK); d.rounded_rectangle((60, 190, 160, 265), 14, fill=YEL, outline=INK, width=6)
+    for j in range(4): d.rounded_rectangle((60 + j * 125, 310, 160 + j * 125, 336), 10, fill=WH)
+    lay = lay.rotate(-8 + 3 * math.sin(t * 5), Image.BICUBIC, expand=True); img.paste(lay, (int(540 - lay.width / 2 + 900 * (1 - k)), int(740 - lay.height / 2)), lay)
+    q = back(min(1, max(0, (t - .4) / .3)))
+    if q > 0:
+        d = ImageDraw.Draw(img); r = 95 * q; x, y = 800, 540
+        d.ellipse((x - r + 10, y - r + 12, x + r + 10, y + r + 12), fill=INK); d.ellipse((x - r, y - r, x + r, y + r), fill=GRN, outline=INK, width=8)
+        d.line((x - .45 * r, y, x - .1 * r, y + .35 * r, x + .5 * r, y - .35 * r), fill=WH, width=int(max(4, .16 * r)), joint='curve')
+def art_truffle(img, t, p):
+    """Tartufo sotto terra che spunta dal bosco (16/12: raccolta occasionale)."""
+    d = ImageDraw.Draw(img); k = back(min(1, t / .4))
+    for x, h in ((170, 330), (340, 250), (760, 270), (920, 340)):
+        d.rectangle((x - 18, 760, x + 18, 860), fill=(120, 75, 45), outline=INK, width=6)
+        sw = 8 * math.sin(t * 3 + x)
+        for j in range(3):
+            w2 = 115 - j * 26; y0 = 790 - j * h * .28
+            d.polygon([(x - w2 + sw * j * .5, y0), (x + w2 + sw * j * .5, y0), (x + sw * (j + 1) * .5, y0 - h * .42)], fill=GRN, outline=INK, width=7)
+    d.rounded_rectangle((60, 850, 1020, 1180), 40, fill=(110, 68, 42), outline=INK, width=9)
+    d.rectangle((66, 850, 1014, 885), fill=(60, 190, 110)); d.line((60, 887, 1020, 887), fill=INK, width=7)
+    if k < .05: return
+    cx, cy = 540, 1010 - 190 * ease(min(1, max(0, (t - .3) / .5))); r = 150 * k
+    d.ellipse((cx - 215, 830, cx + 215, 925), fill=(66, 38, 26), outline=INK, width=8)
+    pts = [(cx + r * (1 + .1 * math.sin(j * 5.1)) * math.cos(j * math.pi / 11), cy + r * .88 * (1 + .1 * math.cos(j * 3.7)) * math.sin(j * math.pi / 11)) for j in range(22)]
+    d.polygon([(x + 12, y + 14) for x, y in pts], fill=INK); d.polygon(pts, fill=(92, 66, 58), outline=(250, 225, 190), width=9)
+    for j in range(11):
+        a = j * 2.4; q = r * (.18 + .055 * j); x, y = cx + q * math.cos(a), cy + q * .85 * math.sin(a); d.ellipse((x - 14, y - 12, x + 14, y + 12), fill=(140, 106, 92), outline=(52, 34, 30), width=4)
+ARTS = {'backpack': art_backpack, 'card': art_card, 'truffle': art_truffle, 'blocks': art_blocks, 'dog': art_dog, 'whistle': art_whistle, 'calendar': art_calendar, 'bill': art_bill, 'mail': art_mail, 'cap': art_cap, 'house': art_house, 'stroller': art_stroller, 'plane': art_plane, 'coins': art_coins, 'piggy': art_piggy, 'phone': art_phone, 'box': art_box, 'receipt': art_receipt,
         'clock': art_clock, 'check': art_check, 'warn': art_warn, 'comment': art_comment, 'follow': art_follow, 'save': art_save}
 
 _logo = {}
@@ -379,7 +430,7 @@ class Reel:
     def __init__(self, spec):
         self.SC = spec['scenes']; self.voices = []
         for s in self.SC:
-            x, r, L = tts.speak(s['say'], 99, voice='im_nicola', speed=1.2)  # Marco 11/12: veloce ma pulita e scandita
+            x, r, L = tts.speak(s['say'], 99, voice='im_nicola', speed=spec.get('speed', 1.2))  # default 1.2 (LEARNING 11/12); la pianificata WEBORA chiede 1.05: si mette "speed": 1.05 nello spec
             if r != SR: x = np.interp(np.linspace(0, len(x) - 1, int(len(x) * SR / r)), np.arange(len(x)), x)
             self.voices.append(np.asarray(x, float))
         self.durs = [len(v) / SR + .06 for v in self.voices]; self.durs[-1] += .5
@@ -396,6 +447,8 @@ class Reel:
         img = background(i)
         ImageDraw.Draw(img)
         if sc.get('art') == 'phone' and sc.get('msg'): art_phone(img, t, p, tuple(sc['msg']))
+        elif sc.get('art') == 'dog': art_dog(img, t, p, sc.get('cross', True))
+        elif sc.get('art') == 'calendar' and sc.get('day'): art_calendar(img, t, p, sc['day'], sc['month'])
         else: ARTS.get(sc.get('art', 'coins'), art_coins)(img, t, p)
         if i == 0 and T < .3: img = Image.blend(img, Image.new('RGB', (W, H), NIGHT), .6 if T < .1 or .18 < T < .24 else 0)
         punch = .13 * (1 - ease(age / .3)) if word.startswith('*') else .06 * (1 - ease(age / .25))

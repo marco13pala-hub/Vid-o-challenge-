@@ -782,6 +782,144 @@
    "spec": "webora/specs/021-compensi-sportivi.json",
    "buffer_id": "6b1e200abee0e9daaebc3ded",
    "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/b1f34451f402f021e82c110d0d122d02974d5dc3/webora/videos/021-compensi-sportivi-cop.mp4"
+  },
+  {
+   "metodo": "Detrazione 19% spese scolastiche nel 730",
+   "importo": "190 € (19% di max 1.000 € per figlio a carico, L. 207/2024), pagamento tracciabile, libri esclusi",
+   "fonte_importo": "https://www.caafemiliaromagna.it/730-2026-scuola-sport-e-universita-le-detrazioni-per-famiglie-con-figli/",
+   "filone": "detrazioni dimenticate (risparmio)",
+   "ganci": [
+    {
+     "s": 0,
+     "testo": "190 € facili? Hai figli a scuola?"
+    },
+    {
+     "s": 2.9,
+     "testo": "Fino a 190 € l'anno per ogni figlio"
+    },
+    {
+     "s": 6.9,
+     "testo": "C'è un errore, quando paghi, che te li fa perdere"
+    }
+   ],
+   "seguimi_s": 10.1,
+   "salva_s": 26.8,
+   "durata_s": 34.2,
+   "thumb_type": "copertina curata: zaino arancio + scontrino 19% + MENSA E GITE (viola acceso)",
+   "slot": "2026-12-16 08:00",
+   "score": "86 (gancio 17, ritmo 22, storia 13, visivo 14, emozione 7, condivisione 9, chiarezza 4)",
+   "primo_commento": "Mensa, gite, doposcuola: quale pesa di più a casa tua?",
+   "file": "022-spese-scolastiche-cop.mp4",
+   "scene": 11,
+   "hook_type": "importo facili + trabocchetto",
+   "thumb_offset_ms": 100,
+   "isAiGenerated": true,
+   "motore": "webora/fast.py",
+   "voce_tts": "Kokoro im_nicola, velocita' 1.05 (campo speed dello spec, come chiede la pianificata)",
+   "cta": "mezzo: 'Vuoi risparmiare, o fare soldi? Seguimi, e non perderti il prossimo.' (art follow) | chiusura: 'Salvalo, per la prossima gita.' + 'Seguimi: ogni giorno un nuovo metodo.' | chiusa ad anello",
+   "variabile_testata": "velocità della voce 1.05 (video 013-021: 1.2) a parità di formato, 11 scene e durata 34-35 s",
+   "stato": "pronto, da programmare",
+   "fonti": [
+    "https://quifinanza.it/fisco-tasse/modello-730-2026-spese-scolastiche/971810/",
+    "https://www.caafemiliaromagna.it/730-2026-scuola-sport-e-universita-le-detrazioni-per-famiglie-con-figli/",
+    "https://www.orizzontescuola.it/detrazione-spese-scolastiche-2026-guida-alle-spese-ammesse-e-escluse/",
+    "https://www.investireoggi.it/detrazione-spese-scolastiche-aumento-importo-scaricabile/"
+   ],
+   "copertina": "webora/videos/022-copertina.png",
+   "didascalia": "190 € facili? Se hai figli a scuola.\nNel 730 detrai il 19% delle spese scolastiche, fino a 1.000 € l'anno per ogni figlio a carico: al massimo 190 € a figlio. Valgono mensa, gite, pre e post scuola, assicurazione e corsi deliberati dalla scuola, dall'infanzia alle superiori.\nIl limite: paga con carta, bonifico o PagoPA (per la mensa in contanti serve un'attestazione), libri e cancelleria sono esclusi, e recuperi solo se hai abbastanza tasse da pagare; con redditi alti può ridursi. Fonti: QuiFinanza, CAAF CGIL Emilia-Romagna, Orizzonte Scuola.\n\nSeguimi per risparmiare e fare soldi: ogni giorno un nuovo metodo.\nSalvalo: ti serve alla prossima gita.\n\n#scuola #genitori #risparmio #730 #educazionefinanziaria",
+   "spec": "webora/specs/022-spese-scolastiche.json"
+  },
+  {
+   "metodo": "Compensazione volo in ritardo (Reg. CE 261/2004)",
+   "importo": "600 € (250/400/600 per distanza, ritardo all'arrivo 3+ ore, salvo circostanze eccezionali)",
+   "fonte_importo": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_it.htm",
+   "filone": "rimborsi per legge (entrata)",
+   "ganci": [
+    {
+     "s": 0,
+     "testo": "600 € facili? Il tuo volo è in ritardo?"
+    },
+    {
+     "s": 3.4,
+     "testo": "Fino a 600 € a testa, per legge europea"
+    },
+    {
+     "s": 6.3,
+     "testo": "Partire in ritardo non basta: serve altro"
+    }
+   ],
+   "seguimi_s": 10.3,
+   "salva_s": 26.8,
+   "durata_s": 33.8,
+   "thumb_type": "copertina curata: aereo + tabellone RITARDO +3h (notte, viola)",
+   "slot": "2026-12-16 13:00",
+   "score": "87 (gancio 18, ritmo 22, storia 13, visivo 13, emozione 8, condivisione 9, chiarezza 4)",
+   "primo_commento": "Il ritardo più lungo che hai preso in aereo: quante ore?",
+   "file": "023-volo-in-ritardo-cop.mp4",
+   "scene": 11,
+   "hook_type": "importo facili + trabocchetto",
+   "thumb_offset_ms": 100,
+   "isAiGenerated": true,
+   "motore": "webora/fast.py",
+   "voce_tts": "Kokoro im_nicola, velocita' 1.05 (campo speed dello spec, come chiede la pianificata)",
+   "cta": "mezzo: 'Vuoi risparmiare, o fare soldi? Seguimi: qui trovi come.' (art follow) | chiusura: 'Salvalo, per il volo di Natale.' + 'Seguimi: ogni giorno un nuovo metodo.' | chiusa ad anello",
+   "variabile_testata": "velocità della voce 1.05 (video 013-021: 1.2) a parità di formato, 11 scene e durata 34-35 s",
+   "stato": "pronto, da programmare",
+   "fonti": [
+    "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_it.htm",
+    "https://eurofocus.adnkronos.com/fatti/riforma-diritti-passeggeri-voli-ue-compensazioni-ritardi-meno-ostacoli-rimborsi/",
+    "https://www.aecifirenze.it/riforma-regolamento-261-2004-diritti-passeggeri-aerei/"
+   ],
+   "copertina": "webora/videos/023-copertina.png",
+   "didascalia": "600 € facili? Se il tuo volo arriva in ritardo.\nCon la regola europea (Reg. CE 261/2004), se arrivi con almeno 3 ore di ritardo possono spettarti 250 € (fino a 1.500 km), 400 € (tratte medie) o 600 € (oltre 3.500 km) a testa. Li chiedi alla compagnia con il suo modulo.\nIl limite: niente soldi in caso di circostanze eccezionali, come il maltempo; sulle tratte più lunghe, tra 3 e 4 ore di ritardo, può scendere a 300 €. Vale se parti dall'UE, o se arrivi nell'UE con una compagnia europea. Fonte: Your Europe (Unione europea).\n\nSeguimi per risparmiare e fare soldi: ogni giorno un nuovo metodo.\nSalvalo: ti serve per i voli di Natale.\n\n#viaggi #voli #rimborso #risparmiare #soldiextra",
+   "spec": "webora/specs/023-volo-in-ritardo.json"
+  },
+  {
+   "metodo": "Raccolta occasionale di tartufi con imposta fissa di 100 €",
+   "importo": "7.000 € l'anno = soglia di vendite (L. 145/2018 art. 1 c. 692-699), imposta sostitutiva 100 € entro il 16 febbraio; tesserino con esame e cane addestrato",
+   "fonte_importo": "https://regione.lazio.it/sites/default/files/documentazione/AGC_Risoluzione_10E_13_02_2019_Agenzia_Entrate.pdf",
+   "filone": "lavoretti / micro-attività nella natura (guadagno)",
+   "ganci": [
+    {
+     "s": 0,
+     "testo": "7.000 € facili? Nel bosco, sotto terra"
+    },
+    {
+     "s": 3.0,
+     "testo": "Tartufi: fino a 7.000 € l'anno, 100 € di tasse"
+    },
+    {
+     "s": 7.1,
+     "testo": "Senza un documento è vietato: multa"
+    }
+   ],
+   "seguimi_s": 10.2,
+   "salva_s": 27.4,
+   "durata_s": 34.6,
+   "thumb_type": "copertina curata: tartufo gigante + bosco + TASSE 100 € FISSI (indigo, alone verde)",
+   "slot": "2026-12-16 19:00",
+   "score": "85 (gancio 19, ritmo 21, storia 13, visivo 14, emozione 7, condivisione 7, chiarezza 4)",
+   "primo_commento": "Ci sei mai andato, a tartufi? In quale regione?",
+   "file": "024-tartufi-cop.mp4",
+   "scene": 11,
+   "hook_type": "importo facili + trabocchetto",
+   "thumb_offset_ms": 100,
+   "isAiGenerated": true,
+   "motore": "webora/fast.py",
+   "voce_tts": "Kokoro im_nicola, velocita' 1.05 (campo speed dello spec, come chiede la pianificata)",
+   "cta": "mezzo: 'Vuoi risparmiare, o fare soldi? Seguimi, e non perderti il prossimo.' (art follow) | chiusura: 'Salvalo, se hai un cane curioso.' + 'Seguimi: ogni giorno un nuovo metodo.' | chiusa ad anello",
+   "variabile_testata": "velocità della voce 1.05 (video 013-021: 1.2) a parità di formato, 11 scene e durata 34-35 s",
+   "stato": "pronto, da programmare",
+   "fonti": [
+    "https://regione.lazio.it/sites/default/files/documentazione/AGC_Risoluzione_10E_13_02_2019_Agenzia_Entrate.pdf",
+    "https://www.fiscoetasse.com/approfondimenti/17020-raccolta-di-tartufi-nuovo-obbligo-documentale.html",
+    "https://quifinanza.it/fisco-tasse/raccogliere-tartufi-partita-iva-tasse/925236/",
+    "https://regione.lazio.it/cittadini/agricoltura/tartufi",
+    "https://www.regione.marche.it/Portals/0/Agricoltura/Tartuficoltura/L_752_85.pdf"
+   ],
+   "copertina": "webora/videos/024-copertina.png",
+   "didascalia": "7.000 € facili? Nel bosco, cercando tartufi.\nChi raccoglie tartufi in modo occasionale può venderne fino a 7.000 € l'anno pagando un'imposta fissa di 100 €, entro il 16 febbraio, al posto dell'IRPEF (L. 145/2018). Servono il tesserino, che si ottiene con un esame, e un cane addestrato.\nIl limite: 7.000 € è il tetto di vendite, non un guadagno garantito. Trovarli dipende da zona, stagione e cane; rispetta i periodi della tua Regione e le tartufaie riservate. Sopra 7.000 € cambiano le tasse. Fonti: Agenzia delle Entrate (Ris. 10/E 2019), FiscoeTasse, L. 752/1985.\n\nSeguimi per risparmiare e fare soldi: ogni giorno un nuovo metodo.\nSalvalo: ti serve se hai un cane curioso.\n\n#tartufi #bosco #soldiextra #lavoretti #guadagnare",
+   "spec": "webora/specs/024-tartufi.json"
   }
  ]
 }

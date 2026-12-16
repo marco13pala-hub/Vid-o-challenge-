@@ -236,3 +236,28 @@ Video corto che si ripete mentre si legge la lista in didascalia; CTA "salvalo" 
 - Nuovi disegni in fast.py: blocks (cubi A-B-C), dog (musetto con croce verde), whistle (pallone che rimbalza + fischietto). Copertine webora-019/020/021 controllate a piena grandezza e a 270 px; spostati scontrino e monete che toccavano cane e cubi, chip SENZA TASSE staccato dal pallone.
 - Punteggi: 019 86, 020 82, 021 83. Onesta': importi dalle fonti, "fino a" e condizioni nella scena 2 e nei passi, limite in una frase; 021 dice che il compenso lo decide la societa' (in didascalia).
 - Buffer: 019 -> 6b1e1fffcc218f1d97832dca (08:00), 020 -> 6b1e200a74fb1334092faf38 (13:00), 021 -> 6b1e200abee0e9daaebc3ded (19:00); source -cop.mp4, thumbnailOffset 100 e isAiGenerated true verificati nella risposta. Primo commento da incollare a mano (piano gratuito).
+
+## 16/12/2026 - video 022-024 (quarto giorno MONEY MAKER, fast.py)
+Nota: il 14 e il 15/12 non risulta nessun post ne' su Buffer ne' nel repo.
+### Dati (Buffer, 15/12 19:22 UTC)
+- 013: reach 120, 3 like, 6,35 s. 021 SPORT: reach 119, 1 like, 1 condivisione (la prima), 6,37 s. 019 NIDO: reach 112, 2,98 s (il piu' basso dei money maker). 015: 110, 4,5 s. 016: 109, 4,67 s. 018: 100, 3,96 s. 017: 48, 3,9 s. 014: 44, 5,25 s. 020 VETERINARIO: 11, 6,43 s.
+- Money maker (n=9): reach media 86, visione 4,9 s; ultimi 3 vecchi (010-012): 19 e 3,6 s. Commenti e salvataggi ancora 0. Buffer non da' visite al profilo ne' nuovi follower: non stimati.
+### Decisione e variabile testata
+- VOCE a 1.05 (013-021 erano a 1.2). Il prompt della pianificata impone 1.05 ("non alzarla mai", prevale su tutto); LEARNING.md 11/12 dice 1.2. Impostata nel campo "speed" dello spec, default del motore invariato: serve che Marco scelga un solo valore.
+- Risultato atteso: visione media sopra 4,9 s su almeno due dei tre.
+- Filoni: 022 detrazione (risparmio), 023 rimborso per legge legato ai voli di Natale, 024 guadagno con una passione (come 021).
+- Scartati: canone Rai 90 € (importo gia' usato), interessi mutuo 760 € (troppo noto), detrazione sport ragazzi 40 € (importo debole), funghi nel 024 (regole di vendita non verificate: solo tartufi).
+### Ganci 2 e 3 (5 alternative, voto 0-12)
+- 022: [rilancio] "Fino a 190 € l'anno per ogni figlio" 10 (g2) | [errore] "C'e' un errore che te li fa perdere" 11 (g3) | [numero] "Tre figli, 570 €" 9 | [trabocchetto] "I libri non contano" 8 | [domanda] "Paghi la mensa?" 7.
+- 023: [rilancio] "Fino a 600 € a testa, per legge europea" 11 (g2) | [trabocchetto] "Partire in ritardo non basta" 11 (g3) | [numero] "250, 400 o 600: decide la distanza" 9 | [domanda] "Voli a Natale?" 7 | [mito] "Sciopero? Non sempre vale" 8.
+- 024: [rilancio] "Fino a 7.000 € l'anno, 100 € di tasse" 11 (g2) | [divieto] "Senza un documento e' vietato" 11 (g3) | [numero] "Esame: 25 domande" 7 | [domanda] "Hai un cane?" 8 | [trabocchetto] "Di notte e' vietato" 8.
+### Fonti verificate oggi (lette)
+- Scuola: quifinanza.it, caafemiliaromagna.it (19%, max 190 € per figlio, tracciabile), orizzontescuola.it (ammesse/escluse), investireoggi.it (limite 1.000 € dal 1/1/2025, L. 207/2024, senza scadenza: vale anche per le spese 2026, inferenza). Mensa in contanti: ammessa con attestazione (quifinanza), detto in didascalia.
+- Voli: Your Europe (3 ore all'arrivo, 250/400/600, circostanze eccezionali, ambito), adnkronos 7/7/2026 e aecifirenze.it: la riforma (Reg. UE 2026/2202, in vigore da ottobre 2026, applicazione attesa nell'autunno 2027) lascia invariati importi e soglia. Testo del nuovo regolamento non letto: data di applicazione non confermata su EUR-Lex.
+- Tartufi: Risoluzione AdE 10/E del 13/2/2019 (7.000 €, 100 €, 16 febbraio, titolo regionale), fiscoetasse.com 22/1/2026 (in vigore nel 2026), quifinanza.it, regione.lazio.it (tesserino, esame), L. 752/1985 art. 5, 6, 18 (esame, cane addestrato, calendario, sanzioni).
+### Controllo qualita'
+- Durate 34,2 / 33,8 / 34,6 s; 1080x1920, 30 fps, audio; picco -1,4 dBFS su tutti; musica in ducking; durata scena = durata voce.
+- Tempi: gancio 2 a 2,9 / 3,4 / 3,0 s; gancio 3 a 6,9 / 6,3 / 7,1 s; SEGUIMI a 10,1 / 10,3 / 10,2 s; SALVA a 26,8 / 26,8 / 27,4 s.
+- NOVITA': voce controllata con trascrizione automatica (sherpa-onnx whisper-small) e confrontata col copione. Corretto 022: "Somma mensa, gite" e "zaino" si capivano male -> frasi riscritte. "zaino" e' una parola a rischio per Nicola: evitarla nel parlato.
+- Corretto: seguimi a 8,9-9,6 s -> ganci 3 allungati; titolo notifica tagliato in 023; croce del veterinario tolta dal cane in 024; copertina 022 (19% coperto dallo zaino) e 024 (terra marrone -> viola).
+- Punteggi: 022 86, 023 87, 024 85. Onesta': importi dalle fonti, "fino a" e condizioni nella scena 2 e nei passi, limite in una frase; 024 dice che trovarli non e' garantito e in didascalia che 7.000 € e' un tetto di vendite.

@@ -1,0 +1,128 @@
+{
+ "id": "022-spese-scolastiche",
+ "speed": 1.05,
+ "metodo": "Detrazione 19% spese scolastiche nel 730, fino a 1.000 euro di spesa per figlio",
+ "fonte": [
+  "https://quifinanza.it/fisco-tasse/modello-730-2026-spese-scolastiche/971810/",
+  "https://www.caafemiliaromagna.it/730-2026-scuola-sport-e-universita-le-detrazioni-per-famiglie-con-figli/",
+  "https://www.orizzontescuola.it/detrazione-spese-scolastiche-2026-guida-alle-spese-ammesse-e-escluse/",
+  "https://www.investireoggi.it/detrazione-spese-scolastiche-aumento-importo-scaricabile/"
+ ],
+ "scenes": [
+  {
+   "art": "backpack",
+   "say": "Centonovanta euro facili? Se hai figli a scuola.",
+   "words": [
+    "*190 €",
+    "*FACILI?",
+    "HAI FIGLI",
+    "*A SCUOLA?"
+   ]
+  },
+  {
+   "art": "receipt",
+   "say": "Fino a centonovanta euro l'anno, per ogni figlio, nel settecentotrenta.",
+   "words": [
+    "FINO A",
+    "*190 €",
+    "L'ANNO, PER",
+    "*OGNI FIGLIO",
+    "NEL 730"
+   ]
+  },
+  {
+   "art": "warn",
+   "say": "Ma c'è un errore, quando paghi, che te li fa perdere tutti.",
+   "words": [
+    "MA C'È",
+    "*UN ERRORE",
+    "CHE TE LI FA",
+    "*PERDERE"
+   ]
+  },
+  {
+   "art": "follow",
+   "say": "Vuoi risparmiare, o fare soldi? Seguimi, e non perderti il prossimo.",
+   "words": [
+    "VUOI",
+    "*RISPARMIARE",
+    "O FARE",
+    "*SOLDI?",
+    "*SEGUIMI"
+   ],
+   "cta": true
+  },
+  {
+   "art": "check",
+   "say": "Uno. Valgono la mensa, le gite, e il doposcuola.",
+   "words": [
+    "1. VALGONO",
+    "*MENSA",
+    "*GITE",
+    "DOPOSCUOLA"
+   ]
+  },
+  {
+   "art": "card",
+   "say": "Due. Paga con carta, o bonifico. L'errore? I contanti.",
+   "words": [
+    "2. PAGA CON",
+    "*CARTA",
+    "O BONIFICO",
+    "L'ERRORE?",
+    "*I CONTANTI"
+   ]
+  },
+  {
+   "art": "receipt",
+   "say": "Tre. Tieni le ricevute, e recuperi il diciannove per cento.",
+   "words": [
+    "3. TIENI",
+    "*RICEVUTE",
+    "RECUPERI",
+    "*IL 19%"
+   ]
+  },
+  {
+   "art": "warn",
+   "say": "Il limite: mille euro di spesa a figlio. Libri, esclusi.",
+   "words": [
+    "LIMITE:",
+    "*1.000 €",
+    "A FIGLIO",
+    "LIBRI",
+    "*ESCLUSI"
+   ]
+  },
+  {
+   "art": "save",
+   "say": "Salvalo, per la prossima gita.",
+   "words": [
+    "*SALVALO",
+    "PER LA PROSSIMA",
+    "*GITA"
+   ],
+   "cta": true
+  },
+  {
+   "art": "coins",
+   "say": "Seguimi: ogni giorno un nuovo metodo.",
+   "words": [
+    "*SEGUIMI",
+    "OGNI GIORNO",
+    "*UN NUOVO",
+    "*METODO"
+   ],
+   "cta": true
+  },
+  {
+   "art": "backpack",
+   "say": "Centonovanta euro? Tieni ogni ricevuta.",
+   "words": [
+    "*190 €?",
+    "TIENI OGNI",
+    "*RICEVUTA"
+   ]
+  }
+ ]
+}
