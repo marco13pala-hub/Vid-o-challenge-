@@ -190,3 +190,5 @@ Amare: spec gia' approvato (bias di conferma).
 - Corretti prima del render: nuvola sopra il calendario, croci che nascondevano gli oggetti, mano lontana dal pulsante del distributore, schede sul viso, braccio fuori campo, cuori sul nome in copertina.
 - Oggetti nuovi nel motore: vending, pizza, smoke (tostapane). Punteggi interni: da Lui 86, Andare 87.
 - Fonti: rinforzo a rapporto variabile (Psychology Today, S. Gillihan PhD; la pagina non usa il nome "intermittente"); ragionamento emotivo (Psychology Tools: la definizione c'e', l'esempio del senso di colpa e' nostro).
+### Programmazione
+Buffer (verificati nella risposta: durata, thumbnailOffset 100, etichetta IA true): 09:00 da Lui 6b222ce615fab30c3c5de03f | 15:00 Amare 6b222ce6392630679046f6e0 | 20:00 Andare 6b222ce77015302f3321736e. Primo commento da incollare a mano (testi in queue.json).

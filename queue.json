@@ -753,7 +753,7 @@
    "guida": "Libera di Amare",
    "ora": "15:00",
    "data": "2026-12-16",
-   "stato": "pronto, da programmare",
+   "stato": "programmato",
    "spec": "specs/vignette/000-modello-bias-conferma.json",
    "stile": "vignette",
    "angolo": "bias di conferma: più lo controlli, più trovi prove; foglio in due (lo so / lo immagino) prima di parlargli (mantiene la promessa del 12/12: esercizio per arrivare calma)",
@@ -767,14 +767,17 @@
    "primo_commento": "Cosa scriveresti nella colonna «lo immagino»?",
    "voce": "Paola, speed 1.1",
    "meccanismo": "bias di conferma",
-   "fonte": "https://www.simplypsychology.org/confirmation-bias.html"
+   "fonte": "https://www.simplypsychology.org/confirmation-bias.html",
+   "buffer_id": "6b222ce6392630679046f6e0",
+   "isAiGenerated": true,
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/8582dfe3d68a09cfb6a9825856f5951b8a4135cd/videos/2026-12-16-amare-cop.mp4"
   },
   {
    "file": "2026-12-16-da-lui-cop.mp4",
    "guida": "Libera da Lui",
    "ora": "09:00",
    "data": "2026-12-16",
-   "stato": "pronto, da programmare",
+   "stato": "programmato",
    "spec": "specs/vignette/2026-12-16-da-lui.json",
    "stile": "vignette",
    "meccanismo": "rinforzo intermittente",
@@ -800,14 +803,17 @@
    "variabile_testata": "stile vignette intero contro motore 3",
    "didascalia": "Meno ti scrive, più ci pensi.\n\nSi chiama rinforzo intermittente: un premio che arriva ogni tanto, a sorpresa, ci tiene agganciati più di uno sicuro. Come un distributore che ogni tanto fa cadere una merendina: continui a premere.\n\nSe ti scrive «ehi» dopo settimane, aspetta domani. Poi una frase sola: «Sto bene, ma preferisco non sentirci.» Anche non rispondere va bene.\nSe insiste dopo il tuo no, o ti fa paura, chiama il 1522: è gratuito, a ogni ora.\n\nScrivimi LIBERA in DM e ti mando la guida Libera da Lui.\n\nSalvalo per la prossima volta che ti scrive «ehi».\nCondividilo con l'amica che risponde in quattro secondi.\nSeguimi: ogni giorno ti spiego facile un trucco del cervello in amore.\n\n#dimenticarelex #liberadalui #nocontact #psicologia",
    "primo_commento": "Il suo ultimo «ehi»: dopo quanto tempo è arrivato?",
-   "voce": "Paola, speed 1.1"
+   "voce": "Paola, speed 1.1",
+   "buffer_id": "6b222ce615fab30c3c5de03f",
+   "isAiGenerated": true,
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/8582dfe3d68a09cfb6a9825856f5951b8a4135cd/videos/2026-12-16-da-lui-cop.mp4"
   },
   {
    "file": "2026-12-16-andare-cop.mp4",
    "guida": "Libera di Andare",
    "ora": "20:00",
    "data": "2026-12-16",
-   "stato": "pronto, da programmare",
+   "stato": "programmato",
    "spec": "specs/vignette/2026-12-16-andare.json",
    "stile": "vignette",
    "meccanismo": "ragionamento emotivo",
@@ -833,7 +839,10 @@
    "variabile_testata": "stile vignette intero contro motore 3",
    "didascalia": "Dici no e ti senti un mostro.\n\nSi chiama ragionamento emotivo: lo sento, quindi è vero. «Mi sento in colpa, quindi ho sbagliato.» Ma il senso di colpa è un allarme: a volte suona anche per un no gentile.\n\nChiediti: ho fatto del male, o ho solo detto no? Se hai solo detto no, aspetta venti minuti senza riscrivergli. Se hai ferito qualcuno, chiedi scusa. E se lui ti punisce a ogni no, il problema non è il tuo no.\n\nScrivimi LIBERA in DM e ti mando la guida Libera di Andare.\n\nSalvalo per il prossimo no che ti fa tremare.\nCondividilo con l'amica che scrive «scusa» tre volte.\nSeguimi per dire i tuoi no senza chiedere scusa.\n\n#dipendenzaaffettiva #liberadiandare #sensodicolpa #psicologia",
    "primo_commento": "L'ultimo no che ti ha fatta sentire in colpa: per cosa era?",
-   "voce": "Paola, speed 1.1"
+   "voce": "Paola, speed 1.1",
+   "buffer_id": "6b222ce77015302f3321736e",
+   "isAiGenerated": true,
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/8582dfe3d68a09cfb6a9825856f5951b8a4135cd/videos/2026-12-16-andare-cop.mp4"
   }
  ]
 }
