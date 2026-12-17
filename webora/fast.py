@@ -6,7 +6,7 @@ Voce: Nicola (Kokoro im_nicola, tools/tts.py). Palette WEBORA (indigo/viola/lava
 
 Uso: python3 webora/fast.py webora/specs/NNN-nome.json webora/videos/NNN-nome.mp4 [--stills cartella]
 Spec (art phone: campo opzionale "msg": [titolo, testo] della notifica): {"id":..., "scenes":[{"art":"plane","say":"testo parlato","words":["*PAROLA","ALTRE PAROLE"],"cta":false}, ...]}
-- art: backpack | card | truffle | blocks | dog | whistle | calendar | bill | mail | cap | house | stroller | plane | coins | phone | box | piggy | receipt | clock | comment | follow | save | check | warn
+- art: slip | clap | photos | cart | shelf | backpack | card | truffle | blocks | dog | whistle | calendar | bill | mail | cap | house | stroller | plane | coins | phone | box | piggy | receipt | clock | comment | follow | save | check | warn
 - words: gruppi da 1-3 parole che compaiono a tempo con la voce; "*" = parola gigante gialla.
 - "cta": true colora le parole "*" in verde (scene COMMENTA ANTEPRIMA / SEGUI / SALVA).
 - "speed": velocita' della voce per tutto il video (facoltativo); art calendar: campi facoltativi "day" e "month"; art dog: "cross": false toglie la croce del veterinario.
@@ -391,7 +391,104 @@ def art_truffle(img, t, p):
     d.polygon([(x + 12, y + 14) for x, y in pts], fill=INK); d.polygon(pts, fill=(92, 66, 58), outline=(250, 225, 190), width=9)
     for j in range(11):
         a = j * 2.4; q = r * (.18 + .055 * j); x, y = cx + q * math.cos(a), cy + q * .85 * math.sin(a); d.ellipse((x - 14, y - 12, x + 14, y + 12), fill=(140, 106, 92), outline=(52, 34, 30), width=4)
-ARTS = {'backpack': art_backpack, 'card': art_card, 'truffle': art_truffle, 'blocks': art_blocks, 'dog': art_dog, 'whistle': art_whistle, 'calendar': art_calendar, 'bill': art_bill, 'mail': art_mail, 'cap': art_cap, 'house': art_house, 'stroller': art_stroller, 'plane': art_plane, 'coins': art_coins, 'piggy': art_piggy, 'phone': art_phone, 'box': art_box, 'receipt': art_receipt,
+def art_slip(img, t, p):
+    """Ricevuta da cui si stacca la fetta del 20% trattenuta (17/12: ritenuta d'acconto)."""
+    d = ImageDraw.Draw(img); k = back(min(1, t / .35))
+    if k < .05: return
+    x0, y0, w, h = 540 - 250 * k, 310, 500 * k, 480 * k
+    card(d, (x0, y0, x0 + w, y0 + h), 18, WH)
+    if k > .9:
+        d.text((540, y0 + 70), 'RICEVUTA', font=font('a', 78), fill=V2, anchor='mm')
+        for j in range(4):
+            d.rounded_rectangle((x0 + 45, y0 + 150 + j * 75, x0 + 290, y0 + 178 + j * 75), 10, fill=LAV)
+            d.rounded_rectangle((x0 + 340, y0 + 150 + j * 75, x0 + 450, y0 + 178 + j * 75), 10, fill=V1)
+        e = ease(min(1, max(0, (t - .35) / .4))); oy = 12 + 70 * e
+        lay = Image.new('RGBA', (560, 230), (0, 0, 0, 0)); l = ImageDraw.Draw(lay)
+        l.rounded_rectangle((34, 36, 534, 206), 18, fill=INK); l.rounded_rectangle((20, 20, 520, 190), 18, fill=YEL, outline=INK, width=8)
+        l.text((270, 108), '- 20%', font=font('a', 130), fill=RED, anchor='mm')
+        lay = lay.rotate(-5 * e + 1.5 * math.sin(t * 7), Image.BICUBIC, expand=True)
+        img.paste(lay, (540 - lay.width // 2, int(y0 + h + oy - 25)), lay)
+def art_clap(img, t, p):
+    """Ciak da cinema che batte (17/12: comparse)."""
+    d = ImageDraw.Draw(img); k = back(min(1, t / .3))
+    if k < .05: return
+    cx, cy = 540, 820; w, h = 300 * k, 210 * k
+    card(d, (cx - w, cy - h, cx + w, cy + h), 24, WH, w=10)
+    if k > .9:
+        d.text((cx, cy - 95), 'SCENA 1', font=font('a', 100), fill=INK, anchor='mm')
+        d.line((cx - 250, cy - 15, cx + 250, cy - 15), fill=INK, width=8)
+        d.text((cx - 125, cy + 85), 'CIAK', font=font('a', 88), fill=V2, anchor='mm')
+        d.line((cx + 10, cy - 15, cx + 10, cy + 200), fill=INK, width=8)
+        d.text((cx + 145, cy + 85), '94 €', font=font('a', 96), fill=GRN, anchor='mm')
+    def bar(ang, y):
+        n = 1400; lay = Image.new('RGBA', (n, n), (0, 0, 0, 0)); l = ImageDraw.Draw(lay); x0 = yy = n // 2; x1 = x0 + 600 * k
+        l.rectangle((x0, yy - 88, x1, yy), fill=WH)
+        for j in range(-1, 6): l.polygon([(x0 + j * 120 + 20, yy), (x0 + j * 120 + 80, yy), (x0 + j * 120 + 140, yy - 88), (x0 + j * 120 + 80, yy - 88)], fill=INK)
+        l.rectangle((0, 0, x0, n), fill=(0, 0, 0, 0)); l.rectangle((x1, 0, n, n), fill=(0, 0, 0, 0))
+        l.rectangle((x0, yy - 88, x1, yy), outline=WH, width=14)
+        lay = lay.rotate(ang, Image.BICUBIC, center=(x0, yy)); img.paste(lay, (int(cx - w - x0), int(y - yy)), lay)
+    q = t % 1.3; a = 28 * ease(q / .3) if q < .35 else 28 * (1 - ease((q - .35) / .12))
+    bar(0, cy - h + 4); bar(a, cy - h - 84)
+def art_photos(img, t, p):
+    """Due foto, viso e figura intera, per candidarsi (17/12: comparse)."""
+    for j, (x, lab, dl, rot) in enumerate(((310, 'VISO', 0, 6), (770, 'INTERA', .22, -6))):
+        k = back(min(1, max(0, (t - dl) / .35)))
+        if k < .05: continue
+        lay = Image.new('RGBA', (440, 640), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+        d.rounded_rectangle((26, 28, 426, 618), 20, fill=INK); d.rounded_rectangle((10, 10, 410, 600), 20, fill=WH, outline=INK, width=8)
+        d.rectangle((45, 45, 375, 480), fill=LAV if j else (190, 225, 255))
+        sk, hr, sh = (244, 205, 170), (80, 48, 36), GRN if j else V2
+        if j == 0:
+            d.pieslice((75, 360, 345, 640), 180, 360, fill=sh, outline=INK, width=7); d.rectangle((20, 481, 400, 590), fill=WH)
+            d.ellipse((115, 130, 305, 350), fill=hr, outline=INK, width=7); d.ellipse((125, 165, 295, 375), fill=sk, outline=INK, width=7)
+            for ex in (175, 245): d.ellipse((ex - 11, 250, ex + 11, 278), fill=INK)
+            d.arc((175, 280, 245, 335), 15, 165, fill=INK, width=8)
+        else:
+            for lx in (176, 214): d.rounded_rectangle((lx, 320, lx + 30, 455), 10, fill=INK)
+            for s in (-1, 1): d.line((210 + s * 40, 215, 210 + s * 78, 320), fill=sk, width=24)
+            d.rounded_rectangle((158, 185, 262, 340), 26, fill=sh, outline=INK, width=6)
+            d.ellipse((168, 74, 252, 170), fill=hr, outline=INK, width=6); d.ellipse((174, 94, 246, 182), fill=sk, outline=INK, width=6)
+            for ex in (196, 224): d.ellipse((ex - 5, 130, ex + 5, 142), fill=INK)
+        d.rectangle((45, 45, 375, 480), outline=INK, width=6)
+        d.text((210, 542), lab, font=font('a', 80), fill=INK, anchor='mm')
+        lay = lay.rotate(rot + 2 * math.sin(t * 5 + j), Image.BICUBIC, expand=True)
+        lay = lay.resize((max(1, int(lay.width * k)), max(1, int(lay.height * k)))); img.paste(lay, (x - lay.width // 2, 700 - lay.height // 2), lay)
+def art_cart(img, t, p):
+    """Carrello della spesa che corre, con prodotti che cadono dentro (17/12: spesa)."""
+    d = ImageDraw.Draw(img); k = ease(min(1, t / .35)); cy = 725 + 6 * math.sin(t * 14); cx = 560 - 900 * (1 - k)
+    for j, (x, col, kind) in enumerate(((-130, RED, 'b'), (0, GRN, 'c'), (130, (255, 150, 70), 'b'))):
+        f = back(min(1, max(0, (t - .3 - j * .13) / .35)))
+        if f <= 0: continue
+        y = -300 + (cy + 190) * f; X = cx + x
+        if kind == 'b':
+            d.rounded_rectangle((X - 55, y - 130, X + 55, y + 110), 14, fill=col, outline=INK, width=8); d.rectangle((X - 55, y - 50, X + 55, y + 10), fill=WH, outline=INK, width=5)
+        else:
+            d.polygon([(X - 60, y + 110), (X + 60, y + 110), (X + 60, y - 80), (X, y - 160), (X - 60, y - 80)], fill=WH, outline=INK, width=8); d.rectangle((X - 54, y - 50, X + 54, y - 5), fill=V1)
+    for c, wd in ((INK, 34), (WH, 16)): d.line((cx - 370, cy - 190, cx - 290, cy - 190, cx - 195, cy + 225, cx + 225, cy + 225), fill=c, width=wd, joint='curve')
+    pts = [(cx - 260, cy - 110), (cx + 280, cy - 110), (cx + 215, cy + 160), (cx - 200, cy + 160)]
+    d.polygon([(x + 14, y + 16) for x, y in pts], fill=INK); d.polygon(pts, fill=YEL, outline=INK, width=10)
+    for j in range(1, 5): q = j / 5; d.line((cx - 260 + 540 * q, cy - 108, cx - 200 + 415 * q, cy + 158), fill=INK, width=7)
+    d.line((cx - 235, cy + 25, cx + 250, cy + 25), fill=INK, width=7)
+    for wx in (-150, 180):
+        r = 48; d.ellipse((cx + wx - r, cy + 285 - r, cx + wx + r, cy + 285 + r), fill=WH, outline=INK, width=12); a = t * 12
+        d.line((cx + wx, cy + 285, cx + wx + 34 * math.cos(a), cy + 285 + 34 * math.sin(a)), fill=INK, width=8)
+def art_shelf(img, t, p):
+    """Scaffale con cartellini: marca cara in rosso, prodotto economico in verde (17/12: spesa)."""
+    d = ImageDraw.Draw(img); k = back(min(1, t / .35))
+    if k < .05: return
+    card(d, (540 - 400 * k, 400, 540 + 400 * k, 400 + 700 * k), 20, V1, w=10)
+    if k < .9: return
+    for r, (y, col, lab) in enumerate(((640, RED, '€€€'), (985, GRN, '€'))):
+        for j in range(4):
+            x = 215 + j * 175; f = ease(min(1, max(0, (t - .25 - .06 * (j + r * 2)) / .25)))
+            if f < .1: continue
+            hh = 160 * f
+            d.rounded_rectangle((x, y - hh, x + 125, y), 14, fill=WH, outline=INK, width=7); d.rectangle((x + 6, y - hh * .65, x + 119, y - hh * .3), fill=col)
+        d.rectangle((150, y, 930, y + 80), fill=WH, outline=INK, width=8)
+        for j in range(4):
+            d.rounded_rectangle((225 + j * 175, y + 12, 330 + j * 175, y + 68), 10, fill=col, outline=INK, width=4)
+            d.text((277 + j * 175, y + 41), lab, font=font('a', 42), fill=WH, anchor='mm')
+ARTS = {'slip': art_slip, 'clap': art_clap, 'photos': art_photos, 'cart': art_cart, 'shelf': art_shelf, 'backpack': art_backpack, 'card': art_card, 'truffle': art_truffle, 'blocks': art_blocks, 'dog': art_dog, 'whistle': art_whistle, 'calendar': art_calendar, 'bill': art_bill, 'mail': art_mail, 'cap': art_cap, 'house': art_house, 'stroller': art_stroller, 'plane': art_plane, 'coins': art_coins, 'piggy': art_piggy, 'phone': art_phone, 'box': art_box, 'receipt': art_receipt,
         'clock': art_clock, 'check': art_check, 'warn': art_warn, 'comment': art_comment, 'follow': art_follow, 'save': art_save}
 
 _logo = {}

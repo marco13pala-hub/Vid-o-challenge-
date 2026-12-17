@@ -263,3 +263,27 @@ Nota: il 14 e il 15/12 non risulta nessun post ne' su Buffer ne' nel repo.
 - Punteggi: 022 86, 023 87, 024 85. Onesta': importi dalle fonti, "fino a" e condizioni nella scena 2 e nei passi, limite in una frase; 024 dice che trovarli non e' garantito e in didascalia che 7.000 € e' un tetto di vendite.
 - Buffer: 022 -> 6b22176d5737ad864467d934 (08:00), 023 -> 6b22176d3bd148c2c9ab559a (13:00), 024 -> 6b22176e3bd148c2c9ab559b (19:00); thumbnailOffset 100 e isAiGenerated true verificati.
 - NOVITA' BUFFER: create_post non accetta piu' l'URL del video. Prima upload_asset con l'URL raw (SHA) del -cop.mp4, poi assets[0].video.id. La risposta mostra un source interno di Buffer, non il nome del file: per controllare la copertina confrontare la dimensione in byte restituita da upload_asset con quella del -cop.mp4.
+
+## 17/12/2026 - video 025-027 (quinto giorno MONEY MAKER, fast.py)
+### Dati (Buffer, 16/12 19:25 UTC)
+- 022 SCUOLA (12 h): reach 12, 4,57 s. 023 VOLO (7 h): reach 16, 3,95 s. 024 TARTUFI (meno di 2 h): 0. Troppo presto.
+- Money maker con piu' di 24 h (013-021, n=9): reach media 86, visione media 5,1 s. Migliori: 013 (120, 6,27 s, 3 like) e 021 (119, 6,43 s, 1 condivisione). Ultimi 3 vecchi (010-012): reach media 19, visione 3,6 s.
+- Commenti e salvataggi 0 su tutti. Buffer non da' visite al profilo ne' nuovi follower: non stimati.
+### Decisione e variabile testata
+- Variabile: ampiezza del pubblico (filone). Temi quasi per tutti (lavoretti, cinema, spesa) al posto di condizioni strette. Voce 1.05, formato e durata uguali a ieri.
+- Risultato atteso: reach oltre 100 su almeno due dei tre a 48 h, visione sopra 5 s.
+- Scartati: penale sul trasferimento del conto (40 euro, meccanismo poco chiaro), Resto al Sud 2.0 (40.000 euro: voucher per imprese, "facili" sarebbe ingannevole), soglia 2.000 euro vendite online (importo gia' usato).
+### Ganci 2 e 3 (5 alternative, voto 0-12)
+- 025: [rilancio] "Fino a 1.100 di tasse gia' trattenute" 11 (g2) | [scadenza] "Non tornano piu', e c'e' una scadenza" 11 (g3) | [numero] "Il 20% di ogni ricevuta" 9 | [domanda] "Hai fatto la dichiarazione?" 7 | [mito] "Pensi di averle perse?" 8.
+- 026: [rilancio] "Fino a 94 lordi al giorno, senza esperienza" 11 (g2) | [trabocchetto] "Una richiesta svela la truffa" 12 (g3) | [numero] "Bastano due foto" 9 | [domanda] "Sei mai stato su un set?" 7 | [limite] "Solo quando ti chiamano" 6.
+- 027: [rilancio] "Fino a 3.790 l'anno, in quattro" 10 (g2) | [errore] "Un errore la fa crollare a 420" 12 (g3) | [numero] "Quasi il 40% in meno" 9 | [domanda] "Guardi lo scaffale basso?" 6 (posizione non verificata) | [trabocchetto] "Dipende dalla citta'" 8.
+### Fonti verificate oggi (lette)
+- 025: art. 13 c. 5 TUIR su brocardi.it (1.265 euro di detrazione fino a 5.500 di reddito, redditi art. 67 c. 1 lett. l inclusi); money.it (ritenuta 20%, recupero solo con la dichiarazione, soglia 5.500); investireoggi.it 11/12/2026 (soglia 5.500, contributi INPS oltre 5.000); pmi.it e investireoggi.it (tardiva entro 1/2/2027, 25 euro se non emergono imposte). Conto: 23% di 5.500 = 1.265, imposta zero; 20% di 5.500 = 1.100. Pagine dell'Agenzia delle Entrate non lette. Fiscozen cita 4.800 (soglia di esonero dalla dichiarazione), tuttocalcolato 8.500 (scartato).
+- 026: castingeprovini.com (94 euro lordi "secondo regolare CCNL generici dello spettacolo"), ticonsiglio.com (94 generici, 150 speciali), imoviez.it (94 + 30 prova costumi), money.it (86-100 lordi, 8-10 ore), fanpage.it (truffa con richieste di denaro). Gli annunci letti sono scaduti. La tabella su ilccnl.it (2023) da' una paga base piu' bassa: non e' chiaro il raccordo, quindi nel video non si dice "minimo di legge".
+- 027: puntovendita.info, tg24.sky.it 2/9/2026, fanpage.it (tutte dallo stesso comunicato Altroconsumo; dossier originale non letto). Rilevazione 16/2-13/3/2026, 1.158 negozi, 67 citta'.
+### Controllo qualita'
+- Durate 35,5 / 34,6 / 35,1 s; 1080x1920, 30 fps, audio; picco -1,4 / -1,4 / -1,5 dBFS; voce 1.05; musica in ducking; trascrizione automatica confrontata col copione.
+- Tempi: gancio 2 a 3,4 / 3,7 / 3,4 s; gancio 3 a 6,9 / 7,9 / 6,7 s; SEGUIMI a 10,1 / 10,6 / 10,6 s; SALVA a 28,4 / 26,9 / 27,0 s.
+- Corretto: 025 da 36,7 a 35,5 s; seguimi sotto i 10 s in 025 e 027 (ganci 3 allungati); ricevuta, ciak e carrello alzati perche' toccavano le parole; 026 "Ciak, si gira" e "paga te" riscritti; copertina 026 (etichetta tagliata, importo troppo in alto).
+- Punteggi: 025 85, 026 88, 027 87. Onesta': importi dalle fonti, "fino a" e condizioni nella scena 2, limite in una frase e piu' esteso in didascalia.
+- Voce: la pianificata dice 1.05, LEARNING.md (11/12) dice 1.2: usata 1.05.

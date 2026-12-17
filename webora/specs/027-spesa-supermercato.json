@@ -1,0 +1,128 @@
+{
+ "id": "027-spesa-supermercato",
+ "speed": 1.05,
+ "metodo": "Risparmiare sulla spesa scegliendo negozio e prodotti economici (indagine Altroconsumo 2026)",
+ "fonte": [
+  "https://www.puntovendita.info/Primo-Piano/supermercati-la-classifica-altroconsumo-2026-risparmio-annuo-fino-a-3-790-euro-scegliendo-l-insegna-giusta.html",
+  "https://tg24.sky.it/economia/2026/09/02/supermercati-convenienti-classifica-altroconsumo",
+  "https://www.fanpage.it/attualita/dove-conviene-fare-la-spesa-in-italia-la-classifica-2026-dei-migliori-supermercati-secondo-altroconsumo/"
+ ],
+ "scenes": [
+  {
+   "art": "cart",
+   "say": "Tremilasettecentonovanta euro facili? Facendo la spesa.",
+   "words": [
+    "*3.790 €",
+    "*FACILI?",
+    "FACENDO",
+    "*LA SPESA"
+   ]
+  },
+  {
+   "art": "piggy",
+   "say": "Fino a questa cifra, in un anno, per una famiglia di quattro.",
+   "words": [
+    "FINO A",
+    "*3.790 €",
+    "IN UN ANNO",
+    "FAMIGLIA",
+    "*DI QUATTRO"
+   ]
+  },
+  {
+   "art": "warn",
+   "say": "Ma un errore, al supermercato, la fa crollare a quattrocentoventi.",
+   "words": [
+    "MA UN",
+    "*ERRORE",
+    "LA FA CROLLARE",
+    "*A 420 €"
+   ]
+  },
+  {
+   "art": "follow",
+   "say": "Vuoi risparmiare, o fare soldi? Seguimi, e non perderti il prossimo.",
+   "words": [
+    "VUOI",
+    "*RISPARMIARE",
+    "O FARE",
+    "*SOLDI?",
+    "*SEGUIMI"
+   ],
+   "cta": true
+  },
+  {
+   "art": "shelf",
+   "say": "Uno. L'errore? Comprare solo grandi marche.",
+   "words": [
+    "1. L'ERRORE?",
+    "SOLO",
+    "*GRANDI",
+    "*MARCHE"
+   ]
+  },
+  {
+   "art": "cart",
+   "say": "Due. Prendi i prodotti più economici, nel negozio che costa meno.",
+   "words": [
+    "2. PRENDI I",
+    "*PIÙ ECONOMICI",
+    "NEL NEGOZIO",
+    "CHE COSTA",
+    "*MENO"
+   ]
+  },
+  {
+   "art": "receipt",
+   "say": "Tre. Vuoi anche la marca? Mescola: risparmi comunque.",
+   "words": [
+    "3. VUOI ANCHE",
+    "LA MARCA?",
+    "*MESCOLA",
+    "RISPARMI",
+    "*COMUNQUE"
+   ]
+  },
+  {
+   "art": "warn",
+   "say": "Il limite: è una stima, e dipende dalla tua città.",
+   "words": [
+    "LIMITE: È UNA",
+    "*STIMA",
+    "DI ALTROCONSUMO",
+    "DIPENDE DALLA",
+    "*TUA CITTÀ"
+   ]
+  },
+  {
+   "art": "save",
+   "say": "Salvalo, per la prossima spesa.",
+   "words": [
+    "*SALVALO",
+    "PER LA PROSSIMA",
+    "*SPESA"
+   ],
+   "cta": true
+  },
+  {
+   "art": "coins",
+   "say": "Seguimi: ogni giorno un nuovo metodo.",
+   "words": [
+    "*SEGUIMI",
+    "OGNI GIORNO",
+    "*UN NUOVO",
+    "*METODO"
+   ],
+   "cta": true
+  },
+  {
+   "art": "cart",
+   "say": "Tremilasettecentonovanta euro? Guarda bene lo scaffale.",
+   "words": [
+    "*3.790 €?",
+    "GUARDA BENE",
+    "*LO SCAFFALE"
+   ]
+  }
+ ]
+}

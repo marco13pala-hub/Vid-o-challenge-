@@ -62,3 +62,11 @@ Fonte = blog di vendor (di parte; nessuna statistica usata). marketeze.ai non le
 - Spesa reale mostrata voce per voce ("Show what you actually spend in a day, a week, or on a specific event") - stessa fonte. Da provare: "quanto torna di una retta di mensa (esempio)".
 - Errore raccontato + lezione, con domanda finale sull'esperienza di chi guarda - stessa fonte.
 Cosa applico oggi: importo al fotogramma 1; "c'e' un errore che te li fa perdere" come gancio 3 (022), risolto al passo 2; domanda sull'esperienza nel primo commento.
+
+## 17/12/2026 (ricerca: ganci su soldi, risparmio e lavoretti)
+Fonti = blog e piattaforme di vendor (di parte, campioni non descritti: statistiche NON usate).
+- "Risparmia con me" a episodi: obiettivo in cifra e totale che cresce a schermo, motivo per tornare a seguire - https://draper.chat/blog/tiktok-personal-finance-hooks-2026
+- Cifra + tempo + punto di partenza, cosi' l'affermazione si puo' verificare - stessa fonte
+- Credenza diffusa contraddetta nei primi secondi - https://virlo.ai/data/viral-hooks
+- Scenario con due cifre a confronto e numero finale come rivelazione, sotto i 30 s - https://flowshorts.app/faceless-reels/finance
+Cosa applico oggi: confronto tra due cifre come gancio 3 (027: da 3.790 a 420 euro), risposta data solo al passo 1. Da provare: serie a episodi "quanto recuperi in un mese" con il totale che cresce.

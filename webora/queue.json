@@ -929,6 +929,144 @@
    "buffer_id": "6b22176e3bd148c2c9ab559b",
    "buffer_asset_id": "6b22175dcf7ca8bfdadb5e63",
    "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/068222cd9421eabb0f6d9581b5013051e9a81fad/webora/videos/024-tartufi-cop.mp4"
+  },
+  {
+   "file": "025-ritenuta-occasionale-cop.mp4",
+   "spec": "webora/specs/025-ritenuta-occasionale.json",
+   "scene": 12,
+   "thumb_offset_ms": 100,
+   "isAiGenerated": true,
+   "motore": "webora/fast.py",
+   "voce_tts": "Kokoro im_nicola, velocita' 1.05",
+   "cta": "mezzo: 'Vuoi risparmiare, o fare soldi? Seguimi, e non perderti il prossimo.' (art follow) | chiusura: 'Salvalo, per la prossima ricevuta.' + 'Seguimi: ogni giorno un nuovo metodo.' | anello: 'Millecento euro? Erano già tuoi.'",
+   "variabile_testata": "filone/pubblico: temi che valgono per quasi tutti (lavoretti, cinema, spesa) contro i temi di nicchia di 013-024; voce 1.05, ganci e durata invariati",
+   "fonti": [
+    "https://brocardi.it/testo-unico-imposte-redditi/titolo-i/capo-i/art13.html",
+    "https://www.money.it/ritenuta-quando-e-come-si-recupera-dichiarazione-2025",
+    "https://www.investireoggi.it/lavoro-autonomo-occasionale-tasse-limiti-incrocio-con-pensioni-naspi-e-sussidi/",
+    "https://www.pmi.it/impresa/contabilita-e-fisco/486420/dichiarazione-tardiva-modello-redditi-sanzione-ridotta.html"
+   ],
+   "copertina": "webora/videos/025-copertina.png",
+   "didascalia": "1.100 € facili? Se hai fatto lavori occasionali con ritenuta.\nAziende e professionisti trattengono il 20% (ritenuta d'acconto). Se hai solo redditi da lavoro occasionale fino a 5.500 € l'anno, l'imposta è zero: con la dichiarazione dei redditi puoi riavere fino a 1.100 €. Non l'hai fatta per il 2025? Puoi inviare il modello Redditi in ritardo entro il 1° febbraio 2027, con 25 € di sanzione se non devi altre imposte.\nIl limite: con altri redditi il rimborso si riduce o si azzera, e oltre 5.000 € si pagano anche contributi INPS. Nel dubbio chiedi a un CAF. Fonti: TUIR art. 13, Money.it, PMI.it, Investireoggi.\n\nSeguimi per risparmiare e fare soldi: ogni giorno un nuovo metodo.\nSalvalo: ti serve alla prossima ricevuta.\n\n#lavorooccasionale #rimborso #tasse #soldiextra #risparmio",
+   "stato": "renderizzato, da programmare",
+   "metodo": "Recupero della ritenuta d'acconto 20% sulle prestazioni occasionali con la dichiarazione dei redditi",
+   "importo": "1.100 € = 20% di 5.500 € (soglia in cui la detrazione di 1.265 € dell'art. 13 c. 5 TUIR azzera l'IRPEF); solo redditi occasionali",
+   "fonte_importo": "https://brocardi.it/testo-unico-imposte-redditi/titolo-i/capo-i/art13.html",
+   "filone": "soldi che ti spettano e non chiedi (tasse trattenute)",
+   "seguimi_s": 10.1,
+   "salva_s": 28.4,
+   "durata_s": 35.5,
+   "thumb_type": "copertina curata: ricevuta con fetta -20% che si stacca + monete + RIPRENDILI (viola, alone rosso)",
+   "slot": "2026-12-17 08:00",
+   "score": "85 (gancio 18, ritmo 21, storia 13, visivo 13, emozione 7, condivisione 9, chiarezza 4)",
+   "primo_commento": "Ti hanno mai trattenuto il 20% su un lavoretto? L'hai poi richiesto?",
+   "hook_type": "importo facili + scadenza",
+   "ganci": [
+    {
+     "s": 0,
+     "testo": "1.100 € facili? Hai fatto lavoretti?"
+    },
+    {
+     "s": 3.4,
+     "testo": "Fino a 1.100 € di tasse già trattenute"
+    },
+    {
+     "s": 6.9,
+     "testo": "Se non li chiedi non tornano più, e c'è una scadenza"
+    }
+   ]
+  },
+  {
+   "file": "026-comparsa-film-cop.mp4",
+   "spec": "webora/specs/026-comparsa-film.json",
+   "scene": 11,
+   "thumb_offset_ms": 100,
+   "isAiGenerated": true,
+   "motore": "webora/fast.py",
+   "voce_tts": "Kokoro im_nicola, velocita' 1.05",
+   "cta": "mezzo: 'Vuoi risparmiare, o fare soldi? Seguimi, e non perderti il prossimo.' (art follow) | chiusura: 'Salvalo, per il prossimo film.' + 'Seguimi: ogni giorno un nuovo metodo.' | anello: 'Novantaquattro euro? La prossima comparsa, sei tu.'",
+   "variabile_testata": "filone/pubblico: temi che valgono per quasi tutti (lavoretti, cinema, spesa) contro i temi di nicchia di 013-024; voce 1.05, ganci e durata invariati",
+   "fonti": [
+    "https://www.ticonsiglio.com/castingn-comparse-figurazioni-nuovo-film-emilia-romagna/",
+    "https://www.castingeprovini.com/casting-comparse-e-figurazioni-speciali-per-progetto-cinematografico-veneto/",
+    "https://casting.imoviez.it/casting-film-aldo-giovanni-giacomo-comparse/",
+    "https://www.money.it/quanto-guadagnano-comparse-nei-film",
+    "https://www.fanpage.it/spettacolo/film/si-spacciano-per-universal-pictures-e-chiedono-soldi-a-ignari-utenti-la-truffa-denunciata-dalla-casa-di-produzione/"
+   ],
+   "copertina": "webora/videos/026-copertina.png",
+   "didascalia": "94 € facili? Al giorno, facendo la comparsa in un film.\nÈ il compenso lordo a giornata indicato per le comparse in più annunci del 2026, secondo il contratto dei generici dello spettacolo. Spesso non serve esperienza: cerca gli annunci nella tua regione e manda una foto del viso, una a figura intera e i tuoi dati.\nIl limite: si lavora solo quando ti chiamano, spesso per poche giornate, e la giornata può durare 8-10 ore. 94 € sono lordi e cambiano da produzione a produzione. Se ti chiedono soldi per candidarti, lascia stare. Fonti: annunci su TiConsiglio e Casting e Provini, Money.it.\n\nSeguimi per risparmiare e fare soldi: ogni giorno un nuovo metodo.\nSalvalo: per il prossimo film che girano vicino a te.\n\n#comparse #cinema #lavoretti #soldiextra #casting",
+   "stato": "renderizzato, da programmare",
+   "metodo": "Fare la comparsa (generico) in film e serie",
+   "importo": "94 € lordi a giornata per i generici, indicati in annunci di casting 2026 con riferimento al CCNL generici; Money.it: 86-100 € lordi per i film",
+   "fonte_importo": "https://www.castingeprovini.com/casting-comparse-e-figurazioni-speciali-per-progetto-cinematografico-veneto/",
+   "filone": "lavoretti con domanda vera (guadagno)",
+   "seguimi_s": 10.6,
+   "salva_s": 26.9,
+   "durata_s": 34.6,
+   "thumb_type": "copertina curata: ciak gigante COMPARSE + riflettori + SENZA ESPERIENZA (notte, alone giallo)",
+   "slot": "2026-12-17 13:00",
+   "score": "88 (gancio 19, ritmo 21, storia 13, visivo 14, emozione 8, condivisione 9, chiarezza 4)",
+   "primo_commento": "In quale film o serie vorresti fare la comparsa?",
+   "hook_type": "importo facili + trabocchetto",
+   "ganci": [
+    {
+     "s": 0,
+     "testo": "94 € facili? Facendo la comparsa in un film"
+    },
+    {
+     "s": 3.7,
+     "testo": "Fino a 94 € lordi al giorno, senza esperienza"
+    },
+    {
+     "s": 7.9,
+     "testo": "C'è una richiesta che svela la truffa"
+    }
+   ]
+  },
+  {
+   "file": "027-spesa-supermercato-cop.mp4",
+   "spec": "webora/specs/027-spesa-supermercato.json",
+   "scene": 11,
+   "thumb_offset_ms": 100,
+   "isAiGenerated": true,
+   "motore": "webora/fast.py",
+   "voce_tts": "Kokoro im_nicola, velocita' 1.05",
+   "cta": "mezzo: 'Vuoi risparmiare, o fare soldi? Seguimi, e non perderti il prossimo.' (art follow) | chiusura: 'Salvalo, per la prossima spesa.' + 'Seguimi: ogni giorno un nuovo metodo.' | anello: 'Tremilasettecentonovanta euro? Guarda bene lo scaffale.'",
+   "variabile_testata": "filone/pubblico: temi che valgono per quasi tutti (lavoretti, cinema, spesa) contro i temi di nicchia di 013-024; voce 1.05, ganci e durata invariati",
+   "fonti": [
+    "https://www.puntovendita.info/Primo-Piano/supermercati-la-classifica-altroconsumo-2026-risparmio-annuo-fino-a-3-790-euro-scegliendo-l-insegna-giusta.html",
+    "https://tg24.sky.it/economia/2026/09/02/supermercati-convenienti-classifica-altroconsumo",
+    "https://www.fanpage.it/attualita/dove-conviene-fare-la-spesa-in-italia-la-classifica-2026-dei-migliori-supermercati-secondo-altroconsumo/"
+   ],
+   "copertina": "webora/videos/027-copertina.png",
+   "didascalia": "3.790 € facili? Facendo la spesa in modo diverso.\nÈ il risparmio massimo in un anno stimato da Altroconsumo nel 2026 per una famiglia di quattro, che spende in media 9.450 €: si ottiene scegliendo i prodotti più economici nell'insegna più conveniente. Con una spesa mista si arriva fino a 2.790 €, comprando solo prodotti di marca fino a 420 €.\nIl limite: è una stima massima, non un risparmio garantito. Dipende dalla città, dai negozi vicini e da cosa metti nel carrello oggi. Fonte: indagine supermercati Altroconsumo 2026, riportata da Sky TG24 e PuntoVendita.\n\nSeguimi per risparmiare e fare soldi: ogni giorno un nuovo metodo.\nSalvalo: ti serve alla prossima spesa.\n\n#spesa #risparmiare #supermercato #risparmio #famiglia",
+   "stato": "renderizzato, da programmare",
+   "metodo": "Risparmiare sulla spesa con negozio e prodotti economici",
+   "importo": "3.790 € l'anno = risparmio massimo stimato da Altroconsumo 2026 per famiglia di 4 (spesa media 9.450 €) con prodotti più economici nell'insegna più conveniente; 420 € comprando solo marche; 2.790 € con spesa mista",
+   "fonte_importo": "https://www.puntovendita.info/Primo-Piano/supermercati-la-classifica-altroconsumo-2026-risparmio-annuo-fino-a-3-790-euro-scegliendo-l-insegna-giusta.html",
+   "filone": "trucchi per risparmiare (spesa)",
+   "seguimi_s": 10.6,
+   "salva_s": 27.0,
+   "durata_s": 35.1,
+   "thumb_type": "copertina curata: carrello giallo pieno + 1 ERRORE DA EVITARE (indigo, alone verde)",
+   "slot": "2026-12-17 19:00",
+   "score": "87 (gancio 19, ritmo 21, storia 13, visivo 14, emozione 7, condivisione 9, chiarezza 4)",
+   "primo_commento": "Quanto spendi a settimana al supermercato, e in quanti siete?",
+   "hook_type": "importo facili + errore",
+   "ganci": [
+    {
+     "s": 0,
+     "testo": "3.790 € facili? Facendo la spesa"
+    },
+    {
+     "s": 3.4,
+     "testo": "Fino a 3.790 € l'anno, famiglia di quattro"
+    },
+    {
+     "s": 6.7,
+     "testo": "Un errore la fa crollare a 420 €"
+    }
+   ]
   }
  ]
 }

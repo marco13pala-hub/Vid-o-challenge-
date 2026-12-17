@@ -1,0 +1,138 @@
+{
+ "id": "025-ritenuta-occasionale",
+ "speed": 1.05,
+ "metodo": "Recuperare la ritenuta d'acconto del 20% sui lavori occasionali con la dichiarazione dei redditi",
+ "fonte": [
+  "https://brocardi.it/testo-unico-imposte-redditi/titolo-i/capo-i/art13.html",
+  "https://www.money.it/ritenuta-quando-e-come-si-recupera-dichiarazione-2025",
+  "https://www.investireoggi.it/lavoro-autonomo-occasionale-tasse-limiti-incrocio-con-pensioni-naspi-e-sussidi/",
+  "https://www.pmi.it/impresa/contabilita-e-fisco/486420/dichiarazione-tardiva-modello-redditi-sanzione-ridotta.html"
+ ],
+ "scenes": [
+  {
+   "art": "slip",
+   "say": "Millecento euro facili? Se hai fatto lavori occasionali.",
+   "words": [
+    "*1.100 €",
+    "*FACILI?",
+    "HAI FATTO",
+    "*LAVORETTI?"
+   ]
+  },
+  {
+   "art": "coins",
+   "say": "Fino a millecento euro di tasse, che ti hanno già trattenuto.",
+   "words": [
+    "FINO A",
+    "*1.100 €",
+    "DI TASSE",
+    "GIÀ",
+    "*TRATTENUTE"
+   ]
+  },
+  {
+   "art": "warn",
+   "say": "Ma se non li chiedi, non tornano più. E c'è una scadenza.",
+   "words": [
+    "SE NON",
+    "LI CHIEDI",
+    "*NON TORNANO",
+    "E C'È UNA",
+    "*SCADENZA"
+   ]
+  },
+  {
+   "art": "follow",
+   "say": "Vuoi risparmiare, o fare soldi? Seguimi, e non perderti il prossimo.",
+   "words": [
+    "VUOI",
+    "*RISPARMIARE",
+    "O FARE",
+    "*SOLDI?",
+    "*SEGUIMI"
+   ],
+   "cta": true
+  },
+  {
+   "art": "slip",
+   "say": "Uno. Chi ti paga trattiene il venti per cento.",
+   "words": [
+    "1. CHI TI PAGA",
+    "TRATTIENE",
+    "*IL 20%"
+   ]
+  },
+  {
+   "art": "check",
+   "say": "Due. Fino a cinquemilacinquecento euro, l'imposta è zero.",
+   "words": [
+    "2. FINO A",
+    "*5.500 €",
+    "ALL'ANNO",
+    "*IMPOSTA ZERO"
+   ]
+  },
+  {
+   "art": "receipt",
+   "say": "Tre. Fai la dichiarazione, e chiedi il rimborso.",
+   "words": [
+    "3. FAI LA",
+    "*DICHIARAZIONE",
+    "CHIEDI IL",
+    "*RIMBORSO"
+   ]
+  },
+  {
+   "art": "calendar",
+   "say": "L'hai saltata? Rimedia entro il primo febbraio.",
+   "words": [
+    "L'HAI SALTATA?",
+    "RIMEDIA ENTRO",
+    "*1 FEBBRAIO",
+    "CON 25 € DI MULTA"
+   ],
+   "day": "1",
+   "month": "FEBBRAIO"
+  },
+  {
+   "art": "warn",
+   "say": "Il limite: se hai altri redditi, torna meno.",
+   "words": [
+    "LIMITE: ALTRI",
+    "*REDDITI?",
+    "TORNA",
+    "*MENO"
+   ]
+  },
+  {
+   "art": "save",
+   "say": "Salvalo, per la prossima ricevuta.",
+   "words": [
+    "*SALVALO",
+    "PER LA PROSSIMA",
+    "*RICEVUTA"
+   ],
+   "cta": true
+  },
+  {
+   "art": "coins",
+   "say": "Seguimi: ogni giorno un nuovo metodo.",
+   "words": [
+    "*SEGUIMI",
+    "OGNI GIORNO",
+    "*UN NUOVO",
+    "*METODO"
+   ],
+   "cta": true
+  },
+  {
+   "art": "slip",
+   "say": "Millecento euro? Erano già tuoi.",
+   "words": [
+    "*1.100 €?",
+    "ERANO GIÀ",
+    "*TUOI"
+   ]
+  }
+ ]
+}

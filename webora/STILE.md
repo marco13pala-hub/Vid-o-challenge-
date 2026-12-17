@@ -40,3 +40,7 @@
 - fast.py: nuovi disegni art_backpack (zaino con scontrino che esce), art_card (carta con spunta verde), art_truffle (tartufo che spunta dal bosco). Campi nuovi dello spec: "speed" (velocita' voce per tutto il video, default 1.2), "day"/"month" per art calendar, "cross": false per art dog (senza croce del veterinario).
 - tools/thumb.py: copertine webora-022 (zaino + scontrino 19%, viola acceso), webora-023 (aereo + tabellone RITARDO +3h, notte), webora-024 (tartufo + bosco, terra viola scuro). Logo a y 1550 per restare dentro la zona 240-1680.
 - Titolo della notifica in art phone: massimo ~18 lettere ("Reclamo alla compagnia" usciva dal riquadro).
+
+## 17/12 (video 025-027, money maker)
+- fast.py: nuovi disegni art_slip (ricevuta con la fetta -20% che si stacca), art_clap (ciak che batte), art_photos (foto VISO e INTERA), art_cart (carrello che corre e si riempie), art_shelf (scaffale con cartellini rossi e verdi).
+- tools/thumb.py: copertine webora-025 (ricevuta + monete), webora-026 (ciak + riflettori), webora-027 (carrello). Nelle etichette bianche evitare lettere come g e p: il bordo le taglia in basso.

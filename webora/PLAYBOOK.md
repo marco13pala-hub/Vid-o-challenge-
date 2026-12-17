@@ -72,3 +72,9 @@ Aggiornato ogni giorno dall'agente (vedi LEARNING.md nella radice del repo). Sta
 - Test durata del 13/12 (32-33,5 s): completamento 9,3 / 19,8 / 19,0% contro 11-19% prima: nessuna conclusione (020 ha solo 11 di reach).
 - Slot 13:00: sempre il piu' debole tra i money maker (44, 48, 11 di reach). n=3. Stato: INDICATIVA, l'orario resta fisso per scelta di Marco.
 - Test di oggi: voce 1.05 contro 1.2; metrica: visione media e completamento.
+
+## Aggiornamento 17/12 (dati: 12 money maker pubblicati, 9 con piu' di 24 h)
+- Distribuzione divisa in due: 013, 015, 016, 018, 019, 021 tra 100 e 120 di reach; 014, 017 sotto 50; 020 a 11. Nessun filone spiega da solo la differenza. Stato: IPOTESI.
+- Regola (nuova): temi larghi (valgono per quasi tutti) contro temi di nicchia. Si testa con 025-027. Stato: IPOTESI.
+- Voce 1.05 contro 1.2: 022 e 023 a 4,6 e 4,0 s di visione con 12-16 di reach e meno di 24 h: non valutabile.
+- Regola di processo: trascrizione automatica di ogni frase prima di programmare; "Ciak, si gira" e "paga te" si capiscono male con Nicola.

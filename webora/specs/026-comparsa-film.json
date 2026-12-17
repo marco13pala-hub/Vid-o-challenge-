@@ -1,0 +1,136 @@
+{
+ "id": "026-comparsa-film",
+ "speed": 1.05,
+ "metodo": "Fare la comparsa al cinema: 94 euro lordi a giornata, senza esperienza",
+ "fonte": [
+  "https://www.ticonsiglio.com/castingn-comparse-figurazioni-nuovo-film-emilia-romagna/",
+  "https://www.castingeprovini.com/casting-comparse-e-figurazioni-speciali-per-progetto-cinematografico-veneto/",
+  "https://casting.imoviez.it/casting-film-aldo-giovanni-giacomo-comparse/",
+  "https://www.money.it/quanto-guadagnano-comparse-nei-film",
+  "https://www.fanpage.it/spettacolo/film/si-spacciano-per-universal-pictures-e-chiedono-soldi-a-ignari-utenti-la-truffa-denunciata-dalla-casa-di-produzione/"
+ ],
+ "scenes": [
+  {
+   "art": "clap",
+   "say": "Novantaquattro euro facili? Facendo la comparsa, in un film.",
+   "words": [
+    "*94 €",
+    "*FACILI?",
+    "FACENDO LA",
+    "*COMPARSA",
+    "IN UN FILM"
+   ]
+  },
+  {
+   "art": "coins",
+   "say": "Fino a novantaquattro euro lordi al giorno, anche senza esperienza.",
+   "words": [
+    "FINO A",
+    "*94 €",
+    "LORDI AL GIORNO",
+    "SENZA",
+    "*ESPERIENZA"
+   ]
+  },
+  {
+   "art": "warn",
+   "say": "Ma c'è una richiesta, che svela subito la truffa.",
+   "words": [
+    "MA C'È",
+    "*UNA RICHIESTA",
+    "CHE SVELA",
+    "*LA TRUFFA"
+   ]
+  },
+  {
+   "art": "follow",
+   "say": "Vuoi risparmiare, o fare soldi? Seguimi, e non perderti il prossimo.",
+   "words": [
+    "VUOI",
+    "*RISPARMIARE",
+    "O FARE",
+    "*SOLDI?",
+    "*SEGUIMI"
+   ],
+   "cta": true
+  },
+  {
+   "art": "phone",
+   "say": "Uno. Cerca gli annunci per comparse, nella tua regione.",
+   "words": [
+    "1. CERCA GLI",
+    "*ANNUNCI",
+    "*COMPARSE",
+    "NELLA TUA",
+    "*REGIONE"
+   ],
+   "msg": [
+    "Annuncio (esempio)",
+    "Cercasi comparse"
+   ]
+  },
+  {
+   "art": "photos",
+   "say": "Due. Manda due foto: una del viso, e una a figura intera.",
+   "words": [
+    "2. MANDA",
+    "*DUE FOTO",
+    "*VISO",
+    "E FIGURA",
+    "*INTERA"
+   ]
+  },
+  {
+   "art": "warn",
+   "say": "Tre. Se ti chiedono soldi, è una truffa. Chi è serio, ti paga.",
+   "words": [
+    "3. SE CHIEDONO",
+    "*SOLDI",
+    "*È TRUFFA",
+    "CHI È SERIO",
+    "*TI PAGA"
+   ]
+  },
+  {
+   "art": "clock",
+   "say": "Il limite: lavori, solo quando ti chiamano.",
+   "words": [
+    "LIMITE:",
+    "LAVORI SOLO",
+    "*QUANDO",
+    "*TI CHIAMANO"
+   ]
+  },
+  {
+   "art": "save",
+   "say": "Salvalo, per il prossimo film.",
+   "words": [
+    "*SALVALO",
+    "PER IL PROSSIMO",
+    "*FILM"
+   ],
+   "cta": true
+  },
+  {
+   "art": "coins",
+   "say": "Seguimi: ogni giorno un nuovo metodo.",
+   "words": [
+    "*SEGUIMI",
+    "OGNI GIORNO",
+    "*UN NUOVO",
+    "*METODO"
+   ],
+   "cta": true
+  },
+  {
+   "art": "clap",
+   "say": "Novantaquattro euro? La prossima comparsa, sei tu.",
+   "words": [
+    "*94 €?",
+    "LA PROSSIMA",
+    "*COMPARSA",
+    "*SEI TU"
+   ]
+  }
+ ]
+}
