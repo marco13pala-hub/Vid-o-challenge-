@@ -287,3 +287,4 @@ Nota: il 14 e il 15/12 non risulta nessun post ne' su Buffer ne' nel repo.
 - Corretto: 025 da 36,7 a 35,5 s; seguimi sotto i 10 s in 025 e 027 (ganci 3 allungati); ricevuta, ciak e carrello alzati perche' toccavano le parole; 026 "Ciak, si gira" e "paga te" riscritti; copertina 026 (etichetta tagliata, importo troppo in alto).
 - Punteggi: 025 85, 026 88, 027 87. Onesta': importi dalle fonti, "fino a" e condizioni nella scena 2, limite in una frase e piu' esteso in didascalia.
 - Voce: la pianificata dice 1.05, LEARNING.md (11/12) dice 1.2: usata 1.05.
+- Buffer: 025 -> 6b236a2d9e2b71323a165167, 026 -> 6b236a2d7f34d5a51fd73781, 027 -> 6b236a2d7f34d5a51fd73782 (08:00, 13:00, 19:00); byte dell'asset uguali al -cop.mp4, thumbnailOffset 100 e isAiGenerated true verificati. Nota: subito dopo il push il link raw puo' dare 404 per 1-2 minuti.
