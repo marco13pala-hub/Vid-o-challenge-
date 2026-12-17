@@ -1,0 +1,673 @@
+{
+ "guida": "da-lui",
+ "speed": 1.1,
+ "cover": {
+  "z": 138,
+  "y": 380,
+  "t": 1.3,
+  "title": "Ti manca un uomo\nche *non esiste*",
+  "sub": "retrospezione rosea",
+  "scene": [
+   {
+    "k": "photo",
+    "x": 775,
+    "y": 1190,
+    "s": 1.22,
+    "rot": 0.06,
+    "people": [
+     {
+      "who": "lui",
+      "x": 0,
+      "y": 262,
+      "face": "smile",
+      "pose": "hips",
+      "s": 0.56
+     }
+    ],
+    "label": "perfetto"
+   },
+   {
+    "k": "stars",
+    "x": 775,
+    "y": 1060,
+    "s": 1.9,
+    "h": 70,
+    "wd": 230
+   },
+   {
+    "who": "lei",
+    "x": 310,
+    "s": 1.25,
+    "face": "love",
+    "pose": "cheeks",
+    "look": 0.8
+   }
+  ]
+ },
+ "battute": [
+  {
+   "title": "Ti manca un uomo\nche *non esiste*",
+   "sub": "retrospezione rosea",
+   "tz": 92,
+   "say": "Ti manca il tuo ex. Ma così perfetto, non è mai esistito.",
+   "cap": "Ti manca il tuo ex. Ma così perfetto *non è mai esistito.*",
+   "scene": [
+    {
+     "k": "photo",
+     "x": 760,
+     "y": 960,
+     "s": 1.15,
+     "rot": 0.05,
+     "people": [
+      {
+       "who": "lui",
+       "x": 0,
+       "y": 262,
+       "face": "smile",
+       "pose": "hips",
+       "s": 0.56
+      }
+     ],
+     "label": "perfetto ♥"
+    },
+    {
+     "k": "stars",
+     "x": 760,
+     "y": 860,
+     "s": 1.8,
+     "h": 70,
+     "wd": 215
+    },
+    {
+     "who": "lei",
+     "x": 310,
+     "s": 1.05,
+     "face": "love",
+     "pose": "cheeks",
+     "look": 0.7,
+     "then": [
+      {
+       "w": 7,
+       "face": "shock",
+       "pose": "shrug"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "",
+   "say": "È un filtro del cervello: la retrospezione rosea.",
+   "cap": "È un filtro del cervello: la *retrospezione rosea.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 350,
+     "s": 1.1,
+     "face": "think",
+     "pose": "think",
+     "look": 0.6
+    },
+    {
+     "k": "brain",
+     "x": 740,
+     "y": 700,
+     "s": 1.2,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "title": "Esempio:",
+   "say": "Ripensi a quella gita al mare. Che tramonto. Che uomo.",
+   "cap": "Ripensi a quella gita al mare. Che tramonto. *Che uomo.*",
+   "scene": [
+    {
+     "k": "photo",
+     "x": 740,
+     "y": 880,
+     "s": 1.25,
+     "w": 3,
+     "rot": -0.04,
+     "people": [
+      {
+       "who": "lei",
+       "x": -62,
+       "y": 215,
+       "face": "love",
+       "s": 0.42
+      },
+      {
+       "who": "lui",
+       "x": 62,
+       "y": 215,
+       "face": "smile",
+       "s": 0.42
+      }
+     ],
+     "label": "Noi al mare"
+    },
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1,
+     "face": "smile",
+     "pose": "heart",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 7,
+       "face": "love",
+       "pose": "cheeks"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ma *davvero?*",
+   "say": "Riguardiamo la scena. Lui è arrivato con due ore di ritardo.",
+   "cap": "Riguardiamo la scena. Lui è arrivato con *due ore di ritardo.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1,
+     "face": "angry",
+     "pose": "cross",
+     "look": 0.6
+    },
+    {
+     "who": "lui",
+     "x": 790,
+     "s": 0.95,
+     "face": "shy",
+     "pose": "wave",
+     "look": -0.6,
+     "w": 3
+    },
+    {
+     "k": "clock",
+     "x": 540,
+     "y": 560,
+     "s": 0.95,
+     "v": 9,
+     "w": 7
+    }
+   ]
+  },
+  {
+   "say": "A cena ha parlato solo col telefono.",
+   "cap": "A cena ha parlato *solo col telefono.*",
+   "scene": [
+    {
+     "who": "lui",
+     "x": 760,
+     "s": 1,
+     "face": "happy",
+     "pose": "phone",
+     "look": 0
+    },
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.05,
+     "face": "side",
+     "pose": "cross",
+     "look": 0.8
+    },
+    {
+     "k": "pizza",
+     "x": 530,
+     "y": 1180,
+     "s": 0.62
+    }
+   ]
+  },
+  {
+   "say": "E il tramonto, lo hai fotografato da sola.",
+   "cap": "E il tramonto lo hai fotografato *da sola.*",
+   "scene": [
+    {
+     "k": "photo",
+     "x": 760,
+     "y": 880,
+     "s": 1.25,
+     "id": "ph2",
+     "label": "io al mare",
+     "people": [
+      {
+       "who": "lei",
+       "x": 0,
+       "y": 235,
+       "face": "side",
+       "pose": "shrug",
+       "s": 0.5
+      }
+     ]
+    },
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.05,
+     "face": "tired",
+     "pose": "phone",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 6,
+       "face": "cry"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Come funziona:",
+   "sub": "retrospezione rosea",
+   "say": "Col tempo i fastidi sbiadiscono. Il bello resta, e luccica.",
+   "cap": "Col tempo i fastidi *sbiadiscono.* Il bello resta, e luccica.",
+   "scene": [
+    {
+     "k": "clock",
+     "x": 650,
+     "y": 600,
+     "s": 1.05,
+     "v": 9,
+     "grey": 1
+    },
+    {
+     "k": "anger",
+     "x": 860,
+     "y": 600,
+     "s": 1.2,
+     "grey": 1
+    },
+    {
+     "k": "photo",
+     "x": 770,
+     "y": 1000,
+     "s": 1.05,
+     "w": 5,
+     "id": "ph3",
+     "people": [
+      {
+       "who": "lei",
+       "x": -62,
+       "y": 215,
+       "face": "love",
+       "s": 0.42
+      },
+      {
+       "who": "lui",
+       "x": 62,
+       "y": 215,
+       "face": "smile",
+       "s": 0.42
+      }
+     ],
+     "label": "Noi al mare"
+    },
+    {
+     "k": "stars",
+     "x": 770,
+     "y": 940,
+     "s": 1.8,
+     "w": 8,
+     "h": 70,
+     "wd": 190
+    },
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1,
+     "face": "think",
+     "pose": "think",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 5,
+       "face": "love",
+       "pose": "cheeks"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Così confronti una sera triste con un film montato bene.",
+   "cap": "Così confronti *una sera triste* con un film montato bene.",
+   "scene": [
+    {
+     "k": "cinema",
+     "x": 715,
+     "y": 760,
+     "s": 0.84,
+     "text": "I nostri\n*giorni più belli*",
+     "z": 52,
+     "w": 6
+    },
+    {
+     "who": "lei",
+     "x": 205,
+     "s": 0.95,
+     "face": "cry",
+     "pose": "heart",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 6,
+       "face": "love",
+       "pose": "cheeks"
+      }
+     ]
+    },
+    {
+     "k": "moon",
+     "x": 230,
+     "y": 570,
+     "s": 0.7
+    }
+   ]
+  },
+  {
+   "title": "Attenzione:",
+   "say": "I momenti belli erano veri. Ma non erano tutto.",
+   "cap": "I momenti belli erano veri. Ma *non erano tutto.*",
+   "scene": [
+    {
+     "k": "balance",
+     "x": 715,
+     "y": 900,
+     "s": 0.95,
+     "l": [
+      "liti",
+      "attese"
+     ],
+     "r": [
+      "tramonto"
+     ],
+     "tilt": -1,
+     "w": 4
+    },
+    {
+     "who": "lei",
+     "x": 205,
+     "s": 0.95,
+     "face": "calm",
+     "pose": "heart",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 5,
+       "face": "proud",
+       "pose": "hips"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Il consiglio:",
+   "say": "Quando arriva un ricordo bello, aggiungi due parole: e poi?",
+   "cap": "Quando arriva un ricordo bello, aggiungi due parole: *e poi?*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1,
+     "face": "smile",
+     "pose": "pointup",
+     "look": 0.6
+    },
+    {
+     "k": "photo",
+     "x": 740,
+     "y": 920,
+     "s": 1.1,
+     "rot": -0.04,
+     "id": "ph4",
+     "people": [
+      {
+       "who": "lei",
+       "x": -62,
+       "y": 215,
+       "face": "love",
+       "s": 0.42
+      },
+      {
+       "who": "lui",
+       "x": 62,
+       "y": 215,
+       "face": "smile",
+       "s": 0.42
+      }
+     ],
+     "label": "Noi al mare"
+    },
+    {
+     "k": "bubble",
+     "x": 700,
+     "y": 560,
+     "s": 1,
+     "text": "*E poi?*",
+     "z": 90,
+     "w": 8
+    }
+   ]
+  },
+  {
+   "say": "Il tramonto. E poi? E poi la lite in macchina.",
+   "cap": "Il tramonto. E poi? E poi *la lite in macchina.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.05,
+     "face": "love",
+     "pose": "cheeks",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 2,
+       "face": "think",
+       "pose": "think"
+      },
+      {
+       "w": 4,
+       "face": "side",
+       "pose": "cross"
+      }
+     ]
+    },
+    {
+     "who": "lui",
+     "x": 770,
+     "s": 1,
+     "face": "smile",
+     "pose": "idle",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 4,
+       "face": "angry",
+       "pose": "shrug",
+       "shake": 1
+      }
+     ]
+    },
+    {
+     "k": "anger",
+     "x": 930,
+     "y": 640,
+     "s": 1,
+     "w": 6
+    }
+   ]
+  },
+  {
+   "say": "Scrivilo nelle note del telefono, per le sere difficili.",
+   "cap": "Scrivilo *nelle note del telefono,* per le sere difficili.",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1,
+     "face": "calm",
+     "pose": "phone",
+     "look": 0.6
+    },
+    {
+     "k": "notebook",
+     "x": 715,
+     "y": 860,
+     "s": 0.78,
+     "wd": 620,
+     "hz": 52,
+     "cols": [
+      [
+       "Ricordo",
+       "il tramonto"
+      ],
+      [
+       "E poi?",
+       "la lite",
+       "il ritardo"
+      ]
+     ]
+    },
+    {
+     "k": "moon",
+     "x": 830,
+     "y": 540,
+     "s": 0.6,
+     "w": 6
+    }
+   ]
+  },
+  {
+   "say": "Il ricordo torna intero. E lui torna a grandezza naturale.",
+   "cap": "Il ricordo torna intero. E lui torna *a grandezza naturale.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 320,
+     "s": 1.1,
+     "face": "proud",
+     "pose": "hips",
+     "look": 0.6
+    },
+    {
+     "who": "lui",
+     "x": 770,
+     "s": 1.15,
+     "face": "shock",
+     "pose": "idle",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 6,
+       "face": "shy",
+       "pose": "idle",
+       "s": 0.62
+      }
+     ]
+    },
+    {
+     "k": "check",
+     "x": 770,
+     "y": 620,
+     "s": 0.8,
+     "w": 7
+    }
+   ]
+  },
+  {
+   "title": "",
+   "say": "Salvalo per la prossima sera in cui ti manca.",
+   "cap": "*Salvalo* per la prossima sera *in cui ti manca.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 310,
+     "s": 1.05,
+     "face": "shy",
+     "pose": "heart",
+     "look": 0.5
+    },
+    {
+     "k": "save",
+     "x": 730,
+     "y": 880,
+     "s": 1.7
+    },
+    {
+     "k": "moon",
+     "x": 730,
+     "y": 560,
+     "s": 0.75
+    }
+   ]
+  },
+  {
+   "say": "Vuoi la guida? Scrivimi Lìbera, in messaggio privato.",
+   "cap": "Vuoi la guida? Scrivimi *LIBERA* in messaggio privato.",
+   "scene": [
+    {
+     "k": "guide",
+     "x": 720,
+     "y": 860,
+     "s": 1.25
+    },
+    {
+     "who": "lei",
+     "x": 270,
+     "s": 0.95,
+     "face": "happy",
+     "pose": "point",
+     "look": 0.7
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 420,
+     "s": 1,
+     "text": "Scrivimi *LIBERA* in DM",
+     "z": 78,
+     "w": 3
+    }
+   ]
+  },
+  {
+   "hold": 0.5,
+   "say": "E segui, per ricordarti com'era davvero.",
+   "cap": "E *segui,* per ricordarti *com'era davvero.*",
+   "scene": [
+    {
+     "k": "profile",
+     "x": 540,
+     "y": 720,
+     "s": 1.15
+    },
+    {
+     "who": "lei",
+     "x": 190,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "wave",
+     "look": 0.6,
+     "z": 2
+    },
+    {
+     "who": "amica",
+     "x": 890,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "yay",
+     "look": -0.6,
+     "z": 2
+    }
+   ]
+  }
+ ]
+}

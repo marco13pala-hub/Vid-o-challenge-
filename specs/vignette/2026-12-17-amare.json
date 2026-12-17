@@ -1,0 +1,714 @@
+{
+ "guida": "amare",
+ "speed": 1.1,
+ "cover": {
+  "z": 150,
+  "y": 380,
+  "t": 1.3,
+  "title": "Ti dice: *ti amo*\nE tu: *sicuro?*",
+  "sub": "ricerca di rassicurazione",
+  "scene": [
+   {
+    "who": "lui",
+    "x": 310,
+    "s": 1.08,
+    "face": "love",
+    "pose": "heart",
+    "look": 0.6
+   },
+   {
+    "k": "bubble",
+    "x": 300,
+    "y": 815,
+    "s": 1,
+    "text": "Ti amo",
+    "z": 74,
+    "dir": -1
+   },
+   {
+    "who": "lei",
+    "x": 760,
+    "s": 1.12,
+    "face": "side",
+    "pose": "cross",
+    "look": -0.8
+   },
+   {
+    "k": "bubble",
+    "x": 785,
+    "y": 815,
+    "s": 1,
+    "text": "*Sicuro?*",
+    "z": 80,
+    "dir": 1
+   }
+  ]
+ },
+ "battute": [
+  {
+   "title": "Ti dice: *ti amo*\nE tu: *sicuro?*",
+   "sub": "ricerca di rassicurazione",
+   "tz": 96,
+   "say": "Ti ha appena detto: ti amo. E tu: sicuro?",
+   "cap": "Ti ha appena detto: ti amo. E tu: *sicuro?*",
+   "scene": [
+    {
+     "who": "lui",
+     "x": 300,
+     "s": 1,
+     "face": "love",
+     "pose": "heart",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 7,
+       "face": "shock",
+       "pose": "shrug"
+      }
+     ]
+    },
+    {
+     "k": "bubble",
+     "x": 300,
+     "y": 600,
+     "s": 1,
+     "text": "Ti amo",
+     "z": 66,
+     "w": 3
+    },
+    {
+     "who": "lei",
+     "x": 770,
+     "s": 1.05,
+     "face": "shy",
+     "pose": "cheeks",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 6,
+       "face": "side",
+       "pose": "cross"
+      }
+     ]
+    },
+    {
+     "k": "bubble",
+     "x": 770,
+     "y": 590,
+     "s": 1,
+     "text": "*Sicuro?*",
+     "z": 72,
+     "dir": 1,
+     "w": 7
+    }
+   ]
+  },
+  {
+   "title": "",
+   "say": "È la ricerca di rassicurazione. Ti calma, ma dura poco.",
+   "cap": "È la *ricerca di rassicurazione.* Ti calma, ma dura poco.",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 340,
+     "s": 1.1,
+     "face": "think",
+     "pose": "think",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 5,
+       "face": "calm",
+       "pose": "heart"
+      },
+      {
+       "w": 7,
+       "face": "worry",
+       "pose": "cheeks"
+      }
+     ]
+    },
+    {
+     "k": "hourglass",
+     "x": 750,
+     "y": 840,
+     "s": 1.45,
+     "w": 4
+    }
+   ]
+  },
+  {
+   "title": "Esempio:",
+   "say": "Ore nove. Mi ami? E lui: certo.",
+   "cap": "Ore nove. Mi ami? E lui: *certo.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1,
+     "face": "shy",
+     "pose": "heart",
+     "look": 0.6
+    },
+    {
+     "k": "bubble",
+     "x": 300,
+     "y": 590,
+     "s": 1,
+     "text": "Mi ami?",
+     "z": 66,
+     "w": 2
+    },
+    {
+     "who": "lui",
+     "x": 780,
+     "s": 1,
+     "face": "smile",
+     "pose": "idle",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 6,
+       "face": "happy",
+       "pose": "heart"
+      }
+     ]
+    },
+    {
+     "k": "bubble",
+     "x": 780,
+     "y": 590,
+     "s": 1,
+     "text": "Certo!",
+     "z": 66,
+     "dir": 1,
+     "w": 6
+    }
+   ]
+  },
+  {
+   "say": "Che pace. Dura undici minuti.",
+   "cap": "Che pace. Dura *undici minuti.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 310,
+     "s": 1.08,
+     "face": "calm",
+     "pose": "heart",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "suspect",
+       "pose": "think"
+      }
+     ]
+    },
+    {
+     "k": "clock",
+     "x": 750,
+     "y": 820,
+     "s": 1.45,
+     "v": 14,
+     "w": 2
+    },
+    {
+     "k": "stars",
+     "x": 310,
+     "y": 830,
+     "s": 1.9
+    }
+   ]
+  },
+  {
+   "say": "Poi pensi: sì, ma lo ha detto strano.",
+   "cap": "Poi pensi: sì, ma *lo ha detto strano.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 320,
+     "s": 1.05,
+     "face": "suspect",
+     "pose": "think",
+     "look": 0.6
+    },
+    {
+     "k": "cloud",
+     "x": 735,
+     "y": 640,
+     "s": 1.1,
+     "text": "Quel «certo» era *strano*",
+     "z": 60
+    },
+    {
+     "who": "lui",
+     "x": 790,
+     "s": 0.66,
+     "face": "happy",
+     "pose": "phone",
+     "look": 0,
+     "w": 6
+    }
+   ]
+  },
+  {
+   "say": "E richiedi. Ma mi ami davvero davvero?",
+   "cap": "E richiedi. Ma mi ami *davvero davvero?*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 310,
+     "s": 1.05,
+     "face": "panic",
+     "pose": "give",
+     "look": 0.6,
+     "shake": 1
+    },
+    {
+     "who": "lui",
+     "x": 780,
+     "s": 1,
+     "face": "tired",
+     "pose": "shrug",
+     "look": -0.6
+    },
+    {
+     "k": "question",
+     "x": 545,
+     "y": 560,
+     "s": 0.95,
+     "w": 5
+    }
+   ]
+  },
+  {
+   "title": "Vedi il *trabocchetto?*",
+   "say": "Lui ha risposto sei volte. E tu hai sei dubbi nuovi.",
+   "cap": "Lui ha risposto sei volte. E tu hai *sei dubbi nuovi.*",
+   "scene": [
+    {
+     "k": "phone",
+     "x": 740,
+     "y": 900,
+     "s": 1.4,
+     "head": "Lui",
+     "msgs": [
+      [
+       "lui",
+       "Certo"
+      ],
+      [
+       "lui",
+       "Sì"
+      ],
+      [
+       "lui",
+       "Sììì"
+      ],
+      [
+       "lui",
+       "Amore, sì"
+      ]
+     ],
+     "mt": [
+      0,
+      0.3,
+      0.6,
+      0.9
+     ]
+    },
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1,
+     "face": "smile",
+     "pose": "phone",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 6,
+       "face": "crazy",
+       "pose": "cheeks"
+      }
+     ]
+    },
+    {
+     "k": "question",
+     "x": 170,
+     "y": 590,
+     "s": 0.5,
+     "w": 8
+    },
+    {
+     "k": "question",
+     "x": 400,
+     "y": 570,
+     "s": 0.6,
+     "w": 9
+    }
+   ]
+  },
+  {
+   "title": "Come funziona:",
+   "sub": "ricerca di rassicurazione",
+   "say": "L'ansia è un secchio bucato. Ogni risposta lo riempie. E poi cola.",
+   "cap": "L'ansia è un *secchio bucato.* Ogni risposta lo riempie. *E poi cola.*",
+   "scene": [
+    {
+     "k": "bucket",
+     "x": 720,
+     "y": 900,
+     "s": 1.35,
+     "label": "calma",
+     "keys": [
+      [
+       0,
+       0.12
+      ],
+      [
+       1.6,
+       0.15
+      ],
+      [
+       2.5,
+       0.95
+      ],
+      [
+       3.1,
+       0.95
+      ],
+      [
+       4.4,
+       0.35
+      ]
+     ],
+     "leak": 1.7,
+     "id": "bk"
+    },
+    {
+     "who": "lei",
+     "x": 270,
+     "s": 0.98,
+     "face": "worry",
+     "pose": "point",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 5,
+       "face": "happy",
+       "pose": "yay"
+      },
+      {
+       "w": 9,
+       "face": "shock",
+       "pose": "cheeks"
+      }
+     ]
+    },
+    {
+     "k": "heart",
+     "x": 720,
+     "y": 560,
+     "s": 0.5,
+     "w": 6
+    }
+   ]
+  },
+  {
+   "say": "Così il cervello impara: se non chiedo, non sto tranquilla.",
+   "cap": "Così il cervello impara: *se non chiedo,* non sto tranquilla.",
+   "scene": [
+    {
+     "k": "brain",
+     "x": 540,
+     "y": 760,
+     "s": 1.7,
+     "face": 1
+    },
+    {
+     "k": "question",
+     "x": 190,
+     "y": 930,
+     "s": 0.75,
+     "w": 5
+    },
+    {
+     "k": "siren",
+     "x": 890,
+     "y": 940,
+     "s": 0.85,
+     "w": 7
+    },
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 0.52,
+     "face": "panic",
+     "pose": "cheeks",
+     "look": 0.6
+    }
+   ]
+  },
+  {
+   "title": "Attenzione:",
+   "say": "Chiedere conferme ogni tanto è normale. Lo facciamo tutti.",
+   "cap": "Chiedere conferme *ogni tanto* è normale. Lo facciamo tutti.",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 310,
+     "s": 1.05,
+     "face": "smile",
+     "pose": "heart",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 6,
+       "face": "happy",
+       "pose": "wave"
+      }
+     ]
+    },
+    {
+     "who": "amica",
+     "x": 770,
+     "s": 1,
+     "face": "smile",
+     "pose": "hips",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 6,
+       "face": "happy",
+       "pose": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "E se lui mente davvero, il problema non è la tua domanda.",
+   "cap": "E se lui *mente davvero,* il problema non è la tua domanda.",
+   "scene": [
+    {
+     "who": "lui",
+     "x": 770,
+     "s": 1,
+     "face": "side",
+     "pose": "phone",
+     "look": 0.8
+    },
+    {
+     "k": "siren",
+     "x": 770,
+     "y": 560,
+     "s": 0.65,
+     "w": 3
+    },
+    {
+     "who": "lei",
+     "x": 310,
+     "s": 1.05,
+     "face": "worry",
+     "pose": "idle",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 6,
+       "face": "proud",
+       "pose": "hips"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Il consiglio:",
+   "say": "Quando ti viene da chiedere, aspetta dieci minuti.",
+   "cap": "Quando ti viene da chiedere, aspetta *dieci minuti.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 310,
+     "s": 1.05,
+     "face": "panic",
+     "pose": "phone",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 5,
+       "face": "calm",
+       "pose": "heart"
+      }
+     ]
+    },
+    {
+     "k": "hourglass",
+     "x": 750,
+     "y": 850,
+     "s": 1.5,
+     "w": 5
+    }
+   ]
+  },
+  {
+   "say": "Poi chiedi una cosa che si sente: mi abbracci?",
+   "cap": "Poi chiedi una cosa *che si sente:* mi abbracci?",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 330,
+     "s": 1.05,
+     "face": "shy",
+     "pose": "give",
+     "look": 0.6
+    },
+    {
+     "k": "bubble",
+     "x": 340,
+     "y": 590,
+     "s": 1,
+     "text": "Mi abbracci?",
+     "z": 66,
+     "w": 7
+    },
+    {
+     "who": "lui",
+     "x": 780,
+     "s": 1,
+     "face": "neutral",
+     "pose": "idle",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 7,
+       "face": "happy",
+       "pose": "hugl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Un abbraccio non ha bisogno di: sicuro?",
+   "cap": "Un abbraccio non ha bisogno di: *sicuro?*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 385,
+     "s": 1.02,
+     "face": "calm",
+     "pose": "hug",
+     "look": 0.5
+    },
+    {
+     "who": "lui",
+     "x": 700,
+     "s": 1.02,
+     "face": "calm",
+     "pose": "hugl",
+     "look": -0.5,
+     "z": 2
+    },
+    {
+     "k": "hearts",
+     "x": 540,
+     "y": 500,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "title": "",
+   "say": "Salvalo per il tuo prossimo: mi ami?",
+   "cap": "*Salvalo* per il tuo prossimo: *mi ami?*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.05,
+     "face": "shy",
+     "pose": "cheeks",
+     "look": 0.5
+    },
+    {
+     "k": "save",
+     "x": 730,
+     "y": 900,
+     "s": 1.7
+    },
+    {
+     "k": "bubble",
+     "x": 720,
+     "y": 575,
+     "s": 1,
+     "text": "Mi ami?",
+     "z": 66,
+     "dir": 1,
+     "w": 5
+    }
+   ]
+  },
+  {
+   "say": "Vuoi la guida? Scrivimi Lìbera, in messaggio privato.",
+   "cap": "Vuoi la guida? Scrivimi *LIBERA* in messaggio privato.",
+   "scene": [
+    {
+     "k": "guide",
+     "x": 720,
+     "y": 860,
+     "s": 1.25
+    },
+    {
+     "who": "lei",
+     "x": 270,
+     "s": 0.95,
+     "face": "happy",
+     "pose": "point",
+     "look": 0.7
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 420,
+     "s": 1,
+     "text": "Scrivimi *LIBERA* in DM",
+     "z": 78,
+     "w": 3
+    }
+   ]
+  },
+  {
+   "hold": 0.5,
+   "say": "E segui, per amare senza fargli l'interrogatorio.",
+   "cap": "E *segui,* per amare *senza fargli l'interrogatorio.*",
+   "scene": [
+    {
+     "k": "profile",
+     "x": 540,
+     "y": 720,
+     "s": 1.15
+    },
+    {
+     "who": "lei",
+     "x": 190,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "wave",
+     "look": 0.6,
+     "z": 2
+    },
+    {
+     "who": "amica",
+     "x": 890,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "yay",
+     "look": -0.6,
+     "z": 2
+    }
+   ]
+  }
+ ]
+}

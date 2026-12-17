@@ -53,3 +53,10 @@ Ricerca: 1 query extended + 2 pagine lette, entrambe di venditori di strumenti: 
 - Sei tipi di gancio per la nicchia attaccamento/psicologia: scena precisa, "tu" diretto, fatto controcorrente, numero, anticipo con rivelazione, elenco. Dati su 22 account, definiti dall'autore "directional" - https://creatorhouse.app/blog/reels-hooks-psychology-attachment-niches-2026
 - Affermazione forte in seconda persona e un solo concetto per video, con dimostrazione visiva (opinione) - https://flowshorts.app/instagram-reels-ideas/psychology
 Cosa applico oggi: gancio controcorrente in seconda persona, scena precisa subito dopo il nome del meccanismo, un oggetto che dimostra il concetto (distributore, allarme).
+
+## 2026-12-17
+Ricerca: 1 query standard + 3 pagine lette. Nessuna da' ritenzione per video: schemi, non prove.
+- Revisione editoriale di 200 reel pubblici, senza conteggi: gancio nei primi 2 s che nomina pubblico e problema; le condivisioni vanno ai contenuti in cui ci si riconosce o che fanno ridere, i salvataggi a passi e liste - https://www.creatorsjet.com/blog/what-makes-reels-go-viral-we-analyzed-200-viral-videos-to-find-out
+- Mini-scena POV con testo a schermo nei primi 3 s; un solo esempio da circa 1M di views su un account di 519 follower (aneddoto) - https://async.com/blog/instagram-reels-formats/
+- 60-90 s come fascia con piu' interazioni secondo lo studio di Socialinsider (campione non mostrato in pagina): contraddice chi consiglia 8-35 s, quindi la durata si prova sui nostri dati - https://www.socialinsider.io/blog/instagram-reels-strategy/
+Cosa applico oggi: una battuta riconoscibile e ironica per video (tramonto da sola, undici minuti, sua madre) e un gesto pratico da salvare.

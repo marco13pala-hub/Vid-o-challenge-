@@ -1,0 +1,674 @@
+{
+ "guida": "andare",
+ "speed": 1.1,
+ "cover": {
+  "z": 178,
+  "y": 370,
+  "t": 1.3,
+  "title": "Stai male.\nE *resti.*",
+  "sub": "costi sommersi",
+  "scene": [
+   {
+    "k": "calendar",
+    "x": 800,
+    "y": 1010,
+    "s": 1.25,
+    "n": 4,
+    "label": "anni"
+   },
+   {
+    "k": "ticket",
+    "x": 800,
+    "y": 1340,
+    "s": 1.1,
+    "text": "NIENTE\nRIMBORSO",
+    "z": 43,
+    "rot": -0.08
+   },
+   {
+    "who": "lei",
+    "x": 320,
+    "s": 1.2,
+    "face": "cry",
+    "pose": "heart",
+    "look": 0.7
+   }
+  ]
+ },
+ "battute": [
+  {
+   "title": "Stai male. E *resti.*",
+   "sub": "costi sommersi",
+   "tz": 110,
+   "say": "Stai male da quattro anni. E resti, perché sono quattro anni.",
+   "cap": "Stai male da quattro anni. E resti, *perché sono quattro anni.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 310,
+     "s": 1.05,
+     "face": "sad",
+     "pose": "idle",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 5,
+       "face": "cry",
+       "pose": "hug"
+      }
+     ]
+    },
+    {
+     "k": "calendar",
+     "x": 760,
+     "y": 960,
+     "s": 1.35,
+     "n": 4,
+     "label": "anni",
+     "w": 3
+    },
+    {
+     "k": "ticket",
+     "x": 760,
+     "y": 1235,
+     "s": 0.8,
+     "text": "PAGATO",
+     "z": 56,
+     "w": 7,
+     "rot": -0.06
+    }
+   ]
+  },
+  {
+   "title": "",
+   "say": "È la trappola dei costi sommersi.",
+   "cap": "È la trappola dei *costi sommersi.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 350,
+     "s": 1.1,
+     "face": "think",
+     "pose": "think",
+     "look": 0.6
+    },
+    {
+     "k": "brain",
+     "x": 740,
+     "y": 700,
+     "s": 1.2,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "title": "Esempio:",
+   "say": "Lui dimentica il tuo compleanno. Per la quarta volta.",
+   "cap": "Lui dimentica il tuo compleanno. Per *la quarta volta.*",
+   "scene": [
+    {
+     "who": "lui",
+     "x": 770,
+     "s": 1,
+     "face": "neutral",
+     "pose": "phone",
+     "look": 0,
+     "then": [
+      {
+       "w": 5,
+       "face": "shock",
+       "pose": "shrug"
+      }
+     ]
+    },
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1,
+     "face": "happy",
+     "pose": "give",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 1,
+       "face": "shock",
+       "pose": "give"
+      },
+      {
+       "w": 5,
+       "face": "angry",
+       "pose": "cross"
+      }
+     ]
+    },
+    {
+     "k": "bubble",
+     "x": 760,
+     "y": 580,
+     "s": 1,
+     "text": "Oggi? Perché?",
+     "z": 58,
+     "dir": 1,
+     "w": 5
+    }
+   ]
+  },
+  {
+   "say": "Vorresti andartene. Poi pensi: ma ho investito così tanto.",
+   "cap": "Vorresti andartene. Poi pensi: ma *ho investito così tanto.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 330,
+     "s": 1.05,
+     "face": "proud",
+     "pose": "hip",
+     "look": -0.8,
+     "then": [
+      {
+       "w": 3,
+       "face": "worry",
+       "pose": "heart",
+       "look": 0.6
+      }
+     ]
+    },
+    {
+     "k": "suitcase",
+     "x": 130,
+     "y": 1235,
+     "s": 0.75
+    },
+    {
+     "k": "cloud",
+     "x": 730,
+     "y": 670,
+     "s": 1.1,
+     "text": "Ho *investito* tanto",
+     "z": 64,
+     "w": 4
+    }
+   ]
+  },
+  {
+   "say": "Le attese. Le lacrime. I pranzi con sua madre.",
+   "cap": "Le attese. Le lacrime. *I pranzi con sua madre.*",
+   "scene": [
+    {
+     "k": "steps",
+     "x": 720,
+     "y": 770,
+     "s": 0.95,
+     "items": [
+      "Le attese",
+      "Le lacrime",
+      "*Sua madre*"
+     ],
+     "mw": [
+      0,
+      2,
+      4
+     ],
+     "wd": 470
+    },
+    {
+     "who": "lei",
+     "x": 260,
+     "s": 0.98,
+     "face": "tired",
+     "pose": "shrug",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 2,
+       "face": "cry"
+      },
+      {
+       "w": 4,
+       "face": "crazy",
+       "pose": "cheeks"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vedi il *trabocchetto?*",
+   "say": "Così, per non sprecare quattro anni, ne sprechi cinque.",
+   "cap": "Così, per non sprecare quattro anni, *ne sprechi cinque.*",
+   "scene": [
+    {
+     "k": "calendar",
+     "x": 750,
+     "y": 930,
+     "s": 1.4,
+     "n": 4,
+     "label": "anni",
+     "id": "c4"
+    },
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.05,
+     "face": "smile",
+     "pose": "point",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 6,
+       "face": "shock",
+       "pose": "cheeks",
+       "shake": 1
+      }
+     ]
+    },
+    {
+     "k": "calendar",
+     "x": 800,
+     "y": 985,
+     "s": 1.4,
+     "n": 5,
+     "label": "anni",
+     "w": 6,
+     "id": "c5",
+     "z": 2,
+     "rot": 0.07
+    }
+   ]
+  },
+  {
+   "title": "Come funziona:",
+   "sub": "costi sommersi",
+   "say": "Sei al cinema. Il film è orribile.",
+   "cap": "Sei al cinema. Il film è *orribile.*",
+   "scene": [
+    {
+     "k": "cinema",
+     "x": 715,
+     "y": 790,
+     "s": 0.84,
+     "text": "Lui\n*parte quarta*",
+     "z": 62,
+     "id": "cn"
+    },
+    {
+     "who": "lei",
+     "x": 205,
+     "s": 0.95,
+     "face": "smile",
+     "pose": "idle",
+     "look": 0.8,
+     "then": [
+      {
+       "w": 3,
+       "face": "tired",
+       "pose": "cross"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Ma hai pagato il biglietto. E resti fino ai titoli di coda.",
+   "cap": "Ma hai pagato il biglietto. E resti *fino ai titoli di coda.*",
+   "scene": [
+    {
+     "k": "cinema",
+     "x": 715,
+     "y": 790,
+     "s": 0.84,
+     "text": "Fine…\n*forse*",
+     "z": 66,
+     "id": "cn"
+    },
+    {
+     "who": "lei",
+     "x": 205,
+     "s": 0.95,
+     "face": "side",
+     "pose": "give",
+     "look": 0.8,
+     "then": [
+      {
+       "w": 5,
+       "face": "cry",
+       "pose": "cheeks"
+      }
+     ]
+    },
+    {
+     "k": "ticket",
+     "x": 715,
+     "y": 1170,
+     "s": 0.95,
+     "text": "PAGATO",
+     "z": 56,
+     "w": 2,
+     "rot": 0.08
+    }
+   ]
+  },
+  {
+   "say": "Ma quel biglietto è già speso. Se resti, non te lo ridanno.",
+   "cap": "Ma quel biglietto è *già speso.* Se resti, non te lo ridanno.",
+   "scene": [
+    {
+     "k": "ticket",
+     "x": 730,
+     "y": 850,
+     "s": 1.45,
+     "text": "PAGATO",
+     "z": 60,
+     "id": "tk",
+     "rot": -0.06
+    },
+    {
+     "who": "lei",
+     "x": 270,
+     "s": 1,
+     "face": "worry",
+     "pose": "point",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 7,
+       "face": "shock",
+       "pose": "shrug"
+      }
+     ]
+    },
+    {
+     "k": "cross",
+     "x": 730,
+     "y": 850,
+     "s": 0.9,
+     "w": 8,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "title": "Attenzione:",
+   "say": "Non vuol dire mollare alla prima lite. I giorni brutti capitano.",
+   "cap": "Non vuol dire mollare *alla prima lite.* I giorni brutti capitano.",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 310,
+     "s": 1.05,
+     "face": "smile",
+     "pose": "hip",
+     "look": 0.6
+    },
+    {
+     "who": "lui",
+     "x": 770,
+     "s": 1,
+     "face": "shy",
+     "pose": "give",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 7,
+       "face": "smile",
+       "pose": "heart"
+      }
+     ]
+    },
+    {
+     "k": "raincloud",
+     "x": 540,
+     "y": 590,
+     "s": 0.75,
+     "w": 7
+    }
+   ]
+  },
+  {
+   "say": "E se lui ti fa paura, non restare sola: chiama il quindici ventidue.",
+   "cap": "E se lui ti fa paura, non restare sola: chiama il *1522.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1,
+     "face": "worry",
+     "pose": "phone",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 7,
+       "face": "proud",
+       "pose": "phone"
+      }
+     ]
+    },
+    {
+     "who": "amica",
+     "x": 800,
+     "s": 0.95,
+     "face": "smile",
+     "pose": "give",
+     "look": -0.6,
+     "w": 6
+    },
+    {
+     "k": "sign",
+     "x": 540,
+     "y": 570,
+     "s": 1,
+     "text": "1522",
+     "z": 120,
+     "wd": 330,
+     "w": 11
+    }
+   ]
+  },
+  {
+   "title": "Il consiglio:",
+   "say": "Chiediti: se lo incontrassi oggi, così com'è, lo sceglierei?",
+   "cap": "Chiediti: se lo incontrassi *oggi,* così com'è, *lo sceglierei?*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1,
+     "face": "think",
+     "pose": "think",
+     "look": 0.6
+    },
+    {
+     "who": "lui",
+     "x": 780,
+     "s": 0.95,
+     "face": "smirk",
+     "pose": "phone",
+     "look": -0.6,
+     "w": 2
+    },
+    {
+     "k": "question",
+     "x": 545,
+     "y": 600,
+     "s": 1,
+     "w": 7
+    }
+   ]
+  },
+  {
+   "say": "Scrivi la risposta. E rileggila tra una settimana.",
+   "cap": "Scrivi la risposta. E rileggila *tra una settimana.*",
+   "scene": [
+    {
+     "k": "notebook",
+     "x": 700,
+     "y": 820,
+     "s": 0.82,
+     "wd": 620,
+     "cols": [
+      [
+       "Sì",
+       "perché…"
+      ],
+      [
+       "No",
+       "perché…"
+      ]
+     ]
+    },
+    {
+     "who": "lei",
+     "x": 230,
+     "s": 0.95,
+     "face": "think",
+     "pose": "write",
+     "look": 0.6,
+     "hold": "pen",
+     "then": [
+      {
+       "w": 3,
+       "face": "calm",
+       "pose": "heart",
+       "hold": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Non contare gli anni passati. Conta quelli che ti aspettano.",
+   "cap": "Non contare gli anni passati. *Conta quelli che ti aspettano.*",
+   "scene": [
+    {
+     "k": "calendar",
+     "x": 140,
+     "y": 545,
+     "s": 0.7,
+     "n": 4,
+     "label": "anni",
+     "grey": 1
+    },
+    {
+     "who": "lei",
+     "x": 330,
+     "s": 1.05,
+     "face": "sad",
+     "pose": "idle",
+     "look": -0.7,
+     "then": [
+      {
+       "w": 5,
+       "face": "happy",
+       "pose": "yay",
+       "look": 0.6
+      }
+     ]
+    },
+    {
+     "k": "sun",
+     "x": 770,
+     "y": 740,
+     "s": 1.35,
+     "w": 5
+    },
+    {
+     "k": "stars",
+     "x": 770,
+     "y": 740,
+     "s": 2,
+     "w": 7
+    }
+   ]
+  },
+  {
+   "title": "",
+   "say": "Salvalo per la prossima volta che pensi: ormai.",
+   "cap": "*Salvalo* per la prossima volta che pensi: *ormai.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.05,
+     "face": "shy",
+     "pose": "heart",
+     "look": 0.5
+    },
+    {
+     "k": "save",
+     "x": 720,
+     "y": 930,
+     "s": 1.6
+    },
+    {
+     "k": "cloud",
+     "x": 720,
+     "y": 585,
+     "s": 0.95,
+     "text": "Ormai…",
+     "z": 68,
+     "w": 7
+    }
+   ]
+  },
+  {
+   "say": "Vuoi la guida? Scrivimi Lìbera, in messaggio privato.",
+   "cap": "Vuoi la guida? Scrivimi *LIBERA* in messaggio privato.",
+   "scene": [
+    {
+     "k": "guide",
+     "x": 720,
+     "y": 860,
+     "s": 1.25
+    },
+    {
+     "who": "lei",
+     "x": 270,
+     "s": 0.95,
+     "face": "happy",
+     "pose": "point",
+     "look": 0.7
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 420,
+     "s": 1,
+     "text": "Scrivimi *LIBERA* in DM",
+     "z": 78,
+     "w": 3
+    }
+   ]
+  },
+  {
+   "hold": 0.5,
+   "say": "E segui, per scegliere te, un passo alla volta.",
+   "cap": "E *segui,* per scegliere te, *un passo alla volta.*",
+   "scene": [
+    {
+     "k": "profile",
+     "x": 540,
+     "y": 720,
+     "s": 1.15
+    },
+    {
+     "who": "lei",
+     "x": 190,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "wave",
+     "look": 0.6,
+     "z": 2
+    },
+    {
+     "who": "amica",
+     "x": 890,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "yay",
+     "look": -0.6,
+     "z": 2
+    }
+   ]
+  }
+ ]
+}

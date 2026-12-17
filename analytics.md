@@ -192,3 +192,20 @@ Amare: spec gia' approvato (bias di conferma).
 - Fonti: rinforzo a rapporto variabile (Psychology Today, S. Gillihan PhD; la pagina non usa il nome "intermittente"); ragionamento emotivo (Psychology Tools: la definizione c'e', l'esempio del senso di colpa e' nostro).
 ### Programmazione
 Buffer (verificati nella risposta: durata, thumbnailOffset 100, etichetta IA true): 09:00 da Lui 6b222ce615fab30c3c5de03f | 15:00 Amare 6b222ce6392630679046f6e0 | 20:00 Andare 6b222ce77015302f3321736e. Primo commento da incollare a mano (testi in queue.json).
+
+## 2026-12-17 (giro 07:10) - primi dati dello stile vignette, test sulla durata
+### Dati (Buffer, metriche aggiornate al 17/12 alle 04:58 UTC; ER = interazioni / visualizzazioni)
+- 16/12 vignette (dati di 10-21 ore, non maturi): da Lui 214 views, ER 1,87%, visione 9,1 s | Amare 318 views, 2,20%, 13,4 s | Andare 726 views, 6,61%, 12,6 s (44 mi piace, 4 salvataggi).
+- Visione media vignette 11,7 s (n=3) contro 4,5 s dei 9 reel del 10-12/12; ER mediano 2,20% contro 0,84%. Tutti e tre sopra l'obiettivo del 16/12. n=3: indicativo, e cambiano insieme grafica, struttura e posizione delle richieste, quindi non so quale pesi di piu'.
+- Migliore: Andare "Dici no e ti senti un mostro" (situazione + emozione, non "piu'... meno..."). Commenti: 0 su tutti. Non disponibili da Buffer: visite al profilo, nuovi follower, DM.
+### Variabile del giorno (UNA)
+Durata piu' corta: 45,8-51,1 s contro 53,3-56,4 s. Atteso: percentuale vista sopra quella del 16/12 (da Lui 16%, Amare 24%, Andare 24%) con visione media almeno pari. Temi e meccanismi cambiano per forza: confronto da leggere su piu' giorni.
+### Ganci (5 per video)
+da Lui: "Ti manca un uomo che non esiste" SCELTO | "Ricordi il tramonto, non la lite" | "Il tuo ex era meglio nei ricordi" | "Ti manca, ma non era cosi'" | "La memoria fa il tifo per lui".
+Amare: "Ti dice: ti amo. E tu: sicuro?" SCELTO | "Piu' ti rassicura, meno ci credi" | "Mi ami? Si'. Sicuro?" | "Sei si', sei dubbi nuovi" | "La calma ti dura undici minuti".
+Andare: "Stai male. E resti." SCELTO | "Resti perche' hai gia' sofferto troppo" | "Quattro anni non sono un motivo" | "Per non sprecare quattro anni ne sprechi cinque" | "Hai pagato il biglietto, e resti".
+### Controllo
+- da Lui 46,4 s, Amare 45,8 s, Andare 51,1 s; 1080x1920 h264+aac; picco -1,5 / -1,6 / -1,7 dBFS. Un fotogramma al secondo guardato. Voce non ascoltata: controllati testo, velocita' e livelli.
+- Corretti: cinema che copriva il sottotitolo e il viso, stelle sul viso e sulla scritta della polaroid, nuvola sul viso, bilancia sui capelli, secchio etichettato "ansia" (confondeva: ora "calma").
+- Oggetti nuovi: photo, cinema, ticket, bucket. Attenzione: "z" e' anche la misura del testo, quindi niente "z":2 su photo/ticket/cinema.
+- Punteggi interni: da Lui 89, Amare 88, Andare 89.
