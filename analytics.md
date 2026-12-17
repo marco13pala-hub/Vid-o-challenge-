@@ -209,3 +209,5 @@ Andare: "Stai male. E resti." SCELTO | "Resti perche' hai gia' sofferto troppo" 
 - Corretti: cinema che copriva il sottotitolo e il viso, stelle sul viso e sulla scritta della polaroid, nuvola sul viso, bilancia sui capelli, secchio etichettato "ansia" (confondeva: ora "calma").
 - Oggetti nuovi: photo, cinema, ticket, bucket. Attenzione: "z" e' anche la misura del testo, quindi niente "z":2 su photo/ticket/cinema.
 - Punteggi interni: da Lui 89, Amare 88, Andare 89.
+### Programmazione
+Buffer (verificati nella risposta: durata, thumbnailOffset 100, etichetta IA true): 09:00 da Lui 6b23808db22d0a9fb250524d | 15:00 Amare 6b23808d9e2b71323a1d969f | 20:00 Andare 6b23808ef2e4ce8c6e658dac. Primo commento da incollare a mano (testi in queue.json).

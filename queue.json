@@ -849,7 +849,7 @@
    "guida": "Libera da Lui",
    "ora": "09:00",
    "data": "2026-12-17",
-   "stato": "pronto, da programmare",
+   "stato": "programmato",
    "spec": "specs/vignette/2026-12-17-da-lui.json",
    "stile": "vignette",
    "meccanismo": "retrospezione rosea",
@@ -877,14 +877,16 @@
    "didascalia": "Ti manca un uomo che non esiste.\n\nSi chiama retrospezione rosea: col tempo tendiamo a ricordare le cose più belle di come le abbiamo vissute. Il tramonto resta. Le due ore di ritardo sbiadiscono.\n\nI momenti belli erano veri, ma non erano tutto. Quando ne arriva uno, aggiungi due parole: «e poi?». Il tramonto. E poi? La lite in macchina. Scrivilo nelle note del telefono, per le sere difficili.\n\nScrivimi LIBERA in DM e ti mando la guida Libera da Lui.\n\nSalvalo per la prossima sera in cui ti manca.\nCondividilo con l'amica che dice «però al mare era dolcissimo».\nSeguimi per ricordarti com'era davvero.\n\n#dimenticarelex #liberadalui #finediunamore #psicologia",
    "primo_commento": "Un ricordo bello con lui. E poi?",
    "voce": "Paola, speed 1.1",
-   "isAiGenerated": true
+   "isAiGenerated": true,
+   "buffer_id": "6b23808db22d0a9fb250524d",
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/9fc0159c7f06640328a5d7c8bd1daa40c89285d6/videos/2026-12-17-da-lui-cop.mp4"
   },
   {
    "file": "2026-12-17-amare-cop.mp4",
    "guida": "Libera di Amare",
    "ora": "15:00",
    "data": "2026-12-17",
-   "stato": "pronto, da programmare",
+   "stato": "programmato",
    "spec": "specs/vignette/2026-12-17-amare.json",
    "stile": "vignette",
    "meccanismo": "ricerca eccessiva di rassicurazione",
@@ -912,14 +914,16 @@
    "didascalia": "Ti dice «ti amo». E tu: «sicuro?»\n\nSi chiama ricerca di rassicurazione: chiedi una conferma, ti calmi, e poco dopo il dubbio torna. È come versare acqua in un secchio bucato.\n\nChiedere conferme ogni tanto è normale. Ma se lo fai di continuo, prova così: aspetta dieci minuti, poi chiedi una cosa che si sente. «Mi abbracci?»\nE se lui mente davvero, il problema non è la tua domanda.\n\nScrivimi LIBERA in DM e ti mando la guida Libera di Amare.\n\nSalvalo per il tuo prossimo «mi ami?».\nCondividilo con l'amica che chiede «sicuro sicuro?».\nSeguimi per amare senza fargli l'interrogatorio.\n\n#gelosia #liberadiamare #ansiadarelazione #psicologia",
    "primo_commento": "Quante volte al giorno gli chiedi «tutto bene tra noi?»",
    "voce": "Paola, speed 1.1",
-   "isAiGenerated": true
+   "isAiGenerated": true,
+   "buffer_id": "6b23808d9e2b71323a1d969f",
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/9fc0159c7f06640328a5d7c8bd1daa40c89285d6/videos/2026-12-17-amare-cop.mp4"
   },
   {
    "file": "2026-12-17-andare-cop.mp4",
    "guida": "Libera di Andare",
    "ora": "20:00",
    "data": "2026-12-17",
-   "stato": "pronto, da programmare",
+   "stato": "programmato",
    "spec": "specs/vignette/2026-12-17-andare.json",
    "stile": "vignette",
    "meccanismo": "costi sommersi",
@@ -947,7 +951,9 @@
    "didascalia": "Stai male da quattro anni. E resti.\n\nSi chiama trappola dei costi sommersi: resti perché hai già dato tanto. Come al cinema: il film è orribile, ma hai pagato il biglietto e non esci.\n\nNon vuol dire mollare alla prima lite. Ma chiediti: se lo incontrassi oggi, così com'è, lo sceglierei? Scrivi la risposta e rileggila tra una settimana.\nSe lui ti fa paura, chiama il 1522: è gratuito, a ogni ora.\n\nScrivimi LIBERA in DM e ti mando la guida Libera di Andare.\n\nSalvalo per la prossima volta che pensi «ormai».\nCondividilo con l'amica che dice «ma sono quattro anni».\nSeguimi per scegliere te, un passo alla volta.\n\n#dipendenzaaffettiva #liberadiandare #amorproprio #psicologia",
    "primo_commento": "Se lo incontrassi oggi, così com'è: sì o no?",
    "voce": "Paola, speed 1.1",
-   "isAiGenerated": true
+   "isAiGenerated": true,
+   "buffer_id": "6b23808ef2e4ce8c6e658dac",
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/9fc0159c7f06640328a5d7c8bd1daa40c89285d6/videos/2026-12-17-andare-cop.mp4"
   }
  ]
 }
