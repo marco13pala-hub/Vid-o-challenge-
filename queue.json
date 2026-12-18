@@ -960,7 +960,7 @@
    "guida": "Libera da Lui",
    "ora": "09:00",
    "data": "2026-12-18",
-   "stato": "da programmare",
+   "stato": "programmato",
    "spec": "specs/vignette/2026-12-18-da-lui.json",
    "stile": "vignette",
    "meccanismo": "effetto rimbalzo (soppressione del pensiero, Wegner 1987)",
@@ -990,14 +990,16 @@
    "primo_commento": "A che ora ti torna in mente di più?",
    "promessa_segui": "domani: cosa fare quando vedi una sua foto",
    "voce": "Paola, speed 1.1",
-   "isAiGenerated": true
+   "isAiGenerated": true,
+   "buffer_id": "6b24d09d87fe2d6a44704cdc",
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/026a99cce5ca8941ece6d28d9c22f68ce1cffb31/videos/2026-12-18-da-lui-cop.mp4"
   },
   {
    "file": "2026-12-18-amare-cop.mp4",
    "guida": "Libera di Amare",
    "ora": "15:00",
    "data": "2026-12-18",
-   "stato": "da programmare",
+   "stato": "programmato",
    "spec": "specs/vignette/2026-12-18-amare.json",
    "stile": "vignette",
    "meccanismo": "lettura del pensiero (distorsione cognitiva)",
@@ -1027,14 +1029,16 @@
    "primo_commento": "L'ultima volta che hai indovinato cosa pensava, avevi ragione?",
    "promessa_segui": "domani: cosa dirgli quando torna tardi",
    "voce": "Paola, speed 1.1",
-   "isAiGenerated": true
+   "isAiGenerated": true,
+   "buffer_id": "6b24d09d4242b7afb6300611",
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/026a99cce5ca8941ece6d28d9c22f68ce1cffb31/videos/2026-12-18-amare-cop.mp4"
   },
   {
    "file": "2026-12-18-andare-cop.mp4",
    "guida": "Libera di Andare",
    "ora": "20:00",
    "data": "2026-12-18",
-   "stato": "da programmare",
+   "stato": "programmato",
    "spec": "specs/vignette/2026-12-18-andare.json",
    "stile": "vignette",
    "meccanismo": "autosilenziamento (self-silencing, Dana Jack 1991)",
@@ -1064,7 +1068,9 @@
    "primo_commento": "Cosa scegli tu stasera?",
    "promessa_segui": "domani: come dire no senza giustificarti",
    "voce": "Paola, speed 1.1",
-   "isAiGenerated": true
+   "isAiGenerated": true,
+   "buffer_id": "6b24d09e53ff05cb290741d8",
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/026a99cce5ca8941ece6d28d9c22f68ce1cffb31/videos/2026-12-18-andare-cop.mp4"
   }
  ]
 }

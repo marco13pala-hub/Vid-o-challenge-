@@ -236,3 +236,5 @@ Andare: "Dici va bene. E ti senti invisibile." SCELTO | "Decidi tu. E mangi sush
 - Promessa del gancio mantenuta: da Lui "il trucco" -> appuntamento alle nove; Amare "la domanda" -> "a cosa pensi?"; Andare "la frase" -> "stasera scelgo io".
 - Punteggi interni: da Lui 86, Amare 87, Andare 86.
 - Promesse Segui da mantenere domani: da Lui = cosa fare quando vedi una sua foto; Amare = cosa dirgli quando torna tardi; Andare = come dire no senza giustificarti.
+### Programmazione
+Buffer (verificati nella risposta: durata 30,9 / 30,2 / 31,4 s, thumbnailOffset 100, etichetta IA true): 09:00 da Lui 6b24d09d87fe2d6a44704cdc | 15:00 Amare 6b24d09d4242b7afb6300611 | 20:00 Andare 6b24d09e53ff05cb290741d8. Primo commento da incollare a mano (testi in queue.json).
