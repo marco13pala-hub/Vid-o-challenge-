@@ -10,6 +10,8 @@ Sostituisce motore3/motore4 per i reel nuovi.
 - A ogni frase cambia espressione, posa o oggetto (ogni 1-2,5 s). Nessuna richiesta prima della fine.
 - Ordine: gancio col paradosso -> nome del meccanismo -> Esempio -> domanda/trabocchetto -> Come funziona -> Funziona davvero? (limite onesto) -> Il consiglio -> Segui.
 Mai copiare personaggi, frasi o temi di quel profilo: il nostro cast e' originale.
+DAL 17/12 (Marco): 28-32 s e 10-12 battute. Ordine compresso: gancio + promessa (0-3 s) -> nome del meccanismo -> esempio brevissimo -> domanda A/B con cartelli e pill "Scrivilo nei commenti" -> "Attenzione:" in una frase -> "Il consiglio:" (promessa mantenuta) -> Salvalo + Mandalo a <amica precisa> -> LIBERA in DM -> Segui con il tema del reel di domani -> ultima battuta che ripete titolo e scena del gancio (anello).
+Nota motore: "cross" sopra un bubble non si vede (i fumetti stanno davanti); lanciare --foglio di piu' spec in parallelo la prima volta rompe il download della voce: lanciali uno dopo l'altro.
 
 ## Sfondo e copertina (Marco, 16/12/2026)
 Lo sfondo riprende in modo tenue il colore della guida: amare = rosa bordeaux #f5d8dc, da-lui = azzurro blu #d5e3f4, andare = arancio chiaro #f8ddc0 (automatico dal campo guida, non usare "theme"). La copertina (thumbnail) e' obbligatoria in ogni reel e ha lo stesso sfondo.
@@ -19,7 +21,7 @@ lei (caschetto viola scuro, maglione lilla, ciondolo a cuore) = chi guarda; lui 
 
 ## Spec
 guida: amare | da-lui | andare (decide fondo, accento, copertina guida). speed 1.1 (tra 1.1 e 1.15).
-cover: {title con \n e *parole*, sub, z corpo, y, scene}. battute: lista di frasi, 16-22, durata totale 45-62 s.
+cover: {title con \n e *parole*, sub, z corpo, y, scene}. battute: lista di frasi, 10-12, durata totale 28-32 s (Marco 17/12: mai oltre 32 s; circa 85-95 parole di say a speed 1.1).
 Ogni battuta: say (parlato), cap (a schermo: STESSE parole, *chiave* in colore), title (resta finche' non cambia; "" lo toglie), sub, hold (pausa dopo), scene.
 Elemento di scena: personaggio {"who","x","s","face","pose","look" -1..1,"hold" lens|flowers|pen|phone,"grey","talk","shake","walk","tilt"}; oggetto {"k","x","y","s",...}.
 - "w": indice (da 0) della parola di cap su cui l'elemento compare. "then":[{"w":4,"face":"panic"}] cambia a meta' frase. "z":2 = davanti.

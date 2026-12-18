@@ -60,3 +60,10 @@ Ricerca: 1 query standard + 3 pagine lette. Nessuna da' ritenzione per video: sc
 - Mini-scena POV con testo a schermo nei primi 3 s; un solo esempio da circa 1M di views su un account di 519 follower (aneddoto) - https://async.com/blog/instagram-reels-formats/
 - 60-90 s come fascia con piu' interazioni secondo lo studio di Socialinsider (campione non mostrato in pagina): contraddice chi consiglia 8-35 s, quindi la durata si prova sui nostri dati - https://www.socialinsider.io/blog/instagram-reels-strategy/
 Cosa applico oggi: una battuta riconoscibile e ironica per video (tramonto da sola, undici minuti, sua madre) e un gesto pratico da salvare.
+
+## 2026-12-18
+Ricerca: 1 query standard sulla ritenzione (ciclo aperto, finale ad anello) + 2 pagine lette, entrambe senza dati verificabili: schemi, non prove.
+- Le riviste di strumenti dicono che le visualizzazioni ripetute (replay) contano nei dati di ritenzione e che Instagram premia replay e condivisioni; nessuna fonte citata, pagina scritta con l'IA - https://creatorstack-io.pages.dev/blog/instagram-reels-retention-heatmaps-skip-rate-2026
+- Calo forte all'inizio = gancio debole; leggere la curva per capire dove esce la gente; nessun benchmark ufficiale di Instagram (opinione) - https://metricool.com/instagram-reel-analytics/
+Cosa applico oggi: le regole di Marco del 17/12 (anello, ciclo aperto, A/B). La curva vera arriva solo dagli Insight che manda Marco.
+Meccanismi verificati oggi: effetto rimbalzo (APA Monitor 2011, Wegner), lettura del pensiero (Psychology Tools), autosilenziamento (Jack 1991 citata in Carrillo 2022, UC Berkeley).

@@ -2,7 +2,8 @@
 Aggiornato ogni giorno dall'agente (vedi LEARNING.md). Stato: IPOTESI = pochi dati; INDICATIVA = coerente su 3+ video; SOLIDA = confermata su 8+ video e da schemi virali con fonte.
 
 ## Regole attive
-0. Stile vignette (un meccanismo con nome, un esempio di coppia, richieste solo in chiusura): visione media 11,7 s contro 4,5 s dei 9 reel del 10-12/12. Evidenza: 3 reel del 16/12, dati di meno di 24 ore. Stato: INDICATIVA (17/12).
+0. Stile vignette (un meccanismo con nome, un esempio di coppia, richieste solo in chiusura): ER mediano 2,91% e visione 10,9 s (n=6) contro motore 3 0,90% e 5,5 s (n=12); salvataggi+condivisioni 6,8 contro 0,6 a reel. Stato: INDICATIVA (18/12).
+0b. Ganci "paradosso emotivo in prima persona" sulla coppia ("Dici no e ti senti un mostro", "Ti dice ti amo. E tu: sicuro?") sono i due reel sopra le 1.100 views (ER 9,8% e 4,8%, 6 condivisioni ciascuno). Stato: IPOTESI (18/12, n=2).
 1. Gancio = momento concreto + scelta ("Invii o no?", "Guardi o respiri?"). Evidenza: analytics 26/11-01/12, n=12 (migliore ER 5,03% con "E il suo compleanno. Invii o no?"). Stato: IPOTESI (07/12).
 2. Righe brevissime, situazione quotidiana riconoscibile, svolta calma a meta'. Evidenza: stessi 12 post. Stato: IPOTESI.
 3. Nessuna CTA a commento ha prodotto commenti (0 su 12). Dal 09/12 (Marco) le CTA sono fisse: salva + condividi + segui, ognuna con un motivo; niente rotazione. Stato: REGOLA DI MARCO.
@@ -24,6 +25,8 @@ Aggiornato ogni giorno dall'agente (vedi LEARNING.md). Stato: IPOTESI = pochi da
 10. Primo commento: Buffer lo rifiuta su questo piano (09/12): preparare il testo e passarlo a Marco. Stato: dato verificato.
 
 ## Test in corso
+- 18/12: pacchetto viralita' di Marco (a-g insieme): 30-31 s, ciclo aperto, domanda A/B, invio mirato, Segui legato a domani, anello. Riferimento: "Dici no" 13,9 s (26%). Atteso: almeno 50% visto e almeno 1 commento su 3.
+- 17/12 (chiuso con dati immaturi): 46-51 s invece di 53-56 s: % vista invariata (17-25%), visione media piu' bassa. Accorciare un po' non basta.
 - 17/12: UNA variabile: durata 46-51 s invece di 53-56 s. Atteso: percentuale vista piu' alta del 16/12 (16-24%).
 - 12/12: UNA variabile: "ponte" tra gancio e Segui (2,3-5 s) con un pezzo della risposta promessa ("una frase ti ferma"), Segui a 4,7-5,1 s. Resto uguale (tu, tre ganci, DM al 15). Atteso: visione media >= 5,5 s su almeno 2 dei 3.
 - 11/12 (chiuso con dati immaturi): seconda persona al posto del nome: visione 3,8-4,5 s, nessun miglioramento.

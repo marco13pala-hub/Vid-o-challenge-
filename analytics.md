@@ -211,3 +211,28 @@ Andare: "Stai male. E resti." SCELTO | "Resti perche' hai gia' sofferto troppo" 
 - Punteggi interni: da Lui 89, Amare 88, Andare 89.
 ### Programmazione
 Buffer (verificati nella risposta: durata, thumbnailOffset 100, etichetta IA true): 09:00 da Lui 6b23808db22d0a9fb250524d | 15:00 Amare 6b23808d9e2b71323a1d969f | 20:00 Andare 6b23808ef2e4ce8c6e658dac. Primo commento da incollare a mano (testi in queue.json).
+
+## Reel di riferimento "Dici no e ti senti un mostro" (Andare 16/12) - Insight di Instagram mandati da Marco il 17/12
+Durata 53 s; 1.139 visualizzazioni; 79 mi piace (7,8%, sopra la media del profilo); 0 commenti; 8 repost; 9 salvataggi (0,9%, sopra); condivisioni 0,6% (sopra); 2 follow; tempo medio di visualizzazione 13 s (circa 25% del video); percentuale di salti 39,2% (inferiore alla media del profilo: il gancio funziona); nelle prime 24 h curva sopra il reel abituale.
+Lettura (Marco): gancio e tema universale funzionano; punti deboli: ritenzione (a 53 s la gente esce a meta'), zero commenti, poche condivisioni. Un solo reel: ipotesi.
+
+## 2026-12-18 (giro 07:10) - primo giorno del pacchetto viralita' (28-32 s)
+### Dati (Buffer, metriche aggiornate al 18/12 alle 03:58 UTC; ER = interazioni / visualizzazioni; % vista = visione media / durata)
+- 16/12 (maturi): da Lui 237 views, ER 2,79%, 9,3 s (17%) | Amare 951 views, 3,02%, 14,1 s (25%), 5 condivisioni, 6 salvataggi | Andare "Dici no" 1.155 views, 9,79%, 13,9 s (26%), 79 mi piace, 6 condivisioni, 9 salvataggi.
+- 17/12 (durata 46-51 s, dati di 9-23 ore): da Lui 183 views, ER 0,58%, 7,8 s (17%) | Amare "Ti dice ti amo. E tu: sicuro?" 1.183 views, 4,75%, 11,6 s (25%), 34 mi piace, 6 condivisioni, 8 salvataggi | Andare 128 views (11 ore), 1,68%, 8,4 s (17%).
+- Test 17/12 (durata 46-51 s invece di 53-56 s): la percentuale vista NON e' salita (17-25% contro 16-26%), la visione media in secondi e' scesa (7,8-11,6 s contro 9,3-14,1 s). Accorciare di 5-10 s non basta: la gente esce intorno ai 10-14 s qualunque sia la durata. Ipotesi: serve un motivo per restare (ciclo aperto, rilancio) piu' che meno secondi. Dati del 17 non maturi.
+- Stile vignette (n=6): ER mediano 2,91%, visione 10,9 s, salvataggi+condivisioni 6,8 a reel, contro motore 3 (n=12) 0,90%, 5,5 s, 0,6. Commenti: 0 su tutti i 36 reel del csv.
+- Amare ha fatto due reel sopra le 900 views di fila (16 e 17/12): la gelosia/ansia nel rapporto rende piu' di da Lui (183-237 views) negli ultimi due giorni. n=2 per guida: ipotesi.
+- Non disponibili da Buffer: visite al profilo, nuovi follower, percentuale di salti, curva di ritenzione, DM.
+### Variabile del giorno
+Primo giorno delle modifiche a-g di Marco tutte insieme: 30,2-31,4 s, 11-12 battute, promessa nei primi 3 s mantenuta nel "consiglio", domanda A/B a meta' a voce e a schermo, Salvalo + Mandalo all'amica precisa, Segui legato al reel di domani, ultima battuta che torna al gancio. Confronto con "Dici no e ti senti un mostro" (13,9 s, 26%). Atteso: almeno 50% visto (15 s su 30) e almeno 1 commento su 3 reel. Da domani UNA variabile alla volta.
+### Ganci (5 per video)
+da Lui: "Non vuoi pensarci. E ci pensi di più." SCELTO | "Oggi non ci penso. Ore nove e un quarto." | "Lo hai bloccato. Ci pensi il doppio." | "Piu' lo scacci, piu' torna" (troppo simile al 16/12) | "Hai deciso di dimenticarlo alle nove".
+Amare: "Lui sta zitto. E tu sai già perché." SCELTO | "Sai cosa pensa. Non te l'ha detto." | "Cinque minuti di silenzio, tre film in testa" | "Tieni il muso per un pensiero che non ha" | "Lui pensa alla partita. Tu al tradimento."
+Andare: "Dici va bene. E ti senti invisibile." SCELTO | "Decidi tu. E mangi sushi per la quinta volta." | "Lui conosce il tuo va bene, non te" | "Va bene, fa niente, decidi tu" | "Sorridi e dentro urli".
+### Controllo
+- Durate ffprobe sul -cop: da Lui 30,9 s, Amare 30,2 s, Andare 31,4 s; 1080x1920 h264+aac; picco -1,7 / -1,6 / -1,7 dBFS. Foglio e un fotogramma ogni 2 s guardati sui video finali. Voce non ascoltata: controllati testo, velocita' e livelli.
+- Corretti: cartelli A/B piu' grandi, cartello SUSHI che copriva le braccia (spostato sotto il titolo), croce invisibile dietro il fumetto nell'anello di Andare (sostituita da "Scelgo io!"), nuvole che toccavano l'etichetta in copertina.
+- Promessa del gancio mantenuta: da Lui "il trucco" -> appuntamento alle nove; Amare "la domanda" -> "a cosa pensi?"; Andare "la frase" -> "stasera scelgo io".
+- Punteggi interni: da Lui 86, Amare 87, Andare 86.
+- Promesse Segui da mantenere domani: da Lui = cosa fare quando vedi una sua foto; Amare = cosa dirgli quando torna tardi; Andare = come dire no senza giustificarti.

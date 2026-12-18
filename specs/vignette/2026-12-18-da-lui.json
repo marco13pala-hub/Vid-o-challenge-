@@ -1,0 +1,483 @@
+{
+ "guida": "da-lui",
+ "speed": 1.1,
+ "cover": {
+  "z": 150,
+  "y": 380,
+  "t": 1.3,
+  "title": "Non vuoi pensarci.\nE ci pensi *di più.*",
+  "sub": "effetto rimbalzo",
+  "scene": [
+   {
+    "who": "lei",
+    "x": 320,
+    "s": 1.1,
+    "face": "crazy",
+    "pose": "cheeks",
+    "look": 0.6
+   },
+   {
+    "k": "sign",
+    "x": 790,
+    "y": 1180,
+    "s": 1,
+    "text": "Oggi\nNO lui",
+    "z": 78,
+    "wd": 280,
+    "h": 190
+   },
+   {
+    "k": "cloud",
+    "x": 780,
+    "y": 840,
+    "s": 1,
+    "text": "*lui* lui *lui*",
+    "z": 58
+   }
+  ]
+ },
+ "battute": [
+  {
+   "say": "Non vuoi pensare a lui. E ci pensi di più. Il trucco? Alla fine.",
+   "cap": "Non vuoi pensare a lui. E ci pensi *di più.* Il trucco? *Alla fine.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "proud",
+     "pose": "hips",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 5,
+       "face": "shock",
+       "pose": "cheeks"
+      },
+      {
+       "w": 10,
+       "face": "smirk",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "sign",
+     "x": 780,
+     "y": 1030,
+     "s": 1,
+     "text": "Oggi\nNO lui",
+     "z": 78,
+     "wd": 280,
+     "h": 190
+    },
+    {
+     "k": "cloud",
+     "x": 770,
+     "y": 640,
+     "s": 1,
+     "text": "*lui* lui *lui*",
+     "z": 58,
+     "w": 6
+    }
+   ],
+   "title": "Non vuoi pensarci.\nE ci pensi *di più.*",
+   "sub": "effetto rimbalzo",
+   "tz": 96
+  },
+  {
+   "say": "È l'effetto rimbalzo: più lo scacci, più torna.",
+   "cap": "È l'*effetto rimbalzo:* più lo scacci, *più torna.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "angry",
+     "pose": "give",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 6,
+       "face": "shock",
+       "pose": "cheeks"
+      }
+     ]
+    },
+    {
+     "k": "photo",
+     "x": 770,
+     "y": 820,
+     "s": 1.0,
+     "rot": 0.05,
+     "people": [
+      {
+       "who": "lui",
+       "x": 0,
+       "y": 262,
+       "face": "smirk",
+       "pose": "wave",
+       "s": 0.56
+      }
+     ],
+     "label": "ciao!",
+     "w": 6
+    }
+   ],
+   "title": ""
+  },
+  {
+   "say": "Nove: oggi niente lui. Nove e un quarto: sei sul suo profilo.",
+   "cap": "Nove: oggi *niente lui.* Nove e un quarto: sei *sul suo profilo.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "proud",
+     "pose": "yay",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 4,
+       "face": "smirk",
+       "pose": "phone"
+      },
+      {
+       "w": 9,
+       "face": "crazy",
+       "pose": "phone"
+      }
+     ]
+    },
+    {
+     "k": "clock",
+     "x": 780,
+     "y": 600,
+     "s": 0.9,
+     "v": 8
+    },
+    {
+     "k": "phone",
+     "x": 780,
+     "y": 1000,
+     "s": 1.1,
+     "head": "lui · profilo",
+     "msgs": [
+      [
+       "lui",
+       "Foto nuova: ieri sera"
+      ]
+     ],
+     "w": 8
+    }
+   ],
+   "title": "Esempio:"
+  },
+  {
+   "say": "Tu lo scacci, o lo lasci passare? Scrivilo.",
+   "cap": "Tu lo *scacci,* o lo *lasci passare?* Scrivilo.",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 0.95,
+     "face": "think",
+     "pose": "shrug",
+     "look": 0,
+     "then": [
+      {
+       "w": 4,
+       "face": "smirk",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "sign",
+     "x": 195,
+     "y": 650,
+     "s": 1,
+     "text": "SCACCIO",
+     "z": 62,
+     "wd": 330,
+     "h": 130,
+     "bg": "#fff"
+    },
+    {
+     "k": "sign",
+     "x": 885,
+     "y": 650,
+     "s": 1,
+     "text": "LASCIO",
+     "z": 62,
+     "wd": 330,
+     "h": 130,
+     "bg": "#fff"
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 440,
+     "s": 1,
+     "text": "Scrivilo *nei commenti*",
+     "z": 60,
+     "w": 6
+    }
+   ],
+   "title": "E *tu?*"
+  },
+  {
+   "say": "Non sparisce in un giorno. Ed è normale.",
+   "cap": "Non sparisce *in un giorno.* Ed è normale.",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 310,
+     "s": 1.0,
+     "face": "sad",
+     "pose": "idle",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 4,
+       "face": "calm",
+       "pose": "heart"
+      }
+     ]
+    },
+    {
+     "k": "calendar",
+     "x": 770,
+     "y": 880,
+     "s": 1.2,
+     "n": 1,
+     "label": "giorno"
+    }
+   ],
+   "title": "Attenzione:"
+  },
+  {
+   "say": "Il trucco: dagli un appuntamento. Alle nove di sera.",
+   "cap": "Il trucco: dagli *un appuntamento.* Alle *nove di sera.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "smirk",
+     "pose": "pointup",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "happy",
+       "pose": "write"
+      }
+     ]
+    },
+    {
+     "k": "clock",
+     "x": 770,
+     "y": 640,
+     "s": 1.0,
+     "v": 2
+    },
+    {
+     "k": "pill",
+     "x": 770,
+     "y": 960,
+     "s": 1,
+     "text": "*21:00* lui",
+     "z": 56,
+     "w": 4
+    }
+   ],
+   "title": "Il consiglio:"
+  },
+  {
+   "say": "Se arriva prima: ci penso alle nove.",
+   "cap": "Se arriva prima: *ci penso alle nove.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "calm",
+     "pose": "hips",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "smirk",
+       "pose": "wave"
+      }
+     ]
+    },
+    {
+     "k": "cloud",
+     "x": 770,
+     "y": 700,
+     "s": 1,
+     "text": "e se mi *scrive?*",
+     "z": 52
+    },
+    {
+     "k": "clock",
+     "x": 770,
+     "y": 1050,
+     "s": 0.7,
+     "v": 2,
+     "w": 4
+    }
+   ]
+  },
+  {
+   "say": "Salvalo, e mandalo all'amica del: oggi non ci penso.",
+   "cap": "*Salvalo,* e *mandalo* all'amica del: *oggi non ci penso.*",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 290,
+     "s": 1.0,
+     "face": "smirk",
+     "pose": "hips",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 4,
+       "face": "happy",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "k": "save",
+     "x": 780,
+     "y": 640,
+     "s": 1.3
+    },
+    {
+     "k": "send",
+     "x": 790,
+     "y": 1000,
+     "s": 1.1,
+     "w": 2
+    },
+    {
+     "k": "bubble",
+     "x": 300,
+     "y": 560,
+     "s": 1,
+     "text": "Oggi non ci penso!",
+     "z": 58,
+     "w": 5
+    }
+   ],
+   "title": ""
+  },
+  {
+   "say": "Per la guida, scrivimi Lìbera.",
+   "cap": "Per la guida, scrivimi *LIBERA.*",
+   "scene": [
+    {
+     "k": "guide",
+     "x": 720,
+     "y": 860,
+     "s": 1.25
+    },
+    {
+     "who": "lei",
+     "x": 270,
+     "s": 0.95,
+     "face": "happy",
+     "pose": "point",
+     "look": 0.7
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 420,
+     "s": 1,
+     "text": "Scrivimi *LIBERA* in DM",
+     "z": 78,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Segui: domani, cosa fare se vedi una sua foto.",
+   "cap": "*Segui:* domani, cosa fare se vedi *una sua foto.*",
+   "scene": [
+    {
+     "k": "profile",
+     "x": 540,
+     "y": 720,
+     "s": 1.15
+    },
+    {
+     "who": "lei",
+     "x": 190,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "wave",
+     "look": 0.6,
+     "z": 2
+    },
+    {
+     "who": "amica",
+     "x": 890,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "yay",
+     "look": -0.6,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "say": "E ora, prova a non pensarci.",
+   "cap": "E ora, prova *a non pensarci.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "proud",
+     "pose": "hips",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "shock",
+       "pose": "cheeks"
+      }
+     ]
+    },
+    {
+     "k": "sign",
+     "x": 780,
+     "y": 1030,
+     "s": 1,
+     "text": "Oggi\nNO lui",
+     "z": 78,
+     "wd": 280,
+     "h": 190
+    },
+    {
+     "k": "cloud",
+     "x": 770,
+     "y": 640,
+     "s": 1,
+     "text": "*lui* lui *lui*",
+     "z": 58,
+     "w": 4
+    }
+   ],
+   "title": "Non vuoi pensarci.\nE ci pensi *di più.*",
+   "sub": "effetto rimbalzo",
+   "tz": 96,
+   "hold": 0.3
+  }
+ ]
+}
