@@ -1,0 +1,497 @@
+{
+ "guida": "da-lui",
+ "speed": 1.1,
+ "cover": {
+  "z": 112,
+  "y": 380,
+  "t": 1.3,
+  "title": "Una sua *foto.*\nE torni al *primo giorno.*",
+  "sub": "reattività allo stimolo",
+  "scene": [
+   {
+    "who": "lei",
+    "x": 300,
+    "s": 1.08,
+    "face": "shock",
+    "pose": "cheeks",
+    "look": 0.6
+   },
+   {
+    "k": "photo",
+    "x": 770,
+    "y": 1000,
+    "s": 1.25,
+    "rot": 0.05,
+    "people": [
+     {
+      "who": "lui",
+      "x": 0,
+      "y": 262,
+      "face": "smile",
+      "pose": "hips",
+      "s": 0.56
+     }
+    ],
+    "label": "lui ♥"
+   }
+  ]
+ },
+ "battute": [
+  {
+   "say": "Una sua foto. E torni al primo giorno. Alla fine, cosa fare.",
+   "cap": "Una sua *foto.* E torni al *primo giorno.* Alla fine, *cosa fare.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "smile",
+     "pose": "phone",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "shock",
+       "pose": "cheeks"
+      },
+      {
+       "w": 10,
+       "face": "smirk",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "photo",
+     "x": 770,
+     "y": 930,
+     "s": 1.1,
+     "w": 2,
+     "id": "ph",
+     "rot": 0.05,
+     "people": [
+      {
+       "who": "lui",
+       "x": 0,
+       "y": 262,
+       "face": "smile",
+       "pose": "hips",
+       "s": 0.56
+      }
+     ],
+     "label": "lui ♥"
+    }
+   ],
+   "title": "Una sua *foto.*\nE torni al *primo giorno.*",
+   "sub": "reattività allo stimolo",
+   "tz": 90
+  },
+  {
+   "say": "È reattività allo stimolo: accende la voglia.",
+   "cap": "È *reattività allo stimolo:* accende *la voglia.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "love",
+     "pose": "heart",
+     "look": 0.6
+    },
+    {
+     "k": "brain",
+     "x": 770,
+     "y": 700,
+     "s": 1.1,
+     "face": 1,
+     "w": 4
+    },
+    {
+     "k": "hearts",
+     "x": 770,
+     "y": 1050,
+     "s": 0.9,
+     "w": 5
+    }
+   ],
+   "title": ""
+  },
+  {
+   "say": "Lui al mare. Con un cappello orribile.",
+   "cap": "Lui *al mare.* Con un cappello *orribile.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "think",
+     "pose": "phone",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 4,
+       "face": "smirk"
+      }
+     ]
+    },
+    {
+     "k": "photo",
+     "x": 770,
+     "y": 900,
+     "s": 1.2,
+     "id": "ph",
+     "rot": 0.05,
+     "people": [
+      {
+       "who": "lui",
+       "x": 0,
+       "y": 262,
+       "face": "smile",
+       "pose": "hips",
+       "s": 0.56
+      }
+     ],
+     "label": "mare ☀"
+    }
+   ],
+   "title": "Esempio:"
+  },
+  {
+   "say": "Ingrandisci. Due minuti. Poi venti.",
+   "cap": "*Ingrandisci.* Due minuti. Poi *venti.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "suspect",
+     "pose": "search",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 4,
+       "face": "crazy"
+      }
+     ]
+    },
+    {
+     "k": "photo",
+     "x": 770,
+     "y": 880,
+     "s": 1.45,
+     "id": "ph",
+     "people": [
+      {
+       "who": "lui",
+       "x": 0,
+       "y": 262,
+       "face": "smile",
+       "pose": "hips",
+       "s": 0.56
+      }
+     ],
+     "label": "mare ☀"
+    },
+    {
+     "k": "lens",
+     "x": 640,
+     "y": 990,
+     "s": 0.9,
+     "w": 0
+    },
+    {
+     "k": "clock",
+     "x": 540,
+     "y": 470,
+     "s": 0.75,
+     "v": 20,
+     "w": 3
+    }
+   ]
+  },
+  {
+   "say": "Tu ingrandisci, o scorri via? Scrivilo.",
+   "cap": "Tu *ingrandisci,* o *scorri via?* Scrivilo.",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 0.95,
+     "face": "think",
+     "pose": "shrug",
+     "look": 0,
+     "then": [
+      {
+       "w": 4,
+       "face": "smirk",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "sign",
+     "x": 195,
+     "y": 650,
+     "s": 1,
+     "text": "INGRANDISCO",
+     "z": 60,
+     "wd": 360,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "sign",
+     "x": 885,
+     "y": 650,
+     "s": 1,
+     "text": "SCORRO VIA",
+     "z": 60,
+     "wd": 360,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 440,
+     "s": 1,
+     "text": "Scrivilo *nei commenti*",
+     "z": 60,
+     "w": 5
+    }
+   ],
+   "title": "E *tu?*"
+  },
+  {
+   "say": "Uno studio l'ha visto: nel cervello, come una dipendenza.",
+   "cap": "Uno *studio* l'ha visto: nel cervello, come una *dipendenza.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "shock",
+     "pose": "cheeks",
+     "look": 0.6
+    },
+    {
+     "k": "brain",
+     "x": 770,
+     "y": 720,
+     "s": 1.15,
+     "w": 5
+    },
+    {
+     "k": "siren",
+     "x": 770,
+     "y": 1080,
+     "s": 0.8,
+     "w": 8
+    }
+   ],
+   "title": "Lo *studio:*"
+  },
+  {
+   "say": "La voglia sale. Poi scende.",
+   "cap": "La voglia *sale.* Poi *scende.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "worry",
+     "pose": "hips",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "proud"
+      }
+     ]
+    },
+    {
+     "who": "amica",
+     "x": 770,
+     "s": 1.0,
+     "face": "smile",
+     "pose": "up",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 3,
+       "pose": "hips",
+       "face": "happy"
+      }
+     ]
+    }
+   ],
+   "title": "Attenzione:"
+  },
+  {
+   "say": "Chiudi l'app. E silenzia il suo profilo.",
+   "cap": "*Chiudi l'app.* E *silenzia* il suo profilo.",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "proud",
+     "pose": "pointup",
+     "look": 0.6
+    },
+    {
+     "k": "profile",
+     "x": 770,
+     "y": 760,
+     "s": 0.9,
+     "w": 2
+    },
+    {
+     "k": "lock",
+     "x": 770,
+     "y": 1120,
+     "s": 0.8,
+     "w": 4
+    }
+   ],
+   "title": "Il consiglio:"
+  },
+  {
+   "say": "Salvalo, e mandalo all'amica che ingrandisce ancora.",
+   "cap": "*Salvalo,* e *mandalo* all'amica che *ingrandisce ancora.*",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 290,
+     "s": 1.0,
+     "face": "smile",
+     "pose": "shrug",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 4,
+       "face": "happy",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "k": "save",
+     "x": 780,
+     "y": 640,
+     "s": 1.3
+    },
+    {
+     "k": "send",
+     "x": 790,
+     "y": 1000,
+     "s": 1.1,
+     "w": 2
+    }
+   ],
+   "title": ""
+  },
+  {
+   "say": "Per la guida, scrivimi Lìbera.",
+   "cap": "Per la guida, scrivimi *LIBERA.*",
+   "scene": [
+    {
+     "k": "guide",
+     "x": 720,
+     "y": 860,
+     "s": 1.25
+    },
+    {
+     "who": "lei",
+     "x": 270,
+     "s": 0.95,
+     "face": "happy",
+     "pose": "point",
+     "look": 0.7
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 420,
+     "s": 1,
+     "text": "Scrivimi *LIBERA* in DM",
+     "z": 78,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Segui: domani, se ti scrive: mi manchi.",
+   "cap": "*Segui:* domani, se ti scrive: *mi manchi.*",
+   "scene": [
+    {
+     "k": "profile",
+     "x": 540,
+     "y": 720,
+     "s": 1.15
+    },
+    {
+     "who": "lei",
+     "x": 190,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "wave",
+     "look": 0.6,
+     "z": 2
+    },
+    {
+     "who": "amica",
+     "x": 890,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "yay",
+     "look": -0.6,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "say": "E se ora vedi una sua foto: chiudi.",
+   "cap": "E se ora vedi una sua *foto:* *chiudi.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "smile",
+     "pose": "phone",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 6,
+       "face": "proud",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "photo",
+     "x": 770,
+     "y": 930,
+     "s": 1.1,
+     "rot": 0.05,
+     "people": [
+      {
+       "who": "lui",
+       "x": 0,
+       "y": 262,
+       "face": "smile",
+       "pose": "hips",
+       "s": 0.56
+      }
+     ],
+     "label": "lui ♥"
+    }
+   ],
+   "title": "Una sua *foto.*\nE torni al *primo giorno.*",
+   "sub": "reattività allo stimolo",
+   "tz": 90,
+   "hold": 0.3
+  }
+ ]
+}

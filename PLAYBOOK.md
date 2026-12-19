@@ -25,6 +25,8 @@ Aggiornato ogni giorno dall'agente (vedi LEARNING.md). Stato: IPOTESI = pochi da
 10. Primo commento: Buffer lo rifiuta su questo piano (09/12): preparare il testo e passarlo a Marco. Stato: dato verificato.
 
 ## Test in corso
+- 19/12: UNA variabile: esempio a escalation comica in 3 battute invece di 1 (resto del pacchetto uguale). Motivo: il 18/12 (30 s, esempio in una battuta) primi dati 4,9-6,1 s di visione (16-20%) e 120-143 views, sotto il 16-17/12. Atteso: visione media sopra 6 s.
+- 18/12 (prime ore, da rileggere): pacchetto a-g: 16-20% visto, 0 commenti, 0 condivisioni. Obiettivo non raggiunto per ora.
 - 18/12: pacchetto viralita' di Marco (a-g insieme): 30-31 s, ciclo aperto, domanda A/B, invio mirato, Segui legato a domani, anello. Riferimento: "Dici no" 13,9 s (26%). Atteso: almeno 50% visto e almeno 1 commento su 3.
 - 17/12 (chiuso con dati immaturi): 46-51 s invece di 53-56 s: % vista invariata (17-25%), visione media piu' bassa. Accorciare un po' non basta.
 - 17/12: UNA variabile: durata 46-51 s invece di 53-56 s. Atteso: percentuale vista piu' alta del 16/12 (16-24%).

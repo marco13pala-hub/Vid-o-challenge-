@@ -1,0 +1,470 @@
+{
+ "guida": "amare",
+ "speed": 1.1,
+ "cover": {
+  "z": 128,
+  "y": 380,
+  "t": 1.3,
+  "title": "Tarda *venti minuti.*\nTre *tragedie* in testa.",
+  "sub": "catastrofizzazione",
+  "scene": [
+   {
+    "who": "lei",
+    "x": 300,
+    "s": 1.08,
+    "face": "panic",
+    "pose": "cheeks",
+    "look": 0.6
+   },
+   {
+    "k": "clock",
+    "x": 800,
+    "y": 1240,
+    "s": 0.9,
+    "v": 20
+   },
+   {
+    "k": "cloud",
+    "x": 770,
+    "y": 880,
+    "s": 1,
+    "text": "Un'altra?!",
+    "z": 52
+   }
+  ]
+ },
+ "battute": [
+  {
+   "say": "Tarda venti minuti. Tre tragedie in testa. Alla fine, cosa dirgli.",
+   "cap": "Tarda *venti minuti.* Tre *tragedie* in testa. Alla fine, *cosa dirgli.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "worry",
+     "pose": "phone",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "panic",
+       "pose": "cheeks"
+      },
+      {
+       "w": 8,
+       "face": "smirk",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "clock",
+     "x": 770,
+     "y": 700,
+     "s": 1.0,
+     "v": 20,
+     "w": 0
+    }
+   ],
+   "title": "Tarda *venti minuti.*\nTre *tragedie* in testa.",
+   "sub": "catastrofizzazione",
+   "tz": 86
+  },
+  {
+   "say": "È catastrofizzazione: subito il peggio.",
+   "cap": "È *catastrofizzazione:* subito *il peggio.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "shock",
+     "pose": "idle",
+     "look": 0.6
+    },
+    {
+     "k": "brain",
+     "x": 770,
+     "y": 700,
+     "s": 1.05,
+     "w": 1
+    },
+    {
+     "k": "siren",
+     "x": 770,
+     "y": 1060,
+     "s": 0.8,
+     "w": 3
+    }
+   ],
+   "title": ""
+  },
+  {
+   "say": "Venti minuti: traffico.",
+   "cap": "*Venti minuti:* traffico.",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "think",
+     "pose": "think",
+     "look": 0.6
+    },
+    {
+     "k": "clock",
+     "x": 770,
+     "y": 620,
+     "s": 0.9,
+     "id": "ck",
+     "v": 20
+    },
+    {
+     "k": "cloud",
+     "x": 770,
+     "y": 1000,
+     "s": 1,
+     "text": "Traffico",
+     "z": 52,
+     "w": 2
+    }
+   ],
+   "title": "Esempio:"
+  },
+  {
+   "say": "Quaranta: incidente. Un'ora: c'è un'altra.",
+   "cap": "*Quaranta:* incidente. *Un'ora:* c'è *un'altra.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "worry",
+     "pose": "cheeks",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 2,
+       "face": "panic"
+      },
+      {
+       "w": 5,
+       "face": "angry",
+       "pose": "cross"
+      }
+     ]
+    },
+    {
+     "k": "clock",
+     "x": 560,
+     "y": 470,
+     "s": 0.7,
+     "id": "ck",
+     "v": 60
+    },
+    {
+     "k": "siren",
+     "x": 880,
+     "y": 470,
+     "s": 0.7,
+     "w": 1
+    },
+    {
+     "who": "altra",
+     "x": 790,
+     "s": 0.9,
+     "face": "smirk",
+     "pose": "hip",
+     "look": -0.6,
+     "w": 5
+    }
+   ]
+  },
+  {
+   "say": "Lo chiami dieci volte, o aspetti? Scrivilo.",
+   "cap": "Lo *chiami dieci volte,* o *aspetti?* Scrivilo.",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 0.95,
+     "face": "think",
+     "pose": "shrug",
+     "look": 0,
+     "then": [
+      {
+       "w": 5,
+       "face": "smirk",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "sign",
+     "x": 195,
+     "y": 650,
+     "s": 1,
+     "text": "CHIAMO",
+     "wd": 360,
+     "h": 140,
+     "bg": "#fff",
+     "z": 66
+    },
+    {
+     "k": "sign",
+     "x": 885,
+     "y": 650,
+     "s": 1,
+     "text": "ASPETTO",
+     "wd": 360,
+     "h": 140,
+     "bg": "#fff",
+     "z": 66
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 440,
+     "s": 1,
+     "text": "Scrivilo *nei commenti*",
+     "z": 60,
+     "w": 5
+    }
+   ],
+   "title": "E *tu?*"
+  },
+  {
+   "say": "E invece: lui entra. Con la pizza.",
+   "cap": "E invece: lui entra. Con *la pizza.*",
+   "scene": [
+    {
+     "who": "lui",
+     "x": 770,
+     "s": 1.0,
+     "face": "happy",
+     "pose": "give",
+     "look": -0.6
+    },
+    {
+     "k": "pizza",
+     "x": 560,
+     "y": 1000,
+     "s": 0.8,
+     "w": 5
+    },
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "shock",
+     "pose": "idle",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 5,
+       "face": "shy",
+       "pose": "cheeks"
+      }
+     ]
+    }
+   ],
+   "title": "Colpo di *scena:*"
+  },
+  {
+   "say": "Un ritardo non è una prova. Le bugie, sì.",
+   "cap": "Un ritardo *non è una prova.* Le *bugie,* sì.",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "calm",
+     "pose": "hips",
+     "look": 0.6
+    },
+    {
+     "who": "amica",
+     "x": 770,
+     "s": 1.0,
+     "face": "smile",
+     "pose": "up",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 6,
+       "pose": "hips",
+       "face": "smirk"
+      }
+     ]
+    }
+   ],
+   "title": "Attenzione:"
+  },
+  {
+   "say": "Digli: ero in pensiero. Mi scrivi, la prossima volta?",
+   "cap": "Digli: *ero in pensiero.* Mi scrivi, *la prossima volta?*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "calm",
+     "pose": "give",
+     "look": 0.6
+    },
+    {
+     "k": "bubble",
+     "x": 300,
+     "y": 560,
+     "s": 1,
+     "text": "Mi scrivi?",
+     "z": 56,
+     "w": 3
+    },
+    {
+     "who": "lui",
+     "x": 780,
+     "s": 1.0,
+     "face": "smile",
+     "pose": "idle",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 6,
+       "face": "happy",
+       "pose": "hug"
+      }
+     ]
+    }
+   ],
+   "title": "Il consiglio:"
+  },
+  {
+   "say": "Salvalo, e mandalo all'amica che chiama dieci volte.",
+   "cap": "*Salvalo,* e *mandalo* all'amica che *chiama dieci volte.*",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 290,
+     "s": 1.0,
+     "face": "worry",
+     "pose": "phone",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 4,
+       "face": "happy",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "k": "save",
+     "x": 780,
+     "y": 640,
+     "s": 1.3
+    },
+    {
+     "k": "send",
+     "x": 790,
+     "y": 1000,
+     "s": 1.1,
+     "w": 2
+    }
+   ],
+   "title": ""
+  },
+  {
+   "say": "Per la guida, scrivimi Lìbera.",
+   "cap": "Per la guida, scrivimi *LIBERA.*",
+   "scene": [
+    {
+     "k": "guide",
+     "x": 720,
+     "y": 860,
+     "s": 1.25
+    },
+    {
+     "who": "lei",
+     "x": 270,
+     "s": 0.95,
+     "face": "happy",
+     "pose": "point",
+     "look": 0.7
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 420,
+     "s": 1,
+     "text": "Scrivimi *LIBERA* in DM",
+     "z": 78,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Segui: domani, se vuoi guardargli il telefono.",
+   "cap": "*Segui:* domani, se vuoi *guardargli il telefono.*",
+   "scene": [
+    {
+     "k": "profile",
+     "x": 540,
+     "y": 720,
+     "s": 1.15
+    },
+    {
+     "who": "lei",
+     "x": 190,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "wave",
+     "look": 0.6,
+     "z": 2
+    },
+    {
+     "who": "amica",
+     "x": 890,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "yay",
+     "look": -0.6,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "say": "E se tarda ancora: respira.",
+   "cap": "E se tarda ancora: *respira.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "worry",
+     "pose": "phone",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 4,
+       "face": "calm",
+       "pose": "hips"
+      }
+     ]
+    },
+    {
+     "k": "clock",
+     "x": 770,
+     "y": 700,
+     "s": 1.0,
+     "v": 20
+    }
+   ],
+   "title": "Tarda *venti minuti.*\nTre *tragedie* in testa.",
+   "sub": "catastrofizzazione",
+   "tz": 86,
+   "hold": 0.3
+  }
+ ]
+}

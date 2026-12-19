@@ -238,3 +238,23 @@ Andare: "Dici va bene. E ti senti invisibile." SCELTO | "Decidi tu. E mangi sush
 - Promesse Segui da mantenere domani: da Lui = cosa fare quando vedi una sua foto; Amare = cosa dirgli quando torna tardi; Andare = come dire no senza giustificarti.
 ### Programmazione
 Buffer (verificati nella risposta: durata 30,9 / 30,2 / 31,4 s, thumbnailOffset 100, etichetta IA true): 09:00 da Lui 6b24d09d87fe2d6a44704cdc | 15:00 Amare 6b24d09d4242b7afb6300611 | 20:00 Andare 6b24d09e53ff05cb290741d8. Primo commento da incollare a mano (testi in queue.json).
+
+## 2026-12-19 (giro 07:10) - primi dati del pacchetto viralita' (30-31 s)
+### Dati (Buffer, metriche aggiornate al 19/12 alle 02:59 UTC; ER = interazioni / visualizzazioni; % vista = visione media / durata)
+- 18/12, 30-31 s, dati di 8-19 ore (non maturi): da Lui 141 views, ER 0%, 6,1 s (20%) | Amare 143 views, 2,26%, 5,2 s (17%) | Andare 120 views (8 ore), 1,74%, 4,9 s (16%), 2 salvataggi. Commenti 0 su 3 (la domanda A/B non ha prodotto commenti per ora). Condivisioni 0.
+- Obiettivo del 18/12 (almeno 50% visto e 1 commento) NON raggiunto per ora: la % vista e' piu' bassa del 16-17/12 (16-26%) e le views non sono partite. Dati di meno di un giorno: da rileggere domani.
+- 16-17/12 aggiornati: "Dici no" 1.162 views, 9,83%, 13,8 s; "Ti dice ti amo" 1.261 views, 4,68%, 11,8 s, 6 condivisioni, 9 salvataggi; gli altri quattro 155-957 views.
+- Lettura onesta: a 30 s la gente esce dopo circa 5 s, prima del cuore dell'esempio. Nel taglio del 18/12 l'esempio stava in una sola battuta e un terzo del video erano richieste: e' sparito il momento comico che c'era nei due reel migliori ("Con i cuoricini", "Dura undici minuti"). Ipotesi, n=3.
+- Non disponibili da Buffer: visite al profilo, nuovi follower, percentuale di salti, curva di ritenzione, DM.
+### Variabile del giorno (UNA)
+Esempio a escalation comica in 3 battute (sale di tono fino alla battuta che fa ridere) invece di 1 battuta; durata, A/B, invio mirato, LIBERA, Segui e anello invariati. Atteso: visione media sopra 6 s (meglio del 18/12) e almeno un reel sopra le 300 views.
+### Ganci (5 per video)
+da Lui: "Una sua foto. E torni al primo giorno." SCELTO | "Ingrandisci la sua foto. Due minuti. Poi venti." | "Un cappello orribile, e ci ricaschi" | "Non lo cerchi. Ti appare lui." | "Basta una foto per ricominciare da zero".
+Amare: "Tarda venti minuti. Tre tragedie in testa." SCELTO | "Venti minuti: traffico. Un'ora: un'altra." | "Era in fila per la pizza" | "Lo hai già dato per disperso" | "Ritardo di venti minuti, panico di un'ora".
+Andare: "No: due lettere. Le scuse: dieci righe." SCELTO | "Dici no e scrivi un romanzo" (troppo simile al 16/12) | "Hai spiegato il tuo no per dieci righe. Lui: ok." | "Nessuno ti chiede perche'. Tu spieghi lo stesso." | "Un no con tre motivi e un gatto".
+### Controllo
+- Durate ffprobe sul -cop: da Lui 31,2 s, Amare 31,8 s, Andare 31,6 s; 1080x1920 h264+aac; picco -2,0 / -1,8 / -1,7 dBFS. Foglio e un fotogramma ogni 2 s guardati. Voce non ascoltata: controllati testo, velocita' e livelli.
+- Corretti: testi tagliati per stare sotto i 32 s (da 35,8 / 37,3 / 33,5 s), lente sul viso nella foto, sirena sopra la testa dell'altra, cartelli A/B piu' grandi, titolo della copertina da Lui troppo largo, calendario sopra il titolo, sveglia sopra il titolo in copertina Amare, fumetto "Ok." sul viso di lui in copertina Andare.
+- Promessa del gancio mantenuta: da Lui "cosa fare" -> chiudi l'app e silenzia il profilo; Amare "cosa dirgli" -> "ero in pensiero, mi scrivi?"; Andare "la frase" -> "no, stavolta no. Grazie."
+- Promesse Segui del 18/12 mantenute oggi (foto di lui, quando torna tardi, no senza giustificarti). Da mantenere domani: da Lui = cosa rispondere se ti scrive "mi manchi"; Amare = cosa fare se vuoi guardargli il telefono; Andare = perche' lo perdoni sempre subito.
+- Punteggi interni: da Lui 86, Amare 88, Andare 88.

@@ -67,3 +67,9 @@ Ricerca: 1 query standard sulla ritenzione (ciclo aperto, finale ad anello) + 2 
 - Calo forte all'inizio = gancio debole; leggere la curva per capire dove esce la gente; nessun benchmark ufficiale di Instagram (opinione) - https://metricool.com/instagram-reel-analytics/
 Cosa applico oggi: le regole di Marco del 17/12 (anello, ciclo aperto, A/B). La curva vera arriva solo dagli Insight che manda Marco.
 Meccanismi verificati oggi: effetto rimbalzo (APA Monitor 2011, Wegner), lettura del pensiero (Psychology Tools), autosilenziamento (Jack 1991 citata in Carrillo 2022, UC Berkeley).
+
+## 2026-12-19
+Ricerca: 1 query standard sui ganci e la tenuta dei primi secondi + 1 pagina letta (promozionale, numeri non verificabili): schemi, non prove.
+- OpusClip: pattern interrupt e curiosita' nel primo secondo; "contrarian hook", "mistake hook", liste da 3 a 7 punti; dice che chi trattiene oltre il 60% ai 3 s ha 5-10 volte la copertura di chi sta sotto il 40% (dati propri non mostrati, articolo che vende il loro prodotto) - https://www.opus.pro/blog/instagram-reels-hook-formulas
+Cosa applico oggi: l'esempio torna a 3 battute che salgono di tono fino alla battuta comica (traffico -> incidente -> un'altra -> la pizza), come nei nostri due reel sopra 1.100 views. Ganci con contrasto numerico ("Tarda venti minuti. Tre tragedie in testa.", "No: due lettere. Le scuse: dieci righe.").
+Meccanismi verificati oggi: reattivita' allo stimolo / foto dell'ex (Fisher et al. 2010, comunicato Rutgers), catastrofizzazione (Psychology Today, N. G. Walsh 2025), effetto riflettore (definizione Wikipedia, Gilovich et al. 2000; PubMed bloccato da captcha, nessun numero dell'esperimento usato).
