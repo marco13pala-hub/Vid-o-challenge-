@@ -258,3 +258,5 @@ Andare: "No: due lettere. Le scuse: dieci righe." SCELTO | "Dici no e scrivi un 
 - Promessa del gancio mantenuta: da Lui "cosa fare" -> chiudi l'app e silenzia il profilo; Amare "cosa dirgli" -> "ero in pensiero, mi scrivi?"; Andare "la frase" -> "no, stavolta no. Grazie."
 - Promesse Segui del 18/12 mantenute oggi (foto di lui, quando torna tardi, no senza giustificarti). Da mantenere domani: da Lui = cosa rispondere se ti scrive "mi manchi"; Amare = cosa fare se vuoi guardargli il telefono; Andare = perche' lo perdoni sempre subito.
 - Punteggi interni: da Lui 86, Amare 88, Andare 88.
+### Programmazione
+Buffer (verificati nella risposta: durata 31,2 / 31,8 / 31,6 s, thumbnailOffset 100, etichetta IA true): 09:00 da Lui 6b2621cfb69b913abba7625d | 15:00 Amare 6b2621cfa35e6e409da4bac5 | 20:00 Andare 6b2621d0a35e6e409da4bac7. Primo commento da incollare a mano (testi in queue.json).

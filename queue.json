@@ -1077,7 +1077,7 @@
    "guida": "Libera da Lui",
    "ora": "09:00",
    "data": "2026-12-19",
-   "stato": "pronto, da programmare",
+   "stato": "programmato",
    "spec": "specs/vignette/2026-12-19-da-lui.json",
    "stile": "vignette",
    "meccanismo": "reattivita' allo stimolo (cue reactivity): la foto dell'ex attiva le aree di ricompensa e dipendenza (Fisher et al. 2010, J Neurophysiol)",
@@ -1107,14 +1107,16 @@
    "primo_commento": "Quante volte l'hai ingrandita? Una, cinque o venti?",
    "promessa_segui": "domani: cosa rispondere se ti scrive mi manchi",
    "voce": "Paola, speed 1.1",
-   "isAiGenerated": true
+   "isAiGenerated": true,
+   "buffer_id": "6b2621cfb69b913abba7625d",
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/7e1dbe7198e1f1d452160c3006048b738d6fedde/videos/2026-12-19-da-lui-cop.mp4"
   },
   {
    "file": "2026-12-19-amare-cop.mp4",
    "guida": "Libera di Amare",
    "ora": "15:00",
    "data": "2026-12-19",
-   "stato": "pronto, da programmare",
+   "stato": "programmato",
    "spec": "specs/vignette/2026-12-19-amare.json",
    "stile": "vignette",
    "meccanismo": "catastrofizzazione (distorsione cognitiva)",
@@ -1144,14 +1146,16 @@
    "primo_commento": "Il tuo record di chiamate per un ritardo?",
    "promessa_segui": "domani: cosa fare se vuoi guardargli il telefono",
    "voce": "Paola, speed 1.1",
-   "isAiGenerated": true
+   "isAiGenerated": true,
+   "buffer_id": "6b2621cfa35e6e409da4bac5",
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/7e1dbe7198e1f1d452160c3006048b738d6fedde/videos/2026-12-19-amare-cop.mp4"
   },
   {
    "file": "2026-12-19-andare-cop.mp4",
    "guida": "Libera di Andare",
    "ora": "20:00",
    "data": "2026-12-19",
-   "stato": "pronto, da programmare",
+   "stato": "programmato",
    "spec": "specs/vignette/2026-12-19-andare.json",
    "stile": "vignette",
    "meccanismo": "effetto riflettore (spotlight effect, Gilovich, Medvec e Savitsky 2000, JPSP 78(2):211-222)",
@@ -1181,7 +1185,9 @@
    "primo_commento": "Scrivi qui il tuo no di oggi. Due lettere, niente scuse.",
    "promessa_segui": "domani: perche' lo perdoni sempre subito",
    "voce": "Paola, speed 1.1",
-   "isAiGenerated": true
+   "isAiGenerated": true,
+   "buffer_id": "6b2621d0a35e6e409da4bac7",
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/7e1dbe7198e1f1d452160c3006048b738d6fedde/videos/2026-12-19-andare-cop.mp4"
   }
  ]
 }
