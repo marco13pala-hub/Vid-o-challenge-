@@ -1114,9 +1114,9 @@
   {
    "file": "2026-12-19-amare-cop.mp4",
    "guida": "Libera di Amare",
-   "ora": "15:00",
+   "ora": "15:00 del 20/12",
    "data": "2026-12-19",
-   "stato": "errore Buffer 19/12 (stuck processing, mai pubblicato): riprogrammato 20/12 15:00",
+   "stato": "programmato 20/12 15:00 (il 19/12 Buffer: stuck processing, mai pubblicato; vecchio post 6b2621cfa35e6e409da4bac5 cancellato)",
    "spec": "specs/vignette/2026-12-19-amare.json",
    "stile": "vignette",
    "meccanismo": "catastrofizzazione (distorsione cognitiva)",
@@ -1147,8 +1147,8 @@
    "promessa_segui": "domani: cosa fare se vuoi guardargli il telefono",
    "voce": "Paola, speed 1.1",
    "isAiGenerated": true,
-   "buffer_id": "6b2621cfa35e6e409da4bac5",
-   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/7e1dbe7198e1f1d452160c3006048b738d6fedde/videos/2026-12-19-amare-cop.mp4",
+   "buffer_id": "6b2773e6ba690c34a1251c9e",
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/c4e591c5754b857a163b34d54ae081644566146a/videos/2026-12-19-amare-cop.mp4",
    "nota_20_12": "Il 19/12 Buffer ha dato errore 'stuck processing' e il reel non e' uscito. Il 20/12 lo riprogrammo nello slot 15:00 al posto di un Amare nuovo: mantiene la promessa Segui del 18/12 (cosa dirgli quando torna tardi). Ha la promessa esplicita 'Alla fine, cosa dirgli' e il meccanismo alla seconda battuta: fa da controllo per la variabile del 20/12."
   },
   {
@@ -1225,7 +1225,9 @@
    },
    "didascalia": "Ti scrive «mi manchi». E ti senti in debito.\n\nSi chiama norma di reciprocità (Gouldner, 1960): quando qualcuno ci dà qualcosa, sentiamo l'obbligo di ricambiare. Anche con due parole alle 23. Così rispondi «anche tu», poi un vocale, poi pensi ai nomi dei figli. Lui: «ahah. Notte.»\n\nRicambiare è gentile, ma un messaggio non è un debito. Se vuoi rispondere, una riga che chiude: «Grazie. Ti auguro il meglio.»\n\nTu rispondi subito o lo lasci lì? Scrivilo nei commenti.\n\nScrivimi LIBERA in DM e ti mando la guida Libera da Lui.\n\nSalvalo per la prossima notifica delle 23.\nCondividilo con l'amica che risponde sempre «anche tu».\nSeguimi: domani ti spiego perché guardi le sue storie.\n\n#exfidanzato #liberadalui #rotturasentimentale #amorproprio #psicologia",
    "primo_commento": "Cosa gli hai risposto l'ultima volta? Una parola sola.",
-   "promessa_segui": "domani: perche' guardi le sue storie"
+   "promessa_segui": "domani: perche' guardi le sue storie",
+   "buffer_id": "6b2773df425e7504c4861151",
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/c4e591c5754b857a163b34d54ae081644566146a/videos/2026-12-20-da-lui-cop.mp4"
   },
   {
    "stato": "programmato",
@@ -1262,7 +1264,9 @@
    },
    "didascalia": "Ti ha ferita. E consoli lui.\n\nSi chiama dissonanza cognitiva (Festinger): quando due pensieri si scontrano, «lo amo» e «mi ha ferita», la mente cerca la via più comoda per stare in pace. Spesso è perdonare subito, prima ancora di parlarne.\n\nPerdonare è sano. Saltare il chiarimento no. La frase: «Ti perdono domani. Stasera ci sto male.» Se le ferite si ripetono e hai paura di lui, non è un problema di perdono: chiama il 1522, è gratuito, a ogni ora.\n\nTu perdoni subito o ne parli? Scrivilo nei commenti.\n\nScrivimi LIBERA in DM e ti mando la guida Libera di Andare.\n\nSalvalo per la prossima volta che stai per dire «figurati».\nCondividilo con l'amica che perdona prima che lui finisca la frase.\nSeguimi: domani ti spiego perché chiedi scusa per tutto.\n\n#dipendenzaaffettiva #liberadiandare #amorproprio #coppia #psicologia",
    "primo_commento": "Scrivi qui l'ultimo «figurati» che hai detto troppo presto.",
-   "promessa_segui": "domani: perche' chiedi scusa per tutto"
+   "promessa_segui": "domani: perche' chiedi scusa per tutto",
+   "buffer_id": "6b2773dfc7a6e541bd155386",
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/c4e591c5754b857a163b34d54ae081644566146a/videos/2026-12-20-andare-cop.mp4"
   }
  ]
 }

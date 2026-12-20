@@ -282,3 +282,5 @@ Amare: reel del 19/12 riprogrammato ("Tarda venti minuti. Tre tragedie in testa.
 - Promessa del gancio mantenuta: da Lui "cosa rispondere" -> "grazie, ti auguro il meglio"; Andare "la frase" -> "ti perdono domani, stasera ci sto male".
 - Promesse Segui del 19/12 mantenute oggi: da Lui (se ti scrive mi manchi), Andare (perche' lo perdoni subito). Amare (guardargli il telefono): domani, perche' il 19/12 non e' uscito e oggi esce lui. Da mantenere domani: da Lui = perche' guardi le sue storie; Amare = cosa fare se vuoi guardargli il telefono; Andare = perche' chiedi scusa per tutto.
 - Punteggi interni: da Lui 86, Andare 87.
+### Programmazione
+Buffer (verificati nella risposta: durata 31,6 / 31,8 / 31,7 s, thumbnailOffset 100, etichetta IA true): 09:00 da Lui 6b2773df425e7504c4861151 | 15:00 Amare (reel del 19/12, post nuovo) 6b2773e6ba690c34a1251c9e | 20:00 Andare 6b2773dfc7a6e541bd155386. Il vecchio post Amare in errore e' stato cancellato per evitare doppioni. Primo commento da incollare a mano (testi in queue.json).
