@@ -73,3 +73,9 @@ Ricerca: 1 query standard sui ganci e la tenuta dei primi secondi + 1 pagina let
 - OpusClip: pattern interrupt e curiosita' nel primo secondo; "contrarian hook", "mistake hook", liste da 3 a 7 punti; dice che chi trattiene oltre il 60% ai 3 s ha 5-10 volte la copertura di chi sta sotto il 40% (dati propri non mostrati, articolo che vende il loro prodotto) - https://www.opus.pro/blog/instagram-reels-hook-formulas
 Cosa applico oggi: l'esempio torna a 3 battute che salgono di tono fino alla battuta comica (traffico -> incidente -> un'altra -> la pizza), come nei nostri due reel sopra 1.100 views. Ganci con contrasto numerico ("Tarda venti minuti. Tre tragedie in testa.", "No: due lettere. Le scuse: dieci righe.").
 Meccanismi verificati oggi: reattivita' allo stimolo / foto dell'ex (Fisher et al. 2010, comunicato Rutgers), catastrofizzazione (Psychology Today, N. G. Walsh 2025), effetto riflettore (definizione Wikipedia, Gilovich et al. 2000; PubMed bloccato da captcha, nessun numero dell'esperimento usato).
+
+## 2026-12-20
+Ricerca: 1 query standard sulla ritenzione nei primi secondi + 1 pagina letta (blog di uno strumento, nessun dato proprio mostrato): schemi, non prove.
+- Async (03/2026): due punti di uscita, 0-3 s (il gancio non ferma lo scorrimento) e 4-10 s (il valore arriva tardi o non si capisce); rimedi: aprire con la tensione e non con la premessa, tagliare il 20-30% del centro, finire dove finisce il valore - https://async.com/blog/reel-retention-tips/
+Cosa applico oggi: nei nostri reel da 30 s la gente esce a 5,5-6,4 s, proprio dove c'e' la definizione del meccanismo. Oggi il nome del meccanismo arriva dopo il primo colpo comico dell'esempio (secondo 7-9).
+Meccanismi verificati oggi: norma di reciprocita' (Gouldner 1960, estratto Liang et al. 2023 su Taylor & Francis), dissonanza cognitiva (Festinger; R. C. Anderson, Psychology Today 2016).

@@ -1,0 +1,501 @@
+{
+ "guida": "da-lui",
+ "speed": 1.1,
+ "cover": {
+  "z": 118,
+  "y": 380,
+  "t": 1.3,
+  "title": "Ti scrive *mi manchi.*\nE ti senti *in debito.*",
+  "sub": "norma di reciprocità",
+  "scene": [
+   {
+    "who": "lei",
+    "x": 300,
+    "s": 1.08,
+    "face": "worry",
+    "pose": "phone",
+    "look": 0.6
+   },
+   {
+    "k": "phone",
+    "x": 770,
+    "y": 1080,
+    "s": 1.1,
+    "head": "Lui",
+    "msgs": [
+     [
+      "lui",
+      "Mi manchi"
+     ]
+    ]
+   },
+   {
+    "k": "text",
+    "x": 780,
+    "y": 1450,
+    "s": 1,
+    "text": "23:40",
+    "z": 70
+   }
+  ]
+ },
+ "battute": [
+  {
+   "say": "Ti scrive: mi manchi. E ti senti in debito. Alla fine, cosa rispondere.",
+   "cap": "Ti scrive: *mi manchi.* E ti senti *in debito.* Alla fine, *cosa rispondere.*",
+   "title": "Ti scrive *mi manchi.*\nE ti senti *in debito.*",
+   "sub": "norma di reciprocità",
+   "tz": 90,
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "smile",
+     "pose": "phone",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "shock",
+       "pose": "cheeks"
+      },
+      {
+       "w": 9,
+       "face": "smirk",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "phone",
+     "x": 760,
+     "y": 900,
+     "s": 1.45,
+     "id": "ph",
+     "head": "Lui",
+     "msgs": [
+      [
+       "lui",
+       "Mi manchi"
+      ]
+     ],
+     "mw": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Ore ventitré. Tu: anche tu.",
+   "cap": "Ore *ventitré.* Tu: *anche tu.*",
+   "title": "Esempio:",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "love",
+     "pose": "phone",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 4,
+       "face": "happy",
+       "pose": "heart"
+      }
+     ]
+    },
+    {
+     "k": "phone",
+     "x": 760,
+     "y": 900,
+     "s": 1.45,
+     "id": "ph",
+     "head": "Lui",
+     "msgs": [
+      [
+       "lui",
+       "Mi manchi"
+      ],
+      [
+       "me",
+       "Anche tu ♥"
+      ]
+     ],
+     "mw": [
+      0,
+      3
+     ]
+    },
+    {
+     "k": "moon",
+     "x": 540,
+     "y": 470,
+     "s": 0.7,
+     "w": 0
+    }
+   ]
+  },
+  {
+   "say": "Poi un vocale. Poi i nomi dei figli.",
+   "cap": "Poi *un vocale.* Poi i *nomi dei figli.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "crazy",
+     "pose": "yay",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "love",
+       "pose": "heart"
+      }
+     ]
+    },
+    {
+     "k": "board",
+     "x": 720,
+     "y": 860,
+     "s": 0.88,
+     "title": "IN 5 MINUTI",
+     "items": [
+      "vocale 3 min",
+      "Luca? Sofia?",
+      "viaggio a Parigi"
+     ],
+     "mw": [
+      1,
+      4,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "say": "È la norma di reciprocità: ricambiare.",
+   "cap": "È la *norma di reciprocità:* *ricambiare.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "think",
+     "pose": "think",
+     "look": 0.6
+    },
+    {
+     "k": "balance",
+     "x": 700,
+     "y": 820,
+     "s": 0.88,
+     "l": [
+      "mi manchi"
+     ],
+     "r": [
+      "anche tu?"
+     ],
+     "tilt": -0.4,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Tu rispondi subito, o lo lasci lì? Scrivilo.",
+   "cap": "Tu *rispondi subito,* o *lo lasci lì?* Scrivilo.",
+   "title": "E *tu?*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 0.95,
+     "face": "think",
+     "pose": "shrug",
+     "look": 0,
+     "then": [
+      {
+       "w": 5,
+       "face": "smirk",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "sign",
+     "x": 195,
+     "y": 650,
+     "s": 1,
+     "text": "SUBITO",
+     "z": 58,
+     "wd": 360,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "sign",
+     "x": 885,
+     "y": 650,
+     "s": 1,
+     "text": "LO LASCIO",
+     "z": 58,
+     "wd": 360,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 440,
+     "s": 1,
+     "text": "Scrivilo *nei commenti*",
+     "z": 60,
+     "w": 5
+    }
+   ]
+  },
+  {
+   "say": "E lui? Risponde: ahah. Notte.",
+   "cap": "E lui? Risponde: *ahah. Notte.*",
+   "title": "Colpo di *scena:*",
+   "scene": [
+    {
+     "who": "lui",
+     "x": 780,
+     "s": 1.0,
+     "face": "neutral",
+     "pose": "phone",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "smirk"
+      }
+     ]
+    },
+    {
+     "k": "bubble",
+     "x": 780,
+     "y": 580,
+     "s": 1,
+     "text": "ahah. Notte.",
+     "z": 50,
+     "w": 3,
+     "dir": 1
+    },
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "shock",
+     "pose": "cheeks",
+     "look": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Ricambiare è gentile. Non è un debito.",
+   "cap": "Ricambiare è *gentile.* Non è *un debito.*",
+   "title": "Attenzione:",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "calm",
+     "pose": "hips",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 4,
+       "face": "proud"
+      }
+     ]
+    },
+    {
+     "k": "sign",
+     "x": 770,
+     "y": 760,
+     "s": 1,
+     "text": "DEBITO: 0",
+     "z": 64,
+     "wd": 400,
+     "h": 150,
+     "bg": "#fff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "say": "Se rispondi, una riga: grazie. Ti auguro il meglio.",
+   "cap": "Se rispondi, *una riga:* grazie. *Ti auguro il meglio.*",
+   "title": "Il consiglio:",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "proud",
+     "pose": "pointup",
+     "look": 0.6
+    },
+    {
+     "k": "phone",
+     "x": 760,
+     "y": 900,
+     "s": 1.45,
+     "head": "Lui",
+     "msgs": [
+      [
+       "lui",
+       "Mi manchi"
+      ],
+      [
+       "me",
+       "Grazie. Ti auguro il meglio."
+      ]
+     ],
+     "mw": [
+      0,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Salvalo, e mandalo all'amica che risponde sempre: anche tu.",
+   "cap": "*Salvalo,* e *mandalo* all'amica che risponde sempre: *anche tu.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 290,
+     "s": 1.0,
+     "face": "smile",
+     "pose": "shrug",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 4,
+       "face": "happy",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "k": "save",
+     "x": 780,
+     "y": 640,
+     "s": 1.3
+    },
+    {
+     "k": "send",
+     "x": 790,
+     "y": 1000,
+     "s": 1.1,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Per la guida, scrivimi Lìbera.",
+   "cap": "Per la guida, scrivimi *LIBERA.*",
+   "scene": [
+    {
+     "k": "guide",
+     "x": 720,
+     "y": 860,
+     "s": 1.25
+    },
+    {
+     "who": "lei",
+     "x": 270,
+     "s": 0.95,
+     "face": "happy",
+     "pose": "point",
+     "look": 0.7
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 420,
+     "s": 1,
+     "text": "Scrivimi *LIBERA* in DM",
+     "z": 78,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Segui: domani, perché guardi le sue storie.",
+   "cap": "*Segui:* domani, perché guardi *le sue storie.*",
+   "scene": [
+    {
+     "k": "profile",
+     "x": 540,
+     "y": 720,
+     "s": 1.15
+    },
+    {
+     "who": "lei",
+     "x": 190,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "wave",
+     "look": 0.6,
+     "z": 2
+    },
+    {
+     "who": "amica",
+     "x": 890,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "yay",
+     "look": -0.6,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "say": "Mi manchi? Niente debiti.",
+   "cap": "*Mi manchi?* Niente *debiti.*",
+   "title": "Ti scrive *mi manchi.*\nE ti senti *in debito.*",
+   "sub": "norma di reciprocità",
+   "tz": 90,
+   "hold": 0.3,
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "smile",
+     "pose": "phone",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 2,
+       "face": "proud",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "phone",
+     "x": 760,
+     "y": 900,
+     "s": 1.45,
+     "head": "Lui",
+     "msgs": [
+      [
+       "lui",
+       "Mi manchi"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,470 @@
+{
+ "guida": "andare",
+ "speed": 1.1,
+ "cover": {
+  "z": 130,
+  "y": 380,
+  "t": 1.3,
+  "title": "Ti ha *ferita.*\nE *consoli lui.*",
+  "sub": "dissonanza cognitiva",
+  "scene": [
+   {
+    "who": "lei",
+    "x": 300,
+    "s": 1.05,
+    "face": "sad",
+    "pose": "hug",
+    "look": 0.6
+   },
+   {
+    "who": "lui",
+    "x": 760,
+    "s": 1.0,
+    "face": "cry",
+    "pose": "cheeks",
+    "look": -0.6
+   },
+   {
+    "k": "bubble",
+    "x": 330,
+    "y": 820,
+    "s": 1,
+    "text": "Dai, non fare così",
+    "z": 52
+   }
+  ]
+ },
+ "battute": [
+  {
+   "say": "Ti ha ferita. E consoli lui. Alla fine, la frase.",
+   "cap": "Ti ha *ferita.* E *consoli lui.* Alla fine, *la frase.*",
+   "title": "Ti ha *ferita.*\nE *consoli lui.*",
+   "sub": "dissonanza cognitiva",
+   "tz": 90,
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "sad",
+     "pose": "idle",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 4,
+       "face": "worry",
+       "pose": "hug"
+      },
+      {
+       "w": 8,
+       "face": "smirk",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "who": "lui",
+     "x": 770,
+     "s": 1.0,
+     "face": "worry",
+     "pose": "cheeks",
+     "look": -0.6
+    }
+   ]
+  },
+  {
+   "say": "Due ore di ritardo. Lui: scusa. Tu: figurati!",
+   "cap": "*Due ore* di ritardo. Lui: *scusa.* Tu: *figurati!*",
+   "title": "Esempio:",
+   "scene": [
+    {
+     "who": "lui",
+     "x": 770,
+     "s": 1.0,
+     "face": "sad",
+     "pose": "idle",
+     "look": -0.6
+    },
+    {
+     "k": "bubble",
+     "x": 770,
+     "y": 580,
+     "s": 1,
+     "text": "Scusa...",
+     "z": 50,
+     "w": 4,
+     "dir": 1
+    },
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "angry",
+     "pose": "cross",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 6,
+       "face": "crazy",
+       "pose": "wave"
+      }
+     ]
+    },
+    {
+     "k": "bubble",
+     "x": 300,
+     "y": 580,
+     "s": 1,
+     "text": "Figurati!",
+     "z": 50,
+     "w": 6
+    },
+    {
+     "k": "clock",
+     "x": 540,
+     "y": 470,
+     "s": 0.6,
+     "v": 120,
+     "w": 0
+    }
+   ]
+  },
+  {
+   "say": "E ora lo consoli tu: dai, su.",
+   "cap": "E ora lo *consoli tu:* *dai, su.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "worry",
+     "pose": "hug",
+     "look": 0.6
+    },
+    {
+     "who": "lui",
+     "x": 700,
+     "s": 1.0,
+     "face": "cry",
+     "pose": "cheeks",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 4,
+       "face": "smirk"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "È dissonanza cognitiva: vince la versione comoda.",
+   "cap": "È *dissonanza cognitiva:* vince la versione *comoda.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "think",
+     "pose": "think",
+     "look": 0.6
+    },
+    {
+     "k": "balance",
+     "x": 700,
+     "y": 820,
+     "s": 0.88,
+     "l": [
+      "lo amo"
+     ],
+     "r": [
+      "mi ha ferita"
+     ],
+     "tilt": -0.5,
+     "w": 3
+    }
+   ]
+  },
+  {
+   "say": "Tu perdoni subito, o ne parli? Scrivilo.",
+   "cap": "Tu *perdoni subito,* o *ne parli?* Scrivilo.",
+   "title": "E *tu?*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 0.95,
+     "face": "think",
+     "pose": "shrug",
+     "look": 0,
+     "then": [
+      {
+       "w": 5,
+       "face": "smirk",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "sign",
+     "x": 195,
+     "y": 650,
+     "s": 1,
+     "text": "SUBITO",
+     "z": 58,
+     "wd": 360,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "sign",
+     "x": 885,
+     "y": 650,
+     "s": 1,
+     "text": "NE PARLO",
+     "z": 58,
+     "wd": 360,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 440,
+     "s": 1,
+     "text": "Scrivilo *nei commenti*",
+     "z": 60,
+     "w": 5
+    }
+   ]
+  },
+  {
+   "say": "Il mese dopo? Tre ore.",
+   "cap": "Il mese dopo? *Tre ore.*",
+   "title": "Colpo di *scena:*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "shock",
+     "pose": "cheeks",
+     "look": 0.6
+    },
+    {
+     "k": "clock",
+     "x": 780,
+     "y": 760,
+     "s": 1.0,
+     "v": 180,
+     "w": 3
+    },
+    {
+     "k": "calendar",
+     "x": 780,
+     "y": 1120,
+     "s": 0.7,
+     "n": 20,
+     "label": "gennaio",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "say": "Perdonare è sano. Saltare il chiarimento, no.",
+   "cap": "Perdonare è *sano.* Saltare *il chiarimento,* no.",
+   "title": "Attenzione:",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "calm",
+     "pose": "hips",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "proud"
+      }
+     ]
+    },
+    {
+     "who": "amica",
+     "x": 740,
+     "s": 1.0,
+     "face": "smile",
+     "pose": "point",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 8,
+       "face": "proud",
+       "pose": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "La frase: ti perdono domani. Stasera ci sto male.",
+   "cap": "La frase: *ti perdono domani.* Stasera *ci sto male.*",
+   "title": "Il consiglio:",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "proud",
+     "pose": "pointup",
+     "look": 0.6
+    },
+    {
+     "k": "bubble",
+     "x": 300,
+     "y": 560,
+     "s": 1,
+     "text": "Domani.",
+     "z": 50,
+     "w": 3
+    },
+    {
+     "who": "lui",
+     "x": 780,
+     "s": 1.0,
+     "face": "shock",
+     "pose": "idle",
+     "look": -0.6
+    }
+   ]
+  },
+  {
+   "say": "Salvalo, e mandalo all'amica del figurati.",
+   "cap": "*Salvalo,* e *mandalo* all'amica del *figurati.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 290,
+     "s": 1.0,
+     "face": "smile",
+     "pose": "shrug",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 4,
+       "face": "happy",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "k": "save",
+     "x": 780,
+     "y": 640,
+     "s": 1.3
+    },
+    {
+     "k": "send",
+     "x": 790,
+     "y": 1000,
+     "s": 1.1,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Per la guida, scrivimi Lìbera.",
+   "cap": "Per la guida, scrivimi *LIBERA.*",
+   "scene": [
+    {
+     "k": "guide",
+     "x": 720,
+     "y": 860,
+     "s": 1.25
+    },
+    {
+     "who": "lei",
+     "x": 270,
+     "s": 0.95,
+     "face": "happy",
+     "pose": "point",
+     "look": 0.7
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 420,
+     "s": 1,
+     "text": "Scrivimi *LIBERA* in DM",
+     "z": 78,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Segui: domani, perché chiedi scusa per tutto.",
+   "cap": "*Segui:* domani, perché chiedi *scusa per tutto.*",
+   "scene": [
+    {
+     "k": "profile",
+     "x": 540,
+     "y": 720,
+     "s": 1.15
+    },
+    {
+     "who": "lei",
+     "x": 190,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "wave",
+     "look": 0.6,
+     "z": 2
+    },
+    {
+     "who": "amica",
+     "x": 890,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "yay",
+     "look": -0.6,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "say": "Ferita? Prima stai male. Poi perdoni.",
+   "cap": "*Ferita?* Prima *stai male.* Poi *perdoni.*",
+   "title": "Ti ha *ferita.*\nE *consoli lui.*",
+   "sub": "dissonanza cognitiva",
+   "tz": 90,
+   "hold": 0.3,
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "calm",
+     "pose": "hips",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 4,
+       "face": "proud",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "who": "lui",
+     "x": 770,
+     "s": 1.0,
+     "face": "worry",
+     "pose": "cheeks",
+     "look": -0.6
+    }
+   ]
+  }
+ ]
+}

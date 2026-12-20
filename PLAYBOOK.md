@@ -25,6 +25,9 @@ Aggiornato ogni giorno dall'agente (vedi LEARNING.md). Stato: IPOTESI = pochi da
 10. Primo commento: Buffer lo rifiuta su questo piano (09/12): preparare il testo e passarlo a Marco. Stato: dato verificato.
 
 ## Test in corso
+- 20/12: UNA variabile: nome del meccanismo dopo il primo colpo comico (secondo 7-9) invece che alla 2a battuta (secondo 3-5). Motivo: a 30 s la visione media e' 5,5-6,4 s (n=5), proprio sul punto della definizione. Atteso: sopra 6,5 s. Controllo: Amare 19/12 riprogrammato.
+- 19/12 (prime ore): escalation comica: 5,8-6,1 s, nessuna differenza dal 18/12.
+- Vignette 30 s (n=5) contro 45-56 s (n=6): views 117-180 contro 156-1.263, visione 5,9 s contro 10,8 s, ER mediano 0% contro 2,88%. Indicativo. Durata decisa da Marco: segnalato.
 - 19/12: UNA variabile: esempio a escalation comica in 3 battute invece di 1 (resto del pacchetto uguale). Motivo: il 18/12 (30 s, esempio in una battuta) primi dati 4,9-6,1 s di visione (16-20%) e 120-143 views, sotto il 16-17/12. Atteso: visione media sopra 6 s.
 - 18/12 (prime ore, da rileggere): pacchetto a-g: 16-20% visto, 0 commenti, 0 condivisioni. Obiettivo non raggiunto per ora.
 - 18/12: pacchetto viralita' di Marco (a-g insieme): 30-31 s, ciclo aperto, domanda A/B, invio mirato, Segui legato a domani, anello. Riferimento: "Dici no" 13,9 s (26%). Atteso: almeno 50% visto e almeno 1 commento su 3.

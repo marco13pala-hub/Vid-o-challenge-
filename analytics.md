@@ -260,3 +260,25 @@ Andare: "No: due lettere. Le scuse: dieci righe." SCELTO | "Dici no e scrivi un 
 - Punteggi interni: da Lui 86, Amare 88, Andare 88.
 ### Programmazione
 Buffer (verificati nella risposta: durata 31,2 / 31,8 / 31,6 s, thumbnailOffset 100, etichetta IA true): 09:00 da Lui 6b2621cfb69b913abba7625d | 15:00 Amare 6b2621cfa35e6e409da4bac5 | 20:00 Andare 6b2621d0a35e6e409da4bac7. Primo commento da incollare a mano (testi in queue.json).
+
+## 2026-12-20 (giro 07:10) - dati dei reel da 30 s e un reel non uscito
+### Dati (Buffer, metriche aggiornate al 20/12 alle 01:59 UTC; ER = interazioni / visualizzazioni; % vista = visione media / durata)
+- ATTENZIONE: il reel Amare del 19/12 ("Tarda venti minuti", 15:00) NON e' uscito: Buffer dice "stuck processing" (errore). Oggi lo riprogrammo alle 15:00.
+- 19/12 (escalation comica, dati di 7-18 ore): da Lui 163 views, ER 0%, 5,8 s (18%) | Andare 117 views (7 ore), 0%, 6,1 s (19%). 0 commenti, 0 condivisioni, 0 salvataggi.
+- 18/12 (piu' maturi, 30-43 ore): da Lui 154 views, 0%, 6,4 s (21%) | Amare 180 views, 2,35%, 5,5 s (18%) | Andare 132 views, 1,61%, 5,6 s (18%), 2 salvataggi.
+- Vignette da 30 s (n=5): views 117-180, visione media 5,9 s (18-21%), ER mediano 0%, 0 commenti, salvataggi+condivisioni 0,4 a reel. Vignette da 45-56 s (16-17/12, n=6): views 156-1.263, visione 10,8 s (17-26%), ER mediano 2,88%, 7 salvataggi+condivisioni a reel. La percentuale vista e' simile; i secondi guardati, le views e le interazioni sono piu' bassi a 30 s. n=5 contro 6 e temi diversi: indicativo, non una prova. La durata resta 28-32 s come chiesto da Marco; lo segnalo a Marco con i numeri.
+- Escalation comica (19/12) contro esempio in una battuta (18/12): 5,8-6,1 s contro 5,5-6,4 s. Nessuna differenza visibile (n=2 contro 3, dati non maturi).
+- Commenti: 0 su tutti i 41 reel del csv, anche con la domanda A/B a voce e a schermo (5 reel).
+- Non disponibili da Buffer: visite al profilo, nuovi follower, percentuale di salti, curva di ritenzione, DM.
+### Variabile del giorno (UNA)
+Il nome del meccanismo passa dalla seconda battuta (secondo 3-5, proprio dove la gente esce) a dopo il primo colpo comico dell'esempio (secondo 7-9). Promessa esplicita nei primi 3 s, A/B, invio mirato, LIBERA, Segui e anello invariati. Controllo: l'Amare del 19/12, riprogrammato oggi, ha l'ordine vecchio. Atteso: visione media sopra 6,5 s su da Lui e Andare.
+### Ganci (5 per video)
+da Lui: "Ti scrive mi manchi. E ti senti in debito." SCELTO | "Mi manchi: due parole, e sei di nuovo sua" | "Lui: mi manchi. Le tue dita: anche tu." | "Ti manca? Lui si'. Alle 23:40." | "Mi manchi: la notifica piu' cara dell'anno".
+Andare: "Ti ha ferita. E consoli lui." SCELTO | "Lui chiede scusa. Tu hai gia' perdonato da un'ora." | "Due ore di ritardo. Fa niente in due secondi." | "Perdoni prima che finisca la frase" | "Lui sbaglia. Tu dici: tranquillo."
+Amare: reel del 19/12 riprogrammato ("Tarda venti minuti. Tre tragedie in testa.").
+### Controllo
+- Durate ffprobe sul -cop: da Lui 31,6 s, Andare 31,7 s (Amare 19/12: 31,8 s); 1080x1920 h264+aac; picco -1,6 / -1,5 dBFS. Foglio e un fotogramma ogni 2,5 s guardati. Voce non ascoltata: controllati testo, velocita' e livelli.
+- Corretti: bacheca e bilancia tagliate a destra, messaggi del telefono troppo piccoli, testi accorciati (Andare da 34,1 s), telefono coperto dall'etichetta in copertina da Lui, sveglia sopra il titolo in copertina Andare.
+- Promessa del gancio mantenuta: da Lui "cosa rispondere" -> "grazie, ti auguro il meglio"; Andare "la frase" -> "ti perdono domani, stasera ci sto male".
+- Promesse Segui del 19/12 mantenute oggi: da Lui (se ti scrive mi manchi), Andare (perche' lo perdoni subito). Amare (guardargli il telefono): domani, perche' il 19/12 non e' uscito e oggi esce lui. Da mantenere domani: da Lui = perche' guardi le sue storie; Amare = cosa fare se vuoi guardargli il telefono; Andare = perche' chiedi scusa per tutto.
+- Punteggi interni: da Lui 86, Andare 87.
