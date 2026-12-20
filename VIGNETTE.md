@@ -1,4 +1,5 @@
 # STILE VIGNETTE (Libera di Amare) - dal 15/12/2026
+DAL 21/12 (Marco 20/12): ogni giorno un carosello, un reel vignette e un reel chat animata, a rotazione sulle guide: leggi FORMATI.md.
 Marco ha mandato un reel di riferimento e ha scritto: "Io voglio dei video così per Libera di Amare d'ora in poi".
 Motore: tools/vignette.py + tools/vignette.html. Modello: specs/vignette/000-modello-bias-conferma.json -> videos/2026-12-16-amare-cop.mp4.
 Sostituisce motore3/motore4 per i reel nuovi.
@@ -30,6 +31,7 @@ Elemento di scena: personaggio {"who","x","s","face","pose","look" -1..1,"hold" 
 face: neutral happy smile smirk worry sad cry shock angry suspect love crazy calm side tired proud think panic shy
 pose: idle hips hip up point pointl pointup think cross phone shrug give givel wave cheeks yay heart hug hugl search write
 k: hearts heart brain(face:1) phone(head,msgs[[me|lui,testo]],mw,typing,note) post bubble(text,dir) cloud(text) clock sign(text) check cross lens question bulb board(items,mw) bin paper(text,fallw,dx,dy) notebook(cols,mw) balance(l,r,tilt) meter(keys[[s,v]],label) flowers calendar(n,label) siren eye door(open) moon lock(open) raincloud sun cup mirror suitcase hourglass slot arrow(rot) steps(items,mw) guide pill(text) profile save send text stars anger vending(press,empty,drop:secondi) pizza smoke(tostapane che fuma) photo(people:[{who,x,y,face,pose,s}],label: polaroid al tramonto) cinema(text) ticket(text) bucket(keys[[s,v]],leak:secondi,label: secchio bucato)
+chat(head,status,avc,msgs[[me|lui,testo,ora]],mw,typing,draft,dw,send,h,wd,mz: finestra di chat grande per il reel "chat animata", vedi FORMATI.md; x 540 y 860 h 860) 
 "z" e' anche la misura del testo di photo, cinema, ticket, bubble, cloud: per metterli davanti scrivili per ultimi, non usare "z":2
 "mw" = parole su cui compaiono i singoli pezzi; "wd" = larghezza. Oggetto nuovo: aggiungi una funzione in PR (origine al centro, bordo 9 px) e scrivilo qui.
 

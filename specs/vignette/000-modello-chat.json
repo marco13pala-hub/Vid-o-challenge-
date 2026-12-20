@@ -1,0 +1,134 @@
+{
+ "guida": "amare",
+ "speed": 1.1,
+ "ty": 250,
+ "cover": {
+  "z": 120,
+  "y": 330,
+  "title": "Ha letto.\nE *non risponde.*",
+  "sub": "modello chat",
+  "scene": [
+   {
+    "k": "chat",
+    "x": 540,
+    "y": 1130,
+    "s": 1,
+    "h": 900,
+    "head": "Luca",
+    "status": "online",
+    "msgs": [
+     [
+      "me",
+      "Tutto ok?",
+      "21:02"
+     ],
+     [
+      "me",
+      "Ci sei?",
+      "21:40"
+     ]
+    ]
+   }
+  ]
+ },
+ "battute": [
+  {
+   "say": "Ha letto. E non risponde.",
+   "cap": "Ha letto. E *non risponde.*",
+   "title": "Ha letto.\nE *non risponde.*",
+   "tz": 90,
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "head": "Luca",
+     "status": "online",
+     "msgs": [
+      [
+       "me",
+       "Tutto ok?",
+       "21:02"
+      ],
+      [
+       "me",
+       "Ci sei?",
+       "21:40"
+      ]
+     ],
+     "mw": [
+      null,
+      3
+     ],
+     "h": 860
+    }
+   ]
+  },
+  {
+   "say": "Tu scrivi. Poi cancelli.",
+   "cap": "Tu *scrivi.* Poi *cancelli.*",
+   "title": "",
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "head": "Luca",
+     "status": "sta scrivendo...",
+     "typing": 1,
+     "msgs": [
+      [
+       "me",
+       "Tutto ok?",
+       "21:02"
+      ],
+      [
+       "me",
+       "Ci sei?",
+       "21:40"
+      ],
+      [
+       "lui",
+       "Sì scusa, ero al calcetto ahah",
+       "22:15"
+      ],
+      [
+       "me",
+       "Ah ok",
+       "22:16"
+      ],
+      [
+       "lui",
+       "Domani pizza?",
+       "22:16"
+      ],
+      [
+       "me",
+       "Certo!",
+       "22:17"
+      ],
+      [
+       "lui",
+       "Grande",
+       "22:17"
+      ]
+     ],
+     "mw": [
+      null,
+      null,
+      0,
+      1,
+      2,
+      3,
+      3
+     ],
+     "draft": "Ma con chi eri?",
+     "dw": 1,
+     "h": 860
+    }
+   ]
+  }
+ ]
+}

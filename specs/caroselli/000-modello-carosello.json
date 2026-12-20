@@ -1,0 +1,5 @@
+{"guida":"andare","slides":[
+{"z":120,"y":430,"title":"Dici *sì*\ne poi *stai male?*","sub":"3 segnali","scene":[{"who":"lei","x":540,"y":1560,"s":0.95,"face":"worry","pose":"cheeks"}]},
+{"z":90,"y":420,"title":"1. Rispondi\n*prima di pensare*","scene":[{"who":"lei","x":330,"y":1560,"s":0.9,"face":"panic","pose":"phone"},{"k":"phone","x":770,"y":1050,"s":1.3,"head":"Lui","msgs":[["lui","Passi?"],["me","Sì!"]]}]},
+{"z":100,"y":430,"title":"Salvalo.\nScrivimi *LIBERA* in DM","scene":[{"k":"guide","x":720,"y":1080,"s":1.2},{"who":"lei","x":290,"y":1560,"s":0.9,"face":"happy","pose":"point","look":0.7}]}
+]}
