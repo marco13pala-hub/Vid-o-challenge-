@@ -25,6 +25,8 @@ Aggiornato ogni giorno dall'agente (vedi LEARNING.md). Stato: IPOTESI = pochi da
 10. Primo commento: Buffer lo rifiuta su questo piano (09/12): preparare il testo e passarlo a Marco. Stato: dato verificato.
 
 ## Test in corso
+- 21/12: primo carosello (da Lui) e primo reel chat (Andare): nessun confronto finche' non ci sono 3 contenuti per formato. Vignette (Amare): trama prima/dopo, nome del meccanismo al secondo 7-8. Atteso: visione media sopra 7 s.
+- 20/12 (prime ore, esito incoraggiante): nome del meccanismo dopo il primo colpo comico: 7,2-7,4 s e 332-753 views contro 4,1-6,4 s e 117-192 views con l'ordine vecchio (n=2 contro 7). Si tiene. Stato: IPOTESI.
 - 20/12: UNA variabile: nome del meccanismo dopo il primo colpo comico (secondo 7-9) invece che alla 2a battuta (secondo 3-5). Motivo: a 30 s la visione media e' 5,5-6,4 s (n=5), proprio sul punto della definizione. Atteso: sopra 6,5 s. Controllo: Amare 19/12 riprogrammato.
 - 19/12 (prime ore): escalation comica: 5,8-6,1 s, nessuna differenza dal 18/12.
 - Vignette 30 s (n=5) contro 45-56 s (n=6): views 117-180 contro 156-1.263, visione 5,9 s contro 10,8 s, ER mediano 0% contro 2,88%. Indicativo. Durata decisa da Marco: segnalato.

@@ -79,3 +79,10 @@ Ricerca: 1 query standard sulla ritenzione nei primi secondi + 1 pagina letta (b
 - Async (03/2026): due punti di uscita, 0-3 s (il gancio non ferma lo scorrimento) e 4-10 s (il valore arriva tardi o non si capisce); rimedi: aprire con la tensione e non con la premessa, tagliare il 20-30% del centro, finire dove finisce il valore - https://async.com/blog/reel-retention-tips/
 Cosa applico oggi: nei nostri reel da 30 s la gente esce a 5,5-6,4 s, proprio dove c'e' la definizione del meccanismo. Oggi il nome del meccanismo arriva dopo il primo colpo comico dell'esempio (secondo 7-9).
 Meccanismi verificati oggi: norma di reciprocita' (Gouldner 1960, estratto Liang et al. 2023 su Taylor & Francis), dissonanza cognitiva (Festinger; R. C. Anderson, Psychology Today 2016).
+
+## 2026-12-21
+Ricerca: schemi per caroselli (primo giorno del formato) + 3 meccanismi verificati.
+- Metricool, "Best Practices for Instagram Carousel Posts 2026" (15/12/2026, consigli, non dati): gancio forte nella prima slide; CTA a domanda ("quale preferisci?") per far reagire. https://metricool.com/instagram-carousels/
+- eMarketer (30/06/2026) sullo studio Metricool 2026 (24,4 milioni di post): i post con una domanda hanno il 37% di commenti in piu'; i caroselli 9 volte piu' salvataggi delle foto singole (correlazione). Dice anche, senza fonte, che i caroselli vengono riproposti a chi non ha interagito. https://www.emarketer.com/content/carousels-questions-drive-instagram-engagement
+Cosa applico oggi: slide 1 con gancio e promessa ("scorri: alla fine il gesto che ti libera"), domanda A/B su una slide sua e domanda diversa in didascalia; testo di valore da salvare (il gesto in 3 passi).
+Meccanismi verificati oggi: sorveglianza dell'ex (Marshall 2012, PubMed 22946958), rinforzo negativo dei comportamenti di sicurezza (G. Chasson, Psychology Today 2025), sensibilita' al rifiuto (Downey e Feldman 1996 via Ayduk et al. 2009, PMC4184908).

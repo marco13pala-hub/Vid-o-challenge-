@@ -284,3 +284,26 @@ Amare: reel del 19/12 riprogrammato ("Tarda venti minuti. Tre tragedie in testa.
 - Punteggi interni: da Lui 86, Andare 87.
 ### Programmazione
 Buffer (verificati nella risposta: durata 31,6 / 31,8 / 31,7 s, thumbnailOffset 100, etichetta IA true): 09:00 da Lui 6b2773df425e7504c4861151 | 15:00 Amare (reel del 19/12, post nuovo) 6b2773e6ba690c34a1251c9e | 20:00 Andare 6b2773dfc7a6e541bd155386. Il vecchio post Amare in errore e' stato cancellato per evitare doppioni. Primo commento da incollare a mano (testi in queue.json).
+
+## 2026-12-21 (giro 07:10) - primo giorno del mix di formati (giorno A: da Lui carosello, Amare vignette, Andare chat)
+### Dati (Buffer, metriche aggiornate al 21/12 alle 00:59 UTC; ER = interazioni / visualizzazioni)
+- 20/12, test "nome del meccanismo dopo il primo colpo comico" (dati di 6-17 ore): da Lui 332 views, ER 0,94%, visione 7,4 s (23%) | Andare 753 views, 1,47%, 7,2 s (23%), 1 condivisione, 1 salvataggio. Controllo Amare 19/12 riprogrammato (ordine vecchio): 147 views, 0,74%, 4,1 s (13%).
+- Lettura: obiettivo del test (sopra 6,5 s) raggiunto su entrambi; sono i due migliori reel da 30 s per secondi guardati e views (le vignette da 30 s con l'ordine vecchio: 5,5-6,4 s, 117-192 views). n=2 contro 7, dati di meno di un giorno: IPOTESI incoraggiante, si tiene l'ordine nuovo.
+- 18-19/12 maturi: 122-192 views, 5,5-6,4 s, 0 commenti. Commenti ancora 0 su tutti i reel.
+- Formati: carosello e chat partono oggi, nessun confronto possibile (servono almeno 3 contenuti per formato).
+- Non disponibili da Buffer: visite al profilo, nuovi follower, percentuale di salti, curva di ritenzione, DM.
+### Variabile del giorno
+Carosello e chat sono formati nuovi (primo dato di ciascuno). Vignette: UNA variabile, la trama "prima e dopo" invece della storia con colpo di scena; ordine con il nome del meccanismo al secondo 7-8 come il 20/12. Atteso vignette: visione media sopra 7 s.
+### Ganci (5 per contenuto)
+da Lui (carosello): "Guardi le sue storie. Cerchi te lì dentro." SCELTO | "Non lo segui piu'. Ma sai dov'e' stato." | "Una storia di tre secondi. Tutta la sera." | "Canzone triste: e' per te? No." | "Guardi le sue storie per stare meglio".
+Amare (vignette): "Lui dorme. Il suo telefono no." SCELTO | "Controlli il suo telefono e stai meglio. Per poco." | "Il suo telefono e' li'. E ti chiama." | "Ti calmi solo se controlli" | "Guardi il suo telefono. Ti calmi. Per un'ora."
+Andare (chat): "Scusa se ti scrivo. Scusa se esisto." SCELTO | "Scusa. Scusa. Scusa. Lui: ok." | "Hai scritto scusa tre volte in un messaggio" | "Chiedi scusa per un messaggio che non ha letto" | "Sbaglia lui. Chiedi scusa tu."
+### Controllo
+- Durate ffprobe sul -cop: Amare 31,4 s, Andare 31,7 s (prima versione 32,1 s: tagliata una parola e rigenerata); 1080x1920 h264+aac; picco -1,7 / -1,5 dBFS. Foglio e un fotogramma ogni 2,5 s guardati. Voce non ascoltata: controllati testo, velocita' e livelli.
+- Carosello: 8 slide 1080x1350 guardate nel foglio e la copertina a piena grandezza e ridotta. Corretti: passi tagliati a destra, nota troppo piccola, slide A/B vuota (aggiunta lei), pill Segui sopra i piedi, telefono attaccato al sottotitolo.
+- Reel corretti: cartelli A/B tagliati a sinistra, telefono sul viso di lui, telefono grigio sul braccio nell'anello, telefono sopra il sottotitolo in copertina, personaggino sopra i messaggi nella chat (sostituito da una scena: lei "Mi odia." / lui in palestra).
+- Promesse mantenute: carosello "il gesto" -> silenzia le sue storie; Amare "cosa fare" -> dieci minuti + "ho ansia, mi abbracci?"; Andare "la parola" -> grazie dell'attesa.
+- Promesse Segui del 20/12 mantenute oggi (storie di lui, telefono, scusa per tutto). Da mantenere domani: da Lui (chat) = le feste senza scrivergli; Amare (carosello) = perche' temi la sua ex; Andare (vignette) = perche' hai paura di stare sola.
+- Punteggi interni: carosello 84, Amare 86, Andare 85.
+### Programmazione
+Buffer (verificati nella risposta): 09:00 da Lui carosello 8 slide in ordine, type post, etichetta IA true 6b28c35069ca630ae2798706 | 15:00 Amare 31,4 s, thumbnailOffset 100, IA true 6b28c49b1ade8fa540ed876d | 20:00 Andare 31,7 s, thumbnailOffset 100, IA true 6b28c49c1ade8fa540ed876e. Primo commento da incollare a mano (testi in queue.json).
