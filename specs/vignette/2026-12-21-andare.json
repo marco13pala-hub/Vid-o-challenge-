@@ -1,0 +1,539 @@
+{
+ "guida": "andare",
+ "speed": 1.1,
+ "ty": 250,
+ "cover": {
+  "z": 120,
+  "y": 330,
+  "title": "Scusa se ti scrivo.\n*Scusa se esisto.*",
+  "sub": "sensibilità al rifiuto",
+  "scene": [
+   {
+    "k": "chat",
+    "x": 540,
+    "y": 1130,
+    "s": 1,
+    "h": 900,
+    "head": "Tommaso",
+    "status": "online",
+    "msgs": [
+     [
+      "me",
+      "Scusa se ti scrivo",
+      "18:02"
+     ],
+     [
+      "me",
+      "Scusa ancora, eh",
+      "18:03"
+     ],
+     [
+      "lui",
+      "ok",
+      "19:04"
+     ],
+     [
+      "me",
+      "Scusa, sei arrabbiato?",
+      "19:05"
+     ],
+     [
+      "me",
+      "Scusa per prima",
+      "19:05"
+     ]
+    ]
+   }
+  ]
+ },
+ "battute": [
+  {
+   "say": "Scusa se ti scrivo. Scusa se esisto. Alla fine, la parola.",
+   "cap": "Scusa se ti scrivo. *Scusa se esisto.* Alla fine, *la parola.*",
+   "title": "Scusa se ti scrivo.\n*Scusa se esisto.*",
+   "tz": 90,
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Tommaso",
+     "status": "online",
+     "msgs": [
+      [
+       "me",
+       "Scusa se ti scrivo",
+       "18:02"
+      ],
+      [
+       "me",
+       "Scusa ancora, eh",
+       "18:03"
+      ]
+     ],
+     "mw": [
+      0,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Lui, un'ora dopo: ok.",
+   "cap": "Lui, *un'ora dopo:* ok.",
+   "title": "",
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Tommaso",
+     "status": "sta scrivendo...",
+     "msgs": [
+      [
+       "me",
+       "Scusa se ti scrivo",
+       "18:02"
+      ],
+      [
+       "me",
+       "Scusa ancora, eh",
+       "18:03"
+      ],
+      [
+       "lui",
+       "ok",
+       "19:04"
+      ]
+     ],
+     "mw": [
+      null,
+      null,
+      3
+     ],
+     "typing": 1
+    }
+   ]
+  },
+  {
+   "say": "E tu: scusa, sei arrabbiato?",
+   "cap": "E tu: *scusa,* sei *arrabbiato?*",
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Tommaso",
+     "status": "online",
+     "msgs": [
+      [
+       "me",
+       "Scusa se ti scrivo",
+       "18:02"
+      ],
+      [
+       "me",
+       "Scusa ancora, eh",
+       "18:03"
+      ],
+      [
+       "lui",
+       "ok",
+       "19:04"
+      ]
+     ],
+     "mw": [
+      null,
+      null,
+      null
+     ],
+     "draft": "Scusa, sei arrabbiato?",
+     "dw": 1,
+     "send": 1
+    }
+   ]
+  },
+  {
+   "say": "Lui: ero in palestra.",
+   "cap": "Lui: *ero in palestra.*",
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Tommaso",
+     "status": "online",
+     "msgs": [
+      [
+       "me",
+       "Scusa se ti scrivo",
+       "18:02"
+      ],
+      [
+       "me",
+       "Scusa ancora, eh",
+       "18:03"
+      ],
+      [
+       "lui",
+       "ok",
+       "19:04"
+      ],
+      [
+       "me",
+       "Scusa, sei arrabbiato?",
+       "19:05"
+      ],
+      [
+       "lui",
+       "Ero in palestra",
+       "19:20"
+      ]
+     ],
+     "mw": [
+      null,
+      null,
+      null,
+      null,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "say": "È sensibilità al rifiuto: vedi un no dove non c'è.",
+   "cap": "È *sensibilità al rifiuto:* vedi un *no* dove *non c'è.*",
+   "sub": "sensibilità al rifiuto",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "worry",
+     "pose": "phone",
+     "look": 0.6
+    },
+    {
+     "k": "cloud",
+     "x": 300,
+     "y": 560,
+     "s": 1,
+     "text": "Mi odia.",
+     "w": 1
+    },
+    {
+     "who": "lui",
+     "x": 770,
+     "s": 1.0,
+     "face": "happy",
+     "pose": "up",
+     "look": -0.6,
+     "w": 5
+    }
+   ],
+   "title": ""
+  },
+  {
+   "say": "Tu ti scusi poco, o troppo? Scrivilo.",
+   "cap": "Tu ti scusi *poco,* o *troppo?* Scrivilo.",
+   "title": "E *tu?*",
+   "sub": "",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 0.95,
+     "face": "think",
+     "pose": "shrug",
+     "look": 0,
+     "then": [
+      {
+       "w": 6,
+       "face": "smirk",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "sign",
+     "x": 235,
+     "y": 700,
+     "s": 1,
+     "text": "POCO",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "sign",
+     "x": 845,
+     "y": 700,
+     "s": 1,
+     "text": "TROPPO",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 440,
+     "s": 1,
+     "text": "Scrivilo *nei commenti*",
+     "z": 60,
+     "w": 6
+    }
+   ]
+  },
+  {
+   "say": "Attenzione: se sbagli, scusati. Sempre, no.",
+   "cap": "*Attenzione:* se sbagli, *scusati.* Sempre, *no.*",
+   "title": "Attenzione:",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "calm",
+     "pose": "hips",
+     "look": 0.6
+    },
+    {
+     "who": "amica",
+     "x": 760,
+     "s": 1.0,
+     "face": "smile",
+     "pose": "point",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 5,
+       "face": "proud",
+       "pose": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "La parola: grazie. Non scusa il ritardo: grazie dell'attesa!",
+   "cap": "La parola: *grazie.* Non *scusa il ritardo:* *grazie dell'attesa!*",
+   "title": "Il consiglio:",
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Tommaso",
+     "status": "online",
+     "msgs": [
+      [
+       "me",
+       "Scusa se ti scrivo",
+       "18:02"
+      ],
+      [
+       "me",
+       "Scusa ancora, eh",
+       "18:03"
+      ],
+      [
+       "lui",
+       "ok",
+       "19:04"
+      ],
+      [
+       "me",
+       "Scusa, sei arrabbiato?",
+       "19:05"
+      ],
+      [
+       "lui",
+       "Ero in palestra",
+       "19:20"
+      ]
+     ],
+     "mw": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "draft": "Grazie dell'attesa!",
+     "dw": 7,
+     "send": 1
+    }
+   ]
+  },
+  {
+   "say": "Salvalo. Mandalo all'amica che chiede scusa alle sedie.",
+   "cap": "*Salvalo.* *Mandalo* all'amica che chiede scusa *alle sedie.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 290,
+     "s": 1.0,
+     "face": "shy",
+     "pose": "shrug",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "happy",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "k": "save",
+     "x": 780,
+     "y": 640,
+     "s": 1.3
+    },
+    {
+     "k": "send",
+     "x": 790,
+     "y": 1000,
+     "s": 1.1,
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Per la guida, scrivimi Lìbera.",
+   "cap": "Per la guida, scrivimi *LIBERA.*",
+   "scene": [
+    {
+     "k": "guide",
+     "x": 720,
+     "y": 860,
+     "s": 1.25
+    },
+    {
+     "who": "lei",
+     "x": 270,
+     "s": 0.95,
+     "face": "happy",
+     "pose": "point",
+     "look": 0.7
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 420,
+     "s": 1,
+     "text": "Scrivimi *LIBERA* in DM",
+     "z": 78,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Segui: domani, perché temi di stare sola.",
+   "cap": "*Segui:* domani, perché temi di *stare sola.*",
+   "scene": [
+    {
+     "k": "profile",
+     "x": 540,
+     "y": 720,
+     "s": 1.15
+    },
+    {
+     "who": "lei",
+     "x": 190,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "wave",
+     "look": 0.6,
+     "z": 2
+    },
+    {
+     "who": "amica",
+     "x": 890,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "yay",
+     "look": -0.6,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "say": "Scusa se esisto? No. Esisto, e basta.",
+   "cap": "*Scusa se esisto?* No. *Esisto, e basta.*",
+   "title": "Scusa se ti scrivo.\n*Scusa se esisto.*",
+   "tz": 90,
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Tommaso",
+     "status": "online",
+     "msgs": [
+      [
+       "me",
+       "Scusa se ti scrivo",
+       "18:02"
+      ],
+      [
+       "me",
+       "Scusa ancora, eh",
+       "18:03"
+      ],
+      [
+       "lui",
+       "ok",
+       "19:04"
+      ],
+      [
+       "me",
+       "Scusa, sei arrabbiato?",
+       "19:05"
+      ],
+      [
+       "lui",
+       "Ero in palestra",
+       "19:20"
+      ],
+      [
+       "me",
+       "Grazie dell'attesa!",
+       "19:21"
+      ],
+      [
+       "lui",
+       "Figurati, a dopo",
+       "19:21"
+      ]
+     ],
+     "mw": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      0,
+      4
+     ]
+    }
+   ]
+  }
+ ]
+}
