@@ -1,3 +1,10 @@
+# REGOLE IN VIGORE DAL 22/12/2026 (WEBORA 3.0): prevalgono su tutto il testo più sotto
+- INVII FERMI per i contatti a freddo: manca una base giuridica verificata (art. 130 Codice privacy, un indirizzo pubblicato online non è un consenso). Nessuna prima email e nessun follow-up finché `puo_partire()` in `_sistema/email_gen.py` (repo PREVIEW-E-SITI-) dà un motivo di blocco. Il blocco lo toglie solo Marco.
+- Testi: solo le quattro varianti A/B/C/D generate da `_sistema/email_gen.py`. Mai prezzi.
+- Anteprime: solo con `_sistema/pubblica.py`. Link utilizzabile solo con `demo_verificata: true`.
+- Contatti, invii, esclusioni e storico si scrivono SOLO nel pannello privato EMAIL WEBORA. Questo repo è pubblico: non aggiungere più dati a outreach-log.csv e outreach-optout.csv (restano da leggere come archivio).
+Le regole sotto sono lo storico, da leggere solo per tornare indietro.
+
 # Outreach WEBORA via email (bozza, da attivare quando Gmail e' collegato)
 Obiettivo: 20 email personalizzate al giorno a piccole attivita' italiane senza sito o con sito obsoleto, con UN solo scopo: far rispondere "anteprima". Il primo messaggio parla SOLO dell'anteprima e del motivo per cui conviene dire di si': niente prezzi (ne' 290 euro, ne' pacchetti, ne' canone), ne' nel primo messaggio ne' nel follow-up. Il prezzo si dice solo dopo, in conversazione, se l'anteprima piace. Mittente: weborastore.team@gmail.com (Marco, WEBORA).
 Perche' email e non WhatsApp: il profilo WhatsApp di Marco e' stato bloccato a ottobre 2026; i messaggi automatici a freddo su WhatsApp rischiano un nuovo blocco. WhatsApp resta il canale della conversazione DOPO la risposta.
