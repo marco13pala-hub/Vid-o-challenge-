@@ -2,7 +2,7 @@
 - INVII FERMI per i contatti a freddo: manca una base giuridica verificata (art. 130 Codice privacy, un indirizzo pubblicato online non è un consenso). Nessuna prima email e nessun follow-up finché `puo_partire()` in `_sistema/email_gen.py` (repo PREVIEW-E-SITI-) dà un motivo di blocco. Il blocco lo toglie solo Marco.
 - Testi: solo le quattro varianti A/B/C/D generate da `_sistema/email_gen.py`. Mai prezzi.
 - Anteprime: solo con `_sistema/pubblica.py`. Link utilizzabile solo con `demo_verificata: true`.
-- Contatti, invii, esclusioni e storico si scrivono SOLO nel pannello privato EMAIL WEBORA. Questo repo è pubblico: non aggiungere più dati a outreach-log.csv e outreach-optout.csv (restano da leggere come archivio).
+- Contatti, invii, esclusioni e storico si scrivono SOLO nel pannello privato EMAIL WEBORA. Questo repo è pubblico: i registri CSV sono stati tolti il 22/12/2026 e non vanno ricreati qui. La copia è nel pannello (meta/archivio_log e meta/archivio_optout).
 Le regole sotto sono lo storico, da leggere solo per tornare indietro.
 
 # Outreach WEBORA via email (bozza, da attivare quando Gmail e' collegato)
