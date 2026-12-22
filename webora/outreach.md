@@ -1,5 +1,5 @@
 # REGOLE IN VIGORE DAL 22/12/2026 (WEBORA 3.0): prevalgono su tutto il testo più sotto
-- INVII FERMI per i contatti a freddo: manca una base giuridica verificata (art. 130 Codice privacy, un indirizzo pubblicato online non è un consenso). Nessuna prima email e nessun follow-up finché `puo_partire()` in `_sistema/email_gen.py` (repo PREVIEW-E-SITI-) dà un motivo di blocco. Il blocco lo toglie solo Marco.
+- INVII ATTIVI dal 22/12/2026 per decisione di Marco, informato del rischio normativo. Ogni email deve passare `puo_partire()` in `_sistema/email_gen.py` (repo PREVIEW-E-SITI-). Chi chiede di non essere contattato è escluso per sempre.
 - Testi: solo le quattro varianti A/B/C/D generate da `_sistema/email_gen.py`. Mai prezzi.
 - Anteprime: solo con `_sistema/pubblica.py`. Link utilizzabile solo con `demo_verificata: true`.
 - Contatti, invii, esclusioni e storico si scrivono SOLO nel pannello privato EMAIL WEBORA. Questo repo è pubblico: i registri CSV sono stati tolti il 22/12/2026 e non vanno ricreati qui. La copia è nel pannello (meta/archivio_log e meta/archivio_optout).
