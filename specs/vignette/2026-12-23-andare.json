@@ -1,0 +1,415 @@
+{
+ "guida": "andare",
+ "speed": 1.1,
+ "cover": {
+  "z": 112,
+  "y": 360,
+  "title": "Forse non ami *lui.*\nAmi non essere *sola.*",
+  "sub": "paura di restare single",
+  "scene": [
+   {
+    "who": "lei",
+    "x": 280,
+    "s": 1.05,
+    "face": "worry",
+    "pose": "cheeks",
+    "look": 0.6
+   },
+   {
+    "who": "lui",
+    "x": 780,
+    "s": 1.0,
+    "face": "tired",
+    "pose": "phone",
+    "look": -0.6
+   }
+  ]
+ },
+ "battute": [
+  {
+   "say": "Forse non ami lui. Ami non essere sola. Alla fine, l'amica.",
+   "cap": "Forse non ami *lui.* Ami non essere *sola.* Alla fine, *l'amica.*",
+   "title": "Forse non ami *lui.*\nAmi non essere *sola.*",
+   "tz": 84,
+   "scene": [
+    {
+     "who": "lei",
+     "x": 280,
+     "s": 1.0,
+     "face": "worry",
+     "pose": "hug",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 6,
+       "face": "sad",
+       "pose": "idle"
+      },
+      {
+       "w": 9,
+       "face": "think",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "who": "lui",
+     "x": 780,
+     "s": 1.0,
+     "face": "tired",
+     "pose": "phone",
+     "look": -0.6
+    }
+   ]
+  },
+  {
+   "say": "Scorda il tuo compleanno. Tu: almeno c'è.",
+   "cap": "Scorda il tuo *compleanno.* Tu: *almeno c'è.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "lui",
+     "x": 780,
+     "s": 1.0,
+     "face": "neutral",
+     "pose": "phone",
+     "look": -0.6
+    },
+    {
+     "who": "lei",
+     "x": 280,
+     "s": 1.0,
+     "face": "sad",
+     "pose": "idle",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "smile",
+       "pose": "shrug"
+      }
+     ]
+    },
+    {
+     "k": "calendar",
+     "x": 540,
+     "y": 470,
+     "s": 0.6,
+     "n": 14,
+     "label": "Il tuo giorno"
+    }
+   ]
+  },
+  {
+   "say": "È la paura di restare single: ti accontenti di meno.",
+   "cap": "È la *paura di restare single:* ti *accontenti di meno.*",
+   "sub": "paura di restare single",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "worry",
+     "pose": "think",
+     "look": 0.6
+    },
+    {
+     "k": "sign",
+     "x": 760,
+     "y": 760,
+     "s": 1,
+     "text": "Meglio di niente?",
+     "z": 56,
+     "wd": 400,
+     "h": 200,
+     "bg": "#fff",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "say": "Capodanno: da sola, o con chiunque? Scrivilo.",
+   "cap": "Capodanno: *da sola,* o *con chiunque?* Scrivilo.",
+   "title": "E *tu?*",
+   "sub": "",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 0.95,
+     "face": "think",
+     "pose": "shrug",
+     "look": 0,
+     "then": [
+      {
+       "w": 5,
+       "face": "smirk",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "sign",
+     "x": 235,
+     "y": 700,
+     "s": 1,
+     "text": "SOLA",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "sign",
+     "x": 845,
+     "y": 700,
+     "s": 1,
+     "text": "CHIUNQUE",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 440,
+     "s": 1,
+     "text": "Scrivilo *nei commenti*",
+     "z": 60,
+     "w": 5
+    }
+   ]
+  },
+  {
+   "say": "L'amica: almeno c'è? Anche il frigo c'è.",
+   "cap": "L'amica: *almeno c'è?* Anche *il frigo c'è.*",
+   "title": "L'amica:",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 300,
+     "s": 1.0,
+     "face": "smirk",
+     "pose": "hips",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 4,
+       "face": "crazy",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "who": "lei",
+     "x": 770,
+     "s": 1.0,
+     "face": "shock",
+     "pose": "cheeks",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 5,
+       "face": "happy",
+       "pose": "yay"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Attenzione: volere amore è normale. Accontentarsi, no.",
+   "cap": "*Attenzione:* volere amore è *normale.* Accontentarsi, *no.*",
+   "title": "Attenzione:",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "calm",
+     "pose": "hips",
+     "look": 0.6
+    },
+    {
+     "who": "amica",
+     "x": 760,
+     "s": 1.0,
+     "face": "smile",
+     "pose": "point",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 6,
+       "face": "proud",
+       "pose": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Poi: Capodanno da noi. Sola non è senza nessuno.",
+   "cap": "Poi: *Capodanno da noi.* Sola non è *senza nessuno.*",
+   "title": "Il consiglio:",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 300,
+     "s": 1.0,
+     "face": "happy",
+     "pose": "give",
+     "look": 0.6
+    },
+    {
+     "who": "lei",
+     "x": 770,
+     "s": 1.0,
+     "face": "shy",
+     "pose": "idle",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 6,
+       "face": "love",
+       "pose": "hugl"
+      }
+     ]
+    },
+    {
+     "k": "ticket",
+     "x": 540,
+     "y": 480,
+     "s": 0.8,
+     "text": "31 dicembre",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Salvalo. Mandalo all'amica del Capodanno.",
+   "cap": "*Salvalo.* *Mandalo* all'amica *del Capodanno.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 290,
+     "s": 1.0,
+     "face": "happy",
+     "pose": "shrug",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "happy",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "k": "save",
+     "x": 780,
+     "y": 640,
+     "s": 1.3
+    },
+    {
+     "k": "send",
+     "x": 790,
+     "y": 1000,
+     "s": 1.1,
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Per la guida, scrivimi Lìbera.",
+   "cap": "Per la guida, scrivimi *LIBERA.*",
+   "scene": [
+    {
+     "k": "guide",
+     "x": 720,
+     "y": 860,
+     "s": 1.25
+    },
+    {
+     "who": "lei",
+     "x": 270,
+     "s": 0.95,
+     "face": "happy",
+     "pose": "point",
+     "look": 0.7
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 420,
+     "s": 1,
+     "text": "Scrivimi *LIBERA* in DM",
+     "z": 78,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Segui: domani, perché torni da lui.",
+   "cap": "*Segui:* domani, perché *torni da lui.*",
+   "scene": [
+    {
+     "k": "profile",
+     "x": 540,
+     "y": 720,
+     "s": 1.15
+    },
+    {
+     "who": "lei",
+     "x": 190,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "wave",
+     "look": 0.6,
+     "z": 2
+    },
+    {
+     "who": "amica",
+     "x": 890,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "yay",
+     "look": -0.6,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "say": "Sola a Capodanno? No: con le amiche.",
+   "cap": "*Sola a Capodanno?* No: *con le amiche.*",
+   "title": "Forse non ami *lui.*\nAmi non essere *sola.*",
+   "tz": 84,
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "happy",
+     "pose": "yay",
+     "look": 0.6
+    },
+    {
+     "who": "amica",
+     "x": 770,
+     "s": 1.0,
+     "face": "happy",
+     "pose": "yay",
+     "look": -0.6
+    },
+    {
+     "k": "stars",
+     "x": 540,
+     "y": 560,
+     "s": 1.0,
+     "w": 3
+    }
+   ]
+  }
+ ]
+}

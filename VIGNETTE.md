@@ -1,5 +1,5 @@
 # STILE VIGNETTE (Libera di Amare) - dal 15/12/2026
-DAL 21/12 (Marco 20/12): ogni giorno un carosello, un reel vignette e un reel chat animata, a rotazione sulle guide: leggi FORMATI.md.
+DAL 23/12 (Marco 22/12): niente caroselli; ogni giorno 2 reel vignette e 1 reel chat animata, chat a rotazione sulle guide: leggi FORMATI.md.
 Marco ha mandato un reel di riferimento e ha scritto: "Io voglio dei video così per Libera di Amare d'ora in poi".
 Motore: tools/vignette.py + tools/vignette.html. Modello: specs/vignette/000-modello-bias-conferma.json -> videos/2026-12-16-amare-cop.mp4.
 Sostituisce motore3/motore4 per i reel nuovi.

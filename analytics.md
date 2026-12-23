@@ -307,3 +307,29 @@ Andare (chat): "Scusa se ti scrivo. Scusa se esisto." SCELTO | "Scusa. Scusa. Sc
 - Punteggi interni: carosello 84, Amare 86, Andare 85.
 ### Programmazione
 Buffer (verificati nella risposta): 09:00 da Lui carosello 8 slide in ordine, type post, etichetta IA true 6b28c35069ca630ae2798706 | 15:00 Amare 31,4 s, thumbnailOffset 100, IA true 6b28c49b1ade8fa540ed876d | 20:00 Andare 31,7 s, thumbnailOffset 100, IA true 6b28c49c1ade8fa540ed876e. Primo commento da incollare a mano (testi in queue.json).
+
+## 2026-12-23 (giro 07:10) - niente caroselli: 2 vignette + 1 chat (da Lui), Instagram + TikTok
+### Dati (Buffer, metriche Instagram aggiornate al 22/12 alle 22:59 UTC, TikTok al 22/12 alle 12:28 UTC; ER = interazioni / visualizzazioni)
+- 22/12: nessun contenuto (giro fermato da Marco).
+- 21/12 Instagram: Amare vignette "Lui dorme" 346 views, ER 2,31%, 7,3 s (23%), 1 salvataggio | Andare chat "Scusa se esisto" 116 views, 0%, 5,9 s (19%) | da Lui carosello 5 views, 0 interazioni.
+- 21/12 TikTok: Amare 718 views, 15 reazioni, ER 2,09%, 4,7 s | Andare chat 725 views, 15 reazioni, 1 condivisione, 4,4 s | carosello da Lui: ERRORE su TikTok ("TikTok is currently experiencing issues with publishing photo posts", problema noto, vedi status.buffer.com): non riprovato, i caroselli non si fanno piu'.
+- 20/12 maturi (Instagram): Andare "Ti ha ferita" 1.160 views, 7,7 s, 1 salvataggio, 1 condivisione (miglior reel da 30 s); da Lui 367 views, 7,4 s; Amare (19/12 riprogrammato) 151 views, 4,5 s.
+- TikTok (17-21/12): 234-737 views a reel, visione media 2,7-5,0 s, 0 commenti. Su TikTok le views sono spesso il doppio di Instagram ma i secondi guardati sono circa la meta'.
+- Commenti: ancora 0 su tutti i reel, su entrambi i canali.
+- Formati: vignette n=15 (visione media 8,1 s), chat n=1, carosello n=1: nessun confronto possibile (servono 3 per formato). Il primo carosello e' andato quasi a zero (5 views): dato singolo, ma coerente con la scelta di Marco di toglierlo.
+- Non disponibili da Buffer: visite al profilo, nuovi follower, percentuale di salti, curva di ritenzione, DM.
+### Variabile del giorno (UNA per reel, rispetto al migliore dello stesso formato)
+- da Lui (chat): trama "storia con colpo di scena" dentro la chat invece di "frase sbagliata/giusta" (unica chat precedente, Andare 21/12). Atteso: visione sopra 5,9 s.
+- Amare (vignette): trama "mito contro realta'" (riferimento: Andare 20/12, 7,7 s). Atteso: sopra 7 s.
+- Andare (vignette): trama "cosa direbbe un'amica" (stesso riferimento). Atteso: sopra 7 s.
+### Ganci (5 per video; hookscore della skill ig-reel e' tarato sull'inglese: 30-40 per tutti, usato solo come riscontro)
+da Lui: "Scrivi auguri. Cancelli. Riscrivi." SCELTO | "E' Natale. E il suo numero ti chiama." | "Non ti manca lui. Ti manca il Natale con lui." | "Un augurio innocente. Ti costa un mese." | "Auguri all'ex: tre lettere, tre settimane di dolore."
+Amare: "Conosci il cane della sua ex. Lei, mai vista." SCELTO | "Lei e' il passato. Tu la studi come un esame." | "Non e' gelosia. E' un concorso con una sola concorrente." | "Sei la sua ragazza. Ma ti senti la riserva." | "Hai visto la sua ex. Ora ti senti brutta."
+Andare: "Forse non ami lui. Ami non essere sola." SCELTO | "Meglio lui che il divano da sola. Davvero?" | "Resti con lui per paura del sabato sera." | "Ti tratta male. Ma almeno c'e'." (scartato: rischia di normalizzare il maltrattamento) | "Sola a Capodanno? Piuttosto lui." (usato dentro la storia)
+### Controllo
+- Durate ffprobe sul -cop: da Lui 30,4 s, Amare 30,8 s, Andare 30,6 s (prima versione da Lui 32,0 s: tagliate parole e rigenerato); 1080x1920 h264+aac; picco -1,6 / -1,7 / -1,7 dBFS. Fogli e un fotogramma ogni 2,5 s guardati; copertine guardate a piena grandezza e a 270 px. Voce non ascoltata: controllati testo, velocita' (1.1) e livelli.
+- Corretti: calendario attaccato alla testa di lui, barra "ansia" che non c'entrava (sostituita con cartello "Meglio di niente?"), polaroid attaccata all'etichetta in copertina Amare, posa strana in copertina Andare, quaderno del consiglio troppo piccolo.
+- Promessa del gancio mantenuta: da Lui "cosa fare" -> scrivi all'amica, non a lui; Amare "la domanda" -> "cosa vedo in lei che voglio per me?"; Andare "l'amica" -> "Capodanno da noi, sola non e' senza nessuno".
+- Promesse Segui del 21/12 mantenute oggi (feste senza scrivergli, la sua ex, paura di stare sola). Da mantenere domani: da Lui = se lo incontri alle feste; Amare = l'ansia da spunta blu; Andare = perche' torni sempre da lui.
+- ig-human: 0 artefatti (trattini lunghi, caratteri invisibili, parole stock) su copioni e didascalie; il controllo VOICE della skill conta contrazioni e pronomi inglesi, non applicabile all'italiano.
+- Punteggi interni: da Lui 86, Amare 85, Andare 85.

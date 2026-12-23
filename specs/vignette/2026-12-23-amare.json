@@ -1,0 +1,446 @@
+{
+ "guida": "amare",
+ "speed": 1.1,
+ "cover": {
+  "z": 118,
+  "y": 360,
+  "title": "Conosci il cane\ndella *sua ex.*\nLei? *Mai vista.*",
+  "sub": "confronto sociale",
+  "scene": [
+   {
+    "who": "lei",
+    "x": 270,
+    "s": 1.05,
+    "face": "suspect",
+    "pose": "phone",
+    "look": 0.6
+   },
+   {
+    "k": "photo",
+    "x": 770,
+    "y": 1010,
+    "s": 0.85,
+    "people": [
+     {
+      "who": "altra",
+      "x": 0,
+      "y": 0,
+      "face": "happy",
+      "pose": "yay",
+      "s": 0.6
+     }
+    ],
+    "label": "io e Briciola"
+   }
+  ]
+ },
+ "battute": [
+  {
+   "say": "Conosci il cane della sua ex. Lei, mai vista. Alla fine, la domanda.",
+   "cap": "Conosci il cane *della sua ex.* Lei, *mai vista.* Alla fine, *la domanda.*",
+   "title": "Conosci il cane\ndella *sua ex.*",
+   "tz": 88,
+   "scene": [
+    {
+     "who": "lei",
+     "x": 270,
+     "s": 1.0,
+     "face": "suspect",
+     "pose": "phone",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 7,
+       "face": "shock",
+       "pose": "cheeks"
+      },
+      {
+       "w": 10,
+       "face": "smirk",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "photo",
+     "x": 760,
+     "y": 820,
+     "s": 0.8,
+     "people": [
+      {
+       "who": "altra",
+       "x": 0,
+       "y": 0,
+       "face": "happy",
+       "pose": "yay",
+       "s": 0.6
+      }
+     ],
+     "label": "io e Briciola",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "say": "Lei: yoga, pane, corsa. Tu: pizza.",
+   "cap": "Lei: *yoga,* *pane,* *corsa.* Tu: *pizza.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 280,
+     "s": 1.0,
+     "face": "worry",
+     "pose": "phone",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 5,
+       "face": "tired",
+       "pose": "idle"
+      }
+     ]
+    },
+    {
+     "k": "board",
+     "x": 760,
+     "y": 700,
+     "s": 0.8,
+     "items": [
+      "Yoga",
+      "Pane",
+      "Corsa"
+     ],
+     "mw": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "k": "pizza",
+     "x": 760,
+     "y": 1080,
+     "s": 0.8,
+     "w": 5
+    }
+   ]
+  },
+  {
+   "say": "È il confronto verso l'alto: paragoni te alla sua vetrina.",
+   "cap": "È il *confronto verso l'alto:* paragoni te *alla sua vetrina.*",
+   "sub": "confronto sociale",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "think",
+     "pose": "think",
+     "look": 0.6
+    },
+    {
+     "k": "balance",
+     "x": 760,
+     "y": 820,
+     "s": 0.85,
+     "l": [
+      "Tu"
+     ],
+     "r": [
+      "Yoga",
+      "Pane",
+      "Corsa"
+     ],
+     "tilt": 1,
+     "w": 4
+    }
+   ]
+  },
+  {
+   "say": "Mito: lui la rimpiange. Realtà: ha scelto te.",
+   "cap": "*Mito:* lui la *rimpiange.* *Realtà:* ha scelto *te.*",
+   "title": "Mito o *realtà?*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "worry",
+     "pose": "idle",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 5,
+       "face": "shy",
+       "pose": "cheeks"
+      }
+     ]
+    },
+    {
+     "who": "lui",
+     "x": 770,
+     "s": 1.0,
+     "face": "neutral",
+     "pose": "shrug",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 5,
+       "face": "love",
+       "pose": "heart"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Tu la cerchi, o la ignori? Scrivilo.",
+   "cap": "Tu *la cerchi,* o *la ignori?* Scrivilo.",
+   "title": "E *tu?*",
+   "sub": "",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 0.95,
+     "face": "think",
+     "pose": "shrug",
+     "look": 0,
+     "then": [
+      {
+       "w": 5,
+       "face": "smirk",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "sign",
+     "x": 235,
+     "y": 700,
+     "s": 1,
+     "text": "LA CERCO",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "sign",
+     "x": 845,
+     "y": 700,
+     "s": 1,
+     "text": "LA IGNORO",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 440,
+     "s": 1,
+     "text": "Scrivilo *nei commenti*",
+     "z": 60,
+     "w": 5
+    }
+   ]
+  },
+  {
+   "say": "Attenzione: se lui la sente di nascosto, parlane.",
+   "cap": "*Attenzione:* se lui la sente *di nascosto,* *parlane.*",
+   "title": "Attenzione:",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "calm",
+     "pose": "hips",
+     "look": 0.6
+    },
+    {
+     "who": "amica",
+     "x": 760,
+     "s": 1.0,
+     "face": "smile",
+     "pose": "point",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 6,
+       "face": "proud",
+       "pose": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "La domanda: cosa vedo in lei, che voglio per me?",
+   "cap": "La domanda: *cosa vedo in lei,* *che voglio per me?*",
+   "title": "Il consiglio:",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "think",
+     "pose": "think",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 7,
+       "face": "proud",
+       "pose": "write"
+      }
+     ]
+    },
+    {
+     "k": "notebook",
+     "x": 760,
+     "y": 820,
+     "s": 0.85,
+     "hz": 56,
+     "cols": [
+      [
+       "In lei",
+       "costanza"
+      ],
+      [
+       "Per me",
+       "una passione"
+      ]
+     ],
+     "w": 5
+    }
+   ]
+  },
+  {
+   "say": "Salvalo. Mandalo all'amica esperta della sua ex.",
+   "cap": "*Salvalo.* *Mandalo* all'amica *esperta della sua ex.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 290,
+     "s": 1.0,
+     "face": "smirk",
+     "pose": "shrug",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "happy",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "k": "save",
+     "x": 780,
+     "y": 640,
+     "s": 1.3
+    },
+    {
+     "k": "send",
+     "x": 790,
+     "y": 1000,
+     "s": 1.1,
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Per la guida, scrivimi Lìbera.",
+   "cap": "Per la guida, scrivimi *LIBERA.*",
+   "scene": [
+    {
+     "k": "guide",
+     "x": 720,
+     "y": 860,
+     "s": 1.25
+    },
+    {
+     "who": "lei",
+     "x": 270,
+     "s": 0.95,
+     "face": "happy",
+     "pose": "point",
+     "look": 0.7
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 420,
+     "s": 1,
+     "text": "Scrivimi *LIBERA* in DM",
+     "z": 78,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Segui: domani, l'ansia da spunta blu.",
+   "cap": "*Segui:* domani, l'ansia da *spunta blu.*",
+   "scene": [
+    {
+     "k": "profile",
+     "x": 540,
+     "y": 720,
+     "s": 1.15
+    },
+    {
+     "who": "lei",
+     "x": 190,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "wave",
+     "look": 0.6,
+     "z": 2
+    },
+    {
+     "who": "amica",
+     "x": 890,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "yay",
+     "look": -0.6,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "say": "Il cane della sua ex? Bel cane. Fine.",
+   "cap": "Il cane *della sua ex?* *Bel cane.* *Fine.*",
+   "title": "Conosci il cane\ndella *sua ex.*",
+   "tz": 88,
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "smirk",
+     "pose": "hips",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 7,
+       "face": "happy",
+       "pose": "yay"
+      }
+     ]
+    },
+    {
+     "k": "bin",
+     "x": 780,
+     "y": 1050,
+     "s": 0.9,
+     "w": 5
+    }
+   ]
+  }
+ ]
+}
