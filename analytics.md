@@ -333,3 +333,6 @@ Andare: "Forse non ami lui. Ami non essere sola." SCELTO | "Meglio lui che il di
 - Promesse Segui del 21/12 mantenute oggi (feste senza scrivergli, la sua ex, paura di stare sola). Da mantenere domani: da Lui = se lo incontri alle feste; Amare = l'ansia da spunta blu; Andare = perche' torni sempre da lui.
 - ig-human: 0 artefatti (trattini lunghi, caratteri invisibili, parole stock) su copioni e didascalie; il controllo VOICE della skill conta contrazioni e pronomi inglesi, non applicabile all'italiano.
 - Punteggi interni: da Lui 86, Amare 85, Andare 85.
+### Programmazione
+Buffer (verificati nella risposta: canale, orario, durata 30,4 / 30,8 / 30,6 s, thumbnailOffset 100, etichetta IA true su Instagram e TikTok, TikTok isBrandOrganic true):
+09:00 da Lui (chat) IG 6b2b67c326d3a0dbe56ee30e / TT 6b2b67c3c966e5f43c126f54 | 15:00 Amare IG 6b2b67d60e2d6912ecda1ad5 / TT 6b2b67d6a7f3c17585c35ef2 | 20:00 Andare IG 6b2b67d70e2d6912ecda1b2d / TT 6b2b67d7a7f3c17585c35ef4. Primo commento da incollare a mano (testi in queue.json).
