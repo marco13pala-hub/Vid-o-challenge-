@@ -361,3 +361,6 @@ Andare: "L'hai lasciato quattro volte. Indovina la quinta." SCELTO | "Lo lasci a
 - Promesse Segui del 23/12 mantenute oggi (se lo incontri alle feste, spunta blu, perche' torni da lui). Da mantenere domani: da Lui = perche' a Capodanno ti manca di piu'; Amare = il mi piace a un'altra; Andare = perche' gli giustifichi tutto.
 - ig-human: 0 artefatti su copioni e didascalie; segnala solo "frasi di lunghezza uniforme" sui copioni, voluto (frasi corte per la voce). ig-caption: segnala "nessuna richiesta" perche' non legge l'italiano; la struttura della didascalia segue le regole di Marco.
 - Punteggi interni: da Lui 85, Amare 86, Andare 84.
+### Programmazione
+Buffer (verificati nella risposta: canale, orario, durata 31,6 / 31,8 / 31,3 s, thumbnailOffset 100, etichetta IA true su Instagram e TikTok, TikTok isBrandOrganic true):
+09:00 da Lui (vignette) IG 6b2cb937f3f624c49fc0e1c2 / TT 6b2cb93dfbf01ead73f44fb6 | 15:00 Amare (chat) IG 6b2cb950b187c1e57ca1546a / TT 6b2cb950f4651c6202db7679 | 20:00 Andare (vignette) IG 6b2cb95019ced2050a97a0d2 / TT 6b2cb951b187c1e57ca1546c. Primo commento da incollare a mano (testi in queue.json).
