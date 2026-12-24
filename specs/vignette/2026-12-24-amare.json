@@ -1,0 +1,511 @@
+{
+ "guida": "amare",
+ "speed": 1.1,
+ "ty": 250,
+ "cover": {
+  "z": 112,
+  "y": 330,
+  "title": "*Visualizzato.*\nUn minuto dopo: *crisi.*",
+  "sub": "intolleranza all'incertezza",
+  "scene": [
+   {
+    "k": "chat",
+    "x": 540,
+    "y": 1130,
+    "s": 1,
+    "h": 900,
+    "head": "Davide",
+    "status": "online",
+    "msgs": [
+     [
+      "me",
+      "Stasera cena da mia madre, vieni?",
+      "21:03",
+      1
+     ],
+     [
+      "me",
+      "Tutto ok?",
+      "21:05",
+      1
+     ]
+    ],
+    "draft": "Ok. Capito.",
+    "send": 1
+   }
+  ]
+ },
+ "battute": [
+  {
+   "say": "Visualizzato. Un minuto dopo, crisi. Alla fine, cosa scrivere.",
+   "cap": "*Visualizzato.* Un minuto dopo, *crisi.* Alla fine, *cosa scrivere.*",
+   "title": "*Visualizzato.*\nUn minuto dopo: *crisi.*",
+   "tz": 84,
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Davide",
+     "status": "online",
+     "avc": "#3c8ad0",
+     "msgs": [
+      [
+       "me",
+       "Stasera cena da mia madre, vieni?",
+       "21:03",
+       1
+      ]
+     ],
+     "mw": [
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Tutto ok? Se non vuoi venire, dimmelo. Ok. Capito.",
+   "cap": "*Tutto ok?* Se non vuoi venire, *dimmelo.* Ok. *Capito.*",
+   "title": "",
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Davide",
+     "status": "online",
+     "avc": "#3c8ad0",
+     "msgs": [
+      [
+       "me",
+       "Stasera cena da mia madre, vieni?",
+       "21:03",
+       1
+      ],
+      [
+       "me",
+       "Tutto ok?",
+       "21:05",
+       1
+      ],
+      [
+       "me",
+       "Se non vuoi venire dimmelo",
+       "21:06",
+       1
+      ],
+      [
+       "me",
+       "Ok. Capito.",
+       "21:07",
+       1
+      ]
+     ],
+     "mw": [
+      null,
+      0,
+      2,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Tre messaggi. Lui, zero.",
+   "cap": "*Tre messaggi.* Lui, *zero.*",
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Davide",
+     "status": "online",
+     "avc": "#3c8ad0",
+     "msgs": [
+      [
+       "me",
+       "Stasera cena da mia madre, vieni?",
+       "21:03",
+       1
+      ],
+      [
+       "me",
+       "Tutto ok?",
+       "21:05",
+       1
+      ],
+      [
+       "me",
+       "Se non vuoi venire dimmelo",
+       "21:06",
+       1
+      ],
+      [
+       "me",
+       "Ok. Capito.",
+       "21:07",
+       1
+      ]
+     ],
+     "mw": [
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "who": "lei",
+     "x": 170,
+     "s": 0.55,
+     "face": "panic",
+     "pose": "cheeks",
+     "look": -0.6,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "say": "Intolleranza all'incertezza: il silenzio sembra pericolo.",
+   "cap": "*Intolleranza all'incertezza:* il silenzio sembra *pericolo.*",
+   "sub": "intolleranza all'incertezza",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "worry",
+     "pose": "think",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 5,
+       "face": "panic",
+       "pose": "cheeks"
+      }
+     ]
+    },
+    {
+     "k": "siren",
+     "x": 760,
+     "y": 640,
+     "s": 1.2,
+     "w": 5
+    },
+    {
+     "k": "question",
+     "x": 780,
+     "y": 980,
+     "s": 1,
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Aspetti, o riscrivi? Scrivilo.",
+   "cap": "*Aspetti,* o *riscrivi?* Scrivilo.",
+   "title": "E *tu?*",
+   "sub": "",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 0.95,
+     "face": "think",
+     "pose": "shrug",
+     "look": 0,
+     "then": [
+      {
+       "w": 3,
+       "face": "smirk",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "sign",
+     "x": 235,
+     "y": 700,
+     "s": 1,
+     "text": "ASPETTO",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "sign",
+     "x": 845,
+     "y": 700,
+     "s": 1,
+     "text": "SCRIVO",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 440,
+     "s": 1,
+     "text": "Scrivilo *nei commenti*",
+     "z": 60,
+     "w": 3
+    }
+   ]
+  },
+  {
+   "say": "Colpo di scena: stavo guidando. Porto il dolce.",
+   "cap": "Colpo di *scena:* stavo *guidando.* Porto *il dolce.*",
+   "title": "Colpo di *scena:*",
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Davide",
+     "status": "sta scrivendo...",
+     "avc": "#3c8ad0",
+     "msgs": [
+      [
+       "me",
+       "Stasera cena da mia madre, vieni?",
+       "21:03",
+       1
+      ],
+      [
+       "me",
+       "Tutto ok?",
+       "21:05",
+       1
+      ],
+      [
+       "me",
+       "Se non vuoi venire dimmelo",
+       "21:06",
+       1
+      ],
+      [
+       "me",
+       "Ok. Capito.",
+       "21:07",
+       1
+      ],
+      [
+       "lui",
+       "Stavo guidando! Porto il dolce",
+       "21:31"
+      ]
+     ],
+     "mw": [
+      null,
+      null,
+      null,
+      null,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Attenzione: se non risponde mai, è un segnale.",
+   "cap": "*Attenzione:* se non risponde *mai,* è *un segnale.*",
+   "title": "Attenzione:",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "calm",
+     "pose": "hips",
+     "look": 0.6
+    },
+    {
+     "who": "amica",
+     "x": 760,
+     "s": 1.0,
+     "face": "smile",
+     "pose": "point",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 7,
+       "face": "suspect",
+       "pose": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Il consiglio: scrivi una volta. Poi telefono giù.",
+   "cap": "*Il consiglio:* scrivi *una volta.* Poi *telefono giù.*",
+   "title": "Il consiglio:",
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Davide",
+     "status": "online",
+     "avc": "#3c8ad0",
+     "msgs": [
+      [
+       "me",
+       "Stasera cena da mia madre, vieni?",
+       "21:03",
+       1
+      ]
+     ],
+     "mw": [
+      null
+     ],
+     "draft": "Fammi sapere quando puoi :)",
+     "dw": 1,
+     "send": 1
+    }
+   ]
+  },
+  {
+   "say": "Salvalo. Mandalo all'amica dei tre messaggi.",
+   "cap": "*Salvalo.* *Mandalo* all'amica dei *tre messaggi.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 290,
+     "s": 1.0,
+     "face": "smirk",
+     "pose": "shrug",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "happy",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "k": "save",
+     "x": 780,
+     "y": 640,
+     "s": 1.3
+    },
+    {
+     "k": "send",
+     "x": 790,
+     "y": 1000,
+     "s": 1.1,
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Per la guida, scrivimi Lìbera.",
+   "cap": "Per la guida, scrivimi *LIBERA.*",
+   "scene": [
+    {
+     "k": "guide",
+     "x": 720,
+     "y": 860,
+     "s": 1.25
+    },
+    {
+     "who": "lei",
+     "x": 270,
+     "s": 0.95,
+     "face": "happy",
+     "pose": "point",
+     "look": 0.7
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 420,
+     "s": 1,
+     "text": "Scrivimi *LIBERA* in DM",
+     "z": 78,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Segui: domani, il mi piace a un'altra.",
+   "cap": "*Segui:* domani, il *mi piace* a un'altra.",
+   "scene": [
+    {
+     "k": "profile",
+     "x": 540,
+     "y": 720,
+     "s": 1.15
+    },
+    {
+     "who": "lei",
+     "x": 190,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "wave",
+     "look": 0.6,
+     "z": 2
+    },
+    {
+     "who": "amica",
+     "x": 890,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "yay",
+     "look": -0.6,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "say": "Stavolta, un messaggio solo.",
+   "cap": "Stavolta, *un messaggio solo.*",
+   "title": "*Visualizzato.*\nUn minuto dopo: *crisi.*",
+   "tz": 84,
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Davide",
+     "status": "online",
+     "avc": "#3c8ad0",
+     "msgs": [
+      [
+       "me",
+       "Stasera cena da mia madre, vieni?",
+       "21:03",
+       1
+      ],
+      [
+       "me",
+       "Fammi sapere quando puoi :)",
+       "21:04",
+       1
+      ]
+     ],
+     "mw": [
+      null,
+      3
+     ]
+    }
+   ]
+  }
+ ]
+}

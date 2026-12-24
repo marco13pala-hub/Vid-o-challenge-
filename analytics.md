@@ -336,3 +336,28 @@ Andare: "Forse non ami lui. Ami non essere sola." SCELTO | "Meglio lui che il di
 ### Programmazione
 Buffer (verificati nella risposta: canale, orario, durata 30,4 / 30,8 / 30,6 s, thumbnailOffset 100, etichetta IA true su Instagram e TikTok, TikTok isBrandOrganic true):
 09:00 da Lui (chat) IG 6b2b67c326d3a0dbe56ee30e / TT 6b2b67c3c966e5f43c126f54 | 15:00 Amare IG 6b2b67d60e2d6912ecda1ad5 / TT 6b2b67d6a7f3c17585c35ef2 | 20:00 Andare IG 6b2b67d70e2d6912ecda1b2d / TT 6b2b67d7a7f3c17585c35ef4. Primo commento da incollare a mano (testi in queue.json).
+
+## 2026-12-24 (giro 07:10) - chat Amare, vignette da Lui e Andare, Instagram + TikTok
+### Dati (Buffer; metriche Instagram aggiornate al 23/12 alle 22:00 UTC, TikTok al 23/12 alle 11:30 UTC; ER = interazioni / visualizzazioni)
+- 23/12 Instagram (dati di 3-14 ore): da Lui chat "Scrivi auguri" 126 views, ER 0,88%, visione 8,5 s (28% di 30,4 s: la percentuale vista piu' alta dei reel da 30 s finora) | Amare vignette "Il cane della sua ex" 108 views, 0%, 4,6 s (15%) | Andare vignette "Ami non essere sola" 113 views, 0,96%, 5,2 s (17%). 0 commenti, 0 salvataggi, 0 condivisioni.
+- 23/12 TikTok: da Lui 203 views, 1 reazione, visione 4,2 s (dati di 3 ore); Amare e Andare ancora a zero perche' le metriche TikTok erano ferme alle 11:30 UTC (non e' un dato).
+- 21/12 maturi: Instagram Amare "Lui dorme" 346 views, 7,3 s; Andare chat "Scusa se esisto" 116 views, 5,9 s. TikTok: 720-728 views, 4,4-4,7 s.
+- Formati (Instagram): vignette n=17, visione media 7,7 s; chat n=2 (5,9 e 8,5 s): ancora IPOTESI, serve almeno 1 chat in piu'. Il primo segnale e' che la chat tiene bene in percentuale.
+- Commenti: ancora 0 su tutti i reel, su entrambi i canali.
+- Errore Buffer: il carosello TikTok del 21/12 resta in errore (problema noto di TikTok con le foto, status.buffer.com): non riprovato, i caroselli non si fanno piu'.
+- Non disponibili da Buffer: visite al profilo, nuovi follower, percentuale di salti, curva di ritenzione, DM.
+### Variabile del giorno (UNA per reel)
+- da Lui (vignette): trama "prima e dopo" (stessa scena rifatta bene). Riferimento: Andare 20/12 (7,7 s). Atteso: sopra 7 s.
+- Amare (chat): trama "POV di lei" con le spunte blu (nuove nel motore). Riferimento: chat da Lui 23/12 (8,5 s). Atteso: sopra 7 s.
+- Andare (vignette): trama "mito contro realta'". Atteso: sopra 7 s.
+### Ganci (5 per video; hookscore ig-reel tarato sull'inglese, solo riscontro: i tre scelti sono primi nel loro gruppo, 39-51)
+da Lui: "Lo incontri. Sorridi. Poi piangi in bagno." SCELTO | "Lo incontri a una festa. E torni sua in un minuto." | "Lo vedi al bar. Il cuore: ciao amore." | "Se lo incontri alle feste, ti serve una frase sola." | "Sorridi, ciao, tutto bene. Poi piangi in bagno."
+Amare: "Visualizzato. Un minuto dopo: crisi." SCELTO (nato come "alle 21:03 / alle 21:04", accorciato per stare nei 32 s) | "Due spunte blu. E tu scrivi un romanzo." | "Ha letto. Tu hai gia' scritto il suo addio." | "Spunte blu, nessuna risposta. Il tuo cervello: e' finita." | "Un minuto di silenzio. Tre messaggi tuoi."
+Andare: "L'hai lasciato quattro volte. Indovina la quinta." SCELTO | "Lo lasci a gennaio. Ci ritorni a febbraio." | "Torni da lui come al vecchio telefono rotto." | "Non torni per amore. Torni per abitudine." | "Hai gia' le valigie pronte. Da tre anni."
+### Controllo
+- Durate ffprobe sul -cop: da Lui 31,6 s, Amare 31,8 s, Andare 31,3 s (prime versioni 36,1 / 34,2 / 32,5 s: tagliate parole e rigenerate); 1080x1920 h264+aac; picco -1,7 / -1,8 / -1,6 dBFS. Fogli e un fotogramma ogni 2,5 s guardati; copertine a piena grandezza e a 270 px. Voce non ascoltata: controllati testo, velocita' (1.1) e livelli.
+- Corretti: cartello "SE... ALLORA" troppo piccolo, personaggino sopra i messaggi nella chat, telefono "rotto" illeggibile (ingrandito + cartello ROTTO), foglietto del consiglio troppo piccolo.
+- Promessa del gancio mantenuta: da Lui "la frase" -> "ciao, buone feste" e via dall'amica; Amare "cosa scrivere" -> un messaggio solo ("Fammi sapere quando puoi") e telefono giu'; Andare "la domanda" -> "cosa e' cambiato?".
+- Promesse Segui del 23/12 mantenute oggi (se lo incontri alle feste, spunta blu, perche' torni da lui). Da mantenere domani: da Lui = perche' a Capodanno ti manca di piu'; Amare = il mi piace a un'altra; Andare = perche' gli giustifichi tutto.
+- ig-human: 0 artefatti su copioni e didascalie; segnala solo "frasi di lunghezza uniforme" sui copioni, voluto (frasi corte per la voce). ig-caption: segnala "nessuna richiesta" perche' non legge l'italiano; la struttura della didascalia segue le regole di Marco.
+- Punteggi interni: da Lui 85, Amare 86, Andare 84.

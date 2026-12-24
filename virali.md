@@ -89,3 +89,8 @@ Meccanismi verificati oggi: sorveglianza dell'ex (Marshall 2012, PubMed 22946958
 
 ## 2026-12-23 - ricerca del giorno
 - Virlo, "Relationship storytime videos: What's Working (Nov 2026)" https://virlo.ai/tiktok-ideas/relationships/storytime : pagina commerciale con dati propri non pubblicati (2.897 video, 6/10-16/11/2026; "funziona" = almeno 2x le views abituali dell'account). Schemi indicati: gancio "frase shock" (hit rate dichiarato 35,4%), testo a schermo nel primo fotogramma (28,6%), voce fuori campo senza volto (40%, ma solo 180 video), mediana ~90 s per i video esplosi. Per noi: testo nel primo fotogramma e voce fuori campo ci sono gia'; la durata resta 28-32 s per regola di Marco. Non verificato in modo indipendente.
+
+## 2026-12-24 - ricerca del giorno
+- Virlo, "What's working in relationship explainer videos" (19/11/2026) https://virlo.ai/tiktok-ideas/relationships/explainers : dati propri non verificabili (942 explainer, 6/10-16/11/2026, 688 account; "funziona" = almeno 2x le views abituali dell'account, 28,6%). Ganci con promessa pratica ("come fare") 39% contro domanda 13%; scenario riconoscibile 33%; testo a schermo nel primo fotogramma 29,6%. Pagina commerciale: schema, non prova.
+Cosa applico oggi: gancio-scenario riconoscibile + promessa pratica esplicita nei primi 3 s ("Alla fine, la frase / cosa scrivere / la domanda"), testo del gancio a schermo dal fotogramma 0 (gia' cosi').
+Meccanismi verificati oggi: intenzioni di implementazione (NCI, Gollwitzer e Sheeran 2006: 94 studi, d=0,65), intolleranza all'incertezza (Simply Psychology, agg. 09/2026), bias dello status quo (Wikipedia, Samuelson e Zeckhauser 1988).

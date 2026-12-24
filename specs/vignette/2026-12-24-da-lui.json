@@ -1,0 +1,423 @@
+{
+ "guida": "da-lui",
+ "speed": 1.1,
+ "cover": {
+  "z": 112,
+  "y": 360,
+  "title": "Lo incontri. *Sorridi.*\nPoi piangi *in bagno.*",
+  "sub": "intenzione di implementazione",
+  "scene": [
+   {
+    "who": "lei",
+    "x": 290,
+    "s": 1.05,
+    "face": "cry",
+    "pose": "cheeks",
+    "look": 0.6
+   },
+   {
+    "who": "lui",
+    "x": 780,
+    "s": 1.0,
+    "face": "happy",
+    "pose": "wave",
+    "look": -0.6
+   }
+  ]
+ },
+ "battute": [
+  {
+   "say": "Lo incontri. Sorridi. Poi piangi in bagno. Alla fine, la frase.",
+   "cap": "Lo incontri. *Sorridi.* Poi piangi *in bagno.* Alla fine, *la frase.*",
+   "title": "Lo incontri. *Sorridi.*\nPoi piangi *in bagno.*",
+   "tz": 84,
+   "scene": [
+    {
+     "who": "lui",
+     "x": 780,
+     "s": 1.0,
+     "face": "happy",
+     "pose": "wave",
+     "look": -0.6
+    },
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "shock",
+     "pose": "idle",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 2,
+       "face": "smile",
+       "pose": "wave"
+      },
+      {
+       "w": 5,
+       "face": "cry",
+       "pose": "cheeks"
+      },
+      {
+       "w": 10,
+       "face": "think",
+       "pose": "pointup"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Prima. Lui: ciao! Tu: ho un gatto, corro.",
+   "cap": "*Prima.* Lui: *ciao!* Tu: ho un *gatto,* corro.",
+   "title": "*Prima:*",
+   "scene": [
+    {
+     "who": "lui",
+     "x": 780,
+     "s": 1.0,
+     "face": "smile",
+     "pose": "wave",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 4,
+       "face": "worry",
+       "pose": "idle"
+      }
+     ]
+    },
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "crazy",
+     "pose": "up",
+     "look": 0.6,
+     "talk": 1,
+     "then": [
+      {
+       "w": 7,
+       "face": "panic",
+       "pose": "yay"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Lui se ne va. Tu: gatto?",
+   "cap": "Lui *se ne va.* Tu: *gatto?*",
+   "scene": [
+    {
+     "who": "lui",
+     "x": 900,
+     "s": 0.8,
+     "face": "neutral",
+     "pose": "idle",
+     "look": 0.6,
+     "walk": 1
+    },
+    {
+     "who": "lei",
+     "x": 330,
+     "s": 1.0,
+     "face": "cry",
+     "pose": "cheeks",
+     "look": 0.4,
+     "then": [
+      {
+       "w": 5,
+       "face": "shock",
+       "pose": "think"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Intenzione di implementazione: un piano se, allora.",
+   "cap": "*Intenzione di implementazione:* un piano *se, allora.*",
+   "title": "",
+   "sub": "intenzione di implementazione",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "think",
+     "pose": "think",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 5,
+       "face": "smile",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "sign",
+     "x": 740,
+     "y": 720,
+     "s": 1,
+     "text": "SE lo vedo,\nALLORA...",
+     "z": 66,
+     "wd": 470,
+     "h": 280,
+     "bg": "#fff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "say": "Se lo vedi: saluti, o scappi? Scrivilo.",
+   "cap": "Se lo vedi: *saluti,* o *scappi?* Scrivilo.",
+   "title": "E *tu?*",
+   "sub": "",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 0.95,
+     "face": "think",
+     "pose": "shrug",
+     "look": 0,
+     "then": [
+      {
+       "w": 4,
+       "face": "smirk",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "sign",
+     "x": 235,
+     "y": 700,
+     "s": 1,
+     "text": "SALUTO",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "sign",
+     "x": 845,
+     "y": 700,
+     "s": 1,
+     "text": "SCAPPO",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 440,
+     "s": 1,
+     "text": "Scrivilo *nei commenti*",
+     "z": 60,
+     "w": 4
+    }
+   ]
+  },
+  {
+   "say": "Attenzione: non spegne cosa senti. Ti guida.",
+   "cap": "*Attenzione:* non spegne cosa *senti.* Ti *guida.*",
+   "title": "Attenzione:",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "calm",
+     "pose": "hips",
+     "look": 0.6
+    },
+    {
+     "who": "amica",
+     "x": 760,
+     "s": 1.0,
+     "face": "smile",
+     "pose": "point",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 6,
+       "face": "proud",
+       "pose": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Dopo. Se lo vedo: ciao, buone feste. Poi, dall'amica.",
+   "cap": "*Dopo.* Se lo vedo: *ciao, buone feste.* Poi, *dall'amica.*",
+   "title": "Il consiglio:",
+   "scene": [
+    {
+     "who": "lui",
+     "x": 900,
+     "s": 0.8,
+     "face": "neutral",
+     "pose": "wave",
+     "look": -0.6
+    },
+    {
+     "who": "lei",
+     "x": 520,
+     "s": 1.0,
+     "face": "calm",
+     "pose": "wave",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 8,
+       "face": "happy",
+       "pose": "hugl"
+      }
+     ]
+    },
+    {
+     "who": "amica",
+     "x": 190,
+     "s": 0.9,
+     "face": "happy",
+     "pose": "hug",
+     "look": 0.6,
+     "w": 8
+    }
+   ]
+  },
+  {
+   "say": "Salvalo. Mandalo all'amica della festa.",
+   "cap": "*Salvalo.* *Mandalo* all'amica *della festa.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 290,
+     "s": 1.0,
+     "face": "smirk",
+     "pose": "shrug",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "happy",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "k": "save",
+     "x": 780,
+     "y": 640,
+     "s": 1.3
+    },
+    {
+     "k": "send",
+     "x": 790,
+     "y": 1000,
+     "s": 1.1,
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Per la guida, scrivimi Lìbera.",
+   "cap": "Per la guida, scrivimi *LIBERA.*",
+   "scene": [
+    {
+     "k": "guide",
+     "x": 720,
+     "y": 860,
+     "s": 1.25
+    },
+    {
+     "who": "lei",
+     "x": 270,
+     "s": 0.95,
+     "face": "happy",
+     "pose": "point",
+     "look": 0.7
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 420,
+     "s": 1,
+     "text": "Scrivimi *LIBERA* in DM",
+     "z": 78,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Segui: domani, Capodanno senza di lui.",
+   "cap": "*Segui:* domani, *Capodanno* senza di lui.",
+   "scene": [
+    {
+     "k": "profile",
+     "x": 540,
+     "y": 720,
+     "s": 1.15
+    },
+    {
+     "who": "lei",
+     "x": 190,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "wave",
+     "look": 0.6,
+     "z": 2
+    },
+    {
+     "who": "amica",
+     "x": 890,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "yay",
+     "look": -0.6,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "say": "Lo incontri. Ciao, buone feste. Niente bagno.",
+   "cap": "Lo incontri. *Ciao, buone feste.* *Niente bagno.*",
+   "title": "Lo incontri. *Sorridi.*\nPoi piangi *in bagno.*",
+   "tz": 84,
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "proud",
+     "pose": "hips",
+     "look": 0.6
+    },
+    {
+     "who": "amica",
+     "x": 540,
+     "s": 0.8,
+     "face": "happy",
+     "pose": "yay",
+     "look": 0.3
+    },
+    {
+     "who": "lui",
+     "x": 860,
+     "s": 0.85,
+     "face": "shock",
+     "pose": "idle",
+     "look": -0.6
+    }
+   ]
+  }
+ ]
+}
