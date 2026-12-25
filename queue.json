@@ -1606,7 +1606,7 @@
    "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/cc365c72db4656cd448a98e27de011f5d3c81241/videos/2026-12-24-andare-cop.mp4"
   },
   {
-   "stato": "pronto, da programmare",
+   "stato": "programmato (Instagram + TikTok)",
    "isAiGenerated": "True",
    "data": "2026-12-25",
    "thumbnailOffset": "100",
@@ -1639,10 +1639,14 @@
    },
    "variabile_testata": "trama storia ironica con colpo di scena (ultimo vignette da Lui 24/12: prima e dopo)",
    "primo_commento": "A mezzanotte: SCRIVO o BRINDO? Una parola, nessuno giudica.",
-   "segui_domani": "perche' rileggi le vostre vecchie chat"
+   "segui_domani": "perche' rileggi le vostre vecchie chat",
+   "buffer_id": "6b2e0b873b7750b7ea6f7a20",
+   "buffer_id_tiktok": "6b2e0b871444d0e1aa2cc5b1",
+   "buffer_asset": "6b2e0b657a06cb8c397f84d3",
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/7da03366b03dd70fe8b88cb43a8df880d7859f35/videos/2026-12-25-da-lui-cop.mp4"
   },
   {
-   "stato": "pronto, da programmare",
+   "stato": "programmato (Instagram + TikTok)",
    "isAiGenerated": "True",
    "data": "2026-12-25",
    "thumbnailOffset": "100",
@@ -1675,10 +1679,14 @@
    },
    "variabile_testata": "trama frase sbagliata contro frase giusta (ultimo vignette Amare 23/12: mito contro realta')",
    "primo_commento": "Sincera: davanti a un like strano CHIEDI o CONTROLLI?",
-   "segui_domani": "perche' vuoi sapere sempre dov'e'"
+   "segui_domani": "perche' vuoi sapere sempre dov'e'",
+   "buffer_id": "6b2e0b873b7750b7ea6f7a21",
+   "buffer_id_tiktok": "6b2e0b881190b2fe8478bfc7",
+   "buffer_asset": "6b2e0b661f019993af958636",
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/7da03366b03dd70fe8b88cb43a8df880d7859f35/videos/2026-12-25-amare-cop.mp4"
   },
   {
-   "stato": "pronto, da programmare",
+   "stato": "programmato (Instagram + TikTok)",
    "isAiGenerated": "True",
    "data": "2026-12-25",
    "thumbnailOffset": "100",
@@ -1711,7 +1719,11 @@
    },
    "variabile_testata": "trama cosa direbbe un'amica dentro la chat (ultima chat 24/12 Amare: POV di lei; ultima chat Andare 21/12: frase sbagliata/giusta)",
    "primo_commento": "La scusa che gli hai trovato piu' spesso? Era stanco, il lavoro, o...?",
-   "segui_domani": "perche' ti bastano le briciole"
+   "segui_domani": "perche' ti bastano le briciole",
+   "buffer_id": "6b2e0b886a8dfd2bf7a7ca75",
+   "buffer_id_tiktok": "6b2e0b883b7750b7ea6f7a29",
+   "buffer_asset": "6b2e0b67ba3fcb910bbb75dc",
+   "url": "https://raw.githubusercontent.com/marco13pala-hub/Vid-o-challenge-/7da03366b03dd70fe8b88cb43a8df880d7859f35/videos/2026-12-25-andare-cop.mp4"
   }
  ]
 }

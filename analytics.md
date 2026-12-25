@@ -389,3 +389,6 @@ Andare: "Lui sbaglia. E tu, la sua avvocata." SCELTO | "Ha dimenticato il tuo co
 - Promesse Segui del 24/12 mantenute oggi (Capodanno, il mi piace a un'altra, perche' gli giustifichi tutto). Da mantenere domani: da Lui (chat) = perche' rileggi le vostre vecchie chat; Amare (vignette) = perche' vuoi sapere sempre dov'e'; Andare (vignette) = perche' ti bastano le briciole.
 - ig-human: 0 artefatti su copioni e didascalie; segnala "frasi di lunghezza uniforme" e VOICE basso (misura le contrazioni inglesi): voluto/non applicabile. ig-caption: "nessuna richiesta" perche' non legge l'italiano; la struttura segue le regole di Marco.
 - Punteggi interni: da Lui 85, Amare 84, Andare 86.
+### Programmazione
+Buffer (verificati nella risposta: canale, orario, durata 31,5 / 31,5 / 31,6 s, thumbnailOffset 100, etichetta IA true su Instagram e TikTok, TikTok isBrandOrganic true):
+09:00 da Lui (vignette) IG 6b2e0b873b7750b7ea6f7a20 / TT 6b2e0b871444d0e1aa2cc5b1 | 15:00 Amare (vignette) IG 6b2e0b873b7750b7ea6f7a21 / TT 6b2e0b881190b2fe8478bfc7 | 20:00 Andare (chat) IG 6b2e0b886a8dfd2bf7a7ca75 / TT 6b2e0b883b7750b7ea6f7a29. Primo commento da incollare a mano (testi in queue.json).
