@@ -25,6 +25,7 @@ Aggiornato ogni giorno dall'agente (vedi LEARNING.md). Stato: IPOTESI = pochi da
 10. Primo commento: Buffer lo rifiuta su questo piano (09/12): preparare il testo e passarlo a Marco. Stato: dato verificato.
 
 ## Test in corso
+- 25/12: chat Andare con trama 'cosa direbbe un'amica'; vignette da Lui storia con colpo di scena, Amare frase sbagliata/giusta. Formati: chat n=3 media 7,4 s contro vignette 30 s n=13 media 6,0 s, views simili: IPOTESI (25/12).
 - 24/12: chat Amare (POV di lei, spunte blu), vignette da Lui prima/dopo e Andare mito/realta'. Primo segnale chat: 8,5 s (28%) il 23/12 contro 4,6-5,2 s delle vignette dello stesso giorno (n=1, dati di poche ore): IPOTESI.
 - 23/12: niente caroselli (Marco 22/12). Chat da Lui con trama a colpo di scena; vignette Amare mito/realta', Andare 'cosa direbbe un'amica'. TikTok: views 2x Instagram ma visione dimezzata (n=10): IPOTESI.
 - 21/12: primo carosello (da Lui) e primo reel chat (Andare): nessun confronto finche' non ci sono 3 contenuti per formato. Vignette (Amare): trama prima/dopo, nome del meccanismo al secondo 7-8. Atteso: visione media sopra 7 s.

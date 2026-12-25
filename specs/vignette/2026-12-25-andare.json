@@ -1,0 +1,543 @@
+{
+ "guida": "andare",
+ "speed": 1.1,
+ "ty": 250,
+ "cover": {
+  "z": 112,
+  "y": 330,
+  "title": "Lui sbaglia.\nE tu, *la sua avvocata.*",
+  "sub": "attribuzione esterna",
+  "scene": [
+   {
+    "k": "chat",
+    "x": 540,
+    "y": 1130,
+    "s": 1,
+    "h": 900,
+    "head": "Giulia",
+    "status": "online",
+    "avc": "#e0734f",
+    "msgs": [
+     [
+      "me",
+      "Non è venuto alla cena",
+      "20:41",
+      1
+     ],
+     [
+      "me",
+      "Era stanco",
+      "20:41",
+      1
+     ],
+     [
+      "me",
+      "E il lavoro lo stressa",
+      "20:42",
+      1
+     ],
+     [
+      "me",
+      "E la luna era storta",
+      "20:42",
+      1
+     ],
+     [
+      "lui",
+      "Terza scusa in un minuto",
+      "20:43"
+     ]
+    ]
+   }
+  ]
+ },
+ "battute": [
+  {
+   "say": "Lui sbaglia. Tu, la sua avvocata. Alla fine, la domanda.",
+   "cap": "Lui *sbaglia.* Tu, *la sua avvocata.* Alla fine, *la domanda.*",
+   "title": "Lui sbaglia.\nE tu, *la sua avvocata.*",
+   "tz": 84,
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Giulia",
+     "status": "online",
+     "avc": "#e0734f",
+     "msgs": [
+      [
+       "me",
+       "Non è venuto alla cena",
+       "20:41",
+       1
+      ]
+     ],
+     "mw": [
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Non è venuto. Era stanco. Il lavoro. La luna.",
+   "cap": "Non è venuto. Era *stanco.* Il *lavoro.* La *luna.*",
+   "title": "",
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Giulia",
+     "status": "online",
+     "avc": "#e0734f",
+     "msgs": [
+      [
+       "me",
+       "Non è venuto alla cena",
+       "20:41",
+       1
+      ],
+      [
+       "me",
+       "Era stanco",
+       "20:41",
+       1
+      ],
+      [
+       "me",
+       "E il lavoro lo stressa",
+       "20:42",
+       1
+      ],
+      [
+       "me",
+       "E la luna era storta",
+       "20:42",
+       1
+      ]
+     ],
+     "mw": [
+      null,
+      3,
+      5,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Giulia: terza scusa.",
+   "cap": "Giulia: *terza scusa.*",
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Giulia",
+     "status": "sta scrivendo...",
+     "avc": "#e0734f",
+     "msgs": [
+      [
+       "me",
+       "Non è venuto alla cena",
+       "20:41",
+       1
+      ],
+      [
+       "me",
+       "Era stanco",
+       "20:41",
+       1
+      ],
+      [
+       "me",
+       "E il lavoro lo stressa",
+       "20:42",
+       1
+      ],
+      [
+       "me",
+       "E la luna era storta",
+       "20:42",
+       1
+      ],
+      [
+       "lui",
+       "Terza scusa in un minuto",
+       "20:43"
+      ]
+     ],
+     "mw": [
+      null,
+      null,
+      null,
+      null,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Attribuzione esterna: è colpa della situazione.",
+   "cap": "*Attribuzione esterna:* è colpa *della situazione.*",
+   "sub": "attribuzione esterna",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "think",
+     "pose": "think",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "smile",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "sign",
+     "x": 750,
+     "y": 700,
+     "s": 1,
+     "text": "COLPA DI:\nstanchezza\nlavoro\nluna",
+     "z": 68,
+     "wd": 460,
+     "h": 390,
+     "w": 3
+    }
+   ]
+  },
+  {
+   "say": "Lo giustifichi, o glielo dici? Scrivilo.",
+   "cap": "Lo *giustifichi,* o *glielo dici?* Scrivilo.",
+   "title": "E *tu?*",
+   "sub": "",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 0.95,
+     "face": "think",
+     "pose": "shrug",
+     "look": 0,
+     "then": [
+      {
+       "w": 5,
+       "face": "smirk",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "sign",
+     "x": 235,
+     "y": 700,
+     "s": 1,
+     "text": "GIUSTIFICO",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "sign",
+     "x": 845,
+     "y": 700,
+     "s": 1,
+     "text": "GLIELO DICO",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 440,
+     "s": 1,
+     "text": "Scrivilo *nei commenti*",
+     "z": 60,
+     "w": 5
+    }
+   ]
+  },
+  {
+   "say": "Giulia: e se Luca lo facesse a me? Lo lascerei.",
+   "cap": "Giulia: e se *Luca lo facesse a me?* *Lo lascerei.*",
+   "title": "Colpo di *scena:*",
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Giulia",
+     "status": "online",
+     "avc": "#e0734f",
+     "msgs": [
+      [
+       "me",
+       "Non è venuto alla cena",
+       "20:41",
+       1
+      ],
+      [
+       "me",
+       "Era stanco",
+       "20:41",
+       1
+      ],
+      [
+       "me",
+       "E il lavoro lo stressa",
+       "20:42",
+       1
+      ],
+      [
+       "me",
+       "E la luna era storta",
+       "20:42",
+       1
+      ],
+      [
+       "lui",
+       "Terza scusa in un minuto",
+       "20:43"
+      ],
+      [
+       "lui",
+       "E se Luca lo facesse a me?",
+       "20:44"
+      ]
+     ],
+     "mw": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      1
+     ],
+     "draft": "Lo lascerei subito",
+     "dw": 8,
+     "send": 1
+    }
+   ]
+  },
+  {
+   "say": "Attenzione: a volte è vera. Sempre, no.",
+   "cap": "*Attenzione:* a volte *è vera.* Sempre, *no.*",
+   "title": "Attenzione:",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "calm",
+     "pose": "hips",
+     "look": 0.6
+    },
+    {
+     "who": "amica",
+     "x": 760,
+     "s": 1.0,
+     "face": "smile",
+     "pose": "point",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 4,
+       "face": "suspect",
+       "pose": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Il consiglio: chiediti: lo perdonerei a un'amica?",
+   "cap": "*Il consiglio:* chiediti: *lo perdonerei* a un'amica?",
+   "title": "Il consiglio:",
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Giulia",
+     "status": "online",
+     "avc": "#e0734f",
+     "msgs": [
+      [
+       "me",
+       "Non è venuto alla cena",
+       "20:41",
+       1
+      ],
+      [
+       "lui",
+       "E se Luca lo facesse a me?",
+       "20:44"
+      ]
+     ],
+     "mw": [
+      null,
+      null
+     ],
+     "draft": "E se lo facesse a Giulia?",
+     "dw": 2,
+     "send": 1
+    }
+   ]
+  },
+  {
+   "say": "Salvalo. Mandalo all'amica più sincera.",
+   "cap": "*Salvalo.* *Mandalo* all'amica *più sincera.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 290,
+     "s": 1.0,
+     "face": "smirk",
+     "pose": "shrug",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "happy",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "k": "save",
+     "x": 780,
+     "y": 640,
+     "s": 1.3
+    },
+    {
+     "k": "send",
+     "x": 790,
+     "y": 1000,
+     "s": 1.1,
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Per la guida, scrivimi Lìbera.",
+   "cap": "Per la guida, scrivimi *LIBERA.*",
+   "scene": [
+    {
+     "k": "guide",
+     "x": 720,
+     "y": 860,
+     "s": 1.25
+    },
+    {
+     "who": "lei",
+     "x": 270,
+     "s": 0.95,
+     "face": "happy",
+     "pose": "point",
+     "look": 0.7
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 420,
+     "s": 1,
+     "text": "Scrivimi *LIBERA* in DM",
+     "z": 78,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Segui: domani, perché ti bastano le briciole.",
+   "cap": "*Segui:* domani, perché ti bastano *le briciole.*",
+   "scene": [
+    {
+     "k": "profile",
+     "x": 540,
+     "y": 720,
+     "s": 1.15
+    },
+    {
+     "who": "lei",
+     "x": 190,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "wave",
+     "look": 0.6,
+     "z": 2
+    },
+    {
+     "who": "amica",
+     "x": 890,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "yay",
+     "look": -0.6,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "say": "Lui sbaglia. Niente arringa.",
+   "cap": "Lui *sbaglia.* *Niente arringa.*",
+   "title": "Lui sbaglia.\nE tu, *la sua avvocata.*",
+   "tz": 84,
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Giulia",
+     "status": "online",
+     "avc": "#e0734f",
+     "msgs": [
+      [
+       "me",
+       "Non è venuto alla cena",
+       "20:41",
+       1
+      ],
+      [
+       "me",
+       "Stavolta glielo dico",
+       "20:45",
+       1
+      ],
+      [
+       "lui",
+       "Brava",
+       "20:45"
+      ]
+     ],
+     "mw": [
+      null,
+      1,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "coda": 0.6
+}

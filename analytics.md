@@ -364,3 +364,28 @@ Andare: "L'hai lasciato quattro volte. Indovina la quinta." SCELTO | "Lo lasci a
 ### Programmazione
 Buffer (verificati nella risposta: canale, orario, durata 31,6 / 31,8 / 31,3 s, thumbnailOffset 100, etichetta IA true su Instagram e TikTok, TikTok isBrandOrganic true):
 09:00 da Lui (vignette) IG 6b2cb937f3f624c49fc0e1c2 / TT 6b2cb93dfbf01ead73f44fb6 | 15:00 Amare (chat) IG 6b2cb950b187c1e57ca1546a / TT 6b2cb950f4651c6202db7679 | 20:00 Andare (vignette) IG 6b2cb95019ced2050a97a0d2 / TT 6b2cb951b187c1e57ca1546c. Primo commento da incollare a mano (testi in queue.json).
+
+## 2026-12-25 (giro 07:10) - chat Andare, vignette da Lui e Amare, Instagram + TikTok
+### Dati (Buffer; metriche Instagram aggiornate al 24/12 alle 21:00 UTC, TikTok al 24/12 alle 10:32 UTC; ER = interazioni / visualizzazioni)
+- 24/12 Instagram (dati di 2-13 ore): da Lui vignette "Lo incontri" 156 views, ER 0,68%, visione 6,5 s (20%) | Amare chat "Visualizzato" 118 views, 0%, 7,7 s (24%) | Andare vignette "L'hai lasciato quattro volte" 124 views, ER 1,77%, 5,9 s (19%). 0 commenti, 0 salvataggi, 0 condivisioni.
+- 24/12 TikTok: da Lui 277 views, 5 reazioni, 5,3 s (dati di 2 ore); Amare e Andare a zero perche' le metriche TikTok erano ferme alle 10:32 UTC (non e' un dato).
+- 23/12 TikTok maturi: da Lui chat 511 views, 3,8 s | Amare 716 views, 3,4 s | Andare 699 views, 21 reazioni (ER 3%), 3,8 s. Instagram 23/12 invariato (126-128 / 108 / 113 views).
+- Formati (Instagram, reel da 30-32 s): chat n=3 (5,9 / 8,5 / 7,7 s, media 7,4 s, circa 24%) contro vignette dal 18/12 n=13 (media 6,0 s, circa 19%). Primo confronto possibile: la chat tiene di piu' in secondi, ma le views sono simili (116-128 contro 108-1.160). IPOTESI (n=3), da confermare.
+- Commenti: ancora 0 su tutti i reel, su entrambi i canali.
+- Errore Buffer: solo il vecchio carosello TikTok del 21/12 (problema noto di TikTok con le foto), oltre le 48 ore: niente da riprovare.
+- Non disponibili da Buffer: visite al profilo, nuovi follower, percentuale di salti, curva di ritenzione, DM.
+### Variabile del giorno (UNA per reel)
+- da Lui (vignette): trama "storia ironica con colpo di scena" (batteria all'1% a mezzanotte). Riferimento: Andare 20/12 (7,7 s). Atteso: sopra 6,5 s.
+- Amare (vignette): trama "frase sbagliata contro frase giusta". Atteso: sopra 6 s.
+- Andare (chat): trama "cosa direbbe un'amica" dentro la chat (mai usata in chat). Riferimento: chat 23/12 (8,5 s). Atteso: sopra 7,4 s.
+### Ganci (5 per video)
+da Lui: "Dieci, nove, otto. Pensi a lui." SCELTO (nato come "...E tu pensi a lui", accorciato per stare nei 32 s) | "Mezzanotte. Tutti si baciano. Tu pensi a lui." | "Buon anno a tutti. Tranne al tuo cuore." | "Il conto alla rovescia. E nella testa: lui." | "Capodanno: il giorno in cui ti manca di piu'."
+Amare: "Un cuoricino suo. Tre ore tue." SCELTO | "Un mi piace. E tu prepari il processo." | "Ha messo like a lei. Tu: indagine federale." | "Lui mette like. Tu metti l'interrogatorio." | "Un like a un'altra: ti sale tutto?"
+Andare: "Lui sbaglia. E tu, la sua avvocata." SCELTO | "Ha dimenticato il tuo compleanno. Tu: era stanco." | "Era stanco. Era il lavoro. Era la luna." | "Gli trovi una scusa prima che la trovi lui." | "Sei la sua avvocata. Gratis."
+### Controllo
+- Durate ffprobe sul -cop: da Lui 31,5 s, Amare 31,5 s, Andare 31,6 s (prime versioni 36,6 / 36,4 / 38,2 s: tagliate parole, coda 0,6 s, rigenerate); 1080x1920 h264+aac; picco -1,8 / -1,5 / -1,7 dBFS. Fogli e un fotogramma ogni 2,5 s guardati; copertine a piena grandezza e a 270 px. Voce non ascoltata: controllati testo, velocita' (1.1) e livelli.
+- Corretti: tazza sopra la testa dell'amica (tolta), stelle sopra il titolo in copertina, post di Chiara troppo piccolo e sopra il titolo in copertina, nuvoletta e cartello 2026|2027 troppo piccoli, cartello COLPA DI ingrandito, freccia inutile tolta.
+- Promessa del gancio mantenuta: da Lui "cosa fare a mezzanotte" -> usa il confine, lui resta nell'anno vecchio; Amare "la frase" -> "Quel like mi ha punta. Parliamone?"; Andare "la domanda" -> "lo perdonerei a un'amica?".
+- Promesse Segui del 24/12 mantenute oggi (Capodanno, il mi piace a un'altra, perche' gli giustifichi tutto). Da mantenere domani: da Lui (chat) = perche' rileggi le vostre vecchie chat; Amare (vignette) = perche' vuoi sapere sempre dov'e'; Andare (vignette) = perche' ti bastano le briciole.
+- ig-human: 0 artefatti su copioni e didascalie; segnala "frasi di lunghezza uniforme" e VOICE basso (misura le contrazioni inglesi): voluto/non applicabile. ig-caption: "nessuna richiesta" perche' non legge l'italiano; la struttura segue le regole di Marco.
+- Punteggi interni: da Lui 85, Amare 84, Andare 86.
