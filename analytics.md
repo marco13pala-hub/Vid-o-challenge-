@@ -418,3 +418,6 @@ Andare: "Tre briciole che scambi per amore." SCELTO (gancio a numero/lista, mai 
 - Promesse Segui del 25/12 mantenute oggi (vecchie chat, sapere dov'e', briciole). Da mantenere domani: da Lui (vignette) = perche' tieni ancora le sue foto; Amare (chat) = perche' ti agita la sua collega; Andare (vignette) = perche' non chiedi di piu'.
 - ig-human: 0 artefatti su copioni e didascalie; segnala "frasi di lunghezza uniforme" (voluto, frasi corte per la voce) e il muro di 5 hashtag (portati a 4). ig-caption: "nessuna richiesta" perche' non legge l'italiano; struttura secondo le regole di Marco.
 - Punteggi interni: da Lui 86, Amare 85, Andare 85.
+### Programmazione
+Buffer (verificati nella risposta: canale, orario, durata 31,7 / 31,3 / 30,5 s, thumbnailOffset 100, etichetta IA true su Instagram e TikTok, TikTok isBrandOrganic true):
+09:00 da Lui (chat) IG 6b2f5c7d6a8dfd2bf717704b / TT 6b2f5c856a8dfd2bf7177227 | 15:00 Amare (vignette) IG 6b2f5c989150bd720a8edf89 / TT 6b2f5c989150bd720a8edf98 | 20:00 Andare (vignette) IG 6b2f5c9920526577bba99d1e / TT 6b2f5c992b0a87107421d58f. Primo commento da incollare a mano (testi in queue.json).
