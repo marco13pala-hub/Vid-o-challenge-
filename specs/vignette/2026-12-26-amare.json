@@ -1,0 +1,451 @@
+{
+ "guida": "amare",
+ "speed": 1.1,
+ "ty": 250,
+ "cover": {
+  "z": 104,
+  "y": 330,
+  "title": "POV: *Dove sei?*\nE adesso? *E adesso?*",
+  "sub": "illusione di controllo",
+  "scene": [
+   {
+    "who": "lei",
+    "x": 290,
+    "s": 1.05,
+    "face": "worry",
+    "pose": "phone",
+    "hold": "phone",
+    "look": 0.5
+   },
+   {
+    "k": "phone",
+    "x": 770,
+    "y": 1000,
+    "s": 1.35,
+    "head": "Andrea",
+    "msgs": [
+     [
+      "me",
+      "Dove sei?"
+     ],
+     [
+      "lui",
+      "Al bar"
+     ],
+     [
+      "me",
+      "E adesso?"
+     ],
+     [
+      "lui",
+      "Al bar"
+     ],
+     [
+      "me",
+      "E adesso?"
+     ]
+    ]
+   }
+  ]
+ },
+ "battute": [
+  {
+   "say": "Dove sei? E adesso? E adesso? Alla fine, perché lo fai.",
+   "cap": "*Dove sei?* E adesso? *E adesso?* Alla fine, *perché lo fai.*",
+   "title": "POV: *Dove sei?*\nE adesso? *E adesso?*",
+   "tz": 80,
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "worry",
+     "pose": "phone",
+     "hold": "phone",
+     "look": 0.5,
+     "then": [
+      {
+       "w": 4,
+       "face": "panic"
+      }
+     ]
+    },
+    {
+     "k": "phone",
+     "id": "p",
+     "x": 760,
+     "y": 820,
+     "s": 1.25,
+     "head": "Andrea",
+     "msgs": [
+      [
+       "me",
+       "Dove sei?"
+      ],
+      [
+       "me",
+       "E adesso?"
+      ],
+      [
+       "me",
+       "E adesso?"
+      ]
+     ],
+     "mw": [
+      0,
+      2,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Lui: al bar. Dopo: al bar. Dopo ancora: al bar.",
+   "cap": "Lui: *al bar.* Dopo: *al bar.* Dopo ancora: *al bar.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "lui",
+     "x": 300,
+     "s": 1.0,
+     "face": "neutral",
+     "pose": "phone",
+     "hold": "phone",
+     "look": 0.5,
+     "then": [
+      {
+       "w": 4,
+       "face": "tired"
+      },
+      {
+       "w": 7,
+       "face": "smirk",
+       "pose": "shrug"
+      }
+     ]
+    },
+    {
+     "k": "phone",
+     "id": "p",
+     "x": 760,
+     "y": 820,
+     "s": 1.25,
+     "head": "Andrea",
+     "msgs": [
+      [
+       "lui",
+       "Al bar"
+      ],
+      [
+       "lui",
+       "Al bar"
+      ],
+      [
+       "lui",
+       "Sempre al bar"
+      ]
+     ],
+     "mw": [
+      1,
+      4,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Tu respiri. Per quattro minuti.",
+   "cap": "Tu *respiri.* Per *quattro minuti.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "calm",
+     "pose": "idle",
+     "look": 0.5,
+     "then": [
+      {
+       "w": 3,
+       "face": "worry",
+       "pose": "phone",
+       "hold": "phone"
+      }
+     ]
+    },
+    {
+     "k": "clock",
+     "x": 760,
+     "y": 720,
+     "s": 1.1,
+     "v": 4,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Si chiama illusione di controllo: sapere dov'è sembra proteggerti.",
+   "cap": "Si chiama *illusione di controllo:* sapere dov'è *sembra* proteggerti.",
+   "title": "",
+   "sub": "illusione di controllo",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "think",
+     "pose": "think",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 7,
+       "face": "suspect",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "lock",
+     "x": 760,
+     "y": 720,
+     "s": 1.2,
+     "w": 3
+    }
+   ]
+  },
+  {
+   "say": "Tu chiedi, o aspetti che ti scriva? Scrivilo.",
+   "cap": "Tu *chiedi,* o *aspetti* che ti scriva? Scrivilo.",
+   "title": "E *tu?*",
+   "sub": "",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 0.95,
+     "face": "think",
+     "pose": "shrug",
+     "look": 0,
+     "then": [
+      {
+       "w": 6,
+       "face": "smirk",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "sign",
+     "x": 235,
+     "y": 700,
+     "s": 1,
+     "text": "CHIEDO",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "sign",
+     "x": 845,
+     "y": 700,
+     "s": 1,
+     "text": "ASPETTO",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 440,
+     "s": 1,
+     "text": "Scrivilo *nei commenti*",
+     "z": 60,
+     "w": 6
+    }
+   ]
+  },
+  {
+   "say": "Attenzione: se lo pretendi, non è amore. È controllo.",
+   "cap": "*Attenzione:* se lo *pretendi,* non è amore. È *controllo.*",
+   "title": "Attenzione:",
+   "sub": "",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "shock",
+     "pose": "point",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 5,
+       "face": "worry",
+       "pose": "idle"
+      }
+     ]
+    },
+    {
+     "who": "amica",
+     "x": 760,
+     "s": 1.0,
+     "face": "suspect",
+     "pose": "up",
+     "look": -0.6
+    }
+   ]
+  },
+  {
+   "say": "Il consiglio: prima di scrivergli, chiediti: di cosa ho paura?",
+   "cap": "*Il consiglio:* prima di scrivergli, chiediti: *di cosa ho paura?*",
+   "title": "Il consiglio:",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "think",
+     "pose": "think",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 6,
+       "face": "calm",
+       "pose": "write"
+      }
+     ]
+    },
+    {
+     "k": "paper",
+     "x": 760,
+     "y": 720,
+     "s": 2.0,
+     "text": "Di cosa\nho paura?",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "say": "Salvalo. Mandalo all'amica col telefono in mano.",
+   "cap": "*Salvalo.* *Mandalo* all'amica col *telefono in mano.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 290,
+     "s": 1.0,
+     "face": "smirk",
+     "pose": "shrug",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "happy",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "k": "save",
+     "x": 780,
+     "y": 640,
+     "s": 1.3
+    },
+    {
+     "k": "send",
+     "x": 790,
+     "y": 1000,
+     "s": 1.1,
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Per la guida, scrivimi Lìbera.",
+   "cap": "Per la guida, scrivimi *LIBERA.*",
+   "scene": [
+    {
+     "k": "guide",
+     "x": 720,
+     "y": 860,
+     "s": 1.25
+    },
+    {
+     "who": "lei",
+     "x": 270,
+     "s": 0.95,
+     "face": "happy",
+     "pose": "point",
+     "look": 0.7
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 420,
+     "s": 1,
+     "text": "Scrivimi *LIBERA* in DM",
+     "z": 78,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Segui: domani, perché ti agita la sua collega.",
+   "cap": "*Segui:* domani, perché ti agita *la sua collega.*",
+   "scene": [
+    {
+     "k": "profile",
+     "x": 540,
+     "y": 720,
+     "s": 1.15
+    },
+    {
+     "who": "lei",
+     "x": 190,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "wave",
+     "look": 0.6,
+     "z": 2
+    },
+    {
+     "who": "amica",
+     "x": 890,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "yay",
+     "look": -0.6,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "say": "Dove sei? Qui. Con me.",
+   "cap": "*Dove sei?* Qui. *Con me.*",
+   "title": "POV: *Dove sei?*\nE adesso? *E adesso?*",
+   "tz": 80,
+   "scene": [
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 1.0,
+     "face": "proud",
+     "pose": "heart",
+     "look": 0
+    },
+    {
+     "k": "hearts",
+     "x": 540,
+     "y": 520,
+     "s": 0.9,
+     "w": 3
+    }
+   ]
+  }
+ ],
+ "coda": 0.6
+}
