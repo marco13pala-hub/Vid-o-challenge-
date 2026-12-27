@@ -421,3 +421,31 @@ Andare: "Tre briciole che scambi per amore." SCELTO (gancio a numero/lista, mai 
 ### Programmazione
 Buffer (verificati nella risposta: canale, orario, durata 31,7 / 31,3 / 30,5 s, thumbnailOffset 100, etichetta IA true su Instagram e TikTok, TikTok isBrandOrganic true):
 09:00 da Lui (chat) IG 6b2f5c7d6a8dfd2bf717704b / TT 6b2f5c856a8dfd2bf7177227 | 15:00 Amare (vignette) IG 6b2f5c989150bd720a8edf89 / TT 6b2f5c989150bd720a8edf98 | 20:00 Andare (vignette) IG 6b2f5c9920526577bba99d1e / TT 6b2f5c992b0a87107421d58f. Primo commento da incollare a mano (testi in queue.json).
+
+## 2026-12-27 (giro 07:10) - chat Amare, vignette da Lui e Andare, Instagram + TikTok
+### Dati (Buffer; metriche Instagram aggiornate al 26/12 alle 19:01 UTC, TikTok al 26/12 alle 08:36 UTC; ER = interazioni / visualizzazioni)
+- NOVITA': Amare 25/12 vignette "Un cuoricino suo. Tre ore tue." (frase sbagliata contro frase giusta, like a un'altra) e' salito a 1.112 views, reach 1.000, 12 reazioni, 2 salvataggi, visione 7,1 s (23%): il migliore dal 17/12 e il terzo sopra le 1.100 views. I tre sopra 1.100 sono tutti di gelosia/coppia con un gesto concreto nel gancio. IPOTESI (n=3).
+- 26/12 Instagram (dati di 5-11 ore): da Lui chat "Rileggi la chat" 116 views, 0%, 5,5 s (17%) | Amare vignette "Dove sei? E adesso?" 120 views, ER 0,94%, 3,6 s (12%: la visione piu' bassa dei reel da 30 s) | Andare vignette "Tre briciole" ancora senza metriche.
+- 26/12 TikTok: metriche ferme al 26/12 alle 08:36 UTC (da Lui 247 views, 3,4 s dopo 30 minuti; Amare e Andare a zero): non e' un dato.
+- 25/12 maturati: Instagram da Lui 252 views (6,0 s, 1 salvataggio), Andare chat 115 views (4,4 s). TikTok 25/12: 611-742 views, 2,7-3,8 s: il tetto di circa 750 views resta.
+- Formati (Instagram, 30-32 s): chat n=5 (8,5 / 7,5 / 4,4 / 5,5 s + 5,9 del 21/12) media 6,4 s; vignette dal 23/12 n=8 media 5,7 s, ma le vignette fanno tutte le views alte (443 e 1.112). Ipotesi: la chat trattiene un po' di piu', le vignette si diffondono di piu'. Correlazione, n piccoli.
+- Ipotesi sul calo del 26/12 Amare (3,6 s): gancio fatto di sole domande ripetute, senza un oggetto o un gesto riconoscibile. Il 25/12 (1.112 views) aveva un gesto concreto (il cuoricino) e un numero (tre ore).
+- Commenti: ancora 0 su tutti i reel, su entrambi i canali. Salvataggi: 3 in tre giorni (2 Amare 25/12, 1 da Lui 25/12). Condivisioni: 0.
+- Errori Buffer: solo il vecchio carosello TikTok del 21/12 (problema noto di TikTok con le foto), oltre le 48 ore: niente da riprovare.
+- Non disponibili da Buffer: visite al profilo, nuovi follower, percentuale di salti, curva di ritenzione, DM.
+### Variabile del giorno (UNA per reel)
+- da Lui (vignette): trama "cosa direbbe un'amica" (prima volta per da Lui in vignette). Riferimento: Amare 25/12 (7,1 s, 1.112 views). Atteso: sopra 6 s.
+- Amare (chat): trama "prima e dopo" dentro la chat (stessa chat rifatta bene) + messaggi piu' grandi. Riferimento: chat 23/12 (8,5 s). Atteso: sopra 6,4 s (media chat).
+- Andare (vignette): trama "storia ironica con colpo di scena" (lui risponde "ok, resto a casa"). Riferimento: Andare 24/12 (6,1 s, 443 views). Atteso: sopra 6 s.
+- Tutti e tre i ganci hanno un gesto o un oggetto concreto (dito su Elimina, la collega, il figurati) per la lezione del 25-26/12.
+### Ganci (5 per video)
+da Lui: "Il dito su Elimina. Da quaranta minuti." SCELTO | "Ottocento foto di lui. Non ne cancelli una." | "Elimina? Annulla. Elimina? Annulla." | "Non tieni le foto per lui. Le tieni per paura." | "Cancella le sue foto. Il dito non si muove."
+Amare: "La collega è simpatica. Tu senti: ti lascio." SCELTO | "Ha nominato la collega. Tu hai già un film." | "Una collega. Tre domande. Zero prove." | "Ride con la collega. Tu prepari l'interrogatorio." (stessa struttura del 25/12, scartato) | "Lei è solo una collega. Il tuo cervello: certo."
+Andare: "Volevi chiedere di più. Hai chiesto scusa." SCELTO | "Vuoi una cosa. Dici: figurati, non importa." | "Il tuo compleanno. E dici: non serve che vieni." | "Chiedi poco per non sembrare troppo." | "Figurati, tranquillo. E poi piangi in macchina." (struttura del 24/12, scartato)
+### Controllo
+- Durate ffprobe sul -cop: da Lui 31,1 s, Amare 31,6 s, Andare 31,5 s (prime versioni dal foglio 34,6 / 35,4 / 36,9 s; da Lui renderizzato a 32,1 s e rifatto togliendo "Ottocento foto"); 1080x1920 h264+aac; picco -1,7 dBFS su tutti, musica 16-18 dB sotto la voce. Fogli e un fotogramma ogni 2,5 s guardati; copertine a piena grandezza e a 270 px. Voce non ascoltata: controllati testo, velocita' (1.1) e livelli.
+- Corretti: bilancia girata male e tagliata a destra, cestino e cartelli troppo piccoli, fumetti troppo piccoli (Andare), lei piccola sopra il messaggio "che ho fatto" (spostata), bozza del consiglio illeggibile (diventata messaggio inviato), messaggi della chat ingranditi (mz 64), cestino sopra la polaroid e fumetto sopra l'etichetta nelle copertine.
+- Promessa del gancio mantenuta: da Lui "come sbloccarlo" -> tienine tre, il resto in una cartella nascosta; Amare "cosa rispondere" -> "Ahah, cosa ti ha detto?"; Andare "la frase giusta" -> "per me conta, vieni?".
+- Promesse Segui del 26/12 mantenute oggi (le sue foto, la sua collega, perche' non chiedi di piu'). Da mantenere domani (28/12: chat Andare, vignette da Lui e Amare): da Lui = perche' stare meglio ti fa sentire in colpa; Amare = perche' ti agiti se lui esce con gli amici; Andare (chat) = perche' ti scusi anche quando hai ragione.
+- ig-human: 0 artefatti su copioni e didascalie; segnala solo "frasi di lunghezza uniforme" (voluto, frasi corte per la voce) e VOICE basso (misura le contrazioni inglesi). ig-caption: "nessuna richiesta" perche' non legge l'italiano; struttura secondo le regole di Marco.
+- Punteggi interni: da Lui 85, Amare 86, Andare 84.

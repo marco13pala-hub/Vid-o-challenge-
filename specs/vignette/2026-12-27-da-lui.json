@@ -1,0 +1,474 @@
+{
+ "guida": "da-lui",
+ "speed": 1.1,
+ "ty": 250,
+ "coda": 0.6,
+ "cover": {
+  "z": 108,
+  "y": 330,
+  "title": "Il dito su *Elimina.*\nDa *quaranta minuti.*",
+  "sub": "avversione alla perdita",
+  "scene": [
+   {
+    "who": "lei",
+    "x": 290,
+    "s": 1.05,
+    "face": "worry",
+    "pose": "phone",
+    "hold": "phone",
+    "look": 0.5
+   },
+   {
+    "k": "photo",
+    "x": 770,
+    "y": 900,
+    "s": 1.25,
+    "people": [
+     {
+      "who": "lei",
+      "x": -60,
+      "y": 0,
+      "face": "happy",
+      "pose": "hug",
+      "s": 0.42
+     },
+     {
+      "who": "lui",
+      "x": 60,
+      "y": 0,
+      "face": "happy",
+      "pose": "hugl",
+      "s": 0.42
+     }
+    ],
+    "label": "847 foto"
+   },
+   {
+    "k": "bin",
+    "x": 830,
+    "y": 1430,
+    "s": 0.8
+   }
+  ]
+ },
+ "battute": [
+  {
+   "say": "Il dito su Elimina. Da quaranta minuti. Alla fine, come sbloccarlo.",
+   "cap": "Il dito su *Elimina.* Da *quaranta minuti.* Alla fine, come *sbloccarlo.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "worry",
+     "pose": "phone",
+     "hold": "phone",
+     "look": 0.5,
+     "then": [
+      {
+       "w": 8,
+       "face": "think",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "photo",
+     "id": "f",
+     "x": 760,
+     "y": 760,
+     "s": 1.25,
+     "people": [
+      {
+       "who": "lei",
+       "x": -60,
+       "y": 0,
+       "face": "happy",
+       "pose": "hug",
+       "s": 0.42
+      },
+      {
+       "who": "lui",
+       "x": 60,
+       "y": 0,
+       "face": "happy",
+       "pose": "hugl",
+       "s": 0.42
+      }
+     ],
+     "label": "847 foto"
+    },
+    {
+     "k": "clock",
+     "x": 900,
+     "y": 1150,
+     "s": 0.6,
+     "v": 40,
+     "w": 4
+    }
+   ],
+   "title": "Il dito su *Elimina.*\nDa *quaranta minuti.*",
+   "tz": 84
+  },
+  {
+   "say": "Elimina? Annulla. Elimina? Annulla.",
+   "cap": "*Elimina?* Annulla. *Elimina?* Annulla.",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "panic",
+     "pose": "phone",
+     "hold": "phone",
+     "look": 0.5,
+     "then": [
+      {
+       "w": 1,
+       "face": "shock"
+      },
+      {
+       "w": 3,
+       "face": "panic"
+      }
+     ]
+    },
+    {
+     "k": "bin",
+     "x": 770,
+     "y": 950,
+     "s": 1.7,
+     "w": 0
+    },
+    {
+     "k": "sign",
+     "x": 770,
+     "y": 560,
+     "s": 1,
+     "text": "ANNULLA",
+     "z": 70,
+     "wd": 380,
+     "h": 150,
+     "bg": "#fff",
+     "w": 1
+    }
+   ],
+   "title": ""
+  },
+  {
+   "say": "L'amica: ma non lo odiavi?",
+   "cap": "*L'amica:* ma non *lo odiavi?*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "shy",
+     "pose": "phone",
+     "hold": "phone",
+     "look": 0.6
+    },
+    {
+     "who": "amica",
+     "x": 770,
+     "s": 1.0,
+     "face": "suspect",
+     "pose": "hips",
+     "look": -0.6,
+     "walk": 1,
+     "then": [
+      {
+       "w": 2,
+       "face": "shock",
+       "pose": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Si chiama avversione alla perdita. Perdere pesa il doppio.",
+   "cap": "Si chiama *avversione alla perdita.* Perdere pesa *il doppio.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 220,
+     "s": 1.0,
+     "face": "think",
+     "pose": "think",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 6,
+       "face": "sad",
+       "pose": "shrug"
+      }
+     ]
+    },
+    {
+     "k": "balance",
+     "x": 690,
+     "y": 800,
+     "s": 1.05,
+     "l": [
+      "perdere"
+     ],
+     "r": [
+      "tenere"
+     ],
+     "tilt": 1,
+     "w": 2
+    }
+   ],
+   "sub": "avversione alla perdita"
+  },
+  {
+   "say": "Tu le cancelli, o le tieni? Scrivilo.",
+   "cap": "Tu le *cancelli,* o le *tieni?* Scrivilo.",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 0.95,
+     "face": "think",
+     "pose": "shrug",
+     "look": 0,
+     "then": [
+      {
+       "w": 4,
+       "face": "smirk",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "sign",
+     "x": 235,
+     "y": 700,
+     "s": 1,
+     "text": "CANCELLO",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "sign",
+     "x": 845,
+     "y": 700,
+     "s": 1,
+     "text": "TENGO",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 440,
+     "s": 1,
+     "text": "Scrivilo *nei commenti*",
+     "z": 60,
+     "w": 4
+    }
+   ],
+   "title": "E *tu?*"
+  },
+  {
+   "say": "Attenzione: tenerle va bene. Guardarle ogni sera, no.",
+   "cap": "*Attenzione:* tenerle *va bene.* Guardarle *ogni sera,* no.",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "calm",
+     "pose": "hips",
+     "look": 0.6
+    },
+    {
+     "who": "amica",
+     "x": 760,
+     "s": 1.0,
+     "face": "smile",
+     "pose": "point",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 6,
+       "face": "suspect",
+       "pose": "up"
+      }
+     ]
+    }
+   ],
+   "title": "Attenzione:"
+  },
+  {
+   "say": "Il consiglio: tienine tre. Le altre, in una cartella nascosta.",
+   "cap": "*Il consiglio:* tienine *tre.* Le altre, in una *cartella nascosta.*",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 290,
+     "s": 1.0,
+     "face": "happy",
+     "pose": "give",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 4,
+       "face": "proud",
+       "pose": "hips"
+      }
+     ]
+    },
+    {
+     "k": "lock",
+     "x": 770,
+     "y": 1000,
+     "s": 1.3,
+     "w": 5
+    },
+    {
+     "k": "sign",
+     "x": 770,
+     "y": 600,
+     "s": 1,
+     "text": "TIENI 3 FOTO",
+     "z": 62,
+     "wd": 420,
+     "h": 150,
+     "bg": "#fff",
+     "w": 2
+    }
+   ],
+   "title": "Il consiglio:"
+  },
+  {
+   "say": "Salvalo. Mandalo all'amica delle ottocento foto.",
+   "cap": "*Salvalo.* *Mandalo* all'amica delle *ottocento foto.*",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 290,
+     "s": 1.0,
+     "face": "smirk",
+     "pose": "shrug",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "happy",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "k": "save",
+     "x": 780,
+     "y": 640,
+     "s": 1.3
+    },
+    {
+     "k": "send",
+     "x": 790,
+     "y": 1000,
+     "s": 1.1,
+     "w": 1
+    }
+   ],
+   "title": ""
+  },
+  {
+   "say": "Per la guida, scrivimi Lìbera.",
+   "cap": "Per la guida, scrivimi *LIBERA.*",
+   "scene": [
+    {
+     "k": "guide",
+     "x": 720,
+     "y": 860,
+     "s": 1.25
+    },
+    {
+     "who": "lei",
+     "x": 270,
+     "s": 0.95,
+     "face": "happy",
+     "pose": "point",
+     "look": 0.7
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 420,
+     "s": 1,
+     "text": "Scrivimi *LIBERA* in DM",
+     "z": 78,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Segui: domani, perché stare meglio ti fa sentire in colpa.",
+   "cap": "*Segui:* domani, perché stare *meglio* ti fa sentire *in colpa.*",
+   "scene": [
+    {
+     "k": "profile",
+     "x": 540,
+     "y": 720,
+     "s": 1.15
+    },
+    {
+     "who": "lei",
+     "x": 190,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "wave",
+     "look": 0.6,
+     "z": 2
+    },
+    {
+     "who": "amica",
+     "x": 890,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "yay",
+     "look": -0.6,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "say": "Il dito su Elimina? No. Su nascondi.",
+   "cap": "Il dito su *Elimina?* No. Su *nascondi.*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "proud",
+     "pose": "phone",
+     "hold": "phone",
+     "look": 0.5
+    },
+    {
+     "k": "lock",
+     "x": 770,
+     "y": 860,
+     "s": 1.0
+    },
+    {
+     "k": "check",
+     "x": 770,
+     "y": 520,
+     "s": 0.8,
+     "w": 4
+    }
+   ],
+   "title": "Il dito su *Elimina.*\nDa *quaranta minuti.*",
+   "tz": 84
+  }
+ ]
+}
