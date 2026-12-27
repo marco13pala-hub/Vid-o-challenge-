@@ -449,3 +449,6 @@ Andare: "Volevi chiedere di più. Hai chiesto scusa." SCELTO | "Vuoi una cosa. D
 - Promesse Segui del 26/12 mantenute oggi (le sue foto, la sua collega, perche' non chiedi di piu'). Da mantenere domani (28/12: chat Andare, vignette da Lui e Amare): da Lui = perche' stare meglio ti fa sentire in colpa; Amare = perche' ti agiti se lui esce con gli amici; Andare (chat) = perche' ti scusi anche quando hai ragione.
 - ig-human: 0 artefatti su copioni e didascalie; segnala solo "frasi di lunghezza uniforme" (voluto, frasi corte per la voce) e VOICE basso (misura le contrazioni inglesi). ig-caption: "nessuna richiesta" perche' non legge l'italiano; struttura secondo le regole di Marco.
 - Punteggi interni: da Lui 85, Amare 86, Andare 84.
+### Programmazione
+Buffer (verificati nella risposta: canale, orario, durata 31,1 / 31,6 / 31,5 s, thumbnailOffset 100, etichetta IA true su Instagram e TikTok, TikTok isBrandOrganic true):
+09:00 da Lui (vignette) IG 6b30ae063b7750b7ea54899f / TT 6b30ae076a8dfd2bf78f1c15 | 15:00 Amare (chat) IG 6b30ae1a3b7750b7ea549556 / TT 6b30ae1ac0bef71c69160fe8 | 20:00 Andare (vignette) IG 6b30ae1b37f76de5f0cb1d70 / TT 6b30ae1b3b7750b7ea5497f1. Primo commento da incollare a mano (testi in queue.json).
