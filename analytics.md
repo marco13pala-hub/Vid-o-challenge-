@@ -481,3 +481,6 @@ Andare: "Ti ha dato buca lui. E chiedi scusa tu." SCELTO | "Quaranta minuti ad a
 - Promesse Segui del 27/12 mantenute oggi. Da mantenere domani (29/12: chat da Lui, vignette Amare e Andare): da Lui (chat) = cosa rispondergli se ti scrive a Capodanno; Amare = perche' controlli a che ora era online; Andare = perche' pensi prima a cosa vuole lui.
 - ig-human: 0 artefatti; punteggio 45-54 (misura segnali dell'inglese). ig-caption: segnala "nessuna richiesta" perche' non legge l'italiano; struttura secondo le regole di Marco.
 - Punteggi interni: da Lui 84, Amare 86, Andare 84.
+### Programmazione
+Buffer (verificati nella risposta: canale, orario, durata 31,4 / 30,9 / 31,7 s, thumbnailOffset 100, etichetta IA true su Instagram e TikTok, TikTok isBrandOrganic true):
+09:00 da Lui (vignette) IG 6b31ff57d04507edc8cd07fb / TT 6b31ff6f65381f754b8f323c | 15:00 Amare (vignette) IG 6b31ff6fd04507edc8cd0fc4 / TT 6b31ff70d04507edc8cd0fc6 | 20:00 Andare (chat) IG 6b31ff70463a1e3678be8cf8 / TT 6b31ff70da623337d27b75ba. Primo commento da incollare a mano (testi in queue.json).
