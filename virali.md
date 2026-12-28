@@ -110,3 +110,9 @@ Meccanismi verificati oggi: ruminazione (Psychology Today 04/2024, Tran e Joorma
 - Gelosia ansiosa contro reattiva (Buunk 1997): https://research.rug.nl/en/publications/personality-birth-order-and-attachment-styles-as-related-to-vario/ -> schema "gelosia senza un fatto: separare cosa so da cosa immagino".
 - Teoria del sociometro: https://sk.sagepub.com/ency/edvol/embed/humanrelationships/chpt/sociometer-theory -> schema "non chiedi perche' temi di valere poco".
 - Schema proprio (dati veri, non di terzi): i 3 reel sopra 1.100 views hanno un gesto concreto nel gancio ("Dici no", "Ti dice ti amo", "Un cuoricino suo"). Nessun reel di terzi verificato oggi: niente numeri inventati.
+
+## 2026-12-28 (lunedi': skill ig-viral)
+La skill chiede di leggere 6-12 account con un browser e calcolare views / mediana dell'account: in questo giro cloud non c'e' un browser ne' accesso a Instagram, quindi niente tabella di outlier e nessun numero inventato. Ricerca con WebSearch:
+- Virlo, "What worked on TikTok and Instagram: week of November 30, 2026" https://virlo.ai/trending-on-tiktok-this-week/2026-11-30 : pagina commerciale, 1.419.763 TikTok al 07/12/2026; "hit rate" = quota con un loro "Virality Score" di 18 o piu' (non definito). POV setup 33,3% (53.490 video), cliffhanger 33,2%, curiosita' 32,4%, frase shock 32,4%, scenario riconoscibile 31%, domanda 26,7%, story tease 25,6%, promessa "come fare" 19,8%. Differenze piccole: schema, non prova. Conferma il nostro dato: ganci di sole domande sotto la media.
+Cosa applico oggi: ganci-scenario concreti con paradosso (cena, calcetto, buca), niente gancio a domanda.
+Meccanismi verificati oggi: ragionamento emotivo (Psychology Tools, 21/09/2026), strategie di iperattivazione (Simply Psychology, agg. 17/09/2026), autosilenziamento (Carrillo 2022, UC Berkeley, da Jack 1991). Catastrofizzazione nelle relazioni (Psychology Today, N. Walsh 06/2025) annotata per un prossimo reel con esempio nuovo.

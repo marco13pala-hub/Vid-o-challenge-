@@ -452,3 +452,32 @@ Andare: "Volevi chiedere di più. Hai chiesto scusa." SCELTO | "Vuoi una cosa. D
 ### Programmazione
 Buffer (verificati nella risposta: canale, orario, durata 31,1 / 31,6 / 31,5 s, thumbnailOffset 100, etichetta IA true su Instagram e TikTok, TikTok isBrandOrganic true):
 09:00 da Lui (vignette) IG 6b30ae063b7750b7ea54899f / TT 6b30ae076a8dfd2bf78f1c15 | 15:00 Amare (chat) IG 6b30ae1a3b7750b7ea549556 / TT 6b30ae1ac0bef71c69160fe8 | 20:00 Andare (vignette) IG 6b30ae1b37f76de5f0cb1d70 / TT 6b30ae1b3b7750b7ea5497f1. Primo commento da incollare a mano (testi in queue.json).
+
+## 2026-12-28 (giro 07:10, lunedi') - chat Andare, vignette da Lui e Amare, Instagram + TikTok
+### Dati (Buffer; Instagram aggiornato al 27/12 alle 18:01 UTC, TikTok al 27/12 alle 07:38 UTC; ER = Eng. Rate di Buffer)
+- 27/12 Instagram (dati di 4-10 ore): Amare chat "La collega è simpatica" 175 views, 6 reazioni, ER 4,0%, visione 7,1 s (22%): la chat migliore dal 23/12 per ER | da Lui vignette "Il dito su Elimina" 127 views, 4,9 s | Andare vignette ancora senza metriche.
+- 26/12 maturati: Andare "Tre briciole" 314 views, 5,7 s; Amare "Dove sei?" 120 views, 3,6 s (resta la visione piu' bassa); da Lui chat 116 views, 5,5 s.
+- TikTok 23-26/12: 513-753 views a reel, visione 2,6-4,2 s; 27/12 ancora a zero (metriche ferme al 27/12 07:38 UTC). Il tetto di circa 750 views resta.
+- Formati Instagram (learn.py, tutti i reel): vignette n=24 visione media 7,1 s, ER mediano 1,17%; chat n=6 (questa colonna conta solo le righe gia' etichettate) 6,5 s, ER mediano 0,43%. Le views alte restano tutte vignette (1.112, 443, 314). IPOTESI.
+- Commenti: 0 su tutti i reel, su entrambi i canali. Salvataggi: 3 in tutta la settimana. Condivisioni: 0.
+- Errori Buffer: solo il vecchio carosello TikTok del 21/12 (problema noto di TikTok con le foto), oltre le 48 ore.
+- Non disponibili da Buffer: visite al profilo, nuovi follower, percentuale di salti, curva di ritenzione, DM.
+### Revisione settimanale (21-27/12)
+- Il gancio con un gesto o un oggetto concreto + numero resta l'unico schema sopra le 1.000 views (Amare 25/12 "Un cuoricino suo. Tre ore tue."); i ganci di sole domande vanno peggio (Amare 26/12, 3,6 s).
+- La visione media e' ferma tra 3,6 e 7,5 s (12-24% di un reel da 31 s): l'obiettivo del 50% e' lontano. Commenti fermi a zero nonostante la domanda A/B.
+- Oggi tutti e tre i ganci hanno gesto + numero o paradosso concreto (cena, sette messaggi, buca).
+### Variabile del giorno (UNA per reel)
+- da Lui (vignette): trama "mito contro realta'" (ultima vignette da Lui: cosa direbbe un'amica). Riferimento: da Lui 24/12 (6,2 s). Atteso: sopra 6 s.
+- Amare (vignette): trama "storia ironica con colpo di scena" (ultima vignette Amare: POV di lei). Riferimento: Amare 25/12 (7,1 s, 1.112 views). Atteso: sopra 6 s.
+- Andare (chat): trama "frase sbagliata contro frase giusta" in chat (ultima chat Andare: cosa direbbe un'amica). Riferimento: chat Amare 27/12 (7,1 s). Atteso: sopra 6,5 s.
+### Ganci (5 per video; hookscore.py della skill ig-reel e' tarato sull'inglese: tutti 30-39, non usato per scegliere)
+da Lui: "Ridi a una cena. E ti senti una traditrice." SCELTO | "Stai bene. E ti senti in colpa." | "Una serata bella. Poi: come ho potuto?" | "Se sto bene, non lo amavo? Falso." | "Ridi con le amiche. Poi ti fermi."
+Amare: "Lui va a calcetto. Tu mandi sette messaggi." SCELTO | "Esce con gli amici. Tu esci di testa." | "Due ore di calcetto. Ventitré notifiche tue." | "Ti scrive ok. E il cervello: è finita." | "Va a calcetto. Tu fai l'investigatrice."
+Andare: "Ti ha dato buca lui. E chiedi scusa tu." SCELTO | "Quaranta minuti ad aspettarlo. Tu scrivi: scusa." (struttura del 27/12 da Lui, scartato) | "Ha sbagliato lui. Tu: scusa se ti stresso." | "Hai ragione. Scrivi comunque: scusa." | "Scusa se esisto, versione chat."
+### Controllo
+- Durate ffprobe sul -cop: da Lui 31,4 s, Amare 30,9 s, Andare 31,7 s (prime versioni dal foglio 35,1 / 37,8 / 35,3 s: tagliate battute e parole, voce sempre 1.1). 1080x1920 con audio; picco -1,6/-1,7 dBFS, musica 16-17 dB sotto la voce. Fogli e un fotogramma ogni 2,5 s guardati; copertine a piena grandezza e a 270 px. Voce non ascoltata: controllati testo, velocita' e livelli.
+- Corretti: telefono e biglietto d'addio troppo piccoli, polaroid con una testa tagliata, nuvola della copertina da Lui sotto l'etichetta, telefono della copertina Amare attaccato all'etichetta.
+- Promessa del gancio mantenuta: da Lui "cosa dirti" -> "è un'emozione, non un fatto"; Amare "quello giusto" -> "Divertiti, ci sentiamo dopo"; Andare "la frase giusta" -> "Ci sono rimasta male. Avvisami".
+- Promesse Segui del 27/12 mantenute oggi. Da mantenere domani (29/12: chat da Lui, vignette Amare e Andare): da Lui (chat) = cosa rispondergli se ti scrive a Capodanno; Amare = perche' controlli a che ora era online; Andare = perche' pensi prima a cosa vuole lui.
+- ig-human: 0 artefatti; punteggio 45-54 (misura segnali dell'inglese). ig-caption: segnala "nessuna richiesta" perche' non legge l'italiano; struttura secondo le regole di Marco.
+- Punteggi interni: da Lui 84, Amare 86, Andare 84.
