@@ -1,0 +1,460 @@
+{
+ "guida": "da-lui",
+ "speed": 1.1,
+ "ty": 250,
+ "coda": 0.6,
+ "cover": {
+  "z": 104,
+  "y": 330,
+  "title": "Tre mesi di *silenzio.*\nPoi: *buon anno.*",
+  "sub": "rinforzo intermittente",
+  "scene": [
+   {
+    "k": "chat",
+    "x": 540,
+    "y": 1060,
+    "s": 1,
+    "h": 700,
+    "head": "Matteo",
+    "status": "online",
+    "avc": "#4f7fc4",
+    "mz": 64,
+    "msgs": [
+     [
+      "me",
+      "Mi manchi",
+      "03/10",
+      1
+     ],
+     [
+      "lui",
+      "Ho bisogno di spazio",
+      "03/10"
+     ],
+     [
+      "lui",
+      "Buon anno ❤️",
+      "00:03"
+     ]
+    ],
+    "draft": "Anche a te!! Mi sei mancato"
+   }
+  ]
+ },
+ "battute": [
+  {
+   "say": "Tre mesi di silenzio. Poi: buon anno. Alla fine, cosa rispondere.",
+   "cap": "Tre mesi di *silenzio.* Poi: *buon anno.* Alla fine, *cosa rispondere.*",
+   "title": "Tre mesi di *silenzio.*\nPoi: *buon anno.*",
+   "tz": 84,
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Matteo",
+     "status": "online",
+     "avc": "#4f7fc4",
+     "msgs": [
+      [
+       "me",
+       "Mi manchi",
+       "03/10",
+       1
+      ],
+      [
+       "lui",
+       "Ho bisogno di spazio",
+       "03/10"
+      ],
+      [
+       "lui",
+       "Buon anno ❤️",
+       "00:03"
+      ]
+     ],
+     "mw": [
+      null,
+      null,
+      4
+     ],
+     "mz": 64
+    }
+   ]
+  },
+  {
+   "say": "Tu scrivi già un poema.",
+   "cap": "Tu scrivi già *un poema.*",
+   "title": "",
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Matteo",
+     "status": "online",
+     "avc": "#4f7fc4",
+     "msgs": [
+      [
+       "me",
+       "Mi manchi",
+       "03/10",
+       1
+      ],
+      [
+       "lui",
+       "Ho bisogno di spazio",
+       "03/10"
+      ],
+      [
+       "lui",
+       "Buon anno ❤️",
+       "00:03"
+      ]
+     ],
+     "mw": [
+      null,
+      null,
+      null
+     ],
+     "mz": 64,
+     "draft": "Anche a te!! Mi sei mancato tanto",
+     "dw": 1
+    }
+   ]
+  },
+  {
+   "say": "L'amica: fermati. Si chiama rinforzo intermittente.",
+   "cap": "L'amica: *fermati.* Si chiama *rinforzo intermittente.*",
+   "title": "L'amica:",
+   "sub": "rinforzo intermittente",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 290,
+     "s": 1.0,
+     "face": "angry",
+     "pose": "up",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "suspect",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "k": "slot",
+     "x": 760,
+     "y": 820,
+     "s": 1.5,
+     "label": "AUGURI",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "say": "Un premio ogni tanto, come una slot. E tu giochi ancora.",
+   "cap": "Un *premio* ogni tanto, come una *slot.* E tu *giochi ancora.*",
+   "title": "",
+   "sub": "",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "crazy",
+     "pose": "cheeks",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 6,
+       "face": "tired",
+       "pose": "idle"
+      }
+     ]
+    },
+    {
+     "k": "slot",
+     "x": 760,
+     "y": 820,
+     "s": 1.5,
+     "label": "ANCORA",
+     "win": 1
+    }
+   ]
+  },
+  {
+   "say": "Tu rispondi, o lasci lì? Scrivilo.",
+   "cap": "Tu *rispondi,* o *lasci lì?* Scrivilo.",
+   "title": "E *tu?*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 0.95,
+     "face": "think",
+     "pose": "shrug",
+     "look": 0,
+     "then": [
+      {
+       "w": 4,
+       "face": "smirk",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "sign",
+     "x": 235,
+     "y": 700,
+     "s": 1,
+     "text": "RISPONDO",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "sign",
+     "x": 845,
+     "y": 700,
+     "s": 1,
+     "text": "LASCIO LÌ",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 440,
+     "s": 1,
+     "text": "Scrivilo *nei commenti*",
+     "z": 60,
+     "w": 4
+    }
+   ]
+  },
+  {
+   "say": "Attenzione: rispondere si può. Riaprire la porta, no.",
+   "cap": "*Attenzione:* rispondere *si può.* Riaprire la porta, *no.*",
+   "title": "Attenzione:",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "think",
+     "pose": "think",
+     "look": 0.6
+    },
+    {
+     "k": "door",
+     "x": 760,
+     "y": 820,
+     "s": 1.4,
+     "open": 0,
+     "w": 4
+    }
+   ]
+  },
+  {
+   "say": "Il consiglio: buon anno anche a te. Punto.",
+   "cap": "*Il consiglio:* buon anno *anche a te.* *Punto.*",
+   "title": "Il consiglio:",
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Matteo",
+     "status": "online",
+     "avc": "#4f7fc4",
+     "msgs": [
+      [
+       "me",
+       "Mi manchi",
+       "03/10",
+       1
+      ],
+      [
+       "lui",
+       "Ho bisogno di spazio",
+       "03/10"
+      ],
+      [
+       "lui",
+       "Buon anno ❤️",
+       "00:03"
+      ],
+      [
+       "me",
+       "Buon anno anche a te.",
+       "00:41",
+       2
+      ]
+     ],
+     "mw": [
+      null,
+      null,
+      null,
+      2
+     ],
+     "mz": 64
+    }
+   ]
+  },
+  {
+   "say": "Salvalo. Mandalo all'amica che aspetta mezzanotte.",
+   "cap": "*Salvalo.* *Mandalo* all'amica che aspetta *mezzanotte.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 290,
+     "s": 1.0,
+     "face": "smirk",
+     "pose": "shrug",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "happy",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "k": "save",
+     "x": 780,
+     "y": 640,
+     "s": 1.3
+    },
+    {
+     "k": "send",
+     "x": 790,
+     "y": 1000,
+     "s": 1.1,
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Per la guida, scrivimi Lìbera.",
+   "cap": "Per la guida, scrivimi *LIBERA.*",
+   "scene": [
+    {
+     "k": "guide",
+     "x": 720,
+     "y": 860,
+     "s": 1.25
+    },
+    {
+     "who": "lei",
+     "x": 270,
+     "s": 0.95,
+     "face": "happy",
+     "pose": "point",
+     "look": 0.7
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 420,
+     "s": 1,
+     "text": "Scrivimi *LIBERA* in DM",
+     "z": 78,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Segui: domani, perché a gennaio ti manca di più.",
+   "cap": "*Segui:* domani, perché a gennaio *ti manca di più.*",
+   "scene": [
+    {
+     "k": "profile",
+     "x": 540,
+     "y": 720,
+     "s": 1.15
+    },
+    {
+     "who": "lei",
+     "x": 190,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "wave",
+     "look": 0.6,
+     "z": 2
+    },
+    {
+     "who": "amica",
+     "x": 890,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "yay",
+     "look": -0.6,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "say": "Tre mesi di silenzio? Buon anno. Punto.",
+   "cap": "Tre mesi di *silenzio?* Buon anno. *Punto.*",
+   "title": "Tre mesi di *silenzio.*\nPoi: *buon anno.*",
+   "tz": 84,
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Matteo",
+     "status": "ultimo accesso alle 00:42",
+     "avc": "#4f7fc4",
+     "msgs": [
+      [
+       "me",
+       "Mi manchi",
+       "03/10",
+       1
+      ],
+      [
+       "lui",
+       "Ho bisogno di spazio",
+       "03/10"
+      ],
+      [
+       "lui",
+       "Buon anno ❤️",
+       "00:03"
+      ],
+      [
+       "me",
+       "Buon anno anche a te.",
+       "00:41",
+       2
+      ]
+     ],
+     "mw": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "mz": 64
+    }
+   ]
+  }
+ ]
+}

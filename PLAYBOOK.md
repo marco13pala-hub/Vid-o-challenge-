@@ -25,6 +25,7 @@ Aggiornato ogni giorno dall'agente (vedi LEARNING.md). Stato: IPOTESI = pochi da
 10. Primo commento: Buffer lo rifiuta su questo piano (09/12): preparare il testo e passarlo a Marco. Stato: dato verificato.
 
 ## Test in corso
+- 29/12: chat da Lui 'cosa direbbe un'amica' (amica e slot in scena), vignette Amare 'prima e dopo' con orario nel gancio, vignette Andare 'POV di lei'. Dato nuovo: chat Amare 27/12 maturata a 298 views, 8,3 s, ER 5,3%, 2 salvataggi (migliore chat); primo share TikTok (chat Andare 28/12). Commenti ancora 0. Stato: IPOTESI (29/12).
 - 28/12: vignette da Lui 'mito contro realta'', vignette Amare 'storia con colpo di scena', chat Andare 'frase sbagliata/giusta'. Dato nuovo: chat Amare 27/12 ER 4,0% e 7,1 s nelle prime ore (la chat migliore per ER). Ganci di sola domanda sotto la media anche in dati di terzi (Virlo, 07/12/2026). Stato: IPOTESI (28/12).
 - 27/12: vignette da Lui 'cosa direbbe un'amica', chat Amare 'prima e dopo', vignette Andare 'storia con colpo di scena'. Dato nuovo: Amare 25/12 (gancio con gesto concreto + numero, 'Un cuoricino suo. Tre ore tue.') a 1.112 views e 7,1 s; Amare 26/12 (gancio di sole domande) 3,6 s. Ipotesi: nel gancio serve un gesto o oggetto concreto, non solo domande. Stato: IPOTESI (27/12).
 - 26/12: chat da Lui mito/realta'; vignette Amare POV di lei, Andare lista 3 segnali (prima volta). Formati Instagram: chat n=4 circa 7 s contro vignette n=6 dal 23/12 5,7 s, ma le vignette prendono piu' views: IPOTESI (26/12). TikTok fermo a 700-750 views a reel.

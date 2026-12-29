@@ -116,3 +116,9 @@ La skill chiede di leggere 6-12 account con un browser e calcolare views / media
 - Virlo, "What worked on TikTok and Instagram: week of November 30, 2026" https://virlo.ai/trending-on-tiktok-this-week/2026-11-30 : pagina commerciale, 1.419.763 TikTok al 07/12/2026; "hit rate" = quota con un loro "Virality Score" di 18 o piu' (non definito). POV setup 33,3% (53.490 video), cliffhanger 33,2%, curiosita' 32,4%, frase shock 32,4%, scenario riconoscibile 31%, domanda 26,7%, story tease 25,6%, promessa "come fare" 19,8%. Differenze piccole: schema, non prova. Conferma il nostro dato: ganci di sole domande sotto la media.
 Cosa applico oggi: ganci-scenario concreti con paradosso (cena, calcetto, buca), niente gancio a domanda.
 Meccanismi verificati oggi: ragionamento emotivo (Psychology Tools, 21/09/2026), strategie di iperattivazione (Simply Psychology, agg. 17/09/2026), autosilenziamento (Carrillo 2022, UC Berkeley, da Jack 1991). Catastrofizzazione nelle relazioni (Psychology Today, N. Walsh 06/2025) annotata per un prossimo reel con esempio nuovo.
+
+## 2026-12-29 (ricerca del giorno: meccanismi e fonti)
+- Rinforzo intermittente nel breadcrumbing: Cleveland Clinic (S. Albers, 25/08/2023) https://health.clevelandclinic.org/breadcrumbing -> schema "il messaggio dell'ex ogni tanto e' la vincita della slot: rispondi breve e chiudi".
+- Sorveglianza elettronica del partner (Tokunaga 2011): C. S. Lin, Frontiers in Human Dynamics 2025 https://www.frontiersin.org/journals/human-dynamics/articles/10.3389/fhumd.2025.1553619/full ; il monitoraggio nasce da ansia, ferita, sospetto (Fox e Warber 2013) -> schema "controllare l'orario calma un minuto; togli lo stimolo".
+- Sociotropia (Beck, Sociotropy-Autonomy Scale): https://en.wikipedia.org/wiki/Sociotropy -> schema "sai cosa vuole lui, non cosa vuoi tu".
+Nessun reel di terzi con numeri verificabili trovato oggi: niente numeri inventati.
