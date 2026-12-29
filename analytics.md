@@ -511,3 +511,6 @@ Andare: "Sai i suoi gusti a memoria. I tuoi no." SCELTO | "Ti chiede: cosa ti va
 - Promesse Segui del 28/12 mantenute oggi (Capodanno, ultimo accesso, pensare prima a lui). Da mantenere domani (30/12: chat Amare, vignette da Lui e Andare): da Lui = perche' a gennaio ti manca di piu'; Amare (chat) = cosa rispondere quando ti dice "fidati"; Andare = perche' hai paura di sembrare pesante.
 - ig-human: 0 artefatti su copioni e didascalie; segnala solo "frasi di lunghezza uniforme" (voluto per la voce) e SPECIFICITY 0 sui copioni perche' i numeri sono scritti in lettere (regola di Marco). ig-caption: "nessuna richiesta" perche' non legge l'italiano; struttura secondo le regole di Marco.
 - Punteggi interni: da Lui 85, Amare 85, Andare 84.
+### Programmazione
+Buffer (verificati nella risposta: canale, orario, durata 30,2 / 31,7 / 31,4 s, thumbnailOffset 100, etichetta IA true su Instagram e TikTok, TikTok isBrandOrganic true):
+09:00 da Lui (chat) IG 6b3351477cf40506c87e4859 / TT 6b3351485a6ad1030a2801fd | 15:00 Amare (vignette) IG 6b33514813c76ae06223d357 / TT 6b3351482e0f5d2fa05c2b38 | 20:00 Andare (vignette) IG 6b33514928d8733306eacf83 / TT 6b3351497cf40506c87e4863. Primo commento da incollare a mano (testi in queue.json).
