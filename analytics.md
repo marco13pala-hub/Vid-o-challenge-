@@ -540,3 +540,6 @@ Andare: "Vuoi scrivere: mi manchi. Scrivi: tutto ok." SCELTO (gesto concreto + c
 - Promesse Segui del 29/12 mantenute oggi (gennaio, fidati, sembrare pesante). Da mantenere domani (31/12: chat Andare, vignette da Lui e Amare): da Lui = cosa fare a mezzanotte se pensi a lui; Amare = perche' a Capodanno la gelosia sale; Andare (chat) = perche' aspetti che sia lui a farti gli auguri.
 - ig-human: 0 artefatti su copioni e didascalie; segnala solo "frasi di lunghezza uniforme" (voluto per la voce) e SPECIFICITY bassa sui copioni perche' i numeri sono in lettere (regola di Marco). ig-caption: "nessuna richiesta" perche' non legge l'italiano; struttura secondo le regole di Marco.
 - Punteggi interni: da Lui 85, Amare 84, Andare 84.
+### Programmazione
+Buffer (verificati nella risposta: canale, orario, durata 30,8 / 31,9 / 31,2 s, thumbnailOffset 100, etichetta IA true su Instagram e TikTok, TikTok isBrandOrganic true):
+09:00 da Lui (vignette) IG 6b34a27e816c717eb77f939b / TT 6b34a28d57756705bfa03340 | 15:00 Amare (chat) IG 6b34a27eee76f8b08e555ff2 / TT 6b34a28e929979eff7a27503 | 20:00 Andare (vignette) IG 6b34a27e131484acae5b1e2c / TT 6b34a28e83506ddadd1e64d3. Primo commento da incollare a mano (testi in queue.json).
