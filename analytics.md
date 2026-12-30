@@ -514,3 +514,29 @@ Andare: "Sai i suoi gusti a memoria. I tuoi no." SCELTO | "Ti chiede: cosa ti va
 ### Programmazione
 Buffer (verificati nella risposta: canale, orario, durata 30,2 / 31,7 / 31,4 s, thumbnailOffset 100, etichetta IA true su Instagram e TikTok, TikTok isBrandOrganic true):
 09:00 da Lui (chat) IG 6b3351477cf40506c87e4859 / TT 6b3351485a6ad1030a2801fd | 15:00 Amare (vignette) IG 6b33514813c76ae06223d357 / TT 6b3351482e0f5d2fa05c2b38 | 20:00 Andare (vignette) IG 6b33514928d8733306eacf83 / TT 6b3351497cf40506c87e4863. Primo commento da incollare a mano (testi in queue.json).
+
+## 2026-12-30 (giro 07:10) - chat Amare, vignette da Lui e Andare, Instagram + TikTok
+### Dati (Buffer; Instagram aggiornato al 29/12 alle 16:08 UTC, TikTok al 30/12 alle 04:44 UTC; ER = Eng. Rate di Buffer)
+- NOVITA': chat da Lui 29/12 "Tre mesi di silenzio. Poi: buon anno." su Instagram a 667 views in poche ore, visione media 9,7 s (32%, la piu' alta dal 09/12), 10 reazioni, 5 salvataggi, 1 condivisione, ER 2,7%. Su TikTok 732 views, 5,9 s (la visione TikTok piu' alta finora), 18 reazioni, 2 condivisioni. Primo reel con salvataggi e condivisioni su entrambi i canali.
+- 29/12 Instagram (dati di 2 ore): Amare vignette "Ultimo accesso: 2:14" 112 views, 5,3 s, ER 0% | Andare ancora senza metriche.
+- 28/12 maturati: da Lui "Ridi a una cena" 183 views, 7,2 s, ER 1,17% | Amare "Lui va a calcetto" 188 views, 6,8 s, ER 1,78% | Andare chat "Ti ha dato buca lui" 114 views, 5,6 s, ER 0%.
+- TikTok 29/12 (giorno prima): da Lui chat 732 views, 5,9 s, 2 condivisioni | Amare 739 views, 3,6 s, 14 reazioni | Andare 656 views, 3,2 s, 7 reazioni. Tetto di 650-750 views ancora uguale; la chat da Lui e' l'unica sopra 4,3 s di visione.
+- Formati Instagram (learn.py): vignette n=28 visione 6,9 s, ER mediano 1,15%; chat n=8 visione 6,9 s, ER 0,43%. Stessa visione media; le due chat migliori (27/12 Amare, 29/12 da Lui) sono le ultime due, entrambe con dialogo realistico e una sola risposta "giusta" mostrata nella chat. IPOTESI.
+- Commenti: ancora 0 su tutti i reel, su entrambi i canali. Salvataggi: 5 (chat da Lui 29/12). Condivisioni: 1 Instagram + 2 TikTok (stesso reel).
+- Errori Buffer: solo il vecchio carosello TikTok del 21/12 (problema noto di TikTok con le foto), oltre le 48 ore.
+- Non disponibili da Buffer: visite al profilo, nuovi follower, percentuale di salti, curva di ritenzione, DM.
+### Variabile del giorno (UNA per reel)
+- da Lui (vignette): trama "storia ironica con colpo di scena" (ultima vignette da Lui 28/12: mito contro realta') con un oggetto fisico nel gancio (piedi gelati). Riferimento: vignette da Lui 28/12 (7,2 s). Atteso: sopra 7 s.
+- Amare (chat): trama "frase sbagliata contro frase giusta" (ultima chat Amare 27/12: prima e dopo). Riferimento: chat da Lui 29/12 (9,7 s). Atteso: sopra 8 s.
+- Andare (vignette): trama "mito contro realta'" (ultima vignette Andare 29/12: POV di lei). Riferimento: Andare 24/12 (6,1 s, 445 views). Atteso: sopra 5,5 s.
+### Ganci (5 per video; hookscore della skill ig-reel tarato sull'inglese, non usato)
+da Lui: "Piedi gelati. E ti manca l'ex." SCELTO (oggetto fisico + paradosso ironico) | "Fa freddo. E ti manca lui. Coincidenza? No." | "Gennaio, coperta, te'. E il suo nome in testa." | "Tre gradi fuori. E all'improvviso ti manca." | "Non ti manca lui. Ti manca il caldo." (tenuto per il colpo di scena)
+Amare: "Ti dice fidati. E ti fidi meno." SCELTO (paradosso emotivo) | "Cinque domande. Una risposta: fidati." | "Fidati, dice. E tu apri la posizione." | "Esce coi colleghi. Tu prepari l'interrogatorio." | "Fidati e' una parola. Non una prova." (usato come anello)
+Andare: "Vuoi scrivere: mi manchi. Scrivi: tutto ok." SCELTO (gesto concreto + contrasto) | "Chiedere ti sembra troppo. Tacere costa di piu'." | "Mi manchi. Cancella. Tutto ok. Invia." | "Ti senti pesante se chiedi. Lui ti vede coraggiosa." (scartato: dice 'lui', la fonte dice 'gli altri') | "Hai paura di disturbare. Da due anni."
+### Controllo
+- Durate ffprobe sul -cop: da Lui 30,8 s, Amare 31,9 s, Andare 31,2 s (prime versioni dal foglio 33,0 / 35,0 / 33,2 s: tagliate parole, voce sempre 1.1). 1080x1920 h264+aac; picco -1,8 / -1,6 / -1,5 dBFS. Fogli e un fotogramma ogni 2,5 s guardati; copertine a piena grandezza e a 270 px. Voce non ascoltata: controllati testo, velocita' e livelli.
+- Corretti: cartello "2°C" sopra la pillola del meccanismo in copertina da Lui, bilancia tagliata a destra (copertina e scena 4 di Andare), primo messaggio della chat tagliato in copertina Amare, emoji calzino non resa nel cartello.
+- Promessa del gancio mantenuta: da Lui "cosa fare" -> te' caldo e chiama un'amica; Amare "la frase giusta" -> "Divertiti! Mi scrivi quando torni?"; Andare "la frase giusta" -> "Mi farebbe piacere sentirti di piu'".
+- Promesse Segui del 29/12 mantenute oggi (gennaio, fidati, sembrare pesante). Da mantenere domani (31/12: chat Andare, vignette da Lui e Amare): da Lui = cosa fare a mezzanotte se pensi a lui; Amare = perche' a Capodanno la gelosia sale; Andare (chat) = perche' aspetti che sia lui a farti gli auguri.
+- ig-human: 0 artefatti su copioni e didascalie; segnala solo "frasi di lunghezza uniforme" (voluto per la voce) e SPECIFICITY bassa sui copioni perche' i numeri sono in lettere (regola di Marco). ig-caption: "nessuna richiesta" perche' non legge l'italiano; struttura secondo le regole di Marco.
+- Punteggi interni: da Lui 85, Amare 84, Andare 84.

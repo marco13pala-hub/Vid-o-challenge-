@@ -1,0 +1,426 @@
+{
+ "guida": "da-lui",
+ "speed": 1.1,
+ "ty": 250,
+ "coda": 0.6,
+ "cover": {
+  "z": 104,
+  "y": 330,
+  "title": "Piedi *gelati.*\nE ti manca *l'ex.*",
+  "sub": "nostalgia da freddo",
+  "scene": [
+   {
+    "who": "lei",
+    "x": 300,
+    "s": 1.05,
+    "face": "tired",
+    "pose": "cheeks",
+    "look": 0.6
+   },
+   {
+    "k": "sign",
+    "x": 790,
+    "y": 800,
+    "s": 1,
+    "text": "❄️ 2°C",
+    "z": 70,
+    "wd": 330,
+    "h": 150,
+    "bg": "#fff"
+   },
+   {
+    "k": "cloud",
+    "x": 790,
+    "y": 1100,
+    "s": 1.0,
+    "z": 66,
+    "wd": 400,
+    "text": "mi manca lui? 🥺"
+   }
+  ]
+ },
+ "battute": [
+  {
+   "say": "Piedi gelati. E ti manca l'ex. Alla fine, cosa fare.",
+   "cap": "Piedi *gelati.* E ti manca *l'ex.* Alla fine, *cosa fare.*",
+   "title": "Piedi *gelati.*\nE ti manca *l'ex.*",
+   "tz": 80,
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "tired",
+     "pose": "cheeks",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 4,
+       "face": "sad",
+       "pose": "think"
+      }
+     ]
+    },
+    {
+     "k": "sign",
+     "x": 770,
+     "y": 700,
+     "s": 1,
+     "text": "❄️ 2°C",
+     "z": 70,
+     "wd": 330,
+     "h": 150,
+     "bg": "#fff"
+    },
+    {
+     "k": "calendar",
+     "x": 780,
+     "y": 1080,
+     "s": 0.7,
+     "n": 7,
+     "label": "gennaio",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "say": "Sul divano pensi: con lui stavo al caldo.",
+   "cap": "Sul divano pensi: con lui stavo *al caldo.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "sad",
+     "pose": "think",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "love"
+      }
+     ]
+    },
+    {
+     "k": "cloud",
+     "x": 760,
+     "y": 720,
+     "s": 1.0,
+     "z": 66,
+     "wd": 440,
+     "text": "io + lui = 🔥",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Colpo di scena: non ti manca lui. Ti manca il caldo.",
+   "cap": "*Colpo di scena:* non ti manca *lui.* Ti manca *il caldo.*",
+   "title": "Colpo di scena:",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "shock",
+     "pose": "up",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 7,
+       "face": "smirk",
+       "pose": "hips"
+      }
+     ]
+    },
+    {
+     "k": "sun",
+     "x": 770,
+     "y": 760,
+     "s": 1.2,
+     "w": 7
+    }
+   ]
+  },
+  {
+   "say": "Si chiama nostalgia da freddo: col freddo, i ricordi caldi tornano.",
+   "cap": "Si chiama *nostalgia da freddo:* col freddo, i *ricordi caldi* tornano.",
+   "title": "",
+   "sub": "nostalgia da freddo",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "think",
+     "pose": "pointup",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 7,
+       "face": "calm",
+       "pose": "idle"
+      }
+     ]
+    },
+    {
+     "k": "photo",
+     "x": 760,
+     "y": 800,
+     "s": 1.0,
+     "label": "estate",
+     "people": [
+      {
+       "who": "lei",
+       "x": -60,
+       "y": 0,
+       "face": "happy",
+       "pose": "idle",
+       "s": 0.4
+      },
+      {
+       "who": "lui",
+       "x": 60,
+       "y": 0,
+       "face": "happy",
+       "pose": "idle",
+       "s": 0.4
+      }
+     ],
+     "w": 7
+    }
+   ]
+  },
+  {
+   "say": "Tu gli scrivi, o metti i calzini? Scrivilo.",
+   "cap": "Tu *gli scrivi,* o metti *i calzini?* Scrivilo.",
+   "title": "E *tu?*",
+   "sub": "",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 0.95,
+     "face": "think",
+     "pose": "shrug",
+     "look": 0,
+     "then": [
+      {
+       "w": 4,
+       "face": "smirk",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "sign",
+     "x": 235,
+     "y": 700,
+     "s": 1,
+     "text": "SCRIVO",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "sign",
+     "x": 845,
+     "y": 700,
+     "s": 1,
+     "text": "CALZINI",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 440,
+     "s": 1,
+     "text": "Scrivilo *nei commenti*",
+     "z": 60,
+     "w": 4
+    }
+   ]
+  },
+  {
+   "say": "Attenzione: non è un segno. È gennaio.",
+   "cap": "*Attenzione:* non è *un segno.* È *gennaio.*",
+   "title": "Attenzione:",
+   "sub": "",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "worry",
+     "pose": "shrug",
+     "look": 0.6
+    },
+    {
+     "who": "amica",
+     "x": 760,
+     "s": 1.0,
+     "face": "smile",
+     "pose": "point",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 5,
+       "face": "proud",
+       "pose": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Il consiglio: tè caldo, e chiama un'amica. Non lui.",
+   "cap": "*Il consiglio:* tè caldo, e chiama *un'amica.* Non *lui.*",
+   "title": "Il consiglio:",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "calm",
+     "pose": "phone",
+     "look": 0.6,
+     "hold": "phone",
+     "then": [
+      {
+       "w": 7,
+       "face": "happy"
+      }
+     ]
+    },
+    {
+     "k": "cup",
+     "x": 770,
+     "y": 880,
+     "s": 1.0,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Salvalo. Mandalo all'amica coi piedi gelati.",
+   "cap": "*Salvalo.* *Mandalo* all'amica coi *piedi gelati.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 290,
+     "s": 1.0,
+     "face": "smirk",
+     "pose": "shrug",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "happy",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "k": "save",
+     "x": 780,
+     "y": 640,
+     "s": 1.3
+    },
+    {
+     "k": "send",
+     "x": 790,
+     "y": 1000,
+     "s": 1.1,
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Per la guida, scrivimi Lìbera.",
+   "cap": "Per la guida, scrivimi *LIBERA.*",
+   "scene": [
+    {
+     "k": "guide",
+     "x": 720,
+     "y": 860,
+     "s": 1.25
+    },
+    {
+     "who": "lei",
+     "x": 270,
+     "s": 0.95,
+     "face": "happy",
+     "pose": "point",
+     "look": 0.7
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 420,
+     "s": 1,
+     "text": "Scrivimi *LIBERA* in DM",
+     "z": 78,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Segui: domani, cosa fare a mezzanotte se pensi a lui.",
+   "cap": "*Segui:* domani, cosa fare *a mezzanotte* se pensi a lui.",
+   "scene": [
+    {
+     "k": "profile",
+     "x": 540,
+     "y": 720,
+     "s": 1.15
+    },
+    {
+     "who": "lei",
+     "x": 190,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "wave",
+     "look": 0.6,
+     "z": 2
+    },
+    {
+     "who": "amica",
+     "x": 890,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "yay",
+     "look": -0.6,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "say": "Piedi gelati? Calzini. Non l'ex.",
+   "cap": "Piedi gelati? *Calzini.* Non *l'ex.*",
+   "title": "Piedi *gelati.*\nE ti manca *l'ex.*",
+   "tz": 80,
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "happy",
+     "pose": "yay",
+     "look": 0.6
+    },
+    {
+     "k": "cup",
+     "x": 770,
+     "y": 880,
+     "s": 1.0
+    }
+   ]
+  }
+ ]
+}

@@ -122,3 +122,9 @@ Meccanismi verificati oggi: ragionamento emotivo (Psychology Tools, 21/09/2026),
 - Sorveglianza elettronica del partner (Tokunaga 2011): C. S. Lin, Frontiers in Human Dynamics 2025 https://www.frontiersin.org/journals/human-dynamics/articles/10.3389/fhumd.2025.1553619/full ; il monitoraggio nasce da ansia, ferita, sospetto (Fox e Warber 2013) -> schema "controllare l'orario calma un minuto; togli lo stimolo".
 - Sociotropia (Beck, Sociotropy-Autonomy Scale): https://en.wikipedia.org/wiki/Sociotropy -> schema "sai cosa vuole lui, non cosa vuoi tu".
 Nessun reel di terzi con numeri verificabili trovato oggi: niente numeri inventati.
+
+## 2026-12-30 (ricerca del giorno: meccanismi)
+- Nostalgia da freddo (Zhou e colleghi, Emotion 2012): https://pubmed.ncbi.nlm.nih.gov/22390713/ -> schema "non ti manca lui, ti manca il caldo" (gennaio).
+- Prevedibilita' nella fiducia (Rempel, Holmes e Zanna 1985): https://www.yorku.ca/rokada/psyctest/trust.pdf -> schema "fidati e' una parola, il messaggio dell'una e' un fatto".
+- Effetto bel pasticcio (Bruk e colleghi 2018): https://bps.org.uk/research-digest/beautiful-mess-effect -> schema "tu ti vedi pesante, gli altri vedono coraggio".
+Nessun reel di terzi con numeri verificabili cercato oggi (la ricerca sui virali con la skill ig-viral e' il lunedi'): niente numeri inventati.
