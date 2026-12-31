@@ -1,0 +1,436 @@
+{
+ "guida": "amare",
+ "speed": 1.1,
+ "ty": 250,
+ "coda": 0.6,
+ "cover": {
+  "z": 92,
+  "y": 330,
+  "title": "A mezzanotte abbraccia *tutti.*\nTu vedi solo *lei.*",
+  "sub": "errore di attribuzione",
+  "scene": [
+   {
+    "who": "lei",
+    "x": 190,
+    "s": 0.85,
+    "face": "angry",
+    "pose": "cross",
+    "look": 0.7
+   },
+   {
+    "who": "lui",
+    "x": 560,
+    "s": 0.9,
+    "face": "happy",
+    "pose": "hug",
+    "look": 0.6
+   },
+   {
+    "who": "altra",
+    "x": 860,
+    "s": 0.9,
+    "face": "happy",
+    "pose": "hugl",
+    "look": -0.6
+   },
+   {
+    "k": "anger",
+    "x": 300,
+    "y": 980,
+    "s": 1.0
+   }
+  ]
+ },
+ "battute": [
+  {
+   "say": "A mezzanotte abbraccia tutti. Tu vedi solo lei. Alla fine, la domanda che ti calma.",
+   "cap": "A mezzanotte abbraccia *tutti.* Tu vedi solo *lei.* Alla fine, *la domanda che ti calma.*",
+   "title": "A mezzanotte abbraccia *tutti.*\nTu vedi solo *lei.*",
+   "tz": 74,
+   "scene": [
+    {
+     "who": "lei",
+     "x": 190,
+     "s": 0.85,
+     "face": "neutral",
+     "pose": "idle",
+     "look": 0.7,
+     "then": [
+      {
+       "w": 6,
+       "face": "angry",
+       "pose": "cross"
+      }
+     ]
+    },
+    {
+     "who": "lui",
+     "x": 560,
+     "s": 0.9,
+     "face": "happy",
+     "pose": "hug",
+     "look": 0.6
+    },
+    {
+     "who": "altra",
+     "x": 860,
+     "s": 0.9,
+     "face": "happy",
+     "pose": "hugl",
+     "look": -0.6,
+     "w": 6
+    }
+   ]
+  },
+  {
+   "say": "Tu pensi: traditore.",
+   "cap": "Tu pensi: *traditore.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "angry",
+     "pose": "cross",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "suspect",
+       "pose": "hips"
+      }
+     ]
+    },
+    {
+     "k": "cloud",
+     "x": 760,
+     "y": 740,
+     "s": 1.0,
+     "z": 66,
+     "wd": 420,
+     "text": "TRADITORE 😡",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Poi abbraccia lo zio. E il cameriere.",
+   "cap": "Poi abbraccia *lo zio.* E *il cameriere.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "lui",
+     "x": 300,
+     "s": 1.0,
+     "face": "happy",
+     "pose": "yay",
+     "look": 0.6
+    },
+    {
+     "k": "sign",
+     "x": 740,
+     "y": 760,
+     "s": 1,
+     "text": "23 ABBRACCI 🥳",
+     "z": 70,
+     "wd": 440,
+     "h": 150,
+     "bg": "#fff",
+     "w": 3
+    },
+    {
+     "who": "lei",
+     "x": 770,
+     "s": 0.6,
+     "face": "shock",
+     "pose": "idle",
+     "look": -0.6,
+     "w": 5
+    }
+   ]
+  },
+  {
+   "say": "L'amica: si chiama errore fondamentale di attribuzione. Leggi lui, non la serata.",
+   "cap": "L'amica: si chiama *errore fondamentale di attribuzione.* Leggi *lui,* non *la serata.*",
+   "title": "Cosa direbbe *un'amica:*",
+   "sub": "errore di attribuzione",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "suspect",
+     "pose": "cross",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 9,
+       "face": "think",
+       "pose": "think"
+      }
+     ]
+    },
+    {
+     "who": "amica",
+     "x": 770,
+     "s": 1.0,
+     "face": "smile",
+     "pose": "pointup",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 8,
+       "face": "smirk",
+       "pose": "point"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Tu fai il processo, o fai gli auguri? Scrivilo.",
+   "cap": "Tu fai *il processo,* o fai *gli auguri?* Scrivilo.",
+   "title": "E *tu?*",
+   "sub": "",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 0.95,
+     "face": "think",
+     "pose": "shrug",
+     "look": 0,
+     "then": [
+      {
+       "w": 5,
+       "face": "smirk",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "sign",
+     "x": 235,
+     "y": 700,
+     "s": 1,
+     "text": "PROCESSO",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "sign",
+     "x": 845,
+     "y": 700,
+     "s": 1,
+     "text": "AUGURI",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 440,
+     "s": 1,
+     "text": "Scrivilo *nei commenti*",
+     "z": 60,
+     "w": 5
+    }
+   ]
+  },
+  {
+   "say": "Attenzione: se succede il due gennaio, non è la festa.",
+   "cap": "*Attenzione:* se succede *il due gennaio,* non è *la festa.*",
+   "title": "Attenzione:",
+   "sub": "",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "calm",
+     "pose": "hips",
+     "look": 0.6
+    },
+    {
+     "k": "calendar",
+     "x": 770,
+     "y": 820,
+     "s": 0.85,
+     "n": 2,
+     "label": "gennaio",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "say": "Il consiglio: chiediti, lo farebbe chiunque?",
+   "cap": "*Il consiglio:* chiediti, *lo farebbe chiunque?*",
+   "title": "Il consiglio:",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 240,
+     "s": 0.95,
+     "face": "smile",
+     "pose": "point",
+     "look": 0.6
+    },
+    {
+     "k": "sign",
+     "x": 700,
+     "y": 760,
+     "s": 1,
+     "text": "Lo farebbe chiunque?",
+     "z": 64,
+     "wd": 500,
+     "h": 150,
+     "bg": "#fff",
+     "w": 2
+    },
+    {
+     "who": "lei",
+     "x": 720,
+     "s": 0.6,
+     "face": "think",
+     "pose": "think",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 6,
+       "face": "calm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Salvalo. Mandalo all'amica che conta gli abbracci.",
+   "cap": "*Salvalo.* *Mandalo* all'amica che *conta gli abbracci.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 290,
+     "s": 1.0,
+     "face": "smirk",
+     "pose": "shrug",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "happy",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "k": "save",
+     "x": 780,
+     "y": 640,
+     "s": 1.3
+    },
+    {
+     "k": "send",
+     "x": 790,
+     "y": 1000,
+     "s": 1.1,
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Per la guida, scrivimi Lìbera.",
+   "cap": "Per la guida, scrivimi *LIBERA.*",
+   "scene": [
+    {
+     "k": "guide",
+     "x": 720,
+     "y": 860,
+     "s": 1.25
+    },
+    {
+     "who": "lei",
+     "x": 270,
+     "s": 0.95,
+     "face": "happy",
+     "pose": "point",
+     "look": 0.7
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 420,
+     "s": 1,
+     "text": "Scrivimi *LIBERA* in DM",
+     "z": 78,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Segui: domani, perché ti brucia un like.",
+   "cap": "*Segui:* domani, perché ti brucia *un like.*",
+   "scene": [
+    {
+     "k": "profile",
+     "x": 540,
+     "y": 720,
+     "s": 1.15
+    },
+    {
+     "who": "lei",
+     "x": 190,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "wave",
+     "look": 0.6,
+     "z": 2
+    },
+    {
+     "who": "amica",
+     "x": 890,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "yay",
+     "look": -0.6,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "say": "A mezzanotte abbraccia tutti. Anche te.",
+   "cap": "A mezzanotte abbraccia *tutti.* Anche *te.*",
+   "title": "A mezzanotte abbraccia *tutti.*\nTu vedi solo *lei.*",
+   "tz": 74,
+   "scene": [
+    {
+     "who": "lei",
+     "x": 360,
+     "s": 1.0,
+     "face": "love",
+     "pose": "hugl",
+     "look": 0.6
+    },
+    {
+     "who": "lui",
+     "x": 720,
+     "s": 1.0,
+     "face": "happy",
+     "pose": "hug",
+     "look": -0.6
+    },
+    {
+     "k": "hearts",
+     "x": 540,
+     "y": 560,
+     "s": 1.0
+    }
+   ]
+  }
+ ]
+}

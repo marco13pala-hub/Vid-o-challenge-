@@ -128,3 +128,9 @@ Nessun reel di terzi con numeri verificabili trovato oggi: niente numeri inventa
 - Prevedibilita' nella fiducia (Rempel, Holmes e Zanna 1985): https://www.yorku.ca/rokada/psyctest/trust.pdf -> schema "fidati e' una parola, il messaggio dell'una e' un fatto".
 - Effetto bel pasticcio (Bruk e colleghi 2018): https://bps.org.uk/research-digest/beautiful-mess-effect -> schema "tu ti vedi pesante, gli altri vedono coraggio".
 Nessun reel di terzi con numeri verificabili cercato oggi (la ricerca sui virali con la skill ig-viral e' il lunedi'): niente numeri inventati.
+
+## 2026-12-31 (ricerca del giorno: meccanismi e fonti)
+- Pensiero controfattuale verso l'alto: Epstude e Roese 2008, PSPR https://pmc.ncbi.nlm.nih.gov/articles/PMC2408534 -> schema "il 'se' batte sempre il vero: finisci la frase vera".
+- Errore fondamentale di attribuzione (Ross 1977): https://www.simplypsychology.org/fundamental-attribution-error.html -> schema "leggi il carattere, non la serata: lo farebbe chiunque?".
+- Sensibilita' al rifiuto (Downey e Feldman 1996), fonte gia' verificata il 21/12: https://pmc.ncbi.nlm.nih.gov/articles/PMC4184908 -> schema "aspetti che si esponga lui per non sentirti dire no".
+- Schema proprio (dati veri): le condivisioni arrivano quasi solo dai reel Libera da Lui con un gesto/oggetto concreto nel gancio (buon anno dopo tre mesi, piedi gelati). Nessun reel di terzi con numeri verificabili cercato oggi (ig-viral e' il lunedi'): niente numeri inventati.

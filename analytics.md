@@ -543,3 +543,29 @@ Andare: "Vuoi scrivere: mi manchi. Scrivi: tutto ok." SCELTO (gesto concreto + c
 ### Programmazione
 Buffer (verificati nella risposta: canale, orario, durata 30,8 / 31,9 / 31,2 s, thumbnailOffset 100, etichetta IA true su Instagram e TikTok, TikTok isBrandOrganic true):
 09:00 da Lui (vignette) IG 6b34a27e816c717eb77f939b / TT 6b34a28d57756705bfa03340 | 15:00 Amare (chat) IG 6b34a27eee76f8b08e555ff2 / TT 6b34a28e929979eff7a27503 | 20:00 Andare (vignette) IG 6b34a27e131484acae5b1e2c / TT 6b34a28e83506ddadd1e64d3. Primo commento da incollare a mano (testi in queue.json).
+
+## 2026-12-31 (giro 07:10) - chat Andare, vignette da Lui e Amare, Instagram + TikTok
+### Dati (Buffer; Instagram aggiornato al 30/12 alle 16:08 UTC, TikTok al 31/12 alle 03:46 UTC; ER = Eng. Rate di Buffer)
+- NOVITA': chat da Lui 29/12 "Tre mesi di silenzio. Poi: buon anno." maturata su Instagram a 1.138 views, 9,1 s di visione (30%), 22 reazioni, 7 salvataggi, 1 condivisione, ER 2,94%: e' il reel con piu' views e salvataggi da quando ci sono le vignette, alla pari con "Dici no e ti senti un mostro" (1.139). Su TikTok 736 views, 5,9 s, 2 condivisioni.
+- 30/12 Instagram (dati di 2-8 ore): da Lui vignette "Piedi gelati" 124 views, 7,1 s, 2 condivisioni, ER 1,77% | Amare chat "Ti dice fidati" 92 views, 3,9 s, ER 1,14% | Andare vignette ancora senza metriche.
+- 29/12 maturati: Amare vignette "Ultimo accesso: 2:14" 126 views, 5,3 s, ER 0% | Andare vignette "Sai i suoi gusti" 114 views, 4,4 s, ER 2,88%.
+- TikTok 30/12 (giorno prima): da Lui "Piedi gelati" 758 views, 4,2 s, 22 reazioni, 4 CONDIVISIONI (record TikTok) | Amare chat "fidati" 700 views, 2,7 s (la visione TikTok piu' bassa) | Andare 625 views, 4,0 s, 12 reazioni. Tetto 625-760 views invariato.
+- Formati Instagram (learn.py): vignette n=30 visione 6,9 s, ER mediano 1,18%, salv+cond 1,7; chat n=9 visione 6,5 s, ER 0,86%, salv+cond 1,1. Le chat vanno o molto bene (29/12 da Lui, 27/12 Amare) o male (30/12 Amare, 28/12 Andare). IPOTESI: le due chat forti mostrano un messaggio di lui che "punge" e lei che sta per sbagliare risposta; quella debole del 30/12 apre con un messaggio neutro di lui ("esco coi colleghi").
+- Commenti: ancora 0 su tutti i reel, su entrambi i canali. Salvataggi Instagram: 7 (chat da Lui 29/12). Condivisioni: Instagram 3 (29/12 da Lui 1, 30/12 da Lui 2), TikTok 6 (29/12 da Lui 2, 30/12 da Lui 4). Le condivisioni arrivano quasi solo da Libera da Lui.
+- Errori Buffer: solo il vecchio carosello TikTok del 21/12 (problema noto di TikTok con le foto), oltre le 48 ore.
+- Non disponibili da Buffer: visite al profilo, nuovi follower, percentuale di salti, curva di ritenzione, DM.
+### Variabile del giorno (UNA per reel)
+- da Lui (vignette): trama "prima e dopo" (ultima vignette da Lui 30/12: storia con colpo di scena), gancio con conto alla rovescia. Riferimento: vignette da Lui 28/12 e 30/12 (7,1-7,2 s). Atteso: sopra 7 s.
+- Amare (vignette): trama "cosa direbbe un'amica" (ultima vignette Amare 29/12: prima e dopo), tre personaggi nel gancio. Riferimento: Amare 25/12 (7,2 s, 1.113 views). Atteso: sopra 6 s.
+- Andare (chat): trama "storia ironica con colpo di scena" (ultima chat Andare 28/12: frase sbagliata/giusta), messaggio di lui che "punge" (auguri copiati e incollati). Riferimento: chat da Lui 29/12 (9,1 s). Atteso: sopra 6,5 s (media chat).
+### Ganci (5 per video; hookscore della skill ig-reel tarato sull'inglese, non usato)
+da Lui: "Tre, due, uno. E pensi a lui." SCELTO (conto alla rovescia: struttura mai usata) | "Mezzanotte. Tutti brindano. Tu pensi a lui." | "Brindi con le amiche. Il bicchiere dice: lui." | "E se fossimo ancora insieme? Mezzanotte, il pensiero." (domanda, scartato) | "Il countdown finisce. Il film su di lui comincia." (parola inglese)
+Amare: "A mezzanotte abbraccia tutti. Tu vedi solo lei." SCELTO (gesto concreto + paradosso) | "Un abbraccio di auguri. E tu prepari il processo." | "Auguri, bacio, abbraccio. Per te: tradimento." | "Lui abbraccia la cugina. Tu esplodi." | "Perche' a Capodanno la gelosia sale?" (domanda, scartato)
+Andare: "Aspetti i suoi auguri. Sono le due." SCELTO (orario + attesa) | "Mezzanotte e zero uno. Lui non scrive. Tu nemmeno." | "Hai scritto auguri. Cancellato. Aspetti lui." | "Il telefono in mano da mezzanotte. Per un auguri." | "Auguri a tutti. Tranne a lui."
+### Controllo
+- Durate ffprobe sul -cop: da Lui 31,2 s, Amare 31,2 s, Andare 31,6 s (prime versioni dal foglio 34-38,8 s e da Lui 32,3 s al primo render: tagliate parole, voce sempre 1.1). 1080x1920 h264+aac; picco -1,7 / -1,7 / -1,8 dBFS. Fogli e un fotogramma ogni 2,5 s guardati; copertine a piena grandezza e a 270 px. Voce non ascoltata: controllati testo, velocita' e livelli.
+- Corretti: bilancia tagliata a destra (da Lui), cartelli "ABBRACCI" e "Lo farebbe chiunque?" col testo fuori dal bordo (Amare), segno di rabbia lontano dalla testa in copertina Amare, messaggio di emoji fuori dalla bolla e bozza "cancellata" che restava visibile (Andare: ora "non invii"), errore del motore con balance (l/r devono essere liste).
+- Promessa del gancio mantenuta: da Lui "cosa fare" -> finisci la frase vera e brindi con chi c'e'; Amare "la domanda che ti calma" -> "lo farebbe chiunque?"; Andare "cosa fare" -> scrivi tu, poi giu' il telefono.
+- Promesse Segui del 30/12 mantenute oggi (mezzanotte e lui, gelosia di Capodanno, aspettare i suoi auguri). Da mantenere domani (01/01: chat da Lui, vignette Amare e Andare): da Lui (chat) = perche' a gennaio ti viene voglia di scrivergli; Amare = perche' ti brucia un suo like; Andare = perche' ti accontenti delle briciole.
+- ig-human: 0 artefatti su copioni e didascalie; VOICE e SPECIFICITY bassi perche' il controllo legge l'inglese (contrazioni) e i numeri sono in lettere (regola di Marco). ig-caption: "nessuna richiesta" perche' non legge l'italiano; struttura secondo le regole di Marco.
+- Punteggi interni: da Lui 84, Amare 85, Andare 84.

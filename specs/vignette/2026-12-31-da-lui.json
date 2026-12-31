@@ -1,0 +1,461 @@
+{
+ "guida": "da-lui",
+ "speed": 1.1,
+ "ty": 250,
+ "coda": 0.6,
+ "cover": {
+  "z": 104,
+  "y": 330,
+  "title": "Tre, due, uno.\nE pensi a *lui.*",
+  "sub": "pensiero controfattuale",
+  "scene": [
+   {
+    "who": "lei",
+    "x": 300,
+    "s": 1.05,
+    "face": "sad",
+    "pose": "think",
+    "look": 0.6
+   },
+   {
+    "k": "clock",
+    "x": 780,
+    "y": 760,
+    "s": 1.1,
+    "z": 60
+   },
+   {
+    "k": "cloud",
+    "x": 790,
+    "y": 1110,
+    "s": 1.0,
+    "z": 66,
+    "wd": 400,
+    "text": "e se fossimo insieme? 🥂"
+   }
+  ]
+ },
+ "battute": [
+  {
+   "say": "Tre, due, uno. E pensi a lui. Alla fine, cosa fare.",
+   "cap": "Tre, due, uno. E pensi a *lui.* Alla fine, *cosa fare.*",
+   "title": "Tre, due, uno.\nE pensi a *lui.*",
+   "tz": 80,
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "happy",
+     "pose": "yay",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 4,
+       "face": "sad",
+       "pose": "think"
+      }
+     ]
+    },
+    {
+     "k": "clock",
+     "x": 780,
+     "y": 800,
+     "s": 1.1,
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Prima: brindisi. Tu: e se fossimo insieme?",
+   "cap": "*Prima:* brindisi. Tu: *e se fossimo insieme?*",
+   "title": "Prima:",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "sad",
+     "pose": "think",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "love"
+      }
+     ]
+    },
+    {
+     "k": "cloud",
+     "x": 760,
+     "y": 740,
+     "s": 1.0,
+     "z": 66,
+     "wd": 440,
+     "text": "io + lui + 🥂",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "say": "Nel film: baci, e zero litigi.",
+   "cap": "Nel film: *baci,* e *zero litigi.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "love",
+     "pose": "heart",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "crazy"
+      }
+     ]
+    },
+    {
+     "k": "photo",
+     "x": 760,
+     "y": 800,
+     "s": 1.0,
+     "label": "il film",
+     "people": [
+      {
+       "who": "lei",
+       "x": -60,
+       "y": 0,
+       "face": "love",
+       "pose": "idle",
+       "s": 0.4
+      },
+      {
+       "who": "lui",
+       "x": 60,
+       "y": 0,
+       "face": "love",
+       "pose": "idle",
+       "s": 0.4
+      }
+     ],
+     "w": 1
+    },
+    {
+     "k": "stars",
+     "x": 760,
+     "y": 470,
+     "s": 1.0,
+     "w": 3
+    }
+   ]
+  },
+  {
+   "say": "Si chiama pensiero controfattuale: il se batte il vero.",
+   "cap": "Si chiama *pensiero controfattuale:* il *se* batte il *vero.*",
+   "title": "",
+   "sub": "pensiero controfattuale",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "think",
+     "pose": "pointup",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 5,
+       "face": "calm",
+       "pose": "idle"
+      }
+     ]
+    },
+    {
+     "k": "balance",
+     "x": 720,
+     "y": 820,
+     "s": 0.85,
+     "l": [
+      "il se"
+     ],
+     "r": [
+      "il vero"
+     ],
+     "tilt": -1,
+     "w": 5
+    }
+   ]
+  },
+  {
+   "say": "Tu fai il film, o ricordi il vero? Scrivilo.",
+   "cap": "Tu fai *il film,* o ricordi *il vero?* Scrivilo.",
+   "title": "E *tu?*",
+   "sub": "",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 0.95,
+     "face": "think",
+     "pose": "shrug",
+     "look": 0,
+     "then": [
+      {
+       "w": 4,
+       "face": "smirk",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "sign",
+     "x": 235,
+     "y": 700,
+     "s": 1,
+     "text": "FILM",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "sign",
+     "x": 845,
+     "y": 700,
+     "s": 1,
+     "text": "VERO",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 440,
+     "s": 1,
+     "text": "Scrivilo *nei commenti*",
+     "z": 60,
+     "w": 4
+    }
+   ]
+  },
+  {
+   "say": "Attenzione: è normale. Non è un segno.",
+   "cap": "*Attenzione:* è *normale.* Non è *un segno.*",
+   "title": "Attenzione:",
+   "sub": "",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "worry",
+     "pose": "shrug",
+     "look": 0.6
+    },
+    {
+     "who": "amica",
+     "x": 760,
+     "s": 1.0,
+     "face": "smile",
+     "pose": "point",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 4,
+       "face": "proud",
+       "pose": "up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Dopo: finisci la frase. Se fossimo insieme, aspetterei che risponda.",
+   "cap": "*Dopo:* finisci *la frase.* Se fossimo insieme, *aspetterei che risponda.*",
+   "title": "Dopo:",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "think",
+     "pose": "think",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 6,
+       "face": "smirk",
+       "pose": "hips"
+      }
+     ]
+    },
+    {
+     "k": "phone",
+     "x": 770,
+     "y": 820,
+     "s": 0.95,
+     "head": "lui",
+     "msgs": [
+      [
+       "me",
+       "Ci sei? 🥺"
+      ],
+      [
+       "me",
+       "???"
+      ]
+     ],
+     "note": "visualizzato",
+     "mw": [
+      6,
+      8
+     ],
+     "w": 6
+    }
+   ]
+  },
+  {
+   "say": "Poi brindi con chi c'è.",
+   "cap": "Poi brindi con *chi c'è.*",
+   "title": "Il consiglio:",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "happy",
+     "pose": "yay",
+     "look": 0.6
+    },
+    {
+     "who": "amica",
+     "x": 770,
+     "s": 1.0,
+     "face": "happy",
+     "pose": "yay",
+     "look": -0.6
+    }
+   ]
+  },
+  {
+   "say": "Salvalo. Mandalo all'amica che ci pensa.",
+   "cap": "*Salvalo.* *Mandalo* all'amica che *ci pensa.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 290,
+     "s": 1.0,
+     "face": "smirk",
+     "pose": "shrug",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "happy",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "k": "save",
+     "x": 780,
+     "y": 640,
+     "s": 1.3
+    },
+    {
+     "k": "send",
+     "x": 790,
+     "y": 1000,
+     "s": 1.1,
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Per la guida, scrivimi Lìbera.",
+   "cap": "Per la guida, scrivimi *LIBERA.*",
+   "scene": [
+    {
+     "k": "guide",
+     "x": 720,
+     "y": 860,
+     "s": 1.25
+    },
+    {
+     "who": "lei",
+     "x": 270,
+     "s": 0.95,
+     "face": "happy",
+     "pose": "point",
+     "look": 0.7
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 420,
+     "s": 1,
+     "text": "Scrivimi *LIBERA* in DM",
+     "z": 78,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Segui: domani, perché a gennaio gli scrivi.",
+   "cap": "*Segui:* domani, perché *a gennaio* gli scrivi.",
+   "scene": [
+    {
+     "k": "profile",
+     "x": 540,
+     "y": 720,
+     "s": 1.15
+    },
+    {
+     "who": "lei",
+     "x": 190,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "wave",
+     "look": 0.6,
+     "z": 2
+    },
+    {
+     "who": "amica",
+     "x": 890,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "yay",
+     "look": -0.6,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "say": "Tre, due, uno. Brindi a te.",
+   "cap": "Tre, due, uno. Brindi *a te.*",
+   "title": "Tre, due, uno.\nE pensi a *lui.*",
+   "tz": 80,
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "proud",
+     "pose": "yay",
+     "look": 0.6
+    },
+    {
+     "k": "stars",
+     "x": 770,
+     "y": 760,
+     "s": 1.2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,420 @@
+{
+ "guida": "andare",
+ "speed": 1.1,
+ "ty": 250,
+ "coda": 0.6,
+ "cover": {
+  "z": 100,
+  "y": 330,
+  "title": "Aspetti i suoi *auguri.*\nSono *le due.*",
+  "sub": "sensibilità al rifiuto",
+  "scene": [
+   {
+    "k": "chat",
+    "x": 540,
+    "y": 1050,
+    "s": 1,
+    "head": "Simone",
+    "status": "ultimo accesso 00:01",
+    "avc": "#b0603a",
+    "msgs": [
+     [
+      "lui",
+      "Ci sentiamo dopo 😉",
+      "19:40"
+     ]
+    ],
+    "draft": "Auguri amo",
+    "send": 1,
+    "mz": 64,
+    "h": 820
+   }
+  ]
+ },
+ "battute": [
+  {
+   "say": "Aspetti i suoi auguri. Sono le due. Alla fine, cosa fare.",
+   "cap": "Aspetti i suoi *auguri.* Sono *le due.* Alla fine, *cosa fare.*",
+   "title": "Aspetti i suoi *auguri.*\nSono *le due.*",
+   "tz": 80,
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Simone",
+     "avc": "#b0603a",
+     "mz": 64,
+     "status": "ultimo accesso 00:01",
+     "msgs": [
+      [
+       "lui",
+       "Ci sentiamo dopo 😉",
+       "19:40"
+      ]
+     ],
+     "mw": [
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Mezzanotte. Scrivi auguri. Non invii.",
+   "cap": "*Mezzanotte.* Scrivi *auguri.* *Non invii.*",
+   "title": "00:00",
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Simone",
+     "avc": "#b0603a",
+     "mz": 64,
+     "status": "online",
+     "msgs": [
+      [
+       "lui",
+       "Ci sentiamo dopo 😉",
+       "19:40"
+      ]
+     ],
+     "mw": [
+      null
+     ],
+     "draft": "Auguri amore ❤️",
+     "dw": 1,
+     "send": 1
+    }
+   ]
+  },
+  {
+   "say": "Sta scrivendo. Smette.",
+   "cap": "*Sta scrivendo.* *Smette.*",
+   "title": "00:30",
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Simone",
+     "avc": "#b0603a",
+     "mz": 64,
+     "status": "sta scrivendo...",
+     "msgs": [
+      [
+       "lui",
+       "Ci sentiamo dopo 😉",
+       "19:40"
+      ]
+     ],
+     "mw": [
+      null
+     ],
+     "typing": 1
+    }
+   ]
+  },
+  {
+   "say": "Colpo di scena: buon anno a tutti! Copiato e incollato.",
+   "cap": "*Colpo di scena:* buon anno *a tutti!* *Copiato e incollato.*",
+   "title": "Colpo di scena:",
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Simone",
+     "avc": "#b0603a",
+     "mz": 64,
+     "status": "online",
+     "msgs": [
+      [
+       "lui",
+       "Ci sentiamo dopo 😉",
+       "19:40"
+      ],
+      [
+       "lui",
+       "Buon anno a tutti!!! 🎉🎆🥂✨",
+       "01:58"
+      ]
+     ],
+     "mw": [
+      null,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Si chiama sensibilità al rifiuto: temi un no, e aspetti lui.",
+   "cap": "Si chiama *sensibilità al rifiuto:* temi *un no,* e *aspetti lui.*",
+   "title": "",
+   "sub": "sensibilità al rifiuto",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "worry",
+     "pose": "phone",
+     "look": 0.6,
+     "hold": "phone",
+     "then": [
+      {
+       "w": 8,
+       "face": "sad"
+      }
+     ]
+    },
+    {
+     "k": "cloud",
+     "x": 770,
+     "y": 740,
+     "s": 1.0,
+     "z": 66,
+     "wd": 400,
+     "text": "e se mi dice no? 😰",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "say": "Tu scrivi per prima, o aspetti? Scrivilo.",
+   "cap": "Tu scrivi *per prima,* o *aspetti?* Scrivilo.",
+   "title": "E *tu?*",
+   "sub": "",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 0.95,
+     "face": "think",
+     "pose": "shrug",
+     "look": 0,
+     "then": [
+      {
+       "w": 4,
+       "face": "smirk",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "sign",
+     "x": 235,
+     "y": 700,
+     "s": 1,
+     "text": "PER PRIMA",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "sign",
+     "x": 845,
+     "y": 700,
+     "s": 1,
+     "text": "ASPETTO",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 440,
+     "s": 1,
+     "text": "Scrivilo *nei commenti*",
+     "z": 60,
+     "w": 4
+    }
+   ]
+  },
+  {
+   "say": "Attenzione: aspettare non ti protegge.",
+   "cap": "*Attenzione:* aspettare *non ti protegge.*",
+   "title": "Attenzione:",
+   "sub": "",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "tired",
+     "pose": "idle",
+     "look": 0.6
+    },
+    {
+     "k": "moon",
+     "x": 770,
+     "y": 760,
+     "s": 1.1,
+     "w": 3
+    }
+   ]
+  },
+  {
+   "say": "Il consiglio: scrivi tu. Poi giù il telefono.",
+   "cap": "*Il consiglio:* *scrivi tu.* Poi *giù il telefono.*",
+   "title": "Il consiglio:",
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Simone",
+     "avc": "#b0603a",
+     "mz": 64,
+     "status": "online",
+     "msgs": [
+      [
+       "lui",
+       "Ci sentiamo dopo 😉",
+       "19:40"
+      ],
+      [
+       "me",
+       "Buon anno ❤️ Io sono qui con le amiche 🥂",
+       "00:00",
+       2
+      ]
+     ],
+     "mw": [
+      null,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Salvalo. Mandalo all'amica che aspetta.",
+   "cap": "*Salvalo.* *Mandalo* all'amica che *aspetta.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 290,
+     "s": 1.0,
+     "face": "smirk",
+     "pose": "shrug",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "happy",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "k": "save",
+     "x": 780,
+     "y": 640,
+     "s": 1.3
+    },
+    {
+     "k": "send",
+     "x": 790,
+     "y": 1000,
+     "s": 1.1,
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Per la guida, scrivimi Lìbera.",
+   "cap": "Per la guida, scrivimi *LIBERA.*",
+   "scene": [
+    {
+     "k": "guide",
+     "x": 720,
+     "y": 860,
+     "s": 1.25
+    },
+    {
+     "who": "lei",
+     "x": 270,
+     "s": 0.95,
+     "face": "happy",
+     "pose": "point",
+     "look": 0.7
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 420,
+     "s": 1,
+     "text": "Scrivimi *LIBERA* in DM",
+     "z": 78,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Segui: domani, perché accetti le briciole.",
+   "cap": "*Segui:* domani, perché accetti *le briciole.*",
+   "scene": [
+    {
+     "k": "profile",
+     "x": 540,
+     "y": 720,
+     "s": 1.15
+    },
+    {
+     "who": "lei",
+     "x": 190,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "wave",
+     "look": 0.6,
+     "z": 2
+    },
+    {
+     "who": "amica",
+     "x": 890,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "yay",
+     "look": -0.6,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "say": "Aspetti i suoi auguri? Fatteli tu.",
+   "cap": "Aspetti i suoi auguri? *Fatteli tu.*",
+   "title": "Aspetti i suoi *auguri.*\nSono *le due.*",
+   "tz": 80,
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "proud",
+     "pose": "yay",
+     "look": 0.6
+    },
+    {
+     "k": "stars",
+     "x": 770,
+     "y": 760,
+     "s": 1.2
+    }
+   ]
+  }
+ ]
+}
