@@ -569,3 +569,6 @@ Andare: "Aspetti i suoi auguri. Sono le due." SCELTO (orario + attesa) | "Mezzan
 - Promesse Segui del 30/12 mantenute oggi (mezzanotte e lui, gelosia di Capodanno, aspettare i suoi auguri). Da mantenere domani (01/01: chat da Lui, vignette Amare e Andare): da Lui (chat) = perche' a gennaio ti viene voglia di scrivergli; Amare = perche' ti brucia un suo like; Andare = perche' ti accontenti delle briciole.
 - ig-human: 0 artefatti su copioni e didascalie; VOICE e SPECIFICITY bassi perche' il controllo legge l'inglese (contrazioni) e i numeri sono in lettere (regola di Marco). ig-caption: "nessuna richiesta" perche' non legge l'italiano; struttura secondo le regole di Marco.
 - Punteggi interni: da Lui 84, Amare 85, Andare 84.
+### Programmazione
+Buffer (verificati nella risposta: canale, orario, durata 31,2 / 31,2 / 31,6 s, thumbnailOffset 100, etichetta IA true su Instagram e TikTok, TikTok isBrandOrganic true):
+09:00 da Lui (vignette) IG 6b35f4681ce30ac4b7516dcb / TT 6b35f4685871fb99d5b4bb71 | 15:00 Amare (vignette) IG 6b35f4691ce30ac4b7516dce / TT 6b35f4692d966fc1e30727e1 | 20:00 Andare (chat) IG 6b35f4691ce30ac4b7516dcf / TT 6b35f46a6fcef7f14c611a99. Primo commento da incollare a mano (testi in queue.json).
