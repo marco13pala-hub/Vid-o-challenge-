@@ -598,3 +598,6 @@ Andare: "Ti scrive ogni tre giorni. E lo ringrazi." SCELTO (numero + paradosso) 
 - Promesse Segui del 31/12 mantenute oggi (perche' a gennaio vuoi scrivergli, perche' ti brucia un like, perche' ti accontenti delle briciole). Da mantenere domani (02/01: chat Amare, vignette da Lui e Andare): da Lui = perche' adesso lo ricordi migliore di com'era; Amare (chat) = perche' lo metti alla prova; Andare = perche' confondi l'ansia con l'amore.
 - ig-human: 0 artefatti; segnala frasi di lunghezza uniforme nei copioni (voluto: frasi corte per Paola). Hashtag ridotti a 4. ig-caption: struttura secondo le regole di Marco (le richieste multiple sono sue).
 - Punteggi interni: da Lui 84, Amare 85, Andare 84.
+### Programmazione
+Buffer (verificati nella risposta: canale, orario, durata 31,2 / 30,4 / 31,5 s, thumbnailOffset 100, etichetta IA true su Instagram e TikTok, TikTok isBrandOrganic true):
+09:00 da Lui (chat) IG 6b3745c9392b2fb2d38b3686 / TT 6b3745ca85d68a419c0d0207 | 15:00 Amare (vignette) IG 6b3745ca57624d7ef796f5b6 / TT 6b3745cb4ded4d9c91cb1038 | 20:00 Andare (vignette) IG 6b3745cb85d68a419c0d0209 / TT 6b3745cb4ded4d9c91cb1040. Primo commento da incollare a mano (testi in queue.json).
