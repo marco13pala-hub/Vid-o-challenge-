@@ -1,0 +1,431 @@
+{
+ "guida": "andare",
+ "speed": 1.1,
+ "ty": 250,
+ "coda": 0.6,
+ "cover": {
+  "z": 98,
+  "y": 330,
+  "title": "Ti scrive ogni *tre giorni.*\nE lo *ringrazi.*",
+  "sub": "autoverifica",
+  "scene": [
+   {
+    "who": "lei",
+    "x": 290,
+    "s": 1.0,
+    "face": "love",
+    "pose": "phone",
+    "look": 0.6
+   },
+   {
+    "k": "phone",
+    "x": 760,
+    "y": 1000,
+    "s": 1.55,
+    "head": "Nico",
+    "msgs": [
+     [
+      "lui",
+      "ehi"
+     ],
+     [
+      "me",
+      "Grazie di esserti fatto sentire!! 🥰"
+     ]
+    ]
+   }
+  ]
+ },
+ "battute": [
+  {
+   "say": "Ti scrive ogni tre giorni. E lo ringrazi. Alla fine, cosa rispondere.",
+   "cap": "Ti scrive ogni *tre giorni.* E lo *ringrazi.* Alla fine, *cosa rispondere.*",
+   "title": "Ti scrive ogni *tre giorni.*\nE lo *ringrazi.*",
+   "tz": 80,
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "tired",
+     "pose": "idle",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 6,
+       "face": "love",
+       "pose": "phone"
+      }
+     ]
+    },
+    {
+     "k": "phone",
+     "id": "p",
+     "x": 740,
+     "y": 800,
+     "s": 1.55,
+     "head": "Nico",
+     "msgs": [
+      [
+       "lui",
+       "ehi"
+      ]
+     ],
+     "mw": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Prima. Lui: ehi. Tu: grazie!",
+   "cap": "*Prima.* Lui: *ehi.* Tu: *grazie!*",
+   "title": "*Prima*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "love",
+     "pose": "heart",
+     "look": 0.6
+    },
+    {
+     "k": "phone",
+     "id": "p",
+     "x": 740,
+     "y": 800,
+     "s": 1.55,
+     "head": "Nico",
+     "msgs": [
+      [
+       "lui",
+       "ehi"
+      ],
+      [
+       "me",
+       "Grazie di esserti fatto sentire!! 🥰"
+      ]
+     ],
+     "mw": [
+      null,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Poi sparisce. Altri tre giorni.",
+   "cap": "Poi *sparisce.* Altri *tre giorni.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "sad",
+     "pose": "phone",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "tired",
+       "pose": "idle"
+      }
+     ]
+    },
+    {
+     "k": "calendar",
+     "x": 760,
+     "y": 800,
+     "s": 0.9,
+     "n": 3,
+     "label": "giorni",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Si chiama autoverifica: cerchi chi conferma cosa pensi di te.",
+   "cap": "Si chiama *autoverifica:* cerchi chi *conferma* cosa pensi *di te.*",
+   "title": "Si chiama:",
+   "sub": "autoverifica",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "think",
+     "pose": "think",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 7,
+       "face": "shy",
+       "pose": "idle"
+      }
+     ]
+    },
+    {
+     "k": "mirror",
+     "x": 760,
+     "y": 800,
+     "s": 1.2,
+     "w": 3
+    }
+   ]
+  },
+  {
+   "say": "Tu ringrazi, o chiedi? Scrivilo.",
+   "cap": "Tu *ringrazi,* o *chiedi?* Scrivilo.",
+   "title": "E *tu?*",
+   "sub": "",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 0.95,
+     "face": "think",
+     "pose": "shrug",
+     "look": 0,
+     "then": [
+      {
+       "w": 3,
+       "face": "smirk",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "sign",
+     "x": 235,
+     "y": 700,
+     "s": 1,
+     "text": "RINGRAZIO",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "sign",
+     "x": 845,
+     "y": 700,
+     "s": 1,
+     "text": "CHIEDO",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 440,
+     "s": 1,
+     "text": "Scrivilo *nei commenti*",
+     "z": 60,
+     "w": 3
+    }
+   ]
+  },
+  {
+   "say": "Attenzione: non è colpa tua. È un'idea, non la verità.",
+   "cap": "*Attenzione:* non è *colpa tua.* È un'idea, non *la verità.*",
+   "title": "Attenzione:",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 300,
+     "s": 1.0,
+     "face": "smile",
+     "pose": "hug",
+     "look": 0.6
+    },
+    {
+     "who": "lei",
+     "x": 760,
+     "s": 1.0,
+     "face": "sad",
+     "pose": "idle",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 6,
+       "face": "calm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Dopo. Lui: ehi. Il consiglio: mi piace sentirti. Più spesso.",
+   "cap": "*Dopo.* Lui: *ehi.* *Il consiglio:* mi piace *sentirti.* Più *spesso.*",
+   "title": "*Dopo*",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "proud",
+     "pose": "phone",
+     "look": 0.6
+    },
+    {
+     "k": "phone",
+     "id": "p",
+     "x": 740,
+     "y": 800,
+     "s": 1.55,
+     "head": "Nico",
+     "msgs": [
+      [
+       "lui",
+       "ehi"
+      ],
+      [
+       "me",
+       "Ciao! Mi piace sentirti. Più spesso 🙂"
+      ]
+     ],
+     "mw": [
+      2,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Salvalo. Mandalo all'amica che ringrazia sempre.",
+   "cap": "*Salvalo.* *Mandalo* all'amica che *ringrazia sempre.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 290,
+     "s": 1.0,
+     "face": "smirk",
+     "pose": "shrug",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "happy",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "k": "save",
+     "x": 780,
+     "y": 640,
+     "s": 1.3
+    },
+    {
+     "k": "send",
+     "x": 790,
+     "y": 1000,
+     "s": 1.1,
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Per la guida, scrivimi Lìbera.",
+   "cap": "Per la guida, scrivimi *LIBERA.*",
+   "scene": [
+    {
+     "k": "guide",
+     "x": 720,
+     "y": 860,
+     "s": 1.25
+    },
+    {
+     "who": "lei",
+     "x": 270,
+     "s": 0.95,
+     "face": "happy",
+     "pose": "point",
+     "look": 0.7
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 420,
+     "s": 1,
+     "text": "Scrivimi *LIBERA* in DM",
+     "z": 78,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Segui: domani, perché confondi l'ansia con l'amore.",
+   "cap": "*Segui:* domani, perché confondi *l'ansia* con *l'amore.*",
+   "scene": [
+    {
+     "k": "profile",
+     "x": 540,
+     "y": 720,
+     "s": 1.15
+    },
+    {
+     "who": "lei",
+     "x": 190,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "wave",
+     "look": 0.6,
+     "z": 2
+    },
+    {
+     "who": "amica",
+     "x": 890,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "yay",
+     "look": -0.6,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "say": "Ogni tre giorni? Chiedi di più.",
+   "cap": "Ogni *tre giorni?* Chiedi *di più.*",
+   "title": "Ti scrive ogni *tre giorni.*\nE lo *ringrazi.*",
+   "tz": 80,
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "proud",
+     "pose": "hips",
+     "look": 0.6
+    },
+    {
+     "k": "phone",
+     "id": "p",
+     "x": 740,
+     "y": 800,
+     "s": 1.55,
+     "head": "Nico",
+     "msgs": [
+      [
+       "lui",
+       "ehi"
+      ],
+      [
+       "me",
+       "Ciao! Mi piace sentirti. Più spesso 🙂"
+      ]
+     ],
+     "mw": [
+      null,
+      null
+     ]
+    }
+   ]
+  }
+ ]
+}

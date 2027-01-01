@@ -1,0 +1,489 @@
+{
+ "guida": "da-lui",
+ "speed": 1.1,
+ "ty": 250,
+ "coda": 0.6,
+ "cover": {
+  "z": 100,
+  "y": 330,
+  "title": "Gli scrivi per *chiudere.*\nE riapri *tutto.*",
+  "sub": "bisogno di chiusura",
+  "scene": [
+   {
+    "k": "chat",
+    "x": 540,
+    "y": 1060,
+    "s": 1,
+    "h": 700,
+    "head": "Fabio",
+    "status": "ultimo accesso ieri",
+    "avc": "#4f7fc4",
+    "mz": 62,
+    "msgs": [
+     [
+      "lui",
+      "Forse è meglio così",
+      "14/09"
+     ],
+     [
+      "me",
+      "Ok",
+      "14/09",
+      1
+     ]
+    ],
+    "draft": "Volevo chiudere bene. Ti ricordi Parigi? 🥺"
+   }
+  ]
+ },
+ "battute": [
+  {
+   "say": "Gli scrivi per chiudere. E riapri tutto. Alla fine, come si chiude davvero.",
+   "cap": "Gli scrivi per *chiudere.* E riapri *tutto.* Alla fine, *come si chiude davvero.*",
+   "title": "Gli scrivi per *chiudere.*\nE riapri *tutto.*",
+   "tz": 80,
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Fabio",
+     "status": "ultimo accesso ieri",
+     "avc": "#4f7fc4",
+     "msgs": [
+      [
+       "lui",
+       "Forse è meglio così",
+       "14/09"
+      ],
+      [
+       "me",
+       "Ok",
+       "14/09",
+       1
+      ]
+     ],
+     "mw": [
+      0,
+      1
+     ],
+     "mz": 62,
+     "draft": "Volevo chiudere bene l'anno",
+     "dw": 4
+    }
+   ]
+  },
+  {
+   "say": "Primo gennaio. Volevi due righe.",
+   "cap": "*Primo gennaio.* Volevi *due righe.*",
+   "title": "POV: *primo gennaio*",
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Fabio",
+     "status": "ultimo accesso ieri",
+     "avc": "#4f7fc4",
+     "msgs": [
+      [
+       "lui",
+       "Forse è meglio così",
+       "14/09"
+      ],
+      [
+       "me",
+       "Ok",
+       "14/09",
+       1
+      ]
+     ],
+     "mw": [
+      null,
+      null
+     ],
+     "mz": 62,
+     "draft": "Volevo chiudere bene l'anno"
+    }
+   ]
+  },
+  {
+   "say": "Poi: ti ricordi Parigi?",
+   "cap": "Poi: *ti ricordi Parigi?*",
+   "title": "",
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Fabio",
+     "status": "ultimo accesso ieri",
+     "avc": "#4f7fc4",
+     "msgs": [
+      [
+       "lui",
+       "Forse è meglio così",
+       "14/09"
+      ],
+      [
+       "me",
+       "Ok",
+       "14/09",
+       1
+      ]
+     ],
+     "mw": [
+      null,
+      null
+     ],
+     "mz": 62,
+     "draft": "Volevo chiudere bene. Ti ricordi Parigi? 🥺",
+     "dw": 3,
+     "send": 1
+    }
+   ]
+  },
+  {
+   "say": "Si chiama bisogno di chiusura: vuoi un punto, subito.",
+   "cap": "Si chiama *bisogno di chiusura:* vuoi *un punto,* subito.",
+   "title": "Si chiama:",
+   "sub": "bisogno di chiusura",
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Fabio",
+     "status": "sta scrivendo...",
+     "avc": "#4f7fc4",
+     "msgs": [
+      [
+       "lui",
+       "Forse è meglio così",
+       "14/09"
+      ],
+      [
+       "me",
+       "Ok",
+       "14/09",
+       1
+      ],
+      [
+       "me",
+       "Volevo chiudere bene. Ti ricordi Parigi? 🥺",
+       "09:12",
+       1
+      ]
+     ],
+     "mw": [
+      null,
+      null,
+      0
+     ],
+     "mz": 62,
+     "typing": 1
+    }
+   ]
+  },
+  {
+   "say": "Lui: certo! E sei di nuovo dentro.",
+   "cap": "Lui: *certo!* E sei *di nuovo dentro.*",
+   "title": "",
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Fabio",
+     "status": "online",
+     "avc": "#4f7fc4",
+     "msgs": [
+      [
+       "lui",
+       "Forse è meglio così",
+       "14/09"
+      ],
+      [
+       "me",
+       "Ok",
+       "14/09",
+       1
+      ],
+      [
+       "me",
+       "Volevo chiudere bene. Ti ricordi Parigi? 🥺",
+       "09:12",
+       1
+      ],
+      [
+       "lui",
+       "Certo 😊 Parigi... come stai?",
+       "09:14"
+      ]
+     ],
+     "mw": [
+      null,
+      null,
+      null,
+      0
+     ],
+     "mz": 62
+    }
+   ]
+  },
+  {
+   "say": "Tu scrivi per chiudere, o per sentirlo? Scrivilo.",
+   "cap": "Tu scrivi per *chiudere,* o per *sentirlo?* Scrivilo.",
+   "title": "E *tu?*",
+   "sub": "",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 0.95,
+     "face": "think",
+     "pose": "shrug",
+     "look": 0,
+     "then": [
+      {
+       "w": 6,
+       "face": "smirk",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "sign",
+     "x": 235,
+     "y": 700,
+     "s": 1,
+     "text": "CHIUDERE",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "sign",
+     "x": 845,
+     "y": 700,
+     "s": 1,
+     "text": "SENTIRLO",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 440,
+     "s": 1,
+     "text": "Scrivilo *nei commenti*",
+     "z": 60,
+     "w": 6
+    }
+   ]
+  },
+  {
+   "say": "Attenzione: per le chiavi, due righe sì.",
+   "cap": "*Attenzione:* per *le chiavi,* due righe *sì.*",
+   "title": "Attenzione:",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "think",
+     "pose": "think",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 4,
+       "face": "calm",
+       "pose": "hips"
+      }
+     ]
+    },
+    {
+     "k": "lock",
+     "x": 760,
+     "y": 800,
+     "s": 1.3,
+     "open": 0,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Il consiglio: il punto lo scrivi a te. Non a lui.",
+   "cap": "*Il consiglio:* il punto lo scrivi *a te.* Non *a lui.*",
+   "title": "Il consiglio:",
+   "scene": [
+    {
+     "k": "chat",
+     "id": "n",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Note per me 📝",
+     "status": "solo tu",
+     "avc": "#e07a5f",
+     "msgs": [
+      [
+       "me",
+       "Con Fabio ho chiuso. Anche se lui non lo sa.",
+       "09:20",
+       1
+      ]
+     ],
+     "mw": [
+      5
+     ],
+     "mz": 62
+    }
+   ]
+  },
+  {
+   "say": "Salvalo. Mandalo all'amica che vuole solo chiudere.",
+   "cap": "*Salvalo.* *Mandalo* all'amica che vuole *solo chiudere.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 290,
+     "s": 1.0,
+     "face": "smirk",
+     "pose": "shrug",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "happy",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "k": "save",
+     "x": 780,
+     "y": 640,
+     "s": 1.3
+    },
+    {
+     "k": "send",
+     "x": 790,
+     "y": 1000,
+     "s": 1.1,
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Per la guida, scrivimi Lìbera.",
+   "cap": "Per la guida, scrivimi *LIBERA.*",
+   "scene": [
+    {
+     "k": "guide",
+     "x": 720,
+     "y": 860,
+     "s": 1.25
+    },
+    {
+     "who": "lei",
+     "x": 270,
+     "s": 0.95,
+     "face": "happy",
+     "pose": "point",
+     "look": 0.7
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 420,
+     "s": 1,
+     "text": "Scrivimi *LIBERA* in DM",
+     "z": 78,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Segui: domani, perché adesso lo ricordi migliore.",
+   "cap": "*Segui:* domani, perché adesso lo ricordi *migliore.*",
+   "scene": [
+    {
+     "k": "profile",
+     "x": 540,
+     "y": 720,
+     "s": 1.15
+    },
+    {
+     "who": "lei",
+     "x": 190,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "wave",
+     "look": 0.6,
+     "z": 2
+    },
+    {
+     "who": "amica",
+     "x": 890,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "yay",
+     "look": -0.6,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "say": "Vuoi chiudere? Chiudi tu.",
+   "cap": "Vuoi *chiudere?* Chiudi *tu.*",
+   "title": "Gli scrivi per *chiudere.*\nE riapri *tutto.*",
+   "tz": 80,
+   "scene": [
+    {
+     "k": "chat",
+     "id": "n",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Note per me 📝",
+     "status": "solo tu",
+     "avc": "#e07a5f",
+     "msgs": [
+      [
+       "me",
+       "Con Fabio ho chiuso. Anche se lui non lo sa.",
+       "09:20",
+       1
+      ],
+      [
+       "me",
+       "Punto. ✔️",
+       "09:21",
+       1
+      ]
+     ],
+     "mw": [
+      null,
+      1
+     ],
+     "mz": 62
+    }
+   ]
+  }
+ ]
+}

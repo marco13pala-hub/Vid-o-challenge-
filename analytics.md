@@ -572,3 +572,29 @@ Andare: "Aspetti i suoi auguri. Sono le due." SCELTO (orario + attesa) | "Mezzan
 ### Programmazione
 Buffer (verificati nella risposta: canale, orario, durata 31,2 / 31,2 / 31,6 s, thumbnailOffset 100, etichetta IA true su Instagram e TikTok, TikTok isBrandOrganic true):
 09:00 da Lui (vignette) IG 6b35f4681ce30ac4b7516dcb / TT 6b35f4685871fb99d5b4bb71 | 15:00 Amare (vignette) IG 6b35f4691ce30ac4b7516dce / TT 6b35f4692d966fc1e30727e1 | 20:00 Andare (chat) IG 6b35f4691ce30ac4b7516dcf / TT 6b35f46a6fcef7f14c611a99. Primo commento da incollare a mano (testi in queue.json).
+
+## 2027-01-01 (giro 07:10) - chat da Lui, vignette Amare e Andare, Instagram + TikTok
+### Dati (Buffer; Instagram e TikTok aggiornati tra il 31/12 sera e il 01/01 mattina; ER = Eng. Rate di Buffer)
+- 31/12 Instagram (dati di poche ore): Amare vignette "A mezzanotte abbraccia tutti" 157 views, 9,4 s di visione (31%), ER 0,71% | da Lui vignette "Tre, due, uno" 150 views, 7,0 s, ER 0,77% | Andare chat "Aspetti i suoi auguri" ancora senza metriche.
+- TikTok 31/12 (giorno prima): Amare 714 views, 5,2 s (la visione TikTok piu' alta da giorni), 27 reazioni, ER 3,78% | da Lui 675 views, 3,2 s | Andare chat 545 views, 2,9 s (dati parziali). 0 condivisioni TikTok ieri.
+- 30/12 maturati su Instagram: da Lui "Piedi gelati" 129 views, 6,8 s, 2 condivisioni | Amare chat "fidati" 110 views, 4,4 s | Andare vignette 117 views, 5,0 s, ER 0%.
+- Formati Instagram (learn.py): vignette n=33 visione 6,9 s, ER mediano 1,14%, salv+cond 1,6; chat n=9 visione 6,6 s, ER 0,85%, salv+cond 1,1. Differenza piccola: IPOTESI.
+- Commenti: ancora 0 su tutti i reel, su entrambi i canali.
+- Errori Buffer: solo il vecchio carosello TikTok del 21/12 (problema noto di TikTok con le foto), oltre le 48 ore.
+- Non disponibili da Buffer: visite al profilo, nuovi follower, percentuale di salti, curva di ritenzione, DM.
+- Ricerca del giorno: schema "Non e' X. E' Y." indicato come struttura forte nei contenuti di psicologia (blitzcutai.com, blog di un venditore: opinione) e gancio a schermo entro 1-2 s (buffer.com/resources/good-hooks). Usato come gancio di riserva, non scelto.
+### Variabile del giorno (UNA per reel)
+- da Lui (chat): trama "POV di lei" (ultima chat da Lui 29/12: cosa direbbe un'amica). Riferimento: chat da Lui 29/12 (9,1 s). Atteso: sopra 6,5 s.
+- Amare (vignette): trama "lista 3" (tre film) (ultima vignette Amare 31/12: cosa direbbe un'amica). Riferimento: Amare 31/12 (9,4 s prime ore). Atteso: sopra 7 s.
+- Andare (vignette): trama "prima e dopo" (ultima vignette Andare 30/12: mito contro realta'). Riferimento: Andare 30/12 (5,0 s). Atteso: sopra 5,5 s.
+### Ganci (5 per video)
+da Lui: "Gli scrivi per chiudere. E riapri tutto." SCELTO (paradosso) | "Primo gennaio. Vuoi solo chiudere bene." | "Non e' nostalgia. E' bisogno di chiudere." (schema Non e' X, riserva) | "Volevi due righe. Hai scritto un tema." | "Anno nuovo, messaggio vecchio."
+Amare: "Mette un like. Tu scrivi il divorzio." SCELTO (paradosso ironico) | "Non e' gelosia. E' lettura del pensiero." | "Un like. Tre film. Zero fatti." | "Lui scrolla. Tu indaghi." | "Un pollice suo. Una notte tua." (troppo simile al 25/12)
+Andare: "Ti scrive ogni tre giorni. E lo ringrazi." SCELTO (numero + paradosso) | "Non e' pazienza. E' quanto pensi di valere." | "Un ehi dopo tre giorni. Ti sembra tanto." | "Briciole. E tu dici: grazie." | "Ti accontenti? No. Ti confermi."
+### Controllo
+- Durate ffprobe sul -cop: da Lui 31,2 s, Amare 30,4 s, Andare 31,5 s (prime versioni dal foglio 33,0 / 32,3 / 35,5 s: tagliate parole e una battuta, voce sempre 1.1). 1080x1920 h264+aac; picco -1,9 / -1,7 / -1,6 dBFS. Fogli e un fotogramma ogni 3 s guardati; copertine a piena grandezza e a 270 px. Voce non ascoltata: controllati testo, velocita' e livelli.
+- Corretti: testo del cinema piccolo e poltrone sopra la testa di lei (Amare), telefono sopra la scritta "autoverifica" in copertina Andare, foglio DIVORZIO troppo piccolo in copertina Amare, testo del telefono piccolo (Andare).
+- Promessa del gancio mantenuta: da Lui "come si chiude davvero" -> il punto lo scrivi a te; Amare "la frase che lo spegne" -> "Ho visto il like, mi ha punto"; Andare "cosa rispondere" -> "mi piace sentirti. Piu' spesso".
+- Promesse Segui del 31/12 mantenute oggi (perche' a gennaio vuoi scrivergli, perche' ti brucia un like, perche' ti accontenti delle briciole). Da mantenere domani (02/01: chat Amare, vignette da Lui e Andare): da Lui = perche' adesso lo ricordi migliore di com'era; Amare (chat) = perche' lo metti alla prova; Andare = perche' confondi l'ansia con l'amore.
+- ig-human: 0 artefatti; segnala frasi di lunghezza uniforme nei copioni (voluto: frasi corte per Paola). Hashtag ridotti a 4. ig-caption: struttura secondo le regole di Marco (le richieste multiple sono sue).
+- Punteggi interni: da Lui 84, Amare 85, Andare 84.

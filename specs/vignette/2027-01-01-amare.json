@@ -1,0 +1,452 @@
+{
+ "guida": "amare",
+ "speed": 1.1,
+ "ty": 250,
+ "coda": 0.6,
+ "cover": {
+  "z": 98,
+  "y": 330,
+  "title": "Mette un *like.*\nTu scrivi *il divorzio.*",
+  "sub": "lettura del pensiero",
+  "scene": [
+   {
+    "who": "lui",
+    "x": 290,
+    "s": 0.95,
+    "face": "neutral",
+    "pose": "phone",
+    "look": 0.3
+   },
+   {
+    "who": "lei",
+    "x": 770,
+    "s": 0.95,
+    "face": "shock",
+    "pose": "cheeks",
+    "look": -0.6
+   },
+   {
+    "k": "heart",
+    "x": 420,
+    "y": 760,
+    "s": 0.8
+   },
+   {
+    "k": "paper",
+    "x": 770,
+    "y": 800,
+    "s": 0.8,
+    "text": "DIVORZIO",
+    "z": 62,
+    "wd": 360
+   }
+  ]
+ },
+ "battute": [
+  {
+   "say": "Mette un laic. Tu scrivi il divorzio. Alla fine, la frase che lo spegne.",
+   "cap": "Mette un *like.* Tu scrivi *il divorzio.* Alla fine, *la frase che lo spegne.*",
+   "title": "Mette un *like.*\nTu scrivi *il divorzio.*",
+   "tz": 80,
+   "scene": [
+    {
+     "who": "lui",
+     "x": 290,
+     "s": 0.95,
+     "face": "neutral",
+     "pose": "phone",
+     "look": 0.3
+    },
+    {
+     "k": "heart",
+     "x": 420,
+     "y": 760,
+     "s": 0.8,
+     "w": 2
+    },
+    {
+     "who": "lei",
+     "x": 770,
+     "s": 0.95,
+     "face": "neutral",
+     "pose": "idle",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "shock",
+       "pose": "cheeks"
+      },
+      {
+       "w": 7,
+       "face": "angry",
+       "pose": "write"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Film uno: lei gli piace.",
+   "cap": "Film *uno:* lei *gli piace.*",
+   "title": "Film *uno:*",
+   "scene": [
+    {
+     "k": "cinema",
+     "x": 540,
+     "y": 600,
+     "s": 1.0,
+     "text": "LEI\nGLI PIACE 😍",
+     "z": 76
+    },
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 0.62,
+     "face": "suspect",
+     "pose": "idle",
+     "look": 0,
+     "then": [
+      {
+       "w": 3,
+       "face": "suspect",
+       "pose": "cheeks"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Film due: si scrivono.",
+   "cap": "Film *due:* si *scrivono.*",
+   "title": "Film *due:*",
+   "scene": [
+    {
+     "k": "cinema",
+     "x": 540,
+     "y": 600,
+     "s": 1.0,
+     "text": "SI SCRIVONO\nDI NOTTE 🌙",
+     "z": 76
+    },
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 0.62,
+     "face": "worry",
+     "pose": "idle",
+     "look": 0,
+     "then": [
+      {
+       "w": 2,
+       "face": "worry",
+       "pose": "cheeks"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Film tre: ti lascia a Pasqua.",
+   "cap": "Film *tre:* ti lascia *a Pasqua.*",
+   "title": "Film *tre:*",
+   "scene": [
+    {
+     "k": "cinema",
+     "x": 540,
+     "y": 600,
+     "s": 1.0,
+     "text": "TI LASCIA\nA PASQUA 🐣",
+     "z": 76
+    },
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 0.62,
+     "face": "cry",
+     "pose": "idle",
+     "look": 0,
+     "then": [
+      {
+       "w": 3,
+       "face": "cry",
+       "pose": "cheeks"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Si chiama lettura del pensiero: sai cosa pensa. Senza chiedere.",
+   "cap": "Si chiama *lettura del pensiero:* sai *cosa pensa.* Senza *chiedere.*",
+   "title": "Si chiama:",
+   "sub": "lettura del pensiero",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "suspect",
+     "pose": "think",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 8,
+       "face": "shy",
+       "pose": "shrug"
+      }
+     ]
+    },
+    {
+     "k": "brain",
+     "x": 760,
+     "y": 760,
+     "s": 1.2,
+     "face": 1,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Tu chiedi, o indaghi? Scrivilo.",
+   "cap": "Tu *chiedi,* o *indaghi?* Scrivilo.",
+   "title": "E *tu?*",
+   "sub": "",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 0.95,
+     "face": "think",
+     "pose": "shrug",
+     "look": 0,
+     "then": [
+      {
+       "w": 3,
+       "face": "smirk",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "sign",
+     "x": 235,
+     "y": 700,
+     "s": 1,
+     "text": "CHIEDO",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "sign",
+     "x": 845,
+     "y": 700,
+     "s": 1,
+     "text": "INDAGO 🔍",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 440,
+     "s": 1,
+     "text": "Scrivilo *nei commenti*",
+     "z": 60,
+     "w": 3
+    }
+   ]
+  },
+  {
+   "say": "Attenzione: messaggi nascosti? Quello è un fatto.",
+   "cap": "*Attenzione:* messaggi *nascosti?* Quello è *un fatto.*",
+   "title": "Attenzione:",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "calm",
+     "pose": "hips",
+     "look": 0.6
+    },
+    {
+     "k": "lens",
+     "x": 760,
+     "y": 800,
+     "s": 1.2,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Il consiglio: dillo semplice. Ho visto il laic, mi ha punto.",
+   "cap": "*Il consiglio:* dillo *semplice.* Ho visto il *like,* mi ha *punto.*",
+   "title": "Il consiglio:",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "calm",
+     "pose": "give",
+     "look": 0.6
+    },
+    {
+     "k": "bubble",
+     "x": 560,
+     "y": 560,
+     "s": 1,
+     "text": "Ho visto il like. Mi ha punto.",
+     "dir": -1,
+     "z": 58,
+     "w": 4,
+     "wd": 380
+    },
+    {
+     "who": "lui",
+     "x": 780,
+     "s": 1.0,
+     "face": "neutral",
+     "pose": "idle",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 8,
+       "face": "smile",
+       "pose": "hug"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Salvalo. Mandalo all'amica che fa i film.",
+   "cap": "*Salvalo.* *Mandalo* all'amica che *fa i film.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 290,
+     "s": 1.0,
+     "face": "smirk",
+     "pose": "shrug",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "happy",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "k": "save",
+     "x": 780,
+     "y": 640,
+     "s": 1.3
+    },
+    {
+     "k": "send",
+     "x": 790,
+     "y": 1000,
+     "s": 1.1,
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Per la guida, scrivimi Lìbera.",
+   "cap": "Per la guida, scrivimi *LIBERA.*",
+   "scene": [
+    {
+     "k": "guide",
+     "x": 720,
+     "y": 860,
+     "s": 1.25
+    },
+    {
+     "who": "lei",
+     "x": 270,
+     "s": 0.95,
+     "face": "happy",
+     "pose": "point",
+     "look": 0.7
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 420,
+     "s": 1,
+     "text": "Scrivimi *LIBERA* in DM",
+     "z": 78,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Segui: domani, perché lo metti alla prova.",
+   "cap": "*Segui:* domani, perché *lo metti alla prova.*",
+   "scene": [
+    {
+     "k": "profile",
+     "x": 540,
+     "y": 720,
+     "s": 1.15
+    },
+    {
+     "who": "lei",
+     "x": 190,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "wave",
+     "look": 0.6,
+     "z": 2
+    },
+    {
+     "who": "amica",
+     "x": 890,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "yay",
+     "look": -0.6,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "say": "Mette un laic? Tu metti una domanda.",
+   "cap": "Mette un *like?* Tu metti *una domanda.*",
+   "title": "Mette un *like.*\nTu scrivi *il divorzio.*",
+   "tz": 80,
+   "scene": [
+    {
+     "who": "lei",
+     "x": 360,
+     "s": 1.0,
+     "face": "happy",
+     "pose": "hugl",
+     "look": 0.6
+    },
+    {
+     "who": "lui",
+     "x": 720,
+     "s": 1.0,
+     "face": "happy",
+     "pose": "hug",
+     "look": -0.6
+    },
+    {
+     "k": "hearts",
+     "x": 540,
+     "y": 560,
+     "s": 1.0
+    }
+   ]
+  }
+ ]
+}
