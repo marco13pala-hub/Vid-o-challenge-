@@ -629,3 +629,6 @@ Andare: "Il gentile ti annoia. Chi sparisce ti accende." SCELTO (paradosso, due 
 - Promesse Segui del 01/01 mantenute oggi (perche' lo ricordi migliore, perche' lo metti alla prova, ansia scambiata per amore). Da mantenere domani (03/01: chat Andare, vignette da Lui e Amare): da Lui = perche' la domenica ti manca di piu'; Amare = perche' un ok secco ti rovina la sera; Andare (chat) = perche' rispondi subito e lui ci mette ore.
 - ig-human: 0 artefatti su copioni e didascalie; segnala frasi di lunghezza uniforme nei copioni (voluto per Paola) e VOICE/SPECIFICITY bassi (controllo tarato sull'inglese, numeri in lettere per regola di Marco). ig-caption: segnala "nessuna richiesta" perche' non legge l'italiano; struttura secondo le regole di Marco.
 - Punteggi interni: da Lui 84, Amare 85, Andare 83.
+### Programmazione
+Buffer (verificati nella risposta: canale, orario, durata 31,1 / 31,8 / 31,9 s, thumbnailOffset 100, etichetta IA true su Instagram e TikTok, TikTok isBrandOrganic true):
+09:00 da Lui (vignette) IG 6b3896e15491fab3508e9640 / TT 6b3896f285d68a419c9f4491 | 15:00 Amare (chat) IG 6b3896e27dc5efb273a593c2 / TT 6b3896f357624d7ef72b19ab | 20:00 Andare (vignette) IG 6b3896e25871fb99d5d519b6 / TT 6b3896f36f411e80c7e40f95. Primo commento da incollare a mano (testi in queue.json).
