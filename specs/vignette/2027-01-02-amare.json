@@ -1,0 +1,497 @@
+{
+ "guida": "amare",
+ "speed": 1.1,
+ "ty": 250,
+ "coda": 0.6,
+ "cover": {
+  "z": 96,
+  "y": 330,
+  "title": "Lo metti *alla prova.*\nLui passa. Tu *ti arrabbi.*",
+  "sub": "test segreti",
+  "scene": [
+   {
+    "k": "chat",
+    "x": 540,
+    "y": 1110,
+    "s": 1,
+    "h": 900,
+    "head": "Teo 💙",
+    "status": "online",
+    "avc": "#c45a78",
+    "mz": 62,
+    "msgs": [
+     [
+      "me",
+      "Stasera esco con Marco del lavoro 😉",
+      "20:41",
+      1
+     ],
+     [
+      "lui",
+      "Divertiti! 😊",
+      "20:42"
+     ],
+     [
+      "me",
+      "Tutto qui?? Neanche un po' geloso?",
+      "20:42",
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ "battute": [
+  {
+   "say": "Lo metti alla prova. Lui passa. Tu ti arrabbi. Alla fine, la frase giusta.",
+   "cap": "Lo metti *alla prova.* Lui passa. Tu *ti arrabbi.* Alla fine, la *frase giusta.*",
+   "title": "Lo metti *alla prova.*\nLui passa. Tu *ti arrabbi.*",
+   "tz": 80,
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Teo 💙",
+     "status": "online",
+     "avc": "#c45a78",
+     "msgs": [],
+     "mw": [],
+     "mz": 62,
+     "draft": "Stasera esco con Marco del lavoro 😉",
+     "dw": 3
+    }
+   ]
+  },
+  {
+   "say": "Lei: esco con Marco. Occhiolino.",
+   "cap": "Lei: esco con *Marco.* *Occhiolino.*",
+   "title": "La *prova*",
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Teo 💙",
+     "status": "sta scrivendo...",
+     "avc": "#c45a78",
+     "msgs": [
+      [
+       "me",
+       "Stasera esco con Marco del lavoro 😉",
+       "20:41",
+       1
+      ]
+     ],
+     "mw": [
+      0
+     ],
+     "mz": 62,
+     "typing": 1
+    }
+   ]
+  },
+  {
+   "say": "Lui: divertiti! Bocciato.",
+   "cap": "Lui: *divertiti!* *Bocciato.*",
+   "title": "",
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Teo 💙",
+     "status": "online",
+     "avc": "#c45a78",
+     "msgs": [
+      [
+       "me",
+       "Stasera esco con Marco del lavoro 😉",
+       "20:41",
+       1
+      ],
+      [
+       "lui",
+       "Divertiti! 😊",
+       "20:42"
+      ]
+     ],
+     "mw": [
+      null,
+      1
+     ],
+     "mz": 62
+    },
+    {
+     "k": "cross",
+     "x": 880,
+     "y": 1380,
+     "s": 0.7,
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Si chiama test segreto: provochi per misurarlo.",
+   "cap": "Si chiama *test segreto:* provochi per *misurarlo.*",
+   "title": "Si chiama:",
+   "sub": "test segreti",
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Teo 💙",
+     "status": "online",
+     "avc": "#c45a78",
+     "msgs": [
+      [
+       "me",
+       "Stasera esco con Marco del lavoro 😉",
+       "20:41",
+       1
+      ],
+      [
+       "lui",
+       "Divertiti! 😊",
+       "20:42"
+      ],
+      [
+       "me",
+       "Tutto qui?? Neanche un po' geloso?",
+       "20:42",
+       1
+      ]
+     ],
+     "mw": [
+      null,
+      null,
+      2
+     ],
+     "mz": 62
+    }
+   ]
+  },
+  {
+   "say": "Lui: dovevo esserlo?",
+   "cap": "Lui: *dovevo esserlo?*",
+   "title": "",
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Teo 💙",
+     "status": "online",
+     "avc": "#c45a78",
+     "msgs": [
+      [
+       "me",
+       "Stasera esco con Marco del lavoro 😉",
+       "20:41",
+       1
+      ],
+      [
+       "lui",
+       "Divertiti! 😊",
+       "20:42"
+      ],
+      [
+       "me",
+       "Tutto qui?? Neanche un po' geloso?",
+       "20:42",
+       1
+      ],
+      [
+       "lui",
+       "...dovevo esserlo? 😅",
+       "20:43"
+      ]
+     ],
+     "mw": [
+      null,
+      null,
+      null,
+      0
+     ],
+     "mz": 62
+    }
+   ]
+  },
+  {
+   "say": "Tu chiedi diretto, o fai il test? Scrivilo.",
+   "cap": "Tu chiedi *diretto,* o fai *il test?* Scrivilo.",
+   "title": "E *tu?*",
+   "sub": "",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 0.95,
+     "face": "think",
+     "pose": "shrug",
+     "look": 0,
+     "then": [
+      {
+       "w": 6,
+       "face": "smirk",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "sign",
+     "x": 235,
+     "y": 700,
+     "s": 1,
+     "text": "DIRETTO",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "sign",
+     "x": 845,
+     "y": 700,
+     "s": 1,
+     "text": "IL TEST",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 440,
+     "s": 1,
+     "text": "Scrivilo *nei commenti*",
+     "z": 60,
+     "w": 6
+    }
+   ]
+  },
+  {
+   "say": "Attenzione: ogni test superato, ne serve un altro.",
+   "cap": "*Attenzione:* ogni test *superato,* ne serve *un altro.*",
+   "title": "Attenzione:",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 240,
+     "s": 1.0,
+     "face": "worry",
+     "pose": "think",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 5,
+       "face": "panic"
+      }
+     ]
+    },
+    {
+     "k": "steps",
+     "x": 760,
+     "y": 820,
+     "s": 0.82,
+     "items": [
+      "Test 1",
+      "Test 2",
+      "Test 3"
+     ],
+     "mw": [
+      1,
+      3,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Il consiglio: dillo. Mi servirebbe sentirmi importante.",
+   "cap": "*Il consiglio:* dillo. Mi servirebbe *sentirmi importante.*",
+   "title": "Il consiglio:",
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Teo 💙",
+     "status": "online",
+     "avc": "#c45a78",
+     "msgs": [
+      [
+       "me",
+       "Stasera esco con Marco del lavoro 😉",
+       "20:41",
+       1
+      ],
+      [
+       "lui",
+       "Divertiti! 😊",
+       "20:42"
+      ]
+     ],
+     "mw": [
+      null,
+      null
+     ],
+     "mz": 62,
+     "draft": "Mi servirebbe sentirmi importante per te 💛",
+     "dw": 3,
+     "send": 1
+    }
+   ]
+  },
+  {
+   "say": "Salvalo. Mandalo a chi fa i test.",
+   "cap": "*Salvalo.* *Mandalo* a chi fa *i test.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 290,
+     "s": 1.0,
+     "face": "smirk",
+     "pose": "shrug",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "happy",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "k": "save",
+     "x": 780,
+     "y": 640,
+     "s": 1.3
+    },
+    {
+     "k": "send",
+     "x": 790,
+     "y": 1000,
+     "s": 1.1,
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Per la guida, scrivimi Lìbera.",
+   "cap": "Per la guida, scrivimi *LIBERA.*",
+   "scene": [
+    {
+     "k": "guide",
+     "x": 720,
+     "y": 860,
+     "s": 1.25
+    },
+    {
+     "who": "lei",
+     "x": 270,
+     "s": 0.95,
+     "face": "happy",
+     "pose": "point",
+     "look": 0.7
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 420,
+     "s": 1,
+     "text": "Scrivimi *LIBERA* in DM",
+     "z": 78,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Segui: domani, perché un ok secco ti rovina la sera.",
+   "cap": "*Segui:* domani, perché un *ok secco* ti rovina *la sera.*",
+   "scene": [
+    {
+     "k": "profile",
+     "x": 540,
+     "y": 720,
+     "s": 1.15
+    },
+    {
+     "who": "lei",
+     "x": 190,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "wave",
+     "look": 0.6,
+     "z": 2
+    },
+    {
+     "who": "amica",
+     "x": 890,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "yay",
+     "look": -0.6,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "say": "Niente prova. Una frase vera.",
+   "cap": "Niente *prova.* Una frase *vera.*",
+   "title": "Lo metti *alla prova.*\nLui passa. Tu *ti arrabbi.*",
+   "tz": 80,
+   "scene": [
+    {
+     "k": "chat",
+     "id": "c",
+     "x": 540,
+     "y": 860,
+     "h": 860,
+     "head": "Teo 💙",
+     "status": "online",
+     "avc": "#c45a78",
+     "msgs": [
+      [
+       "lui",
+       "Divertiti! 😊",
+       "20:42"
+      ],
+      [
+       "me",
+       "Mi servirebbe sentirmi importante per te 💛",
+       "20:44",
+       1
+      ],
+      [
+       "lui",
+       "Lo sei. Ti chiamo quando torni? ❤️",
+       "20:45"
+      ]
+     ],
+     "mw": [
+      null,
+      null,
+      2
+     ],
+     "mz": 62
+    }
+   ]
+  }
+ ]
+}

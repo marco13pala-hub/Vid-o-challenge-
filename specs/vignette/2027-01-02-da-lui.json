@@ -1,0 +1,467 @@
+{
+ "guida": "da-lui",
+ "speed": 1.1,
+ "ty": 250,
+ "coda": 0.6,
+ "cover": {
+  "z": 96,
+  "y": 330,
+  "title": "Ricordi i *baci.*\nHai dimenticato i *silenzi.*",
+  "sub": "fading affect bias",
+  "scene": [
+   {
+    "who": "lei",
+    "x": 290,
+    "s": 1.0,
+    "face": "love",
+    "pose": "heart",
+    "look": 0.6
+   },
+   {
+    "k": "photo",
+    "x": 760,
+    "y": 1020,
+    "s": 1.15,
+    "label": "Parigi ❤️",
+    "people": [
+     {
+      "who": "lei",
+      "x": -60,
+      "y": 0,
+      "face": "love",
+      "pose": "hug",
+      "s": 0.42
+     },
+     {
+      "who": "lui",
+      "x": 60,
+      "y": 0,
+      "face": "love",
+      "pose": "hugl",
+      "s": 0.42
+     }
+    ]
+   }
+  ]
+ },
+ "battute": [
+  {
+   "say": "Ricordi i baci. Hai dimenticato i silenzi. Alla fine, come ricordarlo intero.",
+   "cap": "Ricordi i *baci.* Hai dimenticato i *silenzi.* Alla fine, come ricordarlo *intero.*",
+   "title": "Ricordi i *baci.*\nHai dimenticato i *silenzi.*",
+   "tz": 80,
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "love",
+     "pose": "heart",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 5,
+       "face": "think",
+       "pose": "think"
+      }
+     ]
+    },
+    {
+     "k": "photo",
+     "x": 760,
+     "y": 800,
+     "s": 1.1,
+     "label": "Parigi ❤️",
+     "people": [
+      {
+       "who": "lei",
+       "x": -60,
+       "y": 0,
+       "face": "love",
+       "pose": "hug",
+       "s": 0.42
+      },
+      {
+       "who": "lui",
+       "x": 60,
+       "y": 0,
+       "face": "love",
+       "pose": "hugl",
+       "s": 0.42
+      }
+     ],
+     "id": "f"
+    }
+   ]
+  },
+  {
+   "say": "Scena uno: tre ore per un ok.",
+   "cap": "*Scena uno:* *tre ore* per un *ok.*",
+   "title": "Scena *tagliata* 1",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "tired",
+     "pose": "phone",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 5,
+       "face": "angry"
+      }
+     ]
+    },
+    {
+     "k": "phone",
+     "x": 760,
+     "y": 800,
+     "s": 1.5,
+     "head": "Dario",
+     "msgs": [
+      [
+       "me",
+       "Ci sei? 🥺"
+      ],
+      [
+       "lui",
+       "ok"
+      ]
+     ],
+     "mw": [
+      0,
+      5
+     ]
+    },
+    {
+     "k": "clock",
+     "x": 470,
+     "y": 470,
+     "s": 0.55,
+     "v": 3,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Si chiama feiding affèct bàias: il dolore sbiadisce prima.",
+   "cap": "Si chiama *fading affect bias:* il *dolore* sbiadisce *prima.*",
+   "title": "Si chiama:",
+   "sub": "fading affect bias",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "think",
+     "pose": "think",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 6,
+       "face": "shock"
+      }
+     ]
+    },
+    {
+     "k": "brain",
+     "x": 760,
+     "y": 800,
+     "s": 1.2,
+     "face": 1,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Scena due: cena, lui sul telefono.",
+   "cap": "*Scena due:* cena, lui sul *telefono.*",
+   "title": "Scena *tagliata* 2",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "sad",
+     "pose": "idle",
+     "look": 0.6
+    },
+    {
+     "who": "lui",
+     "x": 770,
+     "s": 1.0,
+     "face": "neutral",
+     "pose": "phone",
+     "look": -0.2,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Ricordi i baci, o i silenzi? Scrivilo.",
+   "cap": "Ricordi *i baci,* o *i silenzi?* Scrivilo.",
+   "title": "E *tu?*",
+   "sub": "",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 0.95,
+     "face": "think",
+     "pose": "shrug",
+     "look": 0,
+     "then": [
+      {
+       "w": 4,
+       "face": "smirk",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "sign",
+     "x": 235,
+     "y": 700,
+     "s": 1,
+     "text": "I BACI",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "sign",
+     "x": 845,
+     "y": 700,
+     "s": 1,
+     "text": "I SILENZI",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 440,
+     "s": 1,
+     "text": "Scrivilo *nei commenti*",
+     "z": 60,
+     "w": 4
+    }
+   ]
+  },
+  {
+   "say": "Scena tre: tu, in lacrime.",
+   "cap": "*Scena tre:* tu, in *lacrime.*",
+   "title": "Scena *tagliata* 3",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 1.0,
+     "face": "cry",
+     "pose": "idle",
+     "look": 0
+    },
+    {
+     "k": "raincloud",
+     "x": 540,
+     "y": 430,
+     "s": 0.9,
+     "w": 3
+    }
+   ]
+  },
+  {
+   "say": "Attenzione: non serve odiarlo.",
+   "cap": "*Attenzione:* non serve *odiarlo.*",
+   "title": "Attenzione:",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 300,
+     "s": 1.0,
+     "face": "calm",
+     "pose": "hips",
+     "look": 0.6
+    },
+    {
+     "who": "lei",
+     "x": 760,
+     "s": 1.0,
+     "face": "sad",
+     "pose": "idle",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "calm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Il consiglio: scrivi le scene tagliate. Rileggile.",
+   "cap": "*Il consiglio:* scrivi le *scene tagliate.* *Rileggile.*",
+   "title": "Il consiglio:",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "proud",
+     "pose": "write",
+     "look": 0.6
+    },
+    {
+     "k": "paper",
+     "x": 760,
+     "y": 800,
+     "s": 1.7,
+     "text": "3 ore.\nTelefono.\nLacrime.",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "say": "Salvalo. Mandalo a chi ricorda solo Parigi.",
+   "cap": "*Salvalo.* *Mandalo* a chi ricorda *solo Parigi.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 290,
+     "s": 1.0,
+     "face": "smirk",
+     "pose": "shrug",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "happy",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "k": "save",
+     "x": 780,
+     "y": 640,
+     "s": 1.3
+    },
+    {
+     "k": "send",
+     "x": 790,
+     "y": 1000,
+     "s": 1.1,
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Per la guida, scrivimi Lìbera.",
+   "cap": "Per la guida, scrivimi *LIBERA.*",
+   "scene": [
+    {
+     "k": "guide",
+     "x": 720,
+     "y": 860,
+     "s": 1.25
+    },
+    {
+     "who": "lei",
+     "x": 270,
+     "s": 0.95,
+     "face": "happy",
+     "pose": "point",
+     "look": 0.7
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 420,
+     "s": 1,
+     "text": "Scrivimi *LIBERA* in DM",
+     "z": 78,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Segui: domani, perché la domenica ti manca di più.",
+   "cap": "*Segui:* domani, perché la *domenica* ti manca *di più.*",
+   "scene": [
+    {
+     "k": "profile",
+     "x": 540,
+     "y": 720,
+     "s": 1.15
+    },
+    {
+     "who": "lei",
+     "x": 190,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "wave",
+     "look": 0.6,
+     "z": 2
+    },
+    {
+     "who": "amica",
+     "x": 890,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "yay",
+     "look": -0.6,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "say": "Ricordi i baci? Anche i silenzi.",
+   "cap": "Ricordi *i baci?* Anche *i silenzi.*",
+   "title": "Ricordi i *baci.*\nHai dimenticato i *silenzi.*",
+   "tz": 80,
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "proud",
+     "pose": "hips",
+     "look": 0.6
+    },
+    {
+     "k": "photo",
+     "x": 760,
+     "y": 800,
+     "s": 1.1,
+     "label": "Parigi ❤️",
+     "people": [
+      {
+       "who": "lei",
+       "x": -60,
+       "y": 0,
+       "face": "neutral",
+       "pose": "hug",
+       "s": 0.42
+      },
+      {
+       "who": "lui",
+       "x": 60,
+       "y": 0,
+       "face": "neutral",
+       "pose": "hugl",
+       "s": 0.42
+      }
+     ],
+     "w": 4,
+     "id": "f"
+    }
+   ]
+  }
+ ]
+}

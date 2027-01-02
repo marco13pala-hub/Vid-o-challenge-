@@ -601,3 +601,31 @@ Andare: "Ti scrive ogni tre giorni. E lo ringrazi." SCELTO (numero + paradosso) 
 ### Programmazione
 Buffer (verificati nella risposta: canale, orario, durata 31,2 / 30,4 / 31,5 s, thumbnailOffset 100, etichetta IA true su Instagram e TikTok, TikTok isBrandOrganic true):
 09:00 da Lui (chat) IG 6b3745c9392b2fb2d38b3686 / TT 6b3745ca85d68a419c0d0207 | 15:00 Amare (vignette) IG 6b3745ca57624d7ef796f5b6 / TT 6b3745cb4ded4d9c91cb1038 | 20:00 Andare (vignette) IG 6b3745cb85d68a419c0d0209 / TT 6b3745cb4ded4d9c91cb1040. Primo commento da incollare a mano (testi in queue.json).
+
+## 2027-01-02 (giro 07:08) - chat Amare, vignette da Lui e Andare, Instagram + TikTok
+### Dati (Buffer; Instagram aggiornato al 01/01 alle 16:09 UTC, TikTok al 02/01 alle 01:50 UTC; ER = Eng. Rate di Buffer)
+- NOVITA': vignette Amare 31/12 "A mezzanotte abbraccia tutti" maturata su Instagram a 703 views (da 157), 8,8 s di visione (28%), ma 1 sola reazione e 0 salvataggi (ER 0,15%). E' il terzo reel per views da quando ci sono le vignette, dopo i due sopra le 1.100.
+- 01/01 Instagram (dati di poche ore): da Lui chat "Gli scrivi per chiudere" 117 views, 5,0 s, ER 0% | Amare vignette "Mette un like" 107 views, 3,9 s, ER 0% | Andare vignette "Ti scrive ogni tre giorni" ancora senza metriche.
+- TikTok 01/01 (giorno prima): da Lui chat 738 views, 3,9 s | Amare 741 views, 3,1 s, 16 reazioni | Andare 668 views, 3,3 s, 1 condivisione. Tetto TikTok 670-760 views invariato.
+- 31/12 maturati: da Lui vignette "Tre, due, uno" IG 155 views, 7,0 s | Andare chat "Aspetti i suoi auguri" IG 177 views, 7,0 s; TikTok 2,8 s.
+- Formati Instagram (learn.py): vignette n=34 visione 6,8 s, ER mediano 1,03%, salv+cond 1,5; chat n=11 visione 6,5 s, ER 0,62%, salv+cond 0,9. La chat resta un po' sotto: IPOTESI (differenza piccola).
+- Lettura: i due ultimi reel con piu' views (chat da Lui 29/12, vignette Amare 31/12) legano il gancio a un momento del calendario (buon anno, mezzanotte). IPOTESI, n=2.
+- Commenti: ancora 0 su tutti i reel, su entrambi i canali.
+- Errori Buffer: solo il vecchio carosello TikTok del 21/12 (problema noto di TikTok con le foto), oltre le 48 ore.
+- Non disponibili da Buffer: visite al profilo, nuovi follower, percentuale di salti, curva di ritenzione, DM.
+- Ricerca del giorno: pagina di Virlo sui video "explainer" di coppia (venditore, numeri propri non verificati, 942 video ott-nov 2026): ganci che promettono un "come fare" sopra i ganci di affermazione forte; testo a schermo nel primo fotogramma. Noi li usiamo gia' (promessa "alla fine, come..." + titolo dal frame 1). Fonte: https://virlo.ai/tiktok-ideas/relationships/explainers
+### Variabile del giorno (UNA per reel)
+- da Lui (vignette): trama "lista 3" (tre scene tagliate) (ultima vignette da Lui 31/12: prima e dopo). Riferimento: vignette da Lui 28/12 e 30/12 (6,8-7,2 s). Atteso: sopra 7 s.
+- Amare (chat): trama "storia con colpo di scena" e per la prima volta il messaggio che "punge" e' di LEI (il test). Riferimento: chat da Lui 29/12 (9,1 s). Atteso: sopra 6,5 s.
+- Andare (vignette): trama "cosa direbbe un'amica" (ultima vignette Andare 01/01: prima e dopo). Riferimento: Andare 30/12 (5,0 s). Atteso: sopra 5,5 s.
+### Ganci (5 per video)
+da Lui: "Ricordi i baci. Hai dimenticato i silenzi." SCELTO (contrasto, riconoscimento immediato) | "Lo ricordi perfetto. Non lo era." | "Il cervello ha fatto il trailer. Il film era un altro." | "Ti manca Parigi. Non chi ti lasciava sola a cena." | "Perché adesso lo ricordi migliore?" (domanda, scartato)
+Amare: "Lo metti alla prova. Lui passa. Tu ti arrabbi." SCELTO (paradosso) | "Esci con Marco. Occhiolino. E aspetti la scenata." | "Volevi che fosse geloso. Ha detto: divertiti." | "Non e' un test. E' paura." (schema Non e' X, riserva) | "Perché lo metti alla prova?" (domanda, scartato)
+Andare: "Il gentile ti annoia. Chi sparisce ti accende." SCELTO (paradosso, due poli) | "Ti batte il cuore. Non e' amore: e' allarme." | "Tre ore senza risposta. E lo chiami amore." | "Farfalle nello stomaco? Forse e' ansia." | "Con lui sei in pace o in allerta?" (domanda, scartato)
+### Controllo
+- Durate ffprobe sul -cop: da Lui 31,1 s, Amare 31,8 s, Andare 31,9 s (prime versioni dal foglio 36,3 / 35,4 / 35,0 s: tagliate parole, voce sempre 1.1). 1080x1920 h264+aac; picco -1,8 / -1,6 / -1,8 dBFS. Fogli e un fotogramma ogni 2,6 s guardati; copertine a piena grandezza e a 270 px. Voce non ascoltata: controllati testo, velocita' e livelli.
+- Corretti: sveglia sopra il telefono e biglietto del consiglio col testo spezzato (da Lui), elenco dei test sopra la mano di lei e chat finale col primo messaggio tagliato (Amare), lei sopra la mano dell'amica e quaderno col testo troppo piccolo (Andare); in copertina polaroid sopra la pillola (da Lui), primo messaggio tagliato (Amare), cuori sopra il titolo e copertina troppo simile a quella di ieri (Andare: ora lui gentile coi fiori e lei sul telefono).
+- Promessa del gancio mantenuta: da Lui "come ricordarlo intero" -> scrivi le scene tagliate e rileggile; Amare "la frase giusta" -> "mi servirebbe sentirmi importante"; Andare "come distinguerli" -> "pace o allerta?".
+- Promesse Segui del 01/01 mantenute oggi (perche' lo ricordi migliore, perche' lo metti alla prova, ansia scambiata per amore). Da mantenere domani (03/01: chat Andare, vignette da Lui e Amare): da Lui = perche' la domenica ti manca di piu'; Amare = perche' un ok secco ti rovina la sera; Andare (chat) = perche' rispondi subito e lui ci mette ore.
+- ig-human: 0 artefatti su copioni e didascalie; segnala frasi di lunghezza uniforme nei copioni (voluto per Paola) e VOICE/SPECIFICITY bassi (controllo tarato sull'inglese, numeri in lettere per regola di Marco). ig-caption: segnala "nessuna richiesta" perche' non legge l'italiano; struttura secondo le regole di Marco.
+- Punteggi interni: da Lui 84, Amare 85, Andare 83.

@@ -1,0 +1,446 @@
+{
+ "guida": "andare",
+ "speed": 1.1,
+ "ty": 250,
+ "coda": 0.6,
+ "cover": {
+  "z": 96,
+  "y": 330,
+  "title": "Il gentile *ti annoia.*\nChi sparisce *ti accende.*",
+  "sub": "errata attribuzione",
+  "scene": [
+   {
+    "who": "lui",
+    "x": 290,
+    "s": 1.0,
+    "face": "happy",
+    "pose": "give",
+    "hold": "flowers",
+    "look": 0.6
+   },
+   {
+    "who": "lei",
+    "x": 770,
+    "s": 1.0,
+    "face": "love",
+    "pose": "phone",
+    "look": 0.2
+   },
+   {
+    "k": "hearts",
+    "x": 780,
+    "y": 850,
+    "s": 0.8
+   },
+   {
+    "k": "sign",
+    "x": 290,
+    "y": 760,
+    "s": 1,
+    "text": "IL GENTILE",
+    "z": 50,
+    "wd": 330,
+    "h": 120,
+    "bg": "#fff"
+   }
+  ]
+ },
+ "battute": [
+  {
+   "say": "Il gentile ti annoia. Chi sparisce ti accende. Alla fine, come distinguerli.",
+   "cap": "Il gentile *ti annoia.* Chi sparisce *ti accende.* Alla fine, come *distinguerli.*",
+   "title": "Il gentile *ti annoia.*\nChi sparisce *ti accende.*",
+   "tz": 80,
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "tired",
+     "pose": "idle",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 4,
+       "face": "love",
+       "pose": "phone"
+      }
+     ]
+    },
+    {
+     "k": "phone",
+     "id": "p",
+     "x": 760,
+     "y": 800,
+     "s": 1.5,
+     "head": "Ale",
+     "msgs": [
+      [
+       "me",
+       "Ci sei?"
+      ],
+      [
+       "me",
+       "??"
+      ]
+     ],
+     "mw": [
+      4,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Ale non risponde. Il cuore a mille.",
+   "cap": "*Ale* non risponde. Il cuore *a mille.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "panic",
+     "pose": "phone",
+     "look": 0.6,
+     "shake": 1
+    },
+    {
+     "k": "heart",
+     "x": 760,
+     "y": 800,
+     "s": 1.3,
+     "w": 4
+    }
+   ]
+  },
+  {
+   "say": "L'amica: quello è allarme. Non amore.",
+   "cap": "*L'amica:* quello è *allarme.* Non *amore.*",
+   "title": "Cosa direbbe *un'amica*",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 300,
+     "s": 1.0,
+     "face": "smirk",
+     "pose": "point",
+     "look": 0.6
+    },
+    {
+     "who": "lei",
+     "x": 770,
+     "s": 1.0,
+     "face": "shock",
+     "pose": "idle",
+     "look": -0.6
+    },
+    {
+     "k": "siren",
+     "x": 540,
+     "y": 480,
+     "s": 0.8,
+     "w": 3
+    }
+   ]
+  },
+  {
+   "say": "Si chiama errata attribuzione: l'agitazione sembra attrazione.",
+   "cap": "Si chiama *errata attribuzione:* *l'agitazione* sembra *attrazione.*",
+   "title": "Si chiama:",
+   "sub": "errata attribuzione",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 300,
+     "s": 1.0,
+     "face": "think",
+     "pose": "think",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 5,
+       "face": "shy"
+      }
+     ]
+    },
+    {
+     "k": "brain",
+     "x": 760,
+     "y": 800,
+     "s": 1.2,
+     "face": 1,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Come su un ponte che trema.",
+   "cap": "Come su un *ponte che trema.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 300,
+     "s": 1.0,
+     "face": "calm",
+     "pose": "give",
+     "look": 0.6
+    },
+    {
+     "who": "lei",
+     "x": 800,
+     "s": 1.0,
+     "face": "worry",
+     "pose": "shrug",
+     "look": -0.6,
+     "shake": 1,
+     "then": [
+      {
+       "w": 4,
+       "face": "shock"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Tu ti senti calma, o in allerta? Scrivilo.",
+   "cap": "Tu ti senti *calma,* o *in allerta?* Scrivilo.",
+   "title": "E *tu?*",
+   "sub": "",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 540,
+     "s": 0.95,
+     "face": "think",
+     "pose": "shrug",
+     "look": 0,
+     "then": [
+      {
+       "w": 6,
+       "face": "smirk",
+       "pose": "pointup"
+      }
+     ]
+    },
+    {
+     "k": "sign",
+     "x": 235,
+     "y": 700,
+     "s": 1,
+     "text": "CALMA",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "sign",
+     "x": 845,
+     "y": 700,
+     "s": 1,
+     "text": "IN ALLERTA",
+     "z": 58,
+     "wd": 330,
+     "h": 140,
+     "bg": "#fff"
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 440,
+     "s": 1,
+     "text": "Scrivilo *nei commenti*",
+     "z": 60,
+     "w": 6
+    }
+   ]
+  },
+  {
+   "say": "Attenzione: calma non è noia.",
+   "cap": "*Attenzione:* calma non è *noia.*",
+   "title": "Attenzione:",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 300,
+     "s": 1.0,
+     "face": "smile",
+     "pose": "hips",
+     "look": 0.6
+    },
+    {
+     "who": "lei",
+     "x": 770,
+     "s": 1.0,
+     "face": "think",
+     "pose": "think",
+     "look": -0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "calm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Il consiglio: dopo un incontro, chiediti: pace o allerta?",
+   "cap": "*Il consiglio:* dopo un incontro, chiediti: *pace* o *allerta?*",
+   "title": "Il consiglio:",
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "calm",
+     "pose": "write",
+     "look": 0.6
+    },
+    {
+     "k": "paper",
+     "x": 760,
+     "y": 800,
+     "s": 1.8,
+     "text": "Con lui:\npace o\nallerta?",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "say": "Salvalo. Mandalo a chi si annoia coi gentili.",
+   "cap": "*Salvalo.* *Mandalo* a chi si annoia *coi gentili.*",
+   "title": "",
+   "scene": [
+    {
+     "who": "amica",
+     "x": 290,
+     "s": 1.0,
+     "face": "smirk",
+     "pose": "shrug",
+     "look": 0.6,
+     "then": [
+      {
+       "w": 3,
+       "face": "happy",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "k": "save",
+     "x": 780,
+     "y": 640,
+     "s": 1.3
+    },
+    {
+     "k": "send",
+     "x": 790,
+     "y": 1000,
+     "s": 1.1,
+     "w": 1
+    }
+   ]
+  },
+  {
+   "say": "Per la guida, scrivimi Lìbera.",
+   "cap": "Per la guida, scrivimi *LIBERA.*",
+   "scene": [
+    {
+     "k": "guide",
+     "x": 720,
+     "y": 860,
+     "s": 1.25
+    },
+    {
+     "who": "lei",
+     "x": 270,
+     "s": 0.95,
+     "face": "happy",
+     "pose": "point",
+     "look": 0.7
+    },
+    {
+     "k": "pill",
+     "x": 540,
+     "y": 420,
+     "s": 1,
+     "text": "Scrivimi *LIBERA* in DM",
+     "z": 78,
+     "w": 2
+    }
+   ]
+  },
+  {
+   "say": "Segui: domani, perché rispondi subito e lui no.",
+   "cap": "*Segui:* domani, perché rispondi *subito* e lui *no.*",
+   "scene": [
+    {
+     "k": "profile",
+     "x": 540,
+     "y": 720,
+     "s": 1.15
+    },
+    {
+     "who": "lei",
+     "x": 190,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "wave",
+     "look": 0.6,
+     "z": 2
+    },
+    {
+     "who": "amica",
+     "x": 890,
+     "s": 0.72,
+     "face": "happy",
+     "pose": "yay",
+     "look": -0.6,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "say": "Il cuore batte? Chiediti se è pace.",
+   "cap": "Il cuore *batte?* Chiediti se è *pace.*",
+   "title": "Il gentile *ti annoia.*\nChi sparisce *ti accende.*",
+   "tz": 80,
+   "scene": [
+    {
+     "who": "lei",
+     "x": 290,
+     "s": 1.0,
+     "face": "proud",
+     "pose": "hips",
+     "look": 0.6
+    },
+    {
+     "k": "phone",
+     "id": "p",
+     "x": 760,
+     "y": 800,
+     "s": 1.5,
+     "head": "Ale",
+     "msgs": [
+      [
+       "me",
+       "Ci sei?"
+      ],
+      [
+       "me",
+       "??"
+      ]
+     ],
+     "mw": [
+      null,
+      null
+     ]
+    }
+   ]
+  }
+ ]
+}
